@@ -1,0 +1,27 @@
+{
+ "slug": "vane-weather-radar-app-iphone-ipad",
+ "date": "2026-11-27",
+ "added": "2026-11-29",
+ "checked": "2026-11-29",
+ "topic": "Weather",
+ "tag": "New app",
+ "head": "Vane weather radar app for iPhone and iPad shows wind at a glance",
+ "dek": "Vane is a $1.99 weather app with a 7-day forecast, an hourly breakdown for each day and an animated rain and snow radar for the US and Canada. It was #45 among paid Weather apps on the US App Store on 27 November.",
+ "details": "A wind vane on the current conditions shows direction and gusts, a next-hour chart shows when rain starts or stops where that's available, and severe weather alerts appear at the top. On iPad and on the iPhone Duo's inner screen, the radar gets its own column beside the forecast. Forecasts come from Apple Weather and radar data from Environment and Climate Change Canada, with no account needed. It's made by Jaye Mondale, came out on 1 November and needs iOS 27 or later.",
+ "where": "iPhone and iPad (iOS 27 or later), App Store, $1.99; radar covers the US and Canada",
+ "means": "If you mostly check rain and wind for a few places, Vane keeps them a tap apart; outside the US and Canada the radar map won't help you.",
+ "todo": "Star the places you check most, and add a Vane widget to your Home Screen or Lock Screen.",
+ "thumb_words": "VANE: NEW WEATHER RADAR APP",
+ "apps": [
+  "Vane: Weather & Radar"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/vane-weather-radar/id6826418476"
+  }
+ ],
+ "item": 188080,
+ "idea": "request",
+ "traction": 15
+}

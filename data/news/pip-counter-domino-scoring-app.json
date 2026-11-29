@@ -1,0 +1,31 @@
+{
+ "slug": "pip-counter-domino-scoring-app",
+ "date": "2026-11-27",
+ "added": "2026-11-29",
+ "checked": "2026-11-29",
+ "topic": "Games",
+ "tag": "New app",
+ "head": "Pip Counter: app to count domino points from a photo",
+ "dek": "Pip Counter is a 99-cent app that adds up the dots on your dominoes from one camera photo and shows each tile's count on the picture. It was #83 among paid Utilities apps on the US App Store on 27 November and #79 on 29 November.",
+ "details": "You snap the tiles, get a total, and check the number shown on each face; a tile with glare can be photographed again. The maker names Mexican Train, Chicken Foot and classic dominoes as the games it's for. Its website says photos are processed on the device and not kept, and that there are no ads. It's made by Pug Lane, LLC, came out on 18 November and is also on Google Play for $0.99.",
+ "where": "iPhone and iPad (iOS 18 or later) and Android, $0.99",
+ "means": "If your domino nights stall while someone counts the leftover tiles, this does the adding.",
+ "todo": "Lay all tiles face up in decent light so every one is in the photo, then check the numbers on the picture.",
+ "thumb_words": "APP COUNTS DOMINO DOTS",
+ "apps": [
+  "Pip Counter by Pug Lane"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pip-counter-by-pug-lane/id6834855999"
+  },
+  {
+   "name": "Pug Lane",
+   "url": "https://puglane.com/pipcounter"
+  }
+ ],
+ "item": 188058,
+ "idea": "request",
+ "traction": 0
+}

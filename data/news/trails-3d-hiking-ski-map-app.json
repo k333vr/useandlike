@@ -1,0 +1,27 @@
+{
+ "slug": "trails-3d-hiking-ski-map-app",
+ "date": "2026-11-27",
+ "added": "2026-11-29",
+ "checked": "2026-11-29",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "3D trail map app Trails 3D turns past hikes and ski days into dioramas",
+ "dek": "Trails 3D is a $4.99 iPhone app that rebuilds hikes, rides and ski days you already recorded as 3D models of the land, with a small figure walking your route. It was #54 among paid Travel apps on the US App Store on 27 November.",
+ "details": "Routes come from Apple Health workouts, older ones included, or from GPX files exported from Strava, Garmin and other apps. The models show mountains, forest, water, roads and buildings with the names of peaks and lakes, the light follows the time of day, and photos you took can appear where you took them. Your total climb is counted in Everests. It's a one-time purchase with no subscription or account, made by Zhengqiao Jiang, and came out on 24 November; version 1.1 added bridges, cable cars and heart rate on the elevation profile.",
+ "where": "iPhone (iOS 18 or later), App Store, $4.99 one-time",
+ "means": "If your watch has years of hikes or ski days saved as numbers, you can see them again as a small 3D landscape.",
+ "todo": "Connect Apple Health or import a GPX file; making a model needs an internet connection, and the app doesn't record new activities or give directions.",
+ "thumb_words": "TRAILS 3D: HIKES AS 3D MAPS",
+ "apps": [
+  "Hiking & Ski Map - Trails 3D"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/hiking-ski-map-trails-3d/id6836214271"
+  }
+ ],
+ "item": 188068,
+ "idea": "request",
+ "traction": 0
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "fold-cycles-iphone-duo-fold-counter",
+ "date": "2026-11-27",
+ "added": "2026-11-29",
+ "checked": "2026-11-29",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "iPhone Duo fold counter app Fold Cycles counts every hinge fold",
+ "dek": "Fold Cycles is a 99-cent app that counts how often you open and close an iPhone Duo and compares your total with public hinge tests. It was #79 among paid Utilities apps on the US App Store on 27 November.",
+ "details": "Folds are counted live while the app is open, and two Shortcuts automations, set up with a built-in guide, keep counting when it's closed; missed folds are filled in and marked. It shows history by week, month and year, has Home Screen and Lock Screen widgets, works with Siri, and can make a hinge report as a PDF or image for selling or servicing the phone. Data stays on the phone and in your iCloud, with no account or ads; it needs iOS 27.2, and on other iPhones folds are logged by hand. It's made by Brilliant Solutions SRL and came out on 13 November.",
+ "where": "iPhone Duo (iOS 27.2 or later), App Store, $0.99 one-time",
+ "means": "If you wonder how hard you're working your foldable's hinge, this puts a number on it and shows when you'd reach the tested limits at your pace.",
+ "todo": "After installing, follow the app's guide to set up the two Shortcuts automations, or it only counts while it's open.",
+ "thumb_words": "APP COUNTS YOUR IPHONE DUO FOLDS",
+ "apps": [
+  "Fold Cycles: Duo Fold Counter"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/fold-cycles-duo-fold-counter/id6830335627"
+  }
+ ],
+ "item": 188057,
+ "idea": "request",
+ "traction": 0
+}

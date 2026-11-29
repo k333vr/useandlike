@@ -3,21 +3,29 @@
  "date": "2026-11-27",
  "added": "2026-11-29",
  "topic": "Social",
- "tag": "Quick",
- "head": "Instagram for TV is coming to India on Apple TV, Fire TV and Google TV",
- "dek": "Meta announced on 27 November that Instagram for TV, with Reels, Stories and up to five accounts per TV, will reach supported Apple TV, Fire TV and Google TV devices in India in the coming days; no exact date was given.",
- "quick": true,
+ "tag": "New feature",
+ "head": "Instagram TV app comes to India on Apple TV, Fire TV and Google TV",
+ "dek": "Meta said on 27 November that Instagram for TV, built around Reels and Stories, will reach supported Apple TV, Fire TV and Google TV devices in India within a few days. No exact date was given.",
+ "details": "Reels are sorted into channels by interest, popular content and accounts you follow, and play one after another, steered with the TV remote; horizontal Reels play in widescreen. A Friends tab collects posts from people you follow, and you can cast a Reel from your phone when both are on the same Wi-Fi. Up to five accounts fit on one TV, or you can make a separate account just for the TV. Meta announced it at its House of Instagram creator event in Mumbai and calls the India version a test, with Reels following its 13+ content ratings and Teen Account limits counting TV time.",
+ "where": "India, supported Apple TV, Fire TV and Google TV devices, in the coming days",
+ "means": "If you're in India and watch Reels with family, you'll soon be able to put them on the TV instead of passing a phone around.",
+ "todo": "Once it appears, install Instagram on your Apple TV, Fire TV or Google TV and sign in, or open it from the Settings bookmark in the Instagram phone app.",
+ "thumb_words": "INSTAGRAM TV APP COMES TO INDIA",
  "apps": [
   "Instagram"
  ],
  "item": 185746,
  "sources": [
   {
+   "name": "Meta",
+   "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/"
+  },
+  {
    "name": "Mint",
    "url": "https://www.livemint.com/technology/tech-news/instagram-for-tv-launches-in-india-heres-how-to-watch-reels-on-apple-tv-fire-tv-google-tv-11795797072312.html"
   }
  ],
  "checked": "2026-11-29",
- "idea": "news",
+ "idea": "request",
  "traction": 32
 }
