@@ -2,12 +2,11 @@
  "slug": "android-developer-address-public-play-store",
  "date": "2026-11-27",
  "added": "2026-11-28",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "topic": "Android",
- "tag": "Quick",
- "quick": true,
- "head": "Google Play will show Android developers' address and phone number",
- "dek": "App makers who earn money from apps published in the UK and Europe must confirm a business address and phone number by 1 February 2027, and Google Play will show them worldwide, 9to5Google reports. The rule comes from the EU's and UK's Digital Services Act rules.",
+ "tag": "Heads-up",
+ "head": "Google Play developer address and phone will be public from 2027",
+ "dek": "App makers who earn money from apps published in the EU and UK must confirm a business address and phone number by 1 February 2027, and Google Play will show them to everyone worldwide, 9to5Google reports. The rule comes from the EU's and UK's Digital Services Act rules.",
  "apps": [
   "Google Play"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 179823,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "Google doesn't accept PO boxes, so some small developers may have to post a home address; a registered agent service can serve as a business address, according to The Verge. Apps not published in the UK or Europe and developers who make essentially no money from their apps are exempt. Developers confirm their status in the Play Console under Manage account, Account details, About you.",
+ "where": "Google Play, worldwide; for developers who earn money from apps in the EU and UK; deadline 1 February 2027",
+ "means": "If you use Android apps, you'll be able to see who's behind many paid or ad-supported apps and how to reach them. If you publish apps yourself, your address may become public.",
+ "todo": "Nothing to do as a user. If you make money from an app in the EU or UK, confirm your trader status and address in the Play Console before 1 February 2027.",
+ "thumb_words": "APP MAKERS' ADDRESSES GO PUBLIC"
 }

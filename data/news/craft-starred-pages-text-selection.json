@@ -2,12 +2,11 @@
  "slug": "craft-starred-pages-text-selection",
  "date": "2026-11-27",
  "added": "2026-11-28",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "topic": "Productivity",
- "tag": "Quick",
- "quick": true,
+ "tag": "Update",
  "head": "Craft notes app adds starred pages and text selection across blocks",
- "dek": "Craft now lets you star pages, collection views and folders for quicker access, and its native apps get an optional Advanced setting to select text across several blocks (web and Windows later). The update also brings five festive styles and more than 30 fixes.",
+ "dek": "Craft now lets you star pages, collection views and folders so they're quicker to reach. Its native apps also get an optional Advanced setting to select text across several blocks, with web and Windows to follow later.",
  "apps": [
   "Craft"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 186482,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "The update also brings five festive styles and more than 30 fixes. Craft is also running a Black Friday offer with a lifetime discount on eligible new Plus or Family plans; the report gives no prices.",
+ "where": "Craft's apps now; text selection across blocks in the native apps first, web and Windows later",
+ "means": "If you keep a lot of pages in Craft, starring the ones you use often saves digging through folders.",
+ "todo": "Update Craft, star the pages and folders you open most, and turn on text selection across blocks under the Advanced setting if you want it.",
+ "thumb_words": "CRAFT ADDS STARRED PAGES"
 }

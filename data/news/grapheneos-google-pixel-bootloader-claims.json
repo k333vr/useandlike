@@ -2,12 +2,11 @@
  "slug": "grapheneos-google-pixel-bootloader-claims",
  "date": "2026-11-27",
  "added": "2026-11-28",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "topic": "Android",
- "tag": "Quick",
- "quick": true,
- "head": "GrapheneOS says Google may lock Pixel bootloaders",
- "dek": "In a post on X, the GrapheneOS project accused Google of pressuring phone makers not to allow bootloader unlocking and predicted Google may lock Pixel bootloaders, which would block systems like GrapheneOS. The report includes no reply from Google.",
+ "tag": "Rumor",
+ "head": "GrapheneOS warns Google may lock the Pixel bootloader",
+ "dek": "The GrapheneOS project says Google may soon lock the bootloader on Pixel phones and tighten its Play Integrity checks, which it says would make systems like GrapheneOS unworkable. Google hasn't confirmed any such plan, and the report includes no reply from Google.",
  "apps": [
   "GrapheneOS",
   "Google Pixel"
@@ -19,6 +18,12 @@
   }
  ],
  "item": 182844,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "rumor": true,
+ "details": "In a post on X, GrapheneOS accused Google's business side of pressuring phone makers not to support the project or allow bootloader unlocking, and of keeping more features and updates for Pixel phones only. It says Google's engineers have helped it, for example with passkey support for its Vanadium browser. The project says it wants to talk to the US Department of Justice and that it has the resources to keep going.",
+ "where": "Pixel phones; a claim and prediction by GrapheneOS, not confirmed by Google",
+ "means": "If you run GrapheneOS or another custom system on a Pixel, or plan to, GrapheneOS says that route could close if Google locks the bootloader. For now, nothing has changed.",
+ "todo": "Nothing to do yet: Google hasn't announced any change to Pixel bootloaders.",
+ "thumb_words": "PIXEL BOOTLOADER LOCK COMING?"
 }

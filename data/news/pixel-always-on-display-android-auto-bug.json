@@ -2,17 +2,27 @@
  "slug": "pixel-always-on-display-android-auto-bug",
  "date": "2026-11-26",
  "added": "2026-11-28",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "topic": "Android",
- "tag": "Quick",
- "quick": true,
- "head": "Pixel always-on display goes dark in Android Auto after November update",
- "dek": "Owners of Pixel 9, 10 and 11 phones report that the always-on display stays black while connected to Android Auto since the November update; tapping still wakes the phone. Google hasn't commented, and no workaround is known yet.",
- "apps": ["Android Auto", "Google Pixel"],
+ "tag": "Heads-up",
+ "head": "Pixel always-on display not working in Android Auto after November update",
+ "dek": "Since the November update, some Pixel owners say the always-on display stays completely black while the phone is connected to Android Auto, instead of showing the time and notifications. Tapping the screen still wakes the phone.",
+ "apps": [
+  "Android Auto",
+  "Google Pixel"
+ ],
  "sources": [
-  {"name": "Android Authority", "url": "https://www.androidauthority.com/pixel-android-auto-aod-bug-3740588/"}
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/pixel-android-auto-aod-bug-3740588/"
+  }
  ],
  "item": 180038,
- "idea": "news",
- "traction": 26
+ "idea": "request",
+ "traction": 26,
+ "details": "Reports come from Reddit, Google's Android Auto Help community and the Taiwanese forum Mobile01; owners name the Pixel 9 Pro, 10 Pro, 11 Pro and 11 Pro XL. One Pixel 11 Pro owner saw the display settings blame Bedtime Mode, though it wasn't on. Turning off Driving Mode and installing recent Google Play system updates didn't help, and one owner who got it back saw the problem return the next morning. A Google community specialist asked an affected user for diagnostic information, but Google hasn't said publicly whether it knows about the bug.",
+ "where": "Pixel 9, 10 and 11 series after the November update, while connected to Android Auto",
+ "means": "If your Pixel's screen goes black in the car, it's likely this reported bug, not a setting you changed.",
+ "todo": "No fix is known yet. Tap the screen to wake the phone while driving, and install the next Pixel update when it arrives.",
+ "thumb_words": "PIXEL ALWAYS-ON DISPLAY BUG IN CARS"
 }

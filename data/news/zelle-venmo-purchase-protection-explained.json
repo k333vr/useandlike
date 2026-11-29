@@ -1,0 +1,77 @@
+{
+ "slug": "zelle-venmo-purchase-protection-explained",
+ "date": "2026-11-29",
+ "added": "2026-11-29",
+ "checked": "2026-11-29",
+ "topic": "Money",
+ "tag": "Explainer",
+ "head": "Zelle vs Venmo purchase protection: when you can get money back",
+ "dek": "Zelle payments to someone who's enrolled can't be reversed, while Venmo can cover a purchase only when you switch on its \"Turn on for purchases\" toggle, and splitting a bill or buying a gift card is never covered.",
+ "sections": [
+  {
+   "h": "Why it matters this month",
+   "p": [
+    "Holiday shopping, secondhand gifts from online marketplaces and group dinners all end in the same question: how do I pay, and what happens if it goes wrong? On 9 November, Venmo added receipt scanning: it reads a photo of a bill, adds each person's share of tax and tip and sends everyone a request. It makes paying friends back quicker, but the rules for getting money back differ from app to app, and from one kind of payment to another."
+   ]
+  },
+  {
+   "h": "Zelle works like cash",
+   "p": [
+    "Zelle sends money straight into the bank account of a person who is enrolled with Zelle. Its FAQ says plainly that Zelle payments can't be reversed. You can cancel one only while the person you paid hasn't enrolled yet, from the activity page in your bank's Zelle section.",
+    "That's why Zelle's own advice is to send money only to people you know and trust, such as friends, family and coworkers, to double-check their US mobile number or email address first, and to treat it like cash.",
+    "If you see a payment you don't recognize, Zelle says to contact your bank or credit union as soon as possible. It adds that qualifying imposter scams may be eligible for reimbursement, and that you can report them to the US Federal Trade Commission."
+   ]
+  },
+  {
+   "h": "Venmo covers purchases only with the toggle",
+   "p": [
+    "Venmo has a Purchase Protection Program, but when you pay a personal profile it applies only if you turn on the toggle shown below your payment method after you tap Pay. Venmo's eligibility page calls it Turn on for purchases; a payment made without it isn't eligible.",
+    "Eligible are items bought online and shipped to you, such as clothes, electronics and housewares, some tickets and hotel bookings, and in-person payments with a Venmo QR code. If something you paid for doesn't arrive or the service wasn't provided, you can open a dispute in the app under Me, then the payment, then Need Help.",
+    "Not covered: items you pick up in person (except those QR code payments), paying someone back for a shared cost such as a dinner bill, gift cards and prepaid cards, donations, vehicles, rent, crypto and investments. So a bill split with the new receipt scanner is a payback, not a purchase."
+   ]
+  },
+  {
+   "h": "Scams that use payment apps",
+   "p": [
+    "The Federal Trade Commission's advice for payment apps is to use multi-factor authentication or a PIN, never give your login to someone who contacts you, and check the recipient before you send. If someone you know suddenly asks for money, contact them another way first, because their account may have been hacked. Never pay to claim a prize.",
+    "If you were scammed, the FTC lists where to go: Venmo's help in the app under Get Help, Cash App's support in the app or at its help site, PayPal's Resolution Center, and the FTC's own site, ReportFraud.ftc.gov."
+   ]
+  }
+ ],
+ "means": "If you pay a stranger for a used gift through Zelle, or through Venmo without the purchase toggle, you likely won't get the money back if the item never shows up; paying friends back for dinner is fine on either, just not protected.",
+ "todo": "Use Zelle only for people you know. When you buy from someone on Venmo, turn on the purchase toggle before you pay, and have items shipped rather than picked up if you want protection. Turn on a PIN or two-step login in your payment apps. If a payment goes wrong, contact your bank or the app's support right away.",
+ "where": "Zelle and Venmo, US",
+ "apps": [
+  "Zelle",
+  "Venmo"
+ ],
+ "sources": [
+  {
+   "name": "Zelle FAQ",
+   "url": "https://www.zelle.com/faq"
+  },
+  {
+   "name": "Zelle",
+   "url": "https://www.zelle.com/safety-education/pay-it-safe"
+  },
+  {
+   "name": "Venmo",
+   "url": "https://venmo.com/legal/purchase-protection-eligibility"
+  },
+  {
+   "name": "Venmo Help Center",
+   "url": "https://help.venmo.com/hc/en-us/articles/4404097206547-Buying-from-Personal-Profiles"
+  },
+  {
+   "name": "PayPal newsroom",
+   "url": "https://newsroom.paypal-corp.com/2026-11-09-Venmo-Launches-Receipt-Scanning-Feature-to-Split-Bills-by-Item"
+  },
+  {
+   "name": "FTC",
+   "url": "https://consumer.ftc.gov/articles/mobile-payment-apps-how-avoid-scam-when-you-use-one"
+  }
+ ],
+ "idea": "explainer",
+ "traction": 0,
+ "thumb_words": "ZELLE VS VENMO: MONEY BACK?"
+}

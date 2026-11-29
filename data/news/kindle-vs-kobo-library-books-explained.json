@@ -46,16 +46,39 @@
  ],
  "means": "If you borrow e-books from your library or buy them outside Amazon, the country you live in and where your books come from matter more than the screen when you choose between a Kindle and a Kobo.",
  "todo": "Check whether your library offers Libby and which country your card is from. In the US, both e-readers can take library loans; elsewhere, check Kobo's list of supported countries. Before buying, check whether the e-books you already own have DRM, because only DRM-free files can go to a Kindle through Send to Kindle.",
- "apps": ["Kindle", "Kobo", "Libby"],
+ "apps": [
+  "Kindle",
+  "Kobo",
+  "Libby"
+ ],
  "idea": "competitor",
  "traction": 0,
  "thumb_words": "KINDLE VS KOBO: LIBRARY BOOKS",
  "sources": [
-  {"name": "Libby Help", "url": "https://help.libbyapp.com/en-us/6017.htm"},
-  {"name": "Kobo Help", "url": "https://help.kobo.com/hc/en-us/articles/360017677053-Borrow-eBooks-from-the-public-library-using-your-Kobo-eReader"},
-  {"name": "Kobo", "url": "https://ereader.kobo.com/en-us/products/kobo-libra-colour"},
-  {"name": "The eBook Reader", "url": "https://blog.the-ebook-reader.com/2026/10/01/new-kindle-lineup-officially-unveiled-with-new-page-turn-accessories/"},
-  {"name": "Techlicious", "url": "https://www.techlicious.com/blog/amazon-new-kindle-lineup-kindle-click/"},
-  {"name": "Liliputing", "url": "https://liliputing.com/amazon-kindles-now-support-epub-books-sort-of-but-mobi-and-azw-support-is-ending-in-2022/"}
- ]
+  {
+   "name": "Libby Help",
+   "url": "https://help.libbyapp.com/en-us/6017.htm"
+  },
+  {
+   "name": "Kobo Help",
+   "url": "https://help.kobo.com/hc/en-us/articles/360017677053-Borrow-eBooks-from-the-public-library-using-your-Kobo-eReader"
+  },
+  {
+   "name": "Kobo",
+   "url": "https://ereader.kobo.com/en-us/products/kobo-libra-colour"
+  },
+  {
+   "name": "The eBook Reader",
+   "url": "https://blog.the-ebook-reader.com/2026/10/01/new-kindle-lineup-officially-unveiled-with-new-page-turn-accessories/"
+  },
+  {
+   "name": "Techlicious",
+   "url": "https://www.techlicious.com/blog/amazon-new-kindle-lineup-kindle-click/"
+  },
+  {
+   "name": "Liliputing",
+   "url": "https://liliputing.com/amazon-kindles-now-support-epub-books-sort-of-but-mobi-and-azw-support-is-ending-in-2022/"
+  }
+ ],
+ "video": "lexrw5BdFS4"
 }

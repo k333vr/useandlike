@@ -1,0 +1,78 @@
+{
+ "slug": "whatsapp-account-hacked-recover-explained",
+ "date": "2026-11-29",
+ "added": "2026-11-29",
+ "checked": "2026-11-29",
+ "topic": "Security",
+ "tag": "Explainer",
+ "head": "WhatsApp account hacked: what to do and how to recover it",
+ "dek": "A WhatsApp takeover often starts with a SIM swap or a six-digit code someone was tricked into sharing, and you get the account back by logging in again with a new code, which throws the intruder out; a two-step password, a passkey and a look at Linked devices make a repeat harder.",
+ "sections": [
+  {
+   "h": "Why it's coming up now",
+   "p": [
+    "On 27 November, TimesLIVE reported a warning from Anna Collard of the security firm KnowBe4 Africa: during Black Friday, the riskiest WhatsApp links are the ones that come from people you know. Scammers take over a colleague's or friend's account, often through a SIM swap or by tricking them into sharing their WhatsApp verification code, and then post fake sale links from it, so the messages look genuine.",
+    "Once an account is taken, the person who took it can write to that person's contacts and groups as if they were them. That's why recovering quickly matters."
+   ]
+  },
+  {
+   "h": "How to get your account back",
+   "p": [
+    "WhatsApp's help page says re-registering is the only way to remove an intruder; changing a password doesn't do it. Open WhatsApp, tap Log back in, then Continue, enter your full phone number with the country code if asked, and type the six-digit code that arrives by text or phone call.",
+    "Entering that code logs the other person out, and it also logs out every device linked to your account. If WhatsApp then asks for a two-step verification PIN you never set, the intruder may have set one. WhatsApp says that's rare, and that without the PIN you have to wait 7 days and try again.",
+    "WhatsApp also advises trying to recover the account before reporting it, because reporting may lead to the account being banned."
+   ]
+  },
+  {
+   "h": "Warn the people you chat with",
+   "p": [
+    "Tell family, friends and your groups, through another way such as a call, that your account was taken over, so they ignore messages and links sent in your name. WhatsApp can't block or unblock contacts for you, but anyone can block or report an account themselves.",
+    "The same goes the other way: KnowBe4's advice is that if a friend sends a link or asks for money out of the blue, call them or ask in person before you tap or pay."
+   ]
+  },
+  {
+   "h": "The protections to switch on",
+   "p": [
+    "Two-step verification adds a second check when someone registers your number on a new phone. Since 25 August, WhatsApp lets you use a full password there, longer and with letters, numbers and symbols, instead of only a six-digit PIN, and it says people still on the old PIN should upgrade. WhatsApp's help page says you can also add an email address for that step. The switch is in Settings, Account, Two-step verification.",
+    "A passkey lets you log back in with your fingerprint, face or screen lock instead of a code. WhatsApp said in August that more than a billion people use one, and that you can now add more than one, for example for an Android phone and an iPhone. It's under Settings, Account, Passkeys."
+   ]
+  },
+  {
+   "h": "Check Linked devices",
+   "p": [
+    "WhatsApp can run on up to four linked devices besides your phone, such as a computer or tablet. In Settings, Linked devices, you see every one of them; tap a device you don't know and choose Log out. WhatsApp recommends checking the list regularly, and it disconnects linked devices on its own after 30 days without use."
+   ]
+  }
+ ],
+ "means": "If someone gets your WhatsApp code, they can write to all your contacts as you; a stolen account can usually be taken back with a fresh code, and a two-step password or passkey stops a code alone from being enough.",
+ "todo": "Never share your six-digit WhatsApp code, even with friends. If your account was taken: tap Log back in, enter the new code, then warn your contacts another way. Then turn on Settings, Account, Two-step verification (with a password and email), add a passkey under Settings, Account, Passkeys, and remove unknown devices in Settings, Linked devices.",
+ "where": "WhatsApp on Android and iPhone, everywhere",
+ "apps": [
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "WhatsApp Help Center",
+   "url": "https://faq.whatsapp.com/1131652977717250"
+  },
+  {
+   "name": "WhatsApp Blog",
+   "url": "https://blog.whatsapp.com/one-billion-people-are-now-protected-with-passkeys-on-whatsapp-plus-more-account-security-features"
+  },
+  {
+   "name": "WhatsApp Help Center",
+   "url": "https://faq.whatsapp.com/1278661612895630"
+  },
+  {
+   "name": "WhatsApp Help Center",
+   "url": "https://faq.whatsapp.com/378279804439436"
+  },
+  {
+   "name": "TimesLIVE",
+   "url": "https://www.timeslive.co.za/lifestyle/2026-11-27-how-whatsapp-might-be-the-hot-spot-for-black-friday-scams/"
+  }
+ ],
+ "idea": "explainer",
+ "traction": 0,
+ "thumb_words": "WHATSAPP HACKED? GET IT BACK"
+}

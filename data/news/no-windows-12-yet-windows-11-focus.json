@@ -2,12 +2,11 @@
  "slug": "no-windows-12-yet-windows-11-focus",
  "date": "2026-11-27",
  "added": "2026-11-28",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "topic": "Windows",
- "tag": "Quick",
- "quick": true,
- "head": "No Windows 12 date: Microsoft says it's focused on Windows 11 quality",
- "dek": "Windows chief Pavan Davuluri told Axios that Microsoft is working on Windows 11's reliability and performance and must show its AI is useful before moving on; he gave no timeline for Windows 12.",
+ "tag": "Update",
+ "head": "Windows 12 release date: none yet, Microsoft focuses on Windows 11",
+ "dek": "Windows chief Pavan Davuluri told Axios that Microsoft is working on Windows 11's reliability, performance and craft, and must show its AI is useful before moving on. He gave no timeline for Windows 12.",
  "apps": [
   "Windows 11"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 183466,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "Davuluri spoke at Microsoft's Ignite conference in November. Since March, Microsoft has cut Copilot buttons from Snipping Tool, Photos, Widgets and Notepad and promised fewer forced updates, and the taskbar can again move to the top, left or right. Windows 11 26H2 keeps up to 2GB more app data in memory on 8GB PCs. Windows Latest reports Microsoft is preparing Windows 11 27H2 as a full upgrade for 2027.",
+ "where": "Windows 11 PCs; no Windows 12 date or name confirmed",
+ "means": "If you were waiting for Windows 12 before buying a PC or upgrading, Microsoft isn't giving a date; Windows 11 is getting the work for now.",
+ "todo": "Stay on Windows 11 and keep it updated; there's no Windows 12 to wait for yet.",
+ "thumb_words": "NO WINDOWS 12 YET"
 }

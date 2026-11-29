@@ -1,0 +1,27 @@
+{
+ "slug": "apsis-browser-iphone-spaces-four-tabs",
+ "date": "2026-11-27",
+ "added": "2026-11-29",
+ "checked": "2026-11-29",
+ "topic": "Privacy",
+ "tag": "New app",
+ "head": "APSIS Browser: iPhone browser with Spaces, four tabs at once, no tracking",
+ "dek": "APSIS is a 99-cent web browser for iPhone and iPad that sorts tabs into Spaces, shows up to four tabs on screen at once and, its maker says, collects no data about you. It was #92 among paid Utilities apps on the US App Store on 27 November.",
+ "details": "Each Space, for example work, home or reading, keeps its own tabs, cookies and pinned tabs, and a Kapsel locks a site's cookies and storage away from all other sites while you stay signed in. It can block ads and trackers with uBlock Origin's filter lists, uses DuckDuckGo by default and can summarize a page with Apple Intelligence on the device. It's built on WebKit, made by Torben Bohr, out since 7 November and needs iOS 26; the 25 November update lets you set it as your default browser.",
+ "where": "iPhone and iPad (iOS 26 or later), App Store, $0.99",
+ "means": "If you keep work and personal tabs mixed up in Safari, this keeps them, and their sign-ins, apart.",
+ "todo": "Page summaries need a device with Apple Intelligence; the rest works on any iPhone running iOS 26.",
+ "thumb_words": "APSIS: A BROWSER WITH SPACES",
+ "apps": [
+  "APSIS Browser"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/apsis-browser/id6826192113"
+  }
+ ],
+ "item": 188059,
+ "idea": "newcomer",
+ "traction": 0
+}

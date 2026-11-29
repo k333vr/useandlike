@@ -2,23 +2,27 @@
  "slug": "artists-leaving-instagram-facebook-ai",
  "date": "2026-11-26",
  "added": "2026-11-28",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "topic": "Social",
- "tag": "Quick",
- "quick": true,
- "head": "Some artists are deleting Instagram and Facebook over AI copying fears",
- "dek": "Artists interviewed by CNN say AI copies of their work and fake accounts are pushing them off Meta's apps, some to Patreon and Substack. Meta paused a planned change to its terms on 5 November and says its current terms stay in effect.",
+ "tag": "Heads-up",
+ "head": "Artists quitting Instagram and Facebook over AI copying fears",
+ "dek": "Artists interviewed by CNN say AI copies of their work and fake accounts are pushing them to delete or empty their Instagram and Facebook accounts, some moving to Patreon and Substack. Meta paused a planned change to its terms on 5 November and says its current terms stay in effect.",
  "apps": [
   "Instagram",
   "Facebook"
  ],
  "item": 181984,
- "idea": "news",
+ "idea": "request",
  "traction": 0,
  "sources": [
   {
    "name": "KCCI (CNN)",
    "url": "https://www.kcci.com/article/artists-quitting-instagram-facebook-ai-steal-work/74539282"
   }
- ]
+ ],
+ "details": "The terms change was first set for 30 October, then 20 November; artists feared it could let their pictures be scraped to train AI. Some went dark on Meta's apps from 30 October to 6 November in protest. One artist found an account selling AI copies of his watercolors through fake profiles on Facebook and Instagram. Meta says creators can report impersonators and ask for takedowns through its Intellectual Property Reporting Center.",
+ "where": "Instagram and Facebook; Meta's terms change is on hold",
+ "means": "If you post your own art or photos on Instagram or Facebook, nothing in Meta's terms has changed for now, and you can report accounts that copy your work.",
+ "todo": "Report copies of your work through Meta's Intellectual Property Reporting Center. Google's free SynthID Detector can check whether a picture was made with Google's or its partners' AI.",
+ "thumb_words": "ARTISTS LEAVE INSTAGRAM OVER AI"
 }

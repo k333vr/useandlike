@@ -2,12 +2,11 @@
  "slug": "netflix-anime-hub-190-countries",
  "date": "2026-11-27",
  "added": "2026-11-28",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "topic": "Streaming",
- "tag": "Quick",
- "quick": true,
- "head": "Netflix's anime hub reaches more than 190 countries from 1 December",
- "dek": "The \"Home of Anime\" page, on the web at netflix.com/animehome and as a row on TV, collects anime into themed rows; Netflix is also starting a monthly anime Top 10, with October's list out first.",
+ "tag": "New feature",
+ "head": "Netflix anime hub and monthly anime Top 10 go global on 1 December",
+ "dek": "Netflix's \"Home of Anime\" hub, which started in Japan in August, rolls out to more than 190 countries and regions on 1 December. It sorts Netflix's anime into themed rows, and Netflix has also started a monthly anime Top 10.",
  "apps": [
   "Netflix"
  ],
@@ -18,6 +17,12 @@
   }
  ],
  "item": 186966,
- "idea": "news",
- "traction": 23
+ "idea": "request",
+ "traction": 23,
+ "rank": 1,
+ "details": "On the web the hub is at netflix.com/animehome; on TV it can show as a special row on the home page. It had 17 rows when What's on Netflix looked, such as Anime Essentials, For the Whole Family and Watch in One Weekend, with picks shaped by what you watch and lineups that vary by region. The global version adds a row of local-language dubs, a row of anime based on video games outside Japan and a watch-together row in the US, Canada, Southeast Asia and Latin America. The first monthly Top 10 covers October, with Cyberpunk: Edgerunners 2 first among series and Demon Slayer: Kimetsu no Yaiba Infinity Castle first among movies.",
+ "where": "More than 190 countries and regions from 1 December; web and TV",
+ "means": "If you watch anime on Netflix, you'll get one place that groups the shows by theme, plus a monthly list of what's watched most.",
+ "todo": "From 1 December, open netflix.com/animehome in a browser or look for the anime row on your TV's Netflix home page.",
+ "thumb_words": "NETFLIX ANIME HUB GOES GLOBAL"
 }

@@ -1,13 +1,12 @@
 {
- "quick": true,
- "tag": "Quick",
+ "tag": "In testing",
  "added": "2026-11-28",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "slug": "firefox-lock-private-windows-nightly",
  "date": "2026-11-27",
  "topic": "Privacy",
- "head": "Firefox Nightly can lock private windows when your computer locks",
- "dek": "Firefox 163 Nightly on Windows and Mac has a new setting, off by default, that hides private windows when the computer locks, sleeps or starts the screen saver and asks for the device password or passkey to open them again. There's no date yet for the regular Firefox.",
+ "head": "Firefox private window lock: Nightly hides them when your PC locks",
+ "dek": "Firefox 163 Nightly on Windows and Mac has a new setting that hides private windows when the computer locks, goes to sleep or starts the screen saver. You open them again with your usual device password or passkey.",
  "apps": [
   "Firefox"
  ],
@@ -18,6 +17,12 @@
   }
  ],
  "item": 184064,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "rumor": true,
+ "details": "The setting is off by default. A locked window shows a dark screen with the private browsing mask, the message \"Private Windows are locked\" and an Unlock button; it can still be moved, minimized or closed. Mozilla's note says the goal is that someone with access to your computer can't see your private windows. The code went into Nightly on 19 November; Firefox 162 is still in beta, so there's no date for the regular Firefox.",
+ "where": "Firefox 163 Nightly, Windows and Mac; not in the regular Firefox yet",
+ "means": "If you share a computer or leave it unattended, your private tabs could soon stay hidden until you sign in again.",
+ "todo": "In Firefox Nightly, open Settings, then Privacy and security, and turn it on under Additional protections, below the Firefox Relay toggle. In the regular Firefox, wait for the update.",
+ "thumb_words": "FIREFOX CAN LOCK PRIVATE WINDOWS"
 }

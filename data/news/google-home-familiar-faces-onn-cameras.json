@@ -1,13 +1,12 @@
 {
  "date": "2026-11-26",
  "added": "2026-11-28",
- "checked": "2026-11-28",
- "quick": true,
- "tag": "Quick",
+ "checked": "2026-11-29",
+ "tag": "New feature",
  "slug": "google-home-familiar-faces-onn-cameras",
  "topic": "Google",
- "head": "Google Home's Familiar Faces now works on Walmart's Onn cameras",
- "dek": "With the latest Google Home update, the Onn Outdoor Camera Plug-In ($35) and Onn Floodlight Camera Hardwired ($77) can tell known faces from strangers in their alerts. It needs a Google Home Premium subscription.",
+ "head": "Google Home familiar faces now works on Walmart Onn cameras",
+ "dek": "Google's face recognition for camera alerts now works on two of Walmart's Onn cameras, the Onn Outdoor Camera Plug-In at 35 dollars and the Onn Floodlight Camera Hardwired at 77 dollars. It tells known people from strangers in alerts in the Google Home app and needs a Google Home Premium subscription.",
  "apps": [
   "Google Home"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 176487,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "Until now, Familiar Faces only worked on Google's own Nest cameras. Both Onn cameras and the second-generation wired Nest Cam Outdoor can also start or stop a 30-second siren from the live view in the Google Home app.",
+ "where": "Google Home app with Google Home Premium; Onn Outdoor Camera Plug-In and Onn Floodlight Camera Hardwired",
+ "means": "If you have one of these Onn cameras and Google Home Premium, your alerts can now say who's at the door instead of just a person.",
+ "todo": "Make sure the Google Home app is up to date. Familiar Faces needs an active Google Home Premium subscription.",
+ "thumb_words": "GOOGLE HOME FACES ON $35 ONN CAMS"
 }

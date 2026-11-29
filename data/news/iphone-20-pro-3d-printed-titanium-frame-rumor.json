@@ -1,14 +1,13 @@
 {
  "date": "2026-11-27",
  "added": "2026-11-28",
- "checked": "2026-11-28",
- "quick": true,
- "tag": "Quick",
+ "checked": "2026-11-29",
+ "tag": "Rumor",
  "slug": "iphone-20-pro-3d-printed-titanium-frame-rumor",
  "topic": "Apple",
  "rumor": true,
- "head": "iPhone 20 Pro may get a 3D-printed titanium frame, leaker says",
- "dek": "Leaker Fixed Focus Digital says on Weibo that Apple will 3D-print parts of the iPhone 20 Pro's titanium mid-frame, MacRumors reports. Apple hasn't confirmed it; the phones are expected in fall 2027.",
+ "head": "iPhone 20 Pro titanium frame may be 3D-printed, leaker says",
+ "dek": "Leaker Fixed Focus Digital says on Weibo that Apple will 3D-print the iPhone 20 Pro's titanium mid-frame with lasers and titanium powder, MacRumors reports. Apple hasn't confirmed it.",
  "apps": [
   "iPhone"
  ],
@@ -19,6 +18,11 @@
   }
  ],
  "item": 183296,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "The leaker says the process would make the frame much more durable, and told followers to screenshot the post and check it at next year's launch. The same leaker said earlier in November that Apple would return to titanium for the 20th-anniversary iPhones; the iPhone 18 Pro has aluminum frames. Apple already 3D-prints titanium cases for the Apple Watch Ultra 4 and the titanium Apple Watch Series 12, and the iPhone Air's USB-C port enclosure. It's still unknown how Apple would handle titanium's heat, since aluminum conducts heat better.",
+ "where": "iPhone 20 Pro models, expected in fall 2027 (\"iPhone 20\" is the leakers' name)",
+ "means": "If you're planning to skip a year or two, the 2027 Pro iPhones may go back to titanium, but nothing about them is confirmed.",
+ "todo": "Nothing to do yet.",
+ "thumb_words": "3D-PRINTED IPHONE 20 PRO FRAME?"
 }

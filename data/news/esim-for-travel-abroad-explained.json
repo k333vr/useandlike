@@ -1,0 +1,77 @@
+{
+ "slug": "esim-for-travel-abroad-explained",
+ "date": "2026-11-29",
+ "added": "2026-11-29",
+ "checked": "2026-11-29",
+ "topic": "Travel",
+ "tag": "Explainer",
+ "category": "Travel",
+ "head": "eSIM for travel abroad explained: iPhone, Android and roaming",
+ "dek": "A travel eSIM is a data plan you download onto your phone instead of buying a plastic SIM, and it can run next to your home number, but your phone has to be unlocked and your home line can still roam unless you switch its data off.",
+ "sections": [
+  {
+   "h": "Why travel eSIMs are in the news",
+   "p": [
+    "On 26 November, WhatsApp said you'll soon be able to buy and install a data eSIM for a trip inside the app and keep using WhatsApp on your usual number abroad. It named partners including Jio, Smart Axiata, Smart Communications and Verizon, said the rollout starts soon in select countries, and gave no prices yet.",
+    "On 9 November, Airalo started moving to one eSIM that stays on your phone for every trip, so you buy a new plan instead of installing a new eSIM each time. Android Police reports the change will take about 12 months, and that Airalo's global plan will add calls and texts."
+   ]
+  },
+  {
+   "h": "What a travel eSIM is",
+   "p": [
+    "An eSIM is a SIM built into the phone. Instead of swapping a card, you install a plan with a QR code or a carrier's app. Apple and Google both say a phone can hold several eSIM profiles, so a home line and a travel line can sit side by side.",
+    "There are two ways to get one, according to Apple's support page from 22 October. You can buy a plan from a local carrier in the country you visit, online, in an app or at an airport kiosk, where you may need to show a passport. Or you can buy a prepaid data plan from a worldwide provider: these vary by data, days and coverage, and some cover more than 190 countries or regions."
+   ]
+  },
+  {
+   "h": "Which phones work",
+   "p": [
+    "On the iPhone, eSIM works from the iPhone XS, XS Max and XR onward. Apple notes that iPhones with a SIM tray can use a physical SIM and an eSIM together. In mainland China, only some recent models support eSIM.",
+    "On Google's Pixel phones, two eSIMs can be active at once on a Pixel 7 or later, if your carrier allows it. In the US, the Pixel 10, 10 Pro and 10 Pro XL have no SIM slot at all.",
+    "The catch for both: the phone must not be carrier-locked. On the iPhone, Apple says to check Settings, General, About: if Carrier Lock says No SIM Restrictions, it's unlocked."
+   ]
+  },
+  {
+   "h": "How it works when you land",
+   "p": [
+    "Google's advice for Pixel owners is to buy a prepaid international eSIM and turn it on after you arrive, to avoid roaming charges.",
+    "On an iPhone with iOS 26 or later, you may be asked when you install the plan whether it's for home or travel. On arrival, a Turn On Travel eSIM prompt can appear. You pick Travel eSIM Only, or the travel eSIM together with your current one. With both on, the travel eSIM handles data, but Apple warns that roaming fees on your home line may still apply.",
+    "If you use only the travel eSIM, iMessage and FaceTime keep working on your home number. On the way back, iOS 26 can switch the travel eSIM off and your home line back on by itself, depending on your country or region."
+   ]
+  },
+  {
+   "h": "Roaming instead of an eSIM",
+   "p": [
+    "You don't have to buy anything new. Apple says roaming with an eSIM works the same as roaming with a physical SIM, so first check whether your home plan already covers the country, or whether your carrier sells a travel pass you can add before you go."
+   ]
+  }
+ ],
+ "means": "If you travel over the holidays, a travel eSIM can give you mobile data without hunting for a SIM shop, and your normal number stays on the phone; just make sure the phone is unlocked and that your home line isn't quietly roaming.",
+ "todo": "Before you leave, check that your phone is unlocked (on iPhone: Settings, General, About, Carrier Lock). Compare your carrier's roaming or travel pass with a travel eSIM plan. Install the eSIM on Wi-Fi, turn it on when you land, and set the travel line for mobile data. Switch the travel line off when you're home.",
+ "where": "iPhone XS and later, Pixel 7 and later for two active eSIMs; unlocked phones, worldwide",
+ "apps": [
+  "WhatsApp",
+  "Airalo"
+ ],
+ "sources": [
+  {
+   "name": "Apple Support",
+   "url": "https://support.apple.com/en-us/118227"
+  },
+  {
+   "name": "Pixel Phone Help",
+   "url": "https://support.google.com/pixelphone/answer/16115741?hl=en"
+  },
+  {
+   "name": "WhatsApp Blog",
+   "url": "https://blog.whatsapp.com/stay-connected-on-whatsapp-when-you-travel"
+  },
+  {
+   "name": "Android Police",
+   "url": "https://www.androidpolice.com/airalo-single-install-esim-experience/"
+  }
+ ],
+ "idea": "explainer",
+ "traction": 0,
+ "thumb_words": "TRAVEL ESIM VS ROAMING EXPLAINED"
+}

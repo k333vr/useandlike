@@ -11,12 +11,19 @@
  "where": "Philippines: Facebook, Messenger, Telegram; real loans only in the GCash app",
  "means": "If a page on Facebook offers you a GCash loan and asks you to send money first, it's a scam, according to Fuse.",
  "todo": "Apply for loans only in the GCash app and never pay a fee to unlock a loan. Don't share your OTP, MPIN or password. Report the page to Facebook and block it. If you already paid, stop sending money and report it in the GCash app under Transactions, then the payment, Get Help and Report as scam, or call the GCash hotline 2882 (Globe and TM). If you shared your MPIN or password, change it in the app right away.",
- "apps": ["GCash", "Facebook"],
+ "apps": [
+  "GCash",
+  "Facebook"
+ ],
  "sources": [
-  {"name": "Punto! Central Luzon", "url": "https://punto.com.ph/fuse-warns-public-against-fake-facebook-loan-offers-reminds-customers-to-transact-only-through-the-gcash-app/"}
+  {
+   "name": "Punto! Central Luzon",
+   "url": "https://punto.com.ph/fuse-warns-public-against-fake-facebook-loan-offers-reminds-customers-to-transact-only-through-the-gcash-app/"
+  }
  ],
  "item": 183989,
  "idea": "news",
  "traction": 29,
- "thumb_words": "FAKE GCASH LOAN PAGES ON FACEBOOK"
+ "thumb_words": "FAKE GCASH LOAN PAGES ON FACEBOOK",
+ "video": "3efQ-3KMpZ4"
 }

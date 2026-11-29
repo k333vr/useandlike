@@ -2,18 +2,32 @@
  "slug": "samsung-camera-vision-ai-mode-leak",
  "date": "2026-11-27",
  "added": "2026-11-28",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "topic": "Samsung",
- "tag": "Quick",
- "quick": true,
+ "tag": "Leak",
  "rumor": true,
- "head": "Samsung camera app may get an AI Vision mode, code in One UI 9.5 shows",
- "dek": "Code in One UI 9.5 Beta 1 points to a Vision mode in the Galaxy camera app that summarises what you point at, pulls out text and can send the scene to Gemini, Android Authority found. Samsung hasn't announced it; it's expected with the Galaxy S27 early next year.",
- "apps": ["Samsung Camera", "Gemini"],
+ "head": "Samsung camera may get an AI Vision mode, One UI 9.5 code shows",
+ "dek": "Code in One UI 9.5 Beta 1 points to a Vision mode in the Galaxy camera app: point the camera at something and AI sums up the scene, offers actions and pulls out text, Android Authority found. Samsung hasn't announced it.",
+ "apps": [
+  "Samsung Camera",
+  "Gemini"
+ ],
  "sources": [
-  {"name": "Engadget", "url": "https://www.engadget.com/2329765/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/"}
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2329765/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/"
+  }
  ],
  "item": 186510,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "According to the code, Vision sits next to the camera's other modes and shows an AI-written summary, tappable keywords, suggested actions and a text extraction tool. An Ask button sends the scene to Gemini, and a Translate button opens Samsung's AI Vision app, which is reportedly built on Bixby Vision. Android Authority lists Vision mode among the features tied to the Galaxy S27's AI version. Features in beta code don't always reach the final release.",
+ "where": "Galaxy phones; if it ships, likely with the Galaxy S27 in early 2027",
+ "means": "If you use Gemini Live or Bixby Vision to ask about what your camera sees, Samsung may put that one tap away in the camera app itself.",
+ "todo": "Nothing to do yet. Galaxy phones can already talk about what the camera sees through Gemini Live.",
+ "thumb_words": "SAMSUNG CAMERA AI MODE?"
 }

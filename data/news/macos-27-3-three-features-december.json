@@ -1,13 +1,12 @@
 {
- "quick": true,
- "tag": "Quick",
+ "tag": "Update",
  "added": "2026-11-28",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "slug": "macos-27-3-three-features-december",
  "date": "2026-11-27",
  "topic": "Apple",
- "head": "macOS 27.3 due next month: Safari vertical tabs, Markdown in Quick Look",
- "dek": "macOS 27.3 is due in December alongside iOS 27.3, 9to5Mac reports. It brings Live Activities to the Mac menu bar, Vertical Tabs and Adaptive Dark Mode in Safari, and formatted Markdown previews in Quick Look.",
+ "head": "macOS 27.3 features: Live Activities, Safari vertical tabs in December",
+ "dek": "macOS 27.3 is due next month alongside iOS 27.3, 9to5Mac reports, with Live Activities from Mac apps, Vertical Tabs and Adaptive Dark Mode in Safari, and formatted Markdown previews in Quick Look.",
  "apps": [
   "macOS",
   "Safari"
@@ -19,6 +18,11 @@
   }
  ],
  "item": 185713,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "Live Activities from Mac apps come to every Mac: in the Dynamic Island on the MacBook Pro with the PROLED XDR display, in the menu bar on other Macs, with a click for full details. Vertical Tabs is optional and moves tabs to a column on the left. Adaptive Dark Mode turns on dark mode for many websites that don't have one, and Siri gets new Safari actions that can use the whole web page. The Safari changes also come to iPhone and iPad with iOS and iPadOS 27.3.",
+ "where": "All Macs with macOS 27.3, due in December; Safari changes also on iOS and iPadOS 27.3",
+ "means": "If you keep dozens of tabs open or dislike bright websites at night, Safari gets two settings for that next month.",
+ "todo": "Install macOS 27.3 when it arrives in Software Update, then look for Vertical Tabs in Safari.",
+ "thumb_words": "MACOS 27.3: SAFARI VERTICAL TABS"
 }
