@@ -236,7 +236,8 @@ def judge(t, app, head, small=False, makers=None):
     key = alnum(handle)[:6] or "-"
     if small:
         own = len(alnum(app)) >= 3 and (alnum(app)[:8] in alnum(handle + name) or handle.lower() in (makers or {}))
-        maker = (own and (named(app, text) or OWN_WORDS.search(text))) or bool(re.search(
+        # 30 Nov: a name match alone isn't enough ("NuggetsLead" for the Nuggets app): the post must talk about an app
+        maker = (own and ((named(app, text) and APP_WORDS.search(text)) or OWN_WORDS.search(text))) or bool(re.search(
             r"\b(introducing|we(?:'ve| have)? (?:just )?(?:launched|built|made|shipped)|i(?:'ve| have)? (?:just )?(?:launched|built|made|shipped))\b[^.!?]{0,40}"
             + re.escape(app), text, re.I))           # the founder: "Introducing GotEmail", "I launched Remindly"
         if not maker and not near(app, text):
@@ -245,8 +246,8 @@ def judge(t, app, head, small=False, makers=None):
         if not named(app, text):
             return None
         # the company's own account: its handle or name starts with the app's name (not @Cointelegraph for Telegram)
-        maker = len(key) >= 4 and fol >= 5000 and (key in alnum(head) or alnum(handle).startswith(alnum(app)[:6])
-                                                   or alnum(name).startswith(alnum(app)[:6]))
+        # (30 Nov: by the handle only; a display name starting with "HMD" made a fan account the maker)
+        maker = len(key) >= 4 and fol >= 5000 and (key in alnum(head) or alnum(handle).startswith(alnum(app)[:6]))
     kind = kind_of(text, maker)
     mentions = [m.get("username", "").lower() for m in (t.get("user_mentions") or [])]
     reply = t.get("conversation_id") and t.get("conversation_id") != t.get("id")
