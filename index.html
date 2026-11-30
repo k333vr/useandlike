@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- build-pages:test -->
-<script>/* Site test st1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "st1", t = "";
+  var T = "sp1", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -98,9 +98,10 @@ const NEWSLETTER = {
    better"): the running test's name, or "" for none. A visit gets version a or b at random when it starts and keeps it
    on every page of that visit; the visit counting (visit-count in the script below) adds the version to every count,
    and useandlike-ops/analysis/site-events.py compares the two. Plan and results: useandlike-ops/plans/site-tests.md.
-   fp1 (9-30 Nov) = front page search bar: no clear result, ended. st1 (from 30 Nov) = story pages: "More app news"
-   at the very end (a) or right after the story (b). */
-const SITE_TEST = "st1";
+   sp1 (since 30 Nov 2026) = story pages as they were (a), or (b) with "More stories like this" right after the story,
+   "What people say" (public X posts as text) and the offer box only where we earn from it. fp1 (front-page search bar,
+   9-30 Nov) ended without a clear difference; the front page stays without the search bar. */
+const SITE_TEST = "sp1";
 
 /* false = links open in the same tab (back button returns to this page; better on phones).
    true  = links open in a new tab. */
@@ -851,10 +852,22 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test st1 (SITE_TEST): version b shows "More app news" right after the story instead of at the end. */
-.st1-near { display: none; }
-html[data-test="st1-b"] .st1-near { display: block; }
-html[data-test="st1-b"] .st1-end { display: none; }
+/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
+   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
+.sp1b { display: none; }
+html[data-test="sp1-b"] .sp1b { display: block; }
+html[data-test="sp1-b"] .sp1a { display: none; }
+.like-this .srows { margin-top: 0; }
+.xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
+.xposts { display: grid; gap: 12px; }
+@media (min-width: 760px) { .xposts { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); } }
+.xpost { display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); min-width: 0; }
+.xpost p { margin: 0; overflow-wrap: anywhere; }
+.xwho b { font-weight: 700; }
+.xwho span { color: var(--muted); font-size: .9rem; }
+.xtext { white-space: pre-line; font-size: .95rem; line-height: 1.5; flex: 1; }
+.xpost .meta { font-size: .82rem; }
+.earn .rows { margin-top: 10px; }
 .qchips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .qchips button, .more-hits button { padding: 9px 13px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); font: 600 .88rem/1 var(--sans); cursor: pointer; }
 .results { display: grid; gap: 12px; width: 100%; max-width: 680px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); text-align: left; }
@@ -1117,14 +1130,18 @@ html[data-test="st1-b"] .st1-end { display: none; }
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as
-  // /e/google/fp1-b/home/1/scroll-90; nothing is there ("not found"), but Cloudflare counts how often each address was
+  // /e/google/sp1-b/story/1/scroll-90; nothing is there ("not found"), but Cloudflare counts how often each address was
   // asked for, and useandlike-ops/analysis/site-events.py reads the totals: how visits start (only the name of the site
   // that sent them), pages per visit, scrolling, time in view, what kind of link was clicked, per A/B version
   // (SITE_TEST). The open tab keeps two notes, gone when the tab closes: "ul-visit" (how the visit started, how many
   // pages it opened) and "ul-t" (its test version, picked in the page's <head> by the build-pages:test block, so version
   // b's changes show from the first moment instead of jumping in). The privacy page says so.
+  // Subscribers (30 Nov 2026, site test sp1: results can be read for non-subscribers only): the step gets an "s"
+  // (/e/google/sp1-b/story/1s/arrive) when this browser is a subscriber, by the same sign the site uses to hide the
+  // sign-up box (Beehiiv's bhv_*_subscribed cookie, or the note "ul-subscribed"); nothing new is stored.
   (function () {
-    var v = null, ref = "", nav = "";
+    var v = null, ref = "", nav = "", sub = /(^|; )bhv_[^=]+_subscribed=/.test(document.cookie);
+    try { sub = sub || localStorage.getItem("ul-subscribed") === "1"; } catch (e) {}
     try { ref = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : ""; } catch (e) {}
     try { nav = performance.getEntriesByType("navigation")[0].type; } catch (e) {}
     var inside = /(^|\.)useandlike\.com$/.test(ref) || ref === location.hostname.replace(/^www\./, "");
@@ -1155,7 +1172,7 @@ html[data-test="st1-b"] .st1-end { display: none; }
     function count(ev) {
       if (sent[ev]) return;
       sent[ev] = 1;
-      var path = "/" + ["e", v.f, v.t || "-", page, step, ev].map(function (x) {
+      var path = "/" + ["e", v.f, v.t || "-", page, step + (sub ? "s" : ""), ev].map(function (x) {
         return String(x).toLowerCase().replace(/[^a-z0-9.]+/g, "-").slice(0, 60) || "-";
       }).join("/");
       try { fetch(path, { method: "HEAD", cache: "no-store", keepalive: true, credentials: "omit" }).catch(function () {}); } catch (e) {}
@@ -1510,15 +1527,16 @@ html[data-test="st1-b"] .st1-end { display: none; }
       paragraphs: [
         "This site is run by Kevin Redl. Contact: HTRocket@proton.me",
         "This site does not use cookies, and no outside analytics or tracking services.",
-        "To see what works on the site and what doesn't, the page counts a few things itself, as totals: how a visit started (for example from Google, from YouTube or typed in, and on which kind of page; only the name of the site you came from, never the page), how many pages a visit opened, whether a page was scrolled down or stayed open for 30 seconds, which kind of link was clicked (a story, a deal, the search; not which one) and whether a visit signed up for the newsletter. Each count is a request to a short address on this site, which Cloudflare, our host, adds up. For this, your browser keeps two small notes for the open tab only: how the visit started and how many pages it opened, and which version of a page you are shown; they are deleted when you close the tab. Nothing about you is stored or linked to you, and no cookie is set.",
+        "To see what works on the site and what doesn't, the page counts a few things itself, as totals: how a visit started (for example from Google, from YouTube or typed in, and on which kind of page; only the name of the site you came from, never the page), how many pages a visit opened, whether a page was scrolled down or stayed open for 30 seconds, which kind of link was clicked (a story, a deal, the search; not which one) and whether a visit signed up for the newsletter. Each count also says whether this browser is already a newsletter subscriber (by the same sign the site uses to hide the sign-up box: Beehiiv's cookie or the note described below), so results can be read for visitors who are not subscribed yet; it is not linked to your email address. Each count is a request to a short address on this site, which Cloudflare, our host, adds up. For this, your browser keeps two small notes for the open tab only: how the visit started and how many pages it opened, and which version of a page you are shown; they are deleted when you close the tab. Nothing about you is stored or linked to you, and no cookie is set.",
         "Two things are kept in your browser, on your device only: once you confirm your newsletter subscription (or tap \"Already subscribed? Hide this\"), the site remembers that and stops showing the sign-up box; and between signing up and confirming, which version of the sign-up step you saw (see below), so a confirmation can be counted for that version. Neither is linked to you or sent anywhere else; clearing this site's data in your browser removes them.",
         "We count how often some of our own links are clicked (for example \"Work with us\"), as totals: these links pass through a short address on this site, which Cloudflare, our host, counts. A few page parts are shown to about half of all visits at random, so we can see which works better; the version is kept only in the note for the open tab described above, so the pages of one visit match. The newsletter sign-up step is one of two versions picked at random each time: we count sign-ups and confirmations per version as totals, and Beehiiv keeps the version's name with your sign-up (as a campaign tag).",
+        "Story pages: at the moment about half of all visits see story pages with related stories right after the story, a few public posts from X about the story and an offer box only where we have a partner link for the story's app; the other half see the page as before (see the versions above). The X posts are shown as plain text (name, @handle, date, likes and the post's words, swear words starred) with a link to the post on X; nothing on the page loads from X. When you open such a link, you are on X and X's privacy policy applies.",
         "The site is hosted by Cloudflare, which processes technical data such as your IP address to deliver the pages and protect them against abuse.",
         "The newsletter signup field is provided by Beehiiv, our newsletter provider, and loads from their servers. Beehiiv may set cookies to remember where you came from and that you have subscribed. If you join, your email address is sent to Beehiiv and their privacy policy applies. You can unsubscribe in any email.",
         "Our own YouTube channels. We publish and manage the videos on our own YouTube channels with an internal tool that uses YouTube API Services. It only works with channels we own and handles no visitor data. For YouTube itself, the YouTube Terms of Service (https://www.youtube.com/t/terms) and the Google Privacy Policy (https://policies.google.com/privacy) apply.",
         "What that tool stores: the sign-in permission for our own channels, and our own videos' IDs, titles and statistics, which are refreshed from YouTube regularly. It stores no data about viewers or other YouTube users. The permission can be removed at any time on Google's security settings page (https://myaccount.google.com/connections); the tool then stops working for that channel. To have stored data deleted, write to the contact address above and we delete it within 30 days.",
         "When you click a tool or video link, you leave this site. The tool's website, its affiliate partner or YouTube may then set their own cookies, and their privacy policies apply.",
-        "Last updated: 22 November 2026."
+        "Last updated: 30 November 2026."
       ]
     }
   };

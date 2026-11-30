@@ -14,7 +14,8 @@ scripts.useandlike.com (see NEWS.md, "Scripts for the presenter").
      # a rare long one adds a 4th version {"label": "L", "text": "..."} (250-1,300 words, 2-8 minutes) and "chosen": "L"
      "takes": ["<a one-line reaction she can pick>", ...], "points": ["<3-6 key points, a few words each>", ...],
      "title": "<YouTube title>", "description": "<YouTube description>",
-     "pinned": "<one short question for the pinned comment, e.g. Would you lock your chats with a PIN?>"}
+     "pinned": "<one short question for the pinned comment, e.g. Would you lock your chats with a PIN?>",
+     "resave": true}  # only when re-saving a script that is already in the Studio (x-reactions.py --lines gives them so)
 Needs CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (the Studio's database is Cloudflare D1 "useandlike-studio").
 """
 import json, os, re, sys, time, urllib.error, urllib.request
@@ -195,7 +196,12 @@ def save(path):
     for s in scripts:
         # The Studio wrote this story's script on the spot when her list ran low (origin "instant", 6 Nov): give that
         # script the story's page instead of adding a second script for the same news.
-        inst = query("SELECT id, day, status FROM scripts WHERE item_id = ? AND origin = 'instant'", [s.get("item")]) if s.get("item") else []
+        inst = query("SELECT id, code, day, status, edited FROM scripts WHERE item_id = ? AND origin = 'instant'", [s.get("item")]) if s.get("item") else []
+        # "resave": true (30 Nov, the X lines: x-reactions.py --lines gives the script as it is in the Studio): this is that
+        # same instant script, re-saved with a change; it's updated like any other script below, but only while she
+        # hasn't worked on it (draft, not edited), and it keeps its code and day.
+        if inst and s.get("resave") and inst[0]["code"] == s.get("code"):
+            inst = []
         if inst:
             query("UPDATE scripts SET slug = ? WHERE id = ? AND (slug IS NULL OR slug = '')", [s.get("slug"), inst[0]["id"]])
             linked += 1

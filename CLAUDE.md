@@ -158,10 +158,20 @@ The owner is a beginner. Explain things in plain language and do as much as poss
   Two tab-only notes in sessionStorage: "ul-visit" and "ul-t" (the test version). `SITE_TEST` in the EDIT HERE block names
   the running test ("" = none); build-pages.js writes the `build-pages:test` block into every page's `<head>`, which picks
   the tab's version and sets `<html data-test="<test>-a|b">` before the page draws (version b's CSS:
-  `html[data-test="fp1-b"] ...`). check.js's local server answers /e/ with 204. Read with
+  `html[data-test="sp1-b"] ...`). check.js's local server answers /e/ with 204. Read with
   `python3 ../useandlike-ops/analysis/site-events.py 7` (and `--test`); the rule, the running test and the next ones:
-  useandlike-ops/plans/site-tests.md. Running: fp1 (front page with a "What app do you need help with?" search bar that
-  opens /how-tos/?q=..., which fills its search from `?q=`). The privacy page describes all of it; update it with any change.
+  useandlike-ops/plans/site-tests.md. Since 30 Nov 2026 a subscriber's browser (Beehiiv's cookie or "ul-subscribed")
+  sends its step as `1s`/`2s`/`3s`, so tests can be read for non-subscribers only (site-events.py splits them).
+  Running: sp1 (since 30 Nov; story pages: version b shows "More stories like this" right after the story, "What people
+  say" with up to 3 public X posts as text, and the offer box only where we have our own link for the story's app or
+  category; version a = the page as before; CSS `.sp1b`/`.sp1a` under `html[data-test="sp1-b"]`; main number: story
+  arrivals of non-subscribers that went on to a 2nd page). fp1 (front-page search bar, 9-30 Nov) ended without a clear
+  difference (front-page arrivals 22 vs 27, went on 0% vs 7%, z 1.3; sign-ups 14 vs 7): the front page stays without the
+  search bar; /how-tos/ still fills its search from `?q=`. The privacy page describes all of it; update it with any change.
+- X posts on story pages: `python3 scripts/x-posts-export.py` (daily news run, before build-pages.js) writes
+  `data/x-posts.json` from the Studio's D1 `reactions` table (platform x, on_screen_ok = 1, last 30 days, max 3 per story
+  slug via the scripts table; links out, swear words starred). build-pages.js shows them as text cards with a
+  "View on X" link (rel nofollow); nothing loads from X. Don't edit the JSON by hand.
 - Channel videos: `videos.js` (generated, ~2,250 videos about our tools) is loaded only when the Videos tab opens;
   the category and tool pages list the same videos as plain HTML.
   Refresh: `scripts/fetch-videos.sh` (yt-dlp, all videos of the 3 channels -> `data/channel-videos.tsv`), then

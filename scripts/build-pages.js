@@ -150,6 +150,9 @@ const DEALS = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "deals.json"), 
 // 1 Nov: "only 7 deals listed ... when we have like 1000s of partners"). Shown under the hand-checked deals, labelled.
 const PARTNER = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", "partner-offers.json"), "utf8")); } catch (_) { return { offers: [] }; } })();
 const OFFERS = PARTNER.offers || [];
+// Public X posts about a story (scripts/x-posts-export.py, from the Studio's reactions table; only posts that may be
+// shown): story pages show up to 3 as plain text with a link to the post, nothing loads from X (site test sp1, version b).
+const X_POSTS = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", "x-posts.json"), "utf8")).posts || {}; } catch (_) { return {}; } })();
 // App icons for the news (scripts/app-icons.py; Kevin, 1 Nov: the site "looks strange just with the letters").
 const APP_ICONS = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", "app-icons.json"), "utf8")); } catch (_) { return {}; } })();
 // Story pictures from scripts/story-pictures.js (Kevin, 2 Nov 2026: "that's how it should also look on the website"):
@@ -726,10 +729,71 @@ function newsWithDeals(list, quick = []) {
 }
 const secHead = (id, title, link) => `<div class="sec-head"><h2 id="${id}">${esc(title)}</h2>${link || ""}</div>`;
 
+// ---- Site test sp1 on story pages (Kevin's go, 30 Nov 2026; useandlike-ops/plans/site-tests.md) ----
+// Version a = the story page as it was. Version b: "More stories like this" right after the story text, "What people
+// say" (public X posts as text), and the offer box only where we earn from it (our own short link for the story's app,
+// else for its category). Both versions are in the HTML: CSS shows .sp1b and hides .sp1a under
+// html[data-test="sp1-b"], so nothing jumps when the page draws.
+const brandKey = s => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+const appKeys = s => [...new Set((s.apps || []).filter(a => typeof a === "string").map(brandKey))].filter(Boolean);
+// Same app or category first, then the same topic, then the same tag; newest first in each; never the story itself or
+// the ones already under "More app news".
+function relatedStories(s, skip) {
+  const apps = new Set(appKeys(s)), tiers = [[], [], []];
+  for (const x of TOP_NEWS) {
+    if (x === s || skip.includes(x)) continue;
+    if (appKeys(x).some(a => apps.has(a)) || (s.category && x.category === s.category)) tiers[0].push(x);
+    else if (s.topic && x.topic === s.topic) tiers[1].push(x);
+    else if (s.tag && x.tag === s.tag) tiers[2].push(x);
+  }
+  return tiers[0].concat(tiers[1], tiers[2]).slice(0, 4);
+}
+// Version b's offer box: a checked deal, a partner's offer or a site tool for the story's app; else the checked deals and
+// tools of its category; else nothing (no box).
+function earnBox(s) {
+  const keys = appKeys(s);
+  let deals = DEALS.filter(d => keys.includes(brandKey(d.brand)));
+  let offers = OFFERS.filter(o => keys.includes(brandKey(o.brand)) && !deals.some(d => d.slug === o.slug || brandKey(d.brand) === brandKey(o.brand)));
+  let tools = TOOLS.filter(t => keys.includes(brandKey(t.name)));
+  let title;
+  if (deals.length || offers.length || tools.length) {
+    const names = [...new Set(deals.map(d => d.brand).concat(offers.map(o => o.brand), tools.map(t => t.name)))];
+    title = (deals.length || offers.length ? "Deals for " : "Try ") + names.slice(0, 2).join(" and ");
+  } else {
+    const cat = s.category || TOPIC_CATEGORY[s.topic];
+    if (!cat || !CATEGORIES.includes(cat)) return "";
+    tools = toolsIn(cat).slice(0, 3);
+    deals = DEALS.filter(d => toolsIn(cat).some(t => t.slug === d.slug));
+    if (!tools.length && !deals.length) return "";
+    title = deals.length ? "Deals we checked" : `${cat} tools we link to`;
+  }
+  const minis = deals.slice(0, 4).map(dealMini).concat(offers.slice(0, Math.max(0, 4 - deals.length)).map(partnerMini));
+  const shown = new Set(deals.slice(0, 4).map(d => d.slug).concat(offers.map(o => o.slug)));
+  tools = tools.filter(t => !shown.has(t.slug)).slice(0, 3);
+  return `<section class="sp1b earn" aria-labelledby="er-h">${secHead("er-h", title, '<a href="/deals/">All deals ›</a>')}\n` +
+    (minis.length ? `<ul class="plain dminis">\n${minis.join("\n")}\n</ul>\n` : "") +
+    (tools.length ? `<ul class="plain rows">\n${tools.map(t => toolRow(t, true)).join("\n")}\n</ul>\n` : "") +
+    '<p class="note">Partner links: if you sign up or buy through one, we may earn a commission at no extra cost to you.</p></section>';
+}
+// "What people say": up to 3 public X posts (data/x-posts.json), as text with a link to the post; nothing loads from X.
+const X_URL = /^https:\/\/x\.com\/\w{1,15}\/status\/\d{5,25}$/;
+function xPosts(s) {
+  const list = (X_POSTS[s.slug] || []).filter(x => x && X_URL.test(x.url || "") && x.text).slice(0, 3);
+  if (!list.length) return "";
+  const rel = `rel="nofollow noopener"${OPEN_IN_NEW_TAB ? ' target="_blank"' : ""}`;
+  return `<section class="sp1b xsay" aria-labelledby="xs-h">${secHead("xs-h", "What people say")}\n` +
+    '<p class="xnote">Public posts on X about this story, as their authors wrote them.</p>\n<ul class="plain xposts">\n' +
+    list.map(x => `<li class="xpost"><p class="xwho"><b>${esc(x.name)}</b> <span>@${esc(x.handle)}</span></p>` +
+      `<p class="xtext">${esc(x.text)}</p><p class="meta">${x.date ? esc(shortDay(x.date)) + " · " : ""}` +
+      `${esc(Number(x.likes || 0).toLocaleString("en-US"))} ${x.likes === 1 ? "like" : "likes"} · ` +
+      `<a href="${esc(x.url)}" ${rel} data-c="x-post">View on X ›</a></p></li>`).join("\n") + "\n</ul></section>";
+}
+
 // Story pages: what happened, what it means for you, what to do, the details, our how-tos, deals, more stories.
 for (const s of NEWS) {
   const p = newsPath(s), trail = [HOME, NEWSL, { name: s.head, path: p }];
   const others = TOP_NEWS.filter(x => x !== s).slice(0, 3);
+  const related = relatedStories(s, others);
   const main = [
     crumbsHtml(trail),
     '<article class="story" aria-labelledby="story-h">',
@@ -745,12 +809,16 @@ for (const s of NEWS) {
     s.details && !s.details_in_todo ? `<div class="details"><h2>The details</h2><p>${esc(s.details)}</p>` +
       (s.where ? `<p class="meta">Where and when: ${esc(s.where)}</p>` : "") + "</div>" : (s.where ? `<p class="meta">Where and when: ${esc(s.where)}</p>` : ""),
     s.video ? `<p class="watch"><a class="visit" href="https://www.youtube.com/watch?v=${esc(s.video)}&amp;list=${s.tag === "New app" ? NEWS_PLAYLISTS.newApps : NEWS_PLAYLISTS.latest}"${newTab}>${PLAY} Watch our video about this</a></p>` : "",
-    // Site test st1 (SITE_TEST in index.html, 30 Nov): version b shows the 3 related stories right after the story.
-    others.length ? `<section class="st1-near" aria-labelledby="mn2-h">${secHead("mn2-h", "More app news", '<a href="/news/">All app news ›</a>')}\n${storyRows(others)}</section>` : "",
+    // sp1 version b: related stories right after the story, then what people say on X
+    related.length >= 2 ? `<section class="sp1b like-this" aria-labelledby="lt-h">${secHead("lt-h", "More stories like this")}\n` +
+      storyRows(related).replace(/<a href="\/news\//g, '<a data-c="story-related" href="/news/') + "</section>" : "",
+    xPosts(s),
     newsletterBox(),
     `<section aria-labelledby="ht-h">${secHead("ht-h", "How-tos from our channels", '<a href="/how-tos/">Search all how-tos ›</a>')}\n${grid(howtosFor(s, 3))}</section>`,
-    DEALS.length ? `<section aria-labelledby="dl-h">${secHead("dl-h", "Deals we checked", `<a href="/deals/">All ${DEALS.length} ›</a>`)}\n${dealMinis(DEALS.slice(0, 4))}</section>` : "",
-    others.length ? `<section class="st1-end" aria-labelledby="mn-h">${secHead("mn-h", "More app news", '<a href="/news/">All app news ›</a>')}\n${storyRows(others)}</section>` : "",
+    // version a: the checked deals as before; version b: only offers we earn from for this story (earnBox), or none
+    DEALS.length ? `<section class="sp1a" aria-labelledby="dl-h">${secHead("dl-h", "Deals we checked", `<a href="/deals/">All ${DEALS.length} ›</a>`)}\n${dealMinis(DEALS.slice(0, 4))}</section>` : "",
+    earnBox(s),
+    others.length ? `<section aria-labelledby="mn-h">${secHead("mn-h", "More app news", '<a href="/news/">All app news ›</a>')}\n${storyRows(others)}</section>` : "",
     `<p class="src">We write every story in our own words from its source and check the facts before it goes up. Source: ${sourcesLine(s)}.</p>`,
     "</article>"
   ].filter(Boolean).join("\n");
@@ -886,7 +954,7 @@ ${TOP_NEWS.slice(0, 50).map(s => `<item><title>${x(s.head)}</title><link>${SITE}
   }
   q.addEventListener("input", run);
   q.addEventListener("focus", function () { load(function () {}); }, { once: true });
-  var asked = /[?&]q=([^&#]*)/.exec(location.search);   // from the front page's search bar (site test fp1)
+  var asked = /[?&]q=([^&#]*)/.exec(location.search);   // a search handed over in the address (/how-tos/?q=...)
   if (asked) { try { q.value = decodeURIComponent(asked[1].replace(/\\+/g, " ")); } catch (e) { q.value = asked[1]; } run(); }
   [].forEach.call(document.querySelectorAll(".qchips button"), function (b) {
     b.addEventListener("click", function () { q.value = b.getAttribute("data-q"); run(); q.focus(); });

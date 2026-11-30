@@ -250,7 +250,8 @@ people type).
    a story is shared, the picture on the story page and the front page, the small one in lists; Kevin, 2 Nov: "that's
    how it should also look on the website"). Then `python3 scripts/news-scripts.py videos` (every run: each news video
    the uploader marked uploaded on the upload sheet goes into its story as `video`, so the story page shows "Watch our
-   video about this"; Kevin, 8 Nov). Then
+   video about this"; Kevin, 8 Nov). Then `python3 scripts/x-posts-export.py` (the X posts for the story pages' "What
+   people say" box, test sp1; posts found by this run's x-reactions.py show from the next run). Then
    `node scripts/build-pages.js`, then `node scripts/check.js` and fix every FAIL (a word on the banned list: reword).
    Write each app in "apps" the way people know it ("WhatsApp", "Google Maps"), one app per entry.
 5. Commit only `data/news/`, new app icons (`img/apps/`, `data/app-icons.json`), `data/partner-offers.json`, `data/deals.json` (rechecked deals), the story pictures (`img/stories/`, `data/story-pictures.json`) and what the build changed (`news/`, `deals/`,
@@ -259,9 +260,24 @@ people type).
 6. Check one new page on useandlike.com after a minute or two (curl it for its headline).
 7. Scripts: write one for every new full story of today (see "Scripts for the presenter" below) into
    `/tmp/scripts.json`, then `python3 scripts/news-scripts.py save /tmp/scripts.json` (fix what it reports).
-   Then `python3 scripts/x-reactions.py` (X posts about today's stories for the presenter's "What people say" box and the
-   video's "ON X" card; known companies and products only, about 1-2 cents a run, it stops by itself at $3 a month; see
-   "What people say" below). If it reports an Apify error, say so in the last line and go on.
+   Then `python3 scripts/x-reactions.py` (X posts about today's stories for the presenter's "What people say" box, the
+   scripts' X sentence and the video's "ON X" card; Bluesky and Hacker News when X has nothing; about 2-10 cents a run,
+   it stops by itself at $5 a month; see "What people say" below). If it reports an Apify error, say so in the last line
+   and go on. Then the X lines (30 Nov 2026, Kevin: "X lines in scripts, review posts with the reporter's take"):
+   `python3 scripts/x-reactions.py --lines <today> > /tmp/xlines.json` lists every script of the day she hasn't worked on
+   yet that has an on-screen X post (`best`), with up to 3 other posts as `material` and the script itself (`script`,
+   ready to save). Leave a script out when `best` is about something else (another topic of the same app, a status bot),
+   jokes about or claims things about a named person, or only adds numbers nobody checked; the card then stays the
+   director's choice. For each other one, write into **every version** of `script` ONE credited, neutral sentence about `best` ("On X,
+   Ray Wong wrote that Apple fixes the screens because it's cheaper and parts are short.": the author's name as on X, our
+   own words, the same meaning, no slurs or swearing, an opinion stays an opinion and a claim stays a claim: "wrote that",
+   "says", never as a fact we checked), where it fits the story (after the fact it reacts to, never the last sentence),
+   and add ONE `takes` line that reacts to it (her opinion, bold is fine, no names, never a twisted fact; for a `review`
+   post, her take on the reviewer's point). Keep the versions inside their word counts (shorten another sentence if
+   needed). Put the changed scripts (only the `script` objects) in `/tmp/xscripts.json` and run
+   `python3 scripts/news-scripts.py save /tmp/xscripts.json`: it updates only scripts that are still untouched drafts
+   (`"resave": true` lets it update an instant script too); one she opened in the meantime stays as it is. The editor's
+   cut-in tool puts the ON X card of exactly that post where she says the sentence.
 8. End with one line: how many full stories and one-liners went up (headlines of the top 3), how many scripts, how many candidates were
    already covered or skipped. A day without new stories is fine: say so and push nothing.
 
@@ -272,13 +288,34 @@ comments"; "if something goes viral and we credited (or showed the X user name) 
 100% safe for youtube". The Studio's table `reactions` collects, per script of the last 2 days: top YouTube comments under
 other channels' videos about the app and Hacker News comments (the Studio's cron, src/reactions.js, every 30 minutes),
 Bluesky once Kevin adds its account, and X (the daily run, `scripts/x-reactions.py`). Filters: English, 40-400 letters,
-no links, no spam, a few likes on YouTube; X: the app named, the maker's account or 10k+ followers or many likes. Rows are
-deleted after 30 days.
+no links, no spam, a few likes on YouTube. Rows are deleted after 30 days.
+- **The X search** (wider since 30 Nov 2026, Kevin: "wider search, fallback sources, X lines in scripts, review posts
+  with the reporter's take"): per full story two searches, "Top" and "Latest", merged, without replies. It searches the
+  app's short name in quotes ("Hex: voice dictation keyboard" -> "Hex"): a known app or company with a word of the
+  headline over 3 days; a small new app by its name over 14 days, or posts of its own account (a handle seen before as
+  its maker, or its name as a handle). Roundups are skipped, explainers unless the headline is about the app.
+  Searching the App Store link found nothing, so it isn't used. Cost: about 15 cents per 1,000 posts, roughly 10-12
+  posts a story (30 Nov: 173 posts for 14 stories, under 3 cents); it stops at $5 a month (our tally or Apify's own
+  number, whichever is higher).
+- **What's kept**: the app named in the post (a small app also needs an app word close by, so a coach's #TOVO doesn't
+  count; the maker's own posts may leave the name out), no spam, no stock tickers, no rude names; small accounts too, as
+  material for her. Each post gets a kind: `maker` (the app's or company's own account), `review` (first-hand: tried it,
+  been using it, switched to it, worth it, love or hate it ...), `opinion` or `mention`.
+- **When X keeps nothing** for a story: Bluesky posts (the public search, api.bsky.app) and Hacker News comments (Algolia)
+  about the app, with the same filters, stored like the X rows (platform `bluesky` / `hn`), never on screen. A Bluesky
+  author who asked not to be shown to logged-out people is skipped; lines the Studio's own cron already stored are
+  skipped.
 - The presenter sees 3-5 of them under each story ("What people say"). **Her take can answer a real reaction**
   ("Some people say it's just a cash grab. I think …"): their words are opinions, never facts for the script, and a
   `takes` line may pick up a reaction's point but never quotes a person by name.
-- Never on the website: other people's words. In a video only as the "ON X" card (below), never a YouTube, Hacker News
-  or Bluesky comment.
+- **X lines in the scripts** (daily run step 7): a script with an on-screen X post gets one credited, neutral sentence
+  about it in every version ("On X, <name> wrote that ...", our words, the same meaning, opinions and claims stay
+  "wrote that", never our fact; the maker's own post first, then a review, then the most liked) and one take that
+  reacts to it. When she says that sentence, the video shows the ON X card of exactly that post there.
+- **On the website** (story-page test sp1, since 30 Nov): story pages may show on-screen X posts (`on_screen_ok`) as text
+  in a "What people say" box (`scripts/x-posts-export.py` -> `data/x-posts.json`, with a link to the post). YouTube,
+  Hacker News and Bluesky comments stay off the website and off screen.
+- In a video only as the "ON X" card (below), never a YouTube, Hacker News or Bluesky comment.
 - **ON X card** (useandlike-ops/studio/tools/autoedit/cutins.py; Kevin, 15 Nov: "safe methods only: if the post has slurs or
   very harsh opinions or something outlandish we can censor it and make a joke over it"): a clean re-drawn card of a text
   post (name, @handle as credit, date, likes, the post's own words; shortened with "…", never a changed meaning; never
@@ -288,7 +325,11 @@ deleted after 30 days.
   threats, harassment of a private person, adult content, personal data, children, politics, medical or money claims,
   rumours about a named person (YouTube's hate and harassment rules apply to the whole video; starring doesn't fix
   those, and ads would be limited). The maker's or a company's own posts are always fine. `x-reactions.py` marks
-  `on_screen_ok` by these rules (text only, not a reply, a filter for the never-list); a video with a card gets
+  `on_screen_ok` by these rules (text only, not a reply, a filter for the never-list, @mentions only of the story's
+  companies) for a big voice (the maker, 10k+ followers, 500+ likes; a small app's post with 50+ likes) or, since 30 Nov,
+  a review or opinion from an account with 1k+ followers or 20+ likes. When the script credits a post ("On X, <name>
+  wrote that ..."), cutins.py puts that post's card where she says it (matched by the name or @handle); otherwise the
+  director picks one where it fits. A video with a card gets
   `info.x_card` = the post's address (video_edits), and Kevin gets the day's list at 19:17 Bangkok (until 22 Nov).
 
 ## Instant scripts (the Studio writes them when her list runs low)
@@ -315,7 +356,9 @@ down the list: mid-strength stories are fine, the weekly report checks whether t
    strongest one-liners of today and yesterday (turn a one-liner into a full story by removing `"quick"` and adding the
    full story's fields; keep its slug).
 2. Write them by the same rules (facts from the sources, neutral words), build, check, push as in steps 4-6, and save a
-   script for each (step 7) under today's date, so they show up in the presenter's list.
+   script for each (step 7) under today's date, so they show up in the presenter's list. Then step 7's X part for them
+   too: `python3 scripts/x-reactions.py` (it searches only stories it hasn't searched yet) and the X lines
+   (`--lines <today>`, one credited sentence and one take per script with an on-screen post, save again).
 3. `python3 scripts/news-intake.py more --done <how many went up>`, and say it in the last line.
 If fewer than `n` are worth a video, write the ones that are and mark the request done with that number.
 

@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test st1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "st1", t = "";
+  var T = "sp1", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -431,10 +431,22 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test st1 (SITE_TEST): version b shows "More app news" right after the story instead of at the end. */
-.st1-near { display: none; }
-html[data-test="st1-b"] .st1-near { display: block; }
-html[data-test="st1-b"] .st1-end { display: none; }
+/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
+   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
+.sp1b { display: none; }
+html[data-test="sp1-b"] .sp1b { display: block; }
+html[data-test="sp1-b"] .sp1a { display: none; }
+.like-this .srows { margin-top: 0; }
+.xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
+.xposts { display: grid; gap: 12px; }
+@media (min-width: 760px) { .xposts { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); } }
+.xpost { display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); min-width: 0; }
+.xpost p { margin: 0; overflow-wrap: anywhere; }
+.xwho b { font-weight: 700; }
+.xwho span { color: var(--muted); font-size: .9rem; }
+.xtext { white-space: pre-line; font-size: .95rem; line-height: 1.5; flex: 1; }
+.xpost .meta { font-size: .82rem; }
+.earn .rows { margin-top: 10px; }
 .qchips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .qchips button, .more-hits button { padding: 9px 13px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); font: 600 .88rem/1 var(--sans); cursor: pointer; }
 .results { display: grid; gap: 12px; width: 100%; max-width: 680px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); text-align: left; }
@@ -586,18 +598,22 @@ html[data-test="st1-b"] .st1-end { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "st1";
+  var SITE_T = "sp1";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as
-  // /e/google/fp1-b/home/1/scroll-90; nothing is there ("not found"), but Cloudflare counts how often each address was
+  // /e/google/sp1-b/story/1/scroll-90; nothing is there ("not found"), but Cloudflare counts how often each address was
   // asked for, and useandlike-ops/analysis/site-events.py reads the totals: how visits start (only the name of the site
   // that sent them), pages per visit, scrolling, time in view, what kind of link was clicked, per A/B version
   // (SITE_TEST). The open tab keeps two notes, gone when the tab closes: "ul-visit" (how the visit started, how many
   // pages it opened) and "ul-t" (its test version, picked in the page's <head> by the build-pages:test block, so version
   // b's changes show from the first moment instead of jumping in). The privacy page says so.
+  // Subscribers (30 Nov 2026, site test sp1: results can be read for non-subscribers only): the step gets an "s"
+  // (/e/google/sp1-b/story/1s/arrive) when this browser is a subscriber, by the same sign the site uses to hide the
+  // sign-up box (Beehiiv's bhv_*_subscribed cookie, or the note "ul-subscribed"); nothing new is stored.
   (function () {
-    var v = null, ref = "", nav = "";
+    var v = null, ref = "", nav = "", sub = /(^|; )bhv_[^=]+_subscribed=/.test(document.cookie);
+    try { sub = sub || localStorage.getItem("ul-subscribed") === "1"; } catch (e) {}
     try { ref = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : ""; } catch (e) {}
     try { nav = performance.getEntriesByType("navigation")[0].type; } catch (e) {}
     var inside = /(^|\.)useandlike\.com$/.test(ref) || ref === location.hostname.replace(/^www\./, "");
@@ -628,7 +644,7 @@ html[data-test="st1-b"] .st1-end { display: none; }
     function count(ev) {
       if (sent[ev]) return;
       sent[ev] = 1;
-      var path = "/" + ["e", v.f, v.t || "-", page, step, ev].map(function (x) {
+      var path = "/" + ["e", v.f, v.t || "-", page, step + (sub ? "s" : ""), ev].map(function (x) {
         return String(x).toLowerCase().replace(/[^a-z0-9.]+/g, "-").slice(0, 60) || "-";
       }).join("/");
       try { fetch(path, { method: "HEAD", cache: "no-store", keepalive: true, credentials: "omit" }).catch(function () {}); } catch (e) {}
