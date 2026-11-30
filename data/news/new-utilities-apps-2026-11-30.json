@@ -1,0 +1,135 @@
+{
+ "slug": "new-utilities-apps-2026-11-30",
+ "date": "2026-11-30",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "9 new utility apps for iPhone climbing the App Store this week",
+ "dek": "Nine utility apps that came out in the last 60 days rose into the US App Store's paid Utilities chart this week, from two fold counters and a screen-cleaning mode for the foldable iPhone Duo to two new keyboards and a private browser.",
+ "details": "Prices run from 99 cents to $4.99. Crease Control and Fold Cycles need iOS 27.2 or later to count folds in the background; Keycap says it makes no network connections, and Nuke Keyboard turns dictation into text on the phone.",
+ "where": "iPhone (most also iPad), US App Store Utilities chart (paid) this week",
+ "means": "If you just got an iPhone Duo, four of these were made for it; the rest work on other recent iPhones, and each costs less than five dollars.",
+ "todo": "Check the App Store page before you buy: Foldable Screen Clean needs an iPhone Duo, APSIS and Nuke Keyboard need iOS 26, and Passing Gas says its cost-per-mile results are estimates.",
+ "apps": [
+  "Crease Control: Fold Odometer",
+  "Keycap: Mechanical Keys",
+  "Fold Cycles: Duo Fold Counter",
+  "Foldable Screen Clean",
+  "Passing Gas",
+  "Pip Counter by Pug Lane",
+  "Fold Clock: Nightstand Alarm",
+  "APSIS Browser",
+  "Nuke Keyboard"
+ ],
+ "list": [
+  {
+   "name": "Crease Control: Fold Odometer",
+   "what": "Counts how often your iPhone Duo has been folded and shows the total as a car-style odometer, with a trip meter you can reset.",
+   "price": "$0.99",
+   "maker": "Tyson Ross",
+   "url": "https://apps.apple.com/us/app/crease-control-fold-odometer/id6835305167"
+  },
+  {
+   "name": "Keycap: Mechanical Keys",
+   "what": "A keyboard that draws your iPhone's keys as raised caps with metal edges and a backlight that shifts as you tilt the phone, in 12 themes.",
+   "price": "$0.99",
+   "maker": "Chethan Kumar Settipalli Nanjappa",
+   "url": "https://apps.apple.com/us/app/keycap-mechanical-keys/id6829438628"
+  },
+  {
+   "name": "Fold Cycles: Duo Fold Counter",
+   "what": "Counts every fold of an iPhone Duo, keeps counting with two Shortcuts automations while the app is closed, and compares your total with hinge tests.",
+   "price": "$0.99",
+   "maker": "BRILLIANT SOLUTIONS, SRL",
+   "url": "https://apps.apple.com/us/app/fold-cycles-duo-fold-counter/id6830335627"
+  },
+  {
+   "name": "Foldable Screen Clean",
+   "what": "Turns the iPhone Duo's inside screen fully black so dust and marks along the crease show, with the on/off slider on the front screen.",
+   "price": "$1.99",
+   "maker": "Michael Berk",
+   "url": "https://apps.apple.com/us/app/foldable-screen-clean/id6830227807"
+  },
+  {
+   "name": "Passing Gas",
+   "what": "Compares fuel grades, ethanol blends such as Unleaded 88 (E15) and pump prices by what they cost per mile instead of per gallon.",
+   "price": "$1.99",
+   "maker": "David McGuigan",
+   "url": "https://apps.apple.com/us/app/passing-gas/id6831979461"
+  },
+  {
+   "name": "Pip Counter by Pug Lane",
+   "what": "Adds up the dots on your dominoes from one camera photo and shows each tile's value on the picture to check.",
+   "price": "$0.99",
+   "maker": "Pug Lane, LLC",
+   "url": "https://apps.apple.com/us/app/pip-counter-by-pug-lane/id6834855999"
+  },
+  {
+   "name": "Fold Clock: Nightstand Alarm",
+   "what": "A large bedside clock with sleep sounds such as rain and white noise and a sleep timer; it works on any iPhone or iPad, with layouts for the iPhone Duo.",
+   "price": "$1.99",
+   "maker": "Bravely Studios LLC",
+   "url": "https://apps.apple.com/us/app/fold-clock-nightstand-alarm/id6823937505"
+  },
+  {
+   "name": "APSIS Browser",
+   "what": "A web browser for iPhone and iPad that sorts tabs into Spaces, shows up to four tabs at once and, its maker says, collects no data about you.",
+   "price": "$0.99",
+   "maker": "Torben Bohr",
+   "url": "https://apps.apple.com/us/app/apsis-browser/id6826192113"
+  },
+  {
+   "name": "Nuke Keyboard",
+   "what": "An iPhone keyboard with autocorrect, next-word predictions, grammar fixes, sentence rewrites and hold-to-dictate that turns speech into text on the phone.",
+   "price": "$4.99",
+   "maker": "Sean Kelly",
+   "url": "https://apps.apple.com/us/app/nuke-keyboard/id6838675060"
+  }
+ ],
+ "thumb_words": "9 NEW UTILITY APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6002"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/crease-control-fold-odometer/id6835305167"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/keycap-mechanical-keys/id6829438628"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/fold-cycles-duo-fold-counter/id6830335627"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/foldable-screen-clean/id6830227807"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/passing-gas/id6831979461"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pip-counter-by-pug-lane/id6834855999"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/fold-clock-nightstand-alarm/id6823937505"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/apsis-browser/id6826192113"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/nuke-keyboard/id6838675060"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

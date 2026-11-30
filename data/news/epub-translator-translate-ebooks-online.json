@@ -1,0 +1,31 @@
+{
+ "slug": "epub-translator-translate-ebooks-online",
+ "date": "2026-11-28",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Epub translator online: translate a whole e-book into 20 languages",
+ "dek": "Epub Translator is a new website that translates a complete DRM-free EPUB book into one of 20 languages and keeps its chapters, pictures, formatting and reading order. You get a translated EPUB and a bilingual one with the original beside the translation.",
+ "details": "The languages include Arabic, Hindi, Japanese, Ukrainian and Vietnamese, and you can read in the browser while the book is being translated. New users get some free credits; packs cost $8.99 for 20 credits, $17.99 for 50 and $29.99 for 100, or $11.99 a month for 20 credits that expire at renewal if unused. The cost depends on the book's length and is shown before you start, and files can be up to 50 MB. Finished files can be downloaded for seven days. It was listed on BetaList on 28 November.",
+ "where": "Web, in the browser; DRM-free EPUB files only",
+ "means": "If you have a DRM-free e-book in a language you don't read well, you can get a translated copy for your e-reader.",
+ "todo": "Check that your book is DRM-free, look at the price shown before you start, and download both files within seven days.",
+ "thumb_words": "TRANSLATE A WHOLE E-BOOK",
+ "apps": [
+  "Epub Translator"
+ ],
+ "sources": [
+  {
+   "name": "Epub Translator",
+   "url": "https://epubtranslator.net/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/epub-translator"
+  }
+ ],
+ "item": 191465,
+ "idea": "newcomer",
+ "traction": 15
+}

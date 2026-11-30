@@ -1,0 +1,99 @@
+{
+ "slug": "new-travel-apps-2026-11-30",
+ "date": "2026-11-30",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "6 new travel apps for iPhone climbing the App Store this week",
+ "dek": "Six travel apps that came out this month rose into the US App Store's paid Travel chart this week, from an app that reads Pennsylvania's historical markers aloud as you drive to Space-A military flight schedules, 3D hike maps and an offline translator.",
+ "details": "All six cost between 99 cents and $4.99 up front. HopFinder says it isn't affiliated with the Department of Defense, the Air Force or AMC and that Space-A seats are never guaranteed, and Worldmark says it isn't linked to UNESCO.",
+ "where": "iPhone (some also iPad; WalkAware on Apple Watch), US App Store Travel chart (paid) this week",
+ "means": "If you're planning a road trip, a hike or a trip abroad, these are small new apps for a few dollars each, several of them working offline.",
+ "todo": "Check the App Store page first: Marker Talker covers Pennsylvania only, WalkAware runs on the Apple Watch, and VOSKI needs iOS 26 and only translates the languages your phone supports.",
+ "apps": [
+  "Marker Talker",
+  "HopFinder: Space-A Travel App",
+  "Hiking & Ski Map - Trails 3D",
+  "WalkAware: Nearby Places",
+  "VOSKI - offline translator",
+  "Worldmark: Heritage Passport"
+ ],
+ "list": [
+  {
+   "name": "Marker Talker",
+   "what": "Plays a chime and reads one of nearly 2,500 official Pennsylvania historical markers aloud through your car speakers as you drive past.",
+   "price": "$4.99",
+   "maker": "TIMOTHY AARON GWINN",
+   "url": "https://apps.apple.com/us/app/marker-talker/id6836716491"
+  },
+  {
+   "name": "HopFinder: Space-A Travel App",
+   "what": "Collects Space-A flight schedules from military AMC passenger terminals around the world, with alerts when a matching flight is posted.",
+   "price": "$3.99",
+   "maker": "Collin Hurlburt",
+   "url": "https://apps.apple.com/us/app/hopfinder-space-a-travel-app/id6837035216"
+  },
+  {
+   "name": "Hiking & Ski Map - Trails 3D",
+   "what": "Turns hikes and ski days from Apple Health or GPX files into 3D models of the land you crossed, with the names of peaks and lakes.",
+   "price": "$4.99",
+   "maker": "ZHENGQIAO JIANG",
+   "url": "https://apps.apple.com/us/app/hiking-ski-map-trails-3d/id6836214271"
+  },
+  {
+   "name": "WalkAware: Nearby Places",
+   "what": "A standalone Apple Watch app that lists museums, libraries, monuments and other landmarks within five kilometres, using Apple Maps and Wikidata.",
+   "price": "$2.99",
+   "maker": "Mohamed Abdelsalam",
+   "url": "https://apps.apple.com/us/app/walkaware-nearby-places/id6834036753"
+  },
+  {
+   "name": "VOSKI - offline translator",
+   "what": "An offline conversation translator for two people sharing one phone: each speaks in turn and it reads the translation aloud.",
+   "price": "$0.99",
+   "maker": "Dean Turpin",
+   "url": "https://apps.apple.com/us/app/voski-offline-translator/id6825493421"
+  },
+  {
+   "name": "Worldmark: Heritage Passport",
+   "what": "Tracks the World Heritage Sites you visit on a map of 1,273 sites and fills each country's passport stamp with colour.",
+   "price": "$1.99",
+   "maker": "Yao Guo",
+   "url": "https://apps.apple.com/us/app/worldmark-heritage-passport/id6833655880"
+  }
+ ],
+ "thumb_words": "6 NEW TRAVEL APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6003"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/marker-talker/id6836716491"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/hopfinder-space-a-travel-app/id6837035216"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/hiking-ski-map-trails-3d/id6836214271"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/walkaware-nearby-places/id6834036753"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/voski-offline-translator/id6825493421"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/worldmark-heritage-passport/id6833655880"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

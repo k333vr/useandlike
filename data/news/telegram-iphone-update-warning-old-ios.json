@@ -1,0 +1,32 @@
+{
+ "slug": "telegram-iphone-update-warning-old-ios",
+ "date": "2026-11-27",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Telegram iPhone update warning: Durov says old iOS versions are being hacked",
+ "dek": "Telegram now shows iPhone users on an older iOS version an in-app alert saying their software has security holes that put their data and accounts at risk. Pavel Durov, Telegram's CEO, said on X on 27 November that such iPhones are being hacked on a massive scale and that opening one web page can be enough.",
+ "details": "Durov didn't name a flaw, the iOS version that triggers the alert or how many phones are affected, and Apple hadn't commented by 28 November. Apple's latest updates came out on 9 November: iOS 27.2.1 and iOS 26.7.3 for iPhone 11 and later, and iOS 18.7.12 for iPhone XS, XS Max and XR. TalkAndroid notes that the iOS 18.4 to 18.7 range named by Binance co-founder Changpeng Zhao matches DarkSword, an attack Google, iVerify and Lookout described in March that Apple fixed by iOS 26.3. Updating the Telegram app doesn't fix the iPhone's own software.",
+ "where": "iPhone users on older iOS versions, alert in the Telegram app since 27 November",
+ "means": "If Telegram shows you this alert, your iPhone's software is out of date; the alert itself doesn't mean your phone was hacked.",
+ "todo": "Open Settings, then General, then Software Update, and install the version offered. An installed update can't be rolled back. If you can't update, Google recommends turning on Lockdown Mode.",
+ "thumb_words": "TELEGRAM: UPDATE YOUR IPHONE NOW",
+ "apps": [
+  "Telegram",
+  "iPhone"
+ ],
+ "sources": [
+  {
+   "name": "TalkAndroid",
+   "url": "https://www.talkandroid.com/536655-telegram-ios-update-warning-iphone-hack/"
+  },
+  {
+   "name": "Gizchina",
+   "url": "https://www.gizchina.com/apple/telegrams-iphone-hack-alert-is-loud-but-the-fix-is-easy"
+  }
+ ],
+ "item": 189355,
+ "idea": "news",
+ "traction": 34
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "ai-object-remover-web-tool",
+ "date": "2026-11-28",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "Photo",
+ "tag": "Quick",
+ "quick": true,
+ "head": "AI Object Remover erases people, cables and text from photos online",
+ "dek": "The web tool fills in what you brush over, or clears text by itself, for JPG, PNG and WebP files up to 15 MB; two removals are free without an account, and higher quality takes paid credits.",
+ "apps": [
+  "AI Object Remover"
+ ],
+ "sources": [
+  {
+   "name": "AI Object Remover",
+   "url": "https://aiobjectremover.net/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/ai-object-remover"
+  }
+ ],
+ "item": 191466,
+ "idea": "newcomer",
+ "traction": 15
+}

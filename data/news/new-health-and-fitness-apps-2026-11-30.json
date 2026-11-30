@@ -1,0 +1,111 @@
+{
+ "slug": "new-health-and-fitness-apps-2026-11-30",
+ "date": "2026-11-30",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "7 new health and fitness apps climbing the App Store this week",
+ "dek": "Seven health and fitness apps that came out in the last 60 days rose into the US App Store's paid Health & Fitness chart this week, from a planet of sleep sounds you spin with a finger to a pill reminder, a kettlebell planner and a talking reminder clock.",
+ "details": "Prices run from 99 cents to $5.99. Dosee, DooDay and Bellwise say they aren't medical advice or a medical device, and Gran Memo lets a family helper add reminders from another phone after pairing.",
+ "where": "iPhone (some also iPad), US App Store Health & Fitness chart (paid) this week",
+ "means": "If you're tired of health apps with monthly fees, these new ones cost a few dollars up front, and several keep your data on the phone.",
+ "todo": "Read the App Store page before you buy: Skullset needs iOS 27, Dosee needs iOS 26.1 or later, and Gran Memo is in English and Chinese.",
+ "apps": [
+  "Tiny Planet: Sleep & Focus",
+  "Skullset",
+  "Dosee: Pill Reminder & Tracker",
+  "DooDay:Poop Tracker",
+  "Gran Memo, talking alarm clock",
+  "Bellwise: Kettlebell Workouts",
+  "Losing It"
+ ],
+ "list": [
+  {
+   "name": "Tiny Planet: Sleep & Focus",
+   "what": "A small planet you turn with a finger to travel between nature sounds such as waves, rain, birdsong and a campfire, for sleep and focus.",
+   "price": "$3.99",
+   "maker": "Simon Herzog",
+   "url": "https://apps.apple.com/us/app/tiny-planet-sleep-focus/id6835642217"
+  },
+  {
+   "name": "Skullset",
+   "what": "A tracker for the Greyskull LP lifting program that alternates two workouts and raises or lowers your weights from your reps.",
+   "price": "$0.99",
+   "maker": "Kris Northfield",
+   "url": "https://apps.apple.com/us/app/skullset/id6819404778"
+  },
+  {
+   "name": "Dosee: Pill Reminder & Tracker",
+   "what": "Keeps your vitamins, supplements and medications in one list, reminds you up to five times a day and logs each dose with one tap.",
+   "price": "$5.99",
+   "maker": "Nicolas Demanez",
+   "url": "https://apps.apple.com/us/app/dosee-pill-reminder-tracker/id6832903254"
+  },
+  {
+   "name": "DooDay:Poop Tracker",
+   "what": "Logs a bowel movement with one tap on \"I Pooped!\", with a \"Things I Took\" log and a calendar of your history.",
+   "price": "$1.99",
+   "maker": "JULIE DODY MANCUSO",
+   "url": "https://apps.apple.com/us/app/dooday-poop-tracker/id6824812594"
+  },
+  {
+   "name": "Gran Memo, talking alarm clock",
+   "what": "A reminder app that rings, reads the reminder out loud and repeats it every 5 minutes until you tap Done, and a paired helper can add reminders remotely.",
+   "price": "$4.99",
+   "maker": "GranMemo LLC",
+   "url": "https://apps.apple.com/us/app/gran-memo-talking-alarm-clock/id6805204682"
+  },
+  {
+   "name": "Bellwise: Kettlebell Workouts",
+   "what": "Builds 4- to 12-week kettlebell plans around the weights you own, your goal and your level, with dumbbell and bodyweight exercises too.",
+   "price": "$3.99",
+   "maker": "Alexander Wagner",
+   "url": "https://apps.apple.com/us/app/bellwise-kettlebell-workouts/id6834736692"
+  },
+  {
+   "name": "Losing It",
+   "what": "A weight loss journal with one bubble for every pound between your start and your goal that pops as you pass it, plus an optional food log.",
+   "price": "$0.99",
+   "maker": "Powerup Gaming LLC",
+   "url": "https://apps.apple.com/us/app/losing-it/id6834622232"
+  }
+ ],
+ "thumb_words": "7 NEW HEALTH AND FITNESS APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6013"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/tiny-planet-sleep-focus/id6835642217"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/skullset/id6819404778"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/dosee-pill-reminder-tracker/id6832903254"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/dooday-poop-tracker/id6824812594"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/gran-memo-talking-alarm-clock/id6805204682"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/bellwise-kettlebell-workouts/id6834736692"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/losing-it/id6834622232"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

@@ -1,0 +1,135 @@
+{
+ "slug": "new-music-apps-2026-11-30",
+ "date": "2026-11-30",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "9 new music apps for iPhone climbing the App Store this week",
+ "dek": "Nine music apps that came out in the last 60 days rose into the US App Store's paid Music chart this week, from a click-wheel music player for the iPhone Duo's cover screen to a guitar-to-bass effect, an organ, a sampler and a steel guitar tuner.",
+ "details": "Prices run from $2.99 to $19.99, and most listings say it's a one-time purchase with no subscription. Most also load as Audio Unit (AUv3) plugins inside music apps such as GarageBand, and PhraseLab writes MIDI only, so you hear it through other instruments.",
+ "where": "iPhone and iPad (DuoPod: iPhone Duo), US App Store Music chart (paid) this week",
+ "means": "If you play or make music on an iPhone or iPad, these are new tools you mostly pay for once rather than every month; DuoPod is the one for simply listening.",
+ "todo": "Read the App Store page first: DuoPod is built for the iPhone Duo, MUTAVIA II's $7.99 price runs until 6 December, and PhraseLab needs AUv3 instruments to make sound.",
+ "apps": [
+  "DuoPod: Pocket Music Player",
+  "Tapko Octaver",
+  "SYNCHRONUS 91",
+  "PhraseLab: MIDI Composer",
+  "CHOPSHOP Sampler",
+  "MUTAVIA II",
+  "SteelTune",
+  "PhotoSynth: Picture Synth",
+  "Matter / Field"
+ ],
+ "list": [
+  {
+   "name": "DuoPod: Pocket Music Player",
+   "what": "Turns the iPhone Duo's cover screen into a pocket music player you steer with a click wheel, for your Apple Music library and your own files.",
+   "price": "$2.99",
+   "maker": "Mesut iNAM",
+   "url": "https://apps.apple.com/us/app/duopod-pocket-music-player/id6834979304"
+  },
+  {
+   "name": "Tapko Octaver",
+   "what": "Shifts your guitar one octave down into bass range with low latency, plus a second pitch voice for fifths and harmonies.",
+   "price": "$2.99",
+   "maker": "David Lars Guva",
+   "url": "https://apps.apple.com/us/app/tapko-octaver/id6826722299"
+  },
+  {
+   "name": "SYNCHRONUS 91",
+   "what": "A real-time physical model of a classic 91-tonewheel console organ and a rotary speaker cabinet, with no samples, as an app or AUv3 plugin.",
+   "price": "$12.99",
+   "maker": "Abel Boquera",
+   "url": "https://apps.apple.com/us/app/synchronus-91/id6830088369"
+  },
+  {
+   "name": "PhraseLab: MIDI Composer",
+   "what": "Writes a chord progression, melody, bassline and arpeggio that fit together after you pick a key, a scale and a genre.",
+   "price": "$19.99",
+   "maker": "Higher Plane Software Ltd",
+   "url": "https://apps.apple.com/us/app/phraselab-midi-composer/id6783402454"
+  },
+  {
+   "name": "CHOPSHOP Sampler",
+   "what": "A sampler and beat machine that splits songs into drums, bass, vocals and melody with on-device AI, with 64 pads, a built-in synth and 27 effects.",
+   "price": "$4.99",
+   "maker": "Mark Barker",
+   "url": "https://apps.apple.com/us/app/chopshop-sampler/id6791856833"
+  },
+  {
+   "name": "MUTAVIA II",
+   "what": "A patchable synthesizer whose sound and sequence keep changing through two linked mutation lanes, with seven memory slots.",
+   "price": "$7.99",
+   "maker": "Alessandro Guardascione",
+   "url": "https://apps.apple.com/us/app/mutavia-ii/id6811014336"
+  },
+  {
+   "name": "SteelTune",
+   "what": "A tuner for steel guitar with the tunings steel players use, from E9 and C6 pedal steel to lap steel and slack key, plus guitar presets.",
+   "price": "$5.00",
+   "maker": "BRETT THOMAS LANIER",
+   "url": "https://apps.apple.com/us/app/steeltune/id6793573726"
+  },
+  {
+   "name": "PhotoSynth: Picture Synth",
+   "what": "Turns a photo into music: a line sweeps across the picture and plays a melody with chords and bass in a key and tempo the photo picks.",
+   "price": "$4.99",
+   "maker": "Joseph Musselman",
+   "url": "https://apps.apple.com/us/app/photosynth-picture-synth/id6836682191"
+  },
+  {
+   "name": "Matter / Field",
+   "what": "Drops fragments of a sound through a field of forces and plays a grain of it each time one hits something, starting from 13 built-in sounds or your own.",
+   "price": "$4.99",
+   "maker": "Complex State Machines, LLC",
+   "url": "https://apps.apple.com/us/app/matter-field/id6823269068"
+  }
+ ],
+ "thumb_words": "9 NEW MUSIC APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6011"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/duopod-pocket-music-player/id6834979304"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/tapko-octaver/id6826722299"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/synchronus-91/id6830088369"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/phraselab-midi-composer/id6783402454"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/chopshop-sampler/id6791856833"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/mutavia-ii/id6811014336"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/steeltune/id6793573726"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/photosynth-picture-synth/id6836682191"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/matter-field/id6823269068"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

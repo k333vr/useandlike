@@ -1,0 +1,86 @@
+{
+ "slug": "new-graphics-and-design-apps-2026-11-30",
+ "date": "2026-11-30",
+ "added": "2026-11-30",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "5 new graphics and design apps climbing the App Store this week",
+ "dek": "These graphics and design apps came out since the end of September and rose into the US App Store's paid Graphics & Design chart this week: two painting studios, a drawing app for all ages, a clothing mockup tool and a 3D sculpting app.",
+ "where": "iPhone and iPad (DoodleYak also on Apple silicon Macs), US App Store paid Graphics & Design chart this week",
+ "means": "If you like to draw, paint or make things, these are the new creative apps people in the US paid for this week, each for a price between $1.99 and $4.99.",
+ "todo": "Keep copies of your work: Duo Paint stores paintings on the device and says deleting the app can remove them, and Dropseam's maker says to check fit and print placement on a real sample before production.",
+ "apps": [
+  "DoodleYak",
+  "Pocket Paintbox",
+  "Dropseam",
+  "Putty Buddy",
+  "Duo Paint"
+ ],
+ "list": [
+  {
+   "name": "DoodleYak",
+   "what": "A drawing and painting studio for all ages with brushes, stamps, mirror drawing and 10 coloring pages, on iPhone, iPad and Apple silicon Macs.",
+   "price": "$3.99",
+   "maker": "Ted Lawson",
+   "url": "https://apps.apple.com/us/app/doodleyak/id6825456925"
+  },
+  {
+   "name": "Pocket Paintbox",
+   "what": "Paint with watercolor, gouache, oil and ink that you mix in little wells, with layers and masking fluid, like a small artist's paintbox.",
+   "price": "$4.99",
+   "maker": "Harrison Davies",
+   "url": "https://apps.apple.com/us/app/pocket-paintbox/id6825566983"
+  },
+  {
+   "name": "Dropseam",
+   "what": "Design clothing mockups and illustrated tech packs from a garment template with your own measurements and PNG or SVG artwork.",
+   "price": "$2.99",
+   "maker": "Gage Dunstan",
+   "url": "https://apps.apple.com/us/app/dropseam/id6838293363"
+  },
+  {
+   "name": "Putty Buddy",
+   "what": "Sculpt digital clay and build 3D models with your fingers, then export them as STL or OBJ files.",
+   "price": "$1.99",
+   "maker": "Bad Assassin Games (Brian McIntosh)",
+   "url": "https://apps.apple.com/us/app/putty-buddy/id6816751917"
+  },
+  {
+   "name": "Duo Paint",
+   "what": "Mix colors in wells, then paint with brushes or a spatula on different surfaces and keep your paintings editable in a gallery on the device.",
+   "price": "$2.99",
+   "maker": "Ralph Nicolas",
+   "url": "https://apps.apple.com/us/app/duo-paint/id6830315099"
+  }
+ ],
+ "thumb_words": "5 NEW GRAPHICS & DESIGN APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6027"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/doodleyak/id6825456925"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pocket-paintbox/id6825566983"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/dropseam/id6838293363"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/putty-buddy/id6816751917"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/duo-paint/id6830315099"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0,
+ "checked": "2026-11-30"
+}

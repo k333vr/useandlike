@@ -1,0 +1,88 @@
+{
+ "slug": "app-changes-december-2026-explained",
+ "date": "2026-11-30",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "Apps",
+ "tag": "Explainer",
+ "head": "App changes in December 2026: what stops working and what's new",
+ "dek": "December 2026 brings deadlines in Facebook, Firefox and Microsoft 365, a merged Disney+ and Hulu app, iOS and macOS 27.3, and new Xfinity prices, while Gmail and the Nest app change in January, so a few things are worth doing before the holidays.",
+ "sections": [
+  {
+   "h": "Deadlines with a date",
+   "p": [
+    "Firefox, 8 December: with Firefox 162, Mozilla's rounded Nova design becomes the only look, and the hidden about:config setting people used to switch back to the old interface stops working. Firefox 161 added Classic themes, among them the older Proton theme, an OLED theme and solid colours, but they change colours, not the layout or spacing.",
+    "Facebook, 14 December: Meta permanently deletes every additional profile, the extra profiles you could add under one account, after 14 December 2026. Your main profile and your Pages stay. Each additional profile needs its own export: switch to it, then Settings & privacy, Settings, Export your information. A group whose only admin is an additional profile needs a new admin, or it may be archived.",
+    "Microsoft 365, 16 December: the Calendar, People and Files companion apps that Microsoft installed on Windows 11 work PCs with Microsoft 365 apps reach end of life and stop working. Microsoft asks people on unmanaged PCs to uninstall them by hand."
+   ]
+  },
+  {
+   "h": "Coming in December, no exact day",
+   "p": [
+    "Disney+ and Hulu: Disney said on 17 November that Hulu's live TV and some premium add-ons move into the Disney+ app in December, for what it calls a fully unified experience. A spokesperson told Engadget that standalone Disney+ and Hulu plans stay; Disney hasn't said if or when the separate Hulu app closes.",
+    "iOS 27.3 and macOS 27.3: 9to5Mac expects both next month. On the Mac, Live Activities from apps show in the menu bar on Macs without a Dynamic Island, Safari gets optional Vertical Tabs and an Adaptive Dark Mode for sites without a dark mode, and Quick Look previews formatted Markdown files.",
+    "Xfinity: Comcast's price page says some prices go up starting in December 2026 without naming amounts. Prices on a promotion or minimum-term agreement stay until the term ends, but taxes, fees and equipment charges can still change; your bill shows how the change affects you."
+   ]
+  },
+  {
+   "h": "Early warnings for January",
+   "p": [
+    "Gmail: from January 2027, Gmail on the web stops fetching mail from other accounts by POP, Gmailify ends, and you can no longer send from non-Google addresses such as Yahoo or Outlook.com with Send as. The Gmail app on Android, iPhone and iPad can still show those accounts, mail forwarded to Gmail still arrives, and messages already imported stay.",
+    "Nest app: it stops working on Android, iPhone and the web on 25 January 2027, and Nest devices move to the Google Home app. Custom video clips don't move with them, so 9to5Google advises downloading them first. Google Assistant on Google's speakers and smart displays ends on 2 August 2027, replaced by Gemini for Home."
+   ]
+  },
+  {
+   "h": "What doesn't change",
+   "p": [
+    "None of this removes your main Facebook profile or your Pages, and Disney says standalone Disney+ and Hulu plans continue. Nest hardware isn't losing support either: 9to5Google reports that devices move to Google Home on their own, with their schedules and settings. Gmail keeps working with Outlook, Thunderbird or Apple Mail over IMAP and POP, so you can still read every account in one mail app. Most of these changes are about where things live and which switches you still have."
+   ]
+  }
+ ],
+ "means": "If you use an extra Facebook profile, Firefox's old look, Gmail to collect another email account, or the Nest app, December is your window to save data and set up the replacement before the switch happens for you.",
+ "todo": "Export any additional Facebook profile before 14 December. If you fetch Yahoo or Outlook mail into Gmail, set up that provider's app or a mail app with IMAP before January. Download custom Nest clips and open the Google Home app. Check your Xfinity bill for the new price. Uninstall the Microsoft 365 companion apps if they're on your work PC.",
+ "where": "Worldwide for Facebook, Firefox, Gmail and Nest; Disney+, Hulu and Xfinity in the US; Microsoft 365 companion apps on Windows 11 work PCs",
+ "apps": [
+  "Facebook",
+  "Firefox",
+  "Disney+",
+  "Gmail",
+  "Google Home"
+ ],
+ "sources": [
+  {
+   "name": "Facebook Help Center",
+   "url": "https://www.facebook.com/help/2053558612102773/"
+  },
+  {
+   "name": "Gmail Help",
+   "url": "https://support.google.com/mail/answer/17101213"
+  },
+  {
+   "name": "Xfinity",
+   "url": "https://www.xfinity.com/pricechanges/"
+  },
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/11/mozilla-makes-firefox-s-rounded-nova-ui-mandatory-on-december-8-with-no-way-to-revert/"
+  },
+  {
+   "name": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-to-retire-microsoft-365-companion-apps-in-december/"
+  },
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2319193/unified-disney-plus-and-hulu-app-is-set-to-arrive-in-december/"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/11/27/macos-27-3-adds-three-new-features-to-your-mac-heres-whats-coming/"
+  },
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/11/20/nest-app-google-assistant/"
+  }
+ ],
+ "idea": "explainer",
+ "traction": 0,
+ "thumb_words": "WHAT CHANGES IN YOUR APPS IN DECEMBER"
+}

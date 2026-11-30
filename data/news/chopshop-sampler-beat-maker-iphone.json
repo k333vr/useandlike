@@ -1,0 +1,27 @@
+{
+ "slug": "chopshop-sampler-beat-maker-iphone",
+ "date": "2026-11-29",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "Beat maker app for iPhone CHOPSHOP splits songs into stems on the phone",
+ "dek": "CHOPSHOP Sampler is a new beat making app for iPhone and iPad that costs $4.99 once, with no account and no subscription. It was #67 among paid Music apps on the US App Store on 29 November.",
+ "details": "Its AI splits a song into drums, bass, vocals and melody on the device without uploading it, and you chop the parts onto 64 pads in four banks. It records from the mic, imports WAV, AIFF, MP3, M4A, CAF and FLAC files, and has a built-in synth with 23 presets and 27 effects. Tracks can run as a plugin (AUv3) inside other music apps and export as audio, stems, MIDI or an Ableton Live project. It's made by Mark Barker and came out on 18 November.",
+ "where": "iPhone and iPad (iOS 17 or later), App Store, $4.99 one-time",
+ "means": "If you want to make beats from samples on your phone without another monthly bill, this is a one-time purchase that keeps your songs on the device.",
+ "todo": "Read the app's built-in step-by-step manual first; it also works with USB-C and Bluetooth MIDI controllers.",
+ "thumb_words": "CHOPSHOP: BEATS FROM ANY SONG",
+ "apps": [
+  "CHOPSHOP Sampler"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/chopshop-sampler/id6791856833"
+  }
+ ],
+ "item": 196308,
+ "idea": "newcomer",
+ "traction": 5
+}

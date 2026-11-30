@@ -1,0 +1,74 @@
+{
+ "slug": "chatgpt-gemini-claude-ai-training-explained",
+ "date": "2026-11-30",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "AI",
+ "tag": "Explainer",
+ "head": "ChatGPT, Gemini and Claude AI training opt out explained",
+ "dek": "ChatGPT, Gemini and Claude can all use what you type to train their AI on personal accounts unless you switch it off, each has its own setting for that, and even with it off or in a temporary chat your messages are kept for a while: up to 30 days at OpenAI and Anthropic, and now about two months at Google.",
+ "sections": [
+  {
+   "h": "Why this came up again in November",
+   "p": [
+    "Starting on 16 November 2026, Google began splitting Gemini's single Keep Activity setting in two: one for your chat history and one for AI training. 9to5Google reported on 24 November that the new settings were widely rolling out, and Google is telling users by email. At the same time, TechCrunch reported on 17 November that chats made with history off, and temporary chats, will be kept for about two months instead of 72 hours."
+   ]
+  },
+  {
+   "h": "ChatGPT: one switch called Improve the model for everyone",
+   "p": [
+    "OpenAI's help page says the switch is under Settings, then Data controls, on the web and in the iPhone and Android apps. On Free, Plus and Pro accounts it starts on. OpenAI says Business, Enterprise and Edu workspaces aren't used for training by default.",
+    "Turning it off doesn't delete or hide your saved chats. Temporary Chats don't show in your history, don't create memories and aren't used to improve OpenAI's models, but they may be kept for up to 30 days for safety reasons."
+   ]
+  },
+  {
+   "h": "Gemini: history and training are now two settings",
+   "p": [
+    "The history setting, Gemini History, decides whether and how long your chats are saved. The training setting, listed as chat content including text and attachments, decides whether those chats help train Google's generative AI models. Training on audio, Gemini Live videos and screen shares stays something you have to opt into.",
+    "If you had Keep Activity off, both new settings start off. If it was on, your history stays on and you choose about training on its own. With history off, Google keeps future chats for about two months to answer you, handle feedback and protect its services, with help from human reviewers. A Google spokesperson told TechCrunch that this kept data won't be used for training, and Google says temporary chats aren't used for training either."
+   ]
+  },
+  {
+   "h": "Claude: a choice since 2025",
+   "p": [
+    "Anthropic changed its terms for Claude Free, Pro and Max on 28 August 2025: you choose whether your chats can be used to improve Claude, and existing users had until 8 October 2025 to decide. You can change it any time in Claude's privacy settings.",
+    "The choice also changes how long chats are kept. If you allow training, Anthropic keeps the data for five years; if you don't, the 30-day period applies. A conversation you delete isn't used for future training. Claude for Work, Education, Government and API use aren't covered by this change."
+   ]
+  },
+  {
+   "h": "What switching training off doesn't do",
+   "p": [
+    "In all three apps, turning training off isn't the same as deleting. Your chats can stay in your history until you delete them, and all three companies keep messages for a period even when training is off: up to 30 days at OpenAI for temporary chats, 30 days at Anthropic, and now about two months at Google. Feedback counts on its own too: Google says your future chats won't train its models unless you give feedback. If you paste something private, the training switch is only one part of the answer."
+   ]
+  }
+ ],
+ "means": "If you use ChatGPT, Gemini or Claude on a personal account, what you type may help train the next model unless you've changed one setting per app, and Gemini users should look at the new training switch now that history and training are separate.",
+ "todo": "ChatGPT: Settings, Data controls, turn off Improve the model for everyone. Gemini: open the settings gear on gemini.google.com, find Gemini History and the training setting below it, and set each the way you want. Claude: open privacy settings and check the training choice. Use temporary chats for anything sensitive, and remember they're still kept for a while.",
+ "where": "Personal accounts worldwide; Gemini's new settings rolling out since 16 November 2026",
+ "apps": [
+  "ChatGPT",
+  "Gemini",
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/7730893-data-controls-faq"
+  },
+  {
+   "name": "Anthropic",
+   "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms"
+  },
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/11/16/gemini-history-ai-training/"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/"
+  }
+ ],
+ "idea": "explainer",
+ "traction": 0,
+ "thumb_words": "STOP AI TRAINING ON YOUR CHATS"
+}

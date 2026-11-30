@@ -1,0 +1,134 @@
+{
+ "slug": "new-navigation-apps-2026-11-30",
+ "date": "2026-11-30",
+ "added": "2026-11-30",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "9 new navigation apps climbing the App Store this week",
+ "dek": "These navigation apps came out in the last two months and rose into the US App Store's free and paid Navigation charts this week, from a CarPlay speedometer and offline maps to transit widgets, satellite before-and-after pictures and a restroom finder.",
+ "where": "iPhone and iPad, US App Store Navigation charts (free and paid) this week; Pelican Gauges also shows on CarPlay",
+ "means": "If you drive, hike or ride transit, one of these new apps may fill a gap your maps app leaves, and four of them are free to download.",
+ "todo": "Check the details on each App Store page: 37 Shades of Late covers seven US cities only, Tovo's premium features need a subscription, and DeadZone's maker says it doesn't replace emergency equipment or official maps.",
+ "apps": [
+  "Pelican Gauges",
+  "SatData: Compass & Waypoints",
+  "37 Shades of Late",
+  "ChangeLens Earth",
+  "DeadZone: Offline Navigation",
+  "Meet Me Halfway: Fair Spot",
+  "Tovo: Social Drive Tracker",
+  "Sidewalk Joy",
+  "Pit Stop: Restroom Finder"
+ ],
+ "list": [
+  {
+   "name": "Pelican Gauges",
+   "what": "A CarPlay speedometer that shows your speed on a dial you choose, with average and top speed, distance, time, altitude and g-forces around it.",
+   "price": "Free",
+   "maker": "Fearless design, LLC (made by Clutch Engineering, the maker of Pelican)",
+   "url": "https://apps.apple.com/us/app/pelican-gauges/id6833801202"
+  },
+  {
+   "name": "SatData: Compass & Waypoints",
+   "what": "A compass, altimeter and GPS toolkit that shows your position, altitude, heading and sun and moon times with no signal, with waypoints to find your way back.",
+   "price": "$4.99",
+   "maker": "Matthew Avery",
+   "url": "https://apps.apple.com/us/app/satdata-compass-waypoints/id6816728950"
+  },
+  {
+   "name": "37 Shades of Late",
+   "what": "Shows the next buses, trains and ferries at your stop as minutes in Lock Screen and Home Screen widgets, in seven US cities.",
+   "price": "$0.99",
+   "maker": "Arne Gerhard",
+   "url": "https://apps.apple.com/us/app/37-shades-of-late/id6825789256"
+  },
+  {
+   "name": "ChangeLens Earth",
+   "what": "Pick a place and two dates, then drag a divider across free Copernicus satellite images to see what changed; a radar layer sees through cloud.",
+   "price": "Free, optional one-time Place Packs",
+   "maker": "Marshall Tyler Frith",
+   "url": "https://apps.apple.com/us/app/changelens-earth/id6826450577"
+  },
+  {
+   "name": "DeadZone: Offline Navigation",
+   "what": "Download maps and track your route where there's no cell coverage, for hiking, cycling, hunting, camping and off-road trips.",
+   "price": "$3.99",
+   "maker": "Bella Luna Tech",
+   "url": "https://apps.apple.com/us/app/deadzone-offline-navigation/id6833670646"
+  },
+  {
+   "name": "Meet Me Halfway: Fair Spot",
+   "what": "Suggests a restaurant, park or gas station that's a fair drive for everyone, using real drive times with traffic, for two people or a small group.",
+   "price": "$0.99",
+   "maker": "ENTEVATE",
+   "url": "https://apps.apple.com/us/app/meet-me-halfway-fair-spot/id6827207324"
+  },
+  {
+   "name": "Tovo: Social Drive Tracker",
+   "what": "Saves every drive automatically and shows the friends you choose live on a map, each in a car they build themselves.",
+   "price": "Free, subscription for premium features",
+   "maker": "Worldexia LLC",
+   "url": "https://apps.apple.com/us/app/tovo-social-drive-tracker/id6817159970"
+  },
+  {
+   "name": "Sidewalk Joy",
+   "what": "A map of free, curated street exchanges and installations, such as little art galleries, mug exchanges and seed swaps.",
+   "price": "Free",
+   "maker": "Sidewalk Joy LLC",
+   "url": "https://apps.apple.com/us/app/sidewalk-joy/id6824644823"
+  },
+  {
+   "name": "Pit Stop: Restroom Finder",
+   "what": "Finds restrooms near you or any address, taken from OpenStreetMap and Refuge Restrooms, with filters such as open now.",
+   "price": "$0.99",
+   "maker": "Justin Turing",
+   "url": "https://apps.apple.com/us/app/pit-stop-restroom-finder/id6827688584"
+  }
+ ],
+ "thumb_words": "9 NEW NAVIGATION APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6010"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pelican-gauges/id6833801202"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/satdata-compass-waypoints/id6816728950"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/37-shades-of-late/id6825789256"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/changelens-earth/id6826450577"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/deadzone-offline-navigation/id6833670646"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/meet-me-halfway-fair-spot/id6827207324"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/tovo-social-drive-tracker/id6817159970"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/sidewalk-joy/id6824644823"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pit-stop-restroom-finder/id6827688584"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0,
+ "checked": "2026-11-30"
+}

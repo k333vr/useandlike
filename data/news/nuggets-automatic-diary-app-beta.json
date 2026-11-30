@@ -1,0 +1,27 @@
+{
+ "slug": "nuggets-automatic-diary-app-beta",
+ "date": "2026-11-28",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "Apps",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Nuggets beta turns where you've been into a diary on iPhone",
+ "dek": "Nuggets, free and in open beta on TestFlight for iPhone, records the places you visit and matches your photos and calendar events to build a timeline, a heatmap and a weekly review; data stays on the phone, with no account.",
+ "apps": [
+  "Nuggets"
+ ],
+ "sources": [
+  {
+   "name": "Nuggets",
+   "url": "https://nuggets.website/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/nuggets-3"
+  }
+ ],
+ "item": 189294,
+ "idea": "newcomer",
+ "traction": 26
+}

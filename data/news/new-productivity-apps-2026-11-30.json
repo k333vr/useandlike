@@ -1,0 +1,122 @@
+{
+ "slug": "new-productivity-apps-2026-11-30",
+ "date": "2026-11-30",
+ "added": "2026-11-30",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "8 new productivity apps climbing the App Store this week",
+ "dek": "These productivity apps came out in the last two months and rose into the US App Store's paid Productivity chart this week: notebooks and a journal, a day planner, a time-off tracker, an email archiver, a Christmas planner, an offline AI chat and a remote desktop app.",
+ "where": "iPhone and iPad (Notes from the Field and Archivia Mail also on Mac), US App Store paid Productivity chart this week",
+ "means": "If you're after a new notebook, a planner or a tool for one specific job, these are the new productivity apps people in the US paid for this week, priced from 99 cents to $19.99.",
+ "todo": "Read the requirements first: Alfred: Local AI needs an iPhone 15 Pro or newer, and Duo Remote needs Remote Desktop turned on in Windows, which the Pro, Enterprise and Server editions have.",
+ "apps": [
+  "PDA Notes",
+  "Notes from the Field",
+  "Capture. Focus. Reset.",
+  "PTO Balance: Time Off Tracker",
+  "Archivia Mail",
+  "Jingle Plan: Christmas Planner",
+  "Alfred: Local AI",
+  "Duo Remote"
+ ],
+ "list": [
+  {
+   "name": "PDA Notes",
+   "what": "Brings back the notepad of a classic 1990s pen computer, drawn pixel for pixel; you write with a finger or Apple Pencil, and handwriting can turn into typed text.",
+   "price": "$19.99",
+   "maker": "Enfour, Inc.",
+   "url": "https://apps.apple.com/us/app/pda-notes/id6832219586"
+  },
+  {
+   "name": "Notes from the Field",
+   "what": "A journal with leather-style covers, white pages and a page-curl effect, for iPhone, iPad and Apple silicon Macs.",
+   "price": "$4.99",
+   "maker": "OFF-GRID SMART LAB LLC",
+   "url": "https://apps.apple.com/us/app/notes-from-the-field/id6819523307"
+  },
+  {
+   "name": "Capture. Focus. Reset.",
+   "what": "A day planner: you choose the few priorities that matter, keep the rest on a master list and end each day with a short review.",
+   "price": "$3.00",
+   "maker": "Peaceful Sea Productions",
+   "url": "https://apps.apple.com/us/app/capture-focus-reset/id6835532175"
+  },
+  {
+   "name": "PTO Balance: Time Off Tracker",
+   "what": "Adds the time off you earn each payday to your balance and shows how planned days off change it months ahead.",
+   "price": "$1.99",
+   "maker": "Olemae Developers LLC",
+   "url": "https://apps.apple.com/us/app/pto-balance-time-off-tracker/id6778962150"
+  },
+  {
+   "name": "Archivia Mail",
+   "what": "Saves your emails as PDF files, with attachments and the original messages, in a tidy archive on your iPhone, iPad or Mac.",
+   "price": "$1.00",
+   "maker": "Maurizio Pizzolante",
+   "url": "https://apps.apple.com/us/app/archivia-mail/id6835124667"
+  },
+  {
+   "name": "Jingle Plan: Christmas Planner",
+   "what": "Keeps Christmas in one place: gifts and a budget per person, to-dos, events, a guest list, recipes and a countdown, with no account.",
+   "price": "$1.99",
+   "maker": "Luka Godnic",
+   "url": "https://apps.apple.com/us/app/jingle-plan-christmas-planner/id6825381442"
+  },
+  {
+   "name": "Alfred: Local AI",
+   "what": "An AI chat app whose language and image models run on the iPhone itself, without sending your questions or photos to a cloud AI service; needs an iPhone 15 Pro or newer.",
+   "price": "$0.99",
+   "maker": "Manuel de la Llata Rochin",
+   "url": "https://apps.apple.com/us/app/alfred-local-ai/id6820246017"
+  },
+  {
+   "name": "Duo Remote",
+   "what": "Shows and controls a Windows PC over Remote Desktop or a Mac over its built-in Screen Sharing on your iPhone; Windows needs Remote Desktop turned on (Pro, Enterprise or Server).",
+   "price": "$1.99",
+   "maker": "Robert Menzel",
+   "url": "https://apps.apple.com/us/app/duo-remote/id6834916831"
+  }
+ ],
+ "thumb_words": "8 NEW PRODUCTIVITY APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6007"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pda-notes/id6832219586"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/notes-from-the-field/id6819523307"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/capture-focus-reset/id6835532175"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pto-balance-time-off-tracker/id6778962150"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/archivia-mail/id6835124667"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/jingle-plan-christmas-planner/id6825381442"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/alfred-local-ai/id6820246017"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/duo-remote/id6834916831"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0,
+ "checked": "2026-11-30"
+}

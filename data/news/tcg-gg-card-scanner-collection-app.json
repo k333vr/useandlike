@@ -1,0 +1,27 @@
+{
+ "slug": "tcg-gg-card-scanner-collection-app",
+ "date": "2026-11-29",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "Games",
+ "tag": "New app",
+ "head": "TCG card scanner app TCG.gg tracks your collection and card prices",
+ "dek": "TCG.gg is a free trading card scanner app: point the camera at a card and it adds it to your collection, with current prices. It was #99 among free Reference apps on the US App Store on 29 November.",
+ "details": "You can sort a collection by game, series, set and rarity, see which cards a set is still missing, and follow price history, trends and alerts. It also builds decks and keeps lists such as wishlists, trade lists and sale lists. It's made by Fire Spin LLC, came out on 25 November, and its first update turned on purchases of TCG.gg Pro.",
+ "where": "iPhone (iOS 17 or later), App Store, free with an optional Pro purchase",
+ "means": "If you keep cards in binders and lose track of what you own or what it's worth, this keeps the list and the prices on your phone.",
+ "todo": "Scan a few cards first to see how well it recognises them before you add a whole binder.",
+ "thumb_words": "TCG.GG SCANS AND PRICES YOUR CARDS",
+ "apps": [
+  "TCG.gg: Collection Tracker"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/tcg-gg-collection-tracker/id6787731109"
+  }
+ ],
+ "item": 196319,
+ "idea": "newcomer",
+ "traction": 23
+}

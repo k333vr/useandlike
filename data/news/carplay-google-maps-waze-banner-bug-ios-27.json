@@ -1,0 +1,31 @@
+{
+ "slug": "carplay-google-maps-waze-banner-bug-ios-27",
+ "date": "2026-11-28",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "Apple",
+ "tag": "Heads-up",
+ "category": "Travel",
+ "head": "CarPlay Google Maps not working right on iOS 27: banners cover the map",
+ "dek": "Since iOS 27, Google Maps and Waze turn banners in CarPlay sit on top of the map, which can make the route hard to follow. An Apple engineer called it a known issue on Apple's developer forums, and it isn't fixed yet.",
+ "details": "iOS 27 changed how CarPlay draws the turn and arrival cards for other navigation apps, and CarPlay stopped telling these apps which part of the screen is free, so they no longer move the map aside. Apple Maps isn't affected. Smaller car screens lose more of the map than wide ones. The bug is still there in the first iOS 27.3 beta for developers.",
+ "where": "iPhones on iOS 27 with CarPlay; Google Maps and Waze",
+ "means": "If you use Google Maps or Waze in your car through CarPlay, part of the map may be hidden until Apple fixes iOS.",
+ "todo": "Updating or reinstalling the apps or pairing the car again likely won't help, since the problem is in iOS. You can try turning off Smart Display Zoom in the CarPlay settings under Display, which made the banners smaller in some cars. Until a fix comes, use voice guidance, your phone's screen or Apple Maps.",
+ "apps": [
+  "Google Maps",
+  "Waze",
+  "CarPlay"
+ ],
+ "sources": [
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2325353/ios-27-carplay-google-maps-waze-issues/"
+  }
+ ],
+ "item": 190349,
+ "idea": "news",
+ "traction": 15,
+ "rank": 1,
+ "thumb_words": "CARPLAY BUG HIDES GOOGLE MAPS"
+}

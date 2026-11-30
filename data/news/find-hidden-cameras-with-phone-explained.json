@@ -1,0 +1,76 @@
+{
+ "slug": "find-hidden-cameras-with-phone-explained",
+ "date": "2026-11-30",
+ "added": "2026-11-30",
+ "checked": "2026-11-30",
+ "topic": "Privacy",
+ "tag": "Explainer",
+ "category": "Travel",
+ "head": "Find hidden cameras with your phone: what works in a rental",
+ "dek": "Your phone can help you find some hidden cameras in a holiday rental, through its camera's view of infrared light and a scan of Wi-Fi and Bluetooth devices, but cameras that only record to a memory card won't show up, so a flashlight sweep still matters.",
+ "sections": [
+  {
+   "h": "Why rental guests check for cameras",
+   "p": [
+    "On 11 March 2024 Airbnb banned indoor security cameras in every listing worldwide, wherever they are and even when the host discloses them; the rule took effect on 30 April 2024. Hotel listings are the exception: they may film lobbies, hallways and restaurants. Outdoor cameras such as doorbells are still allowed if the host lists them and their general location before you book, but they may not watch indoor spaces or places like an enclosed outdoor shower or a sauna.",
+    "Vrbo's owner, Expedia Group, has a similar policy: no cameras or audio recorders inside a rental, nothing hidden or disguised, and no outdoor camera pointed in through a window. Smart TVs and voice assistants are allowed if they're disclosed before booking and you can switch them off. Engadget, in a guide on 3 November 2026, quotes Airbnb saying that less than 0.1 percent of its properties had safety complaints, camera complaints included."
+   ]
+  },
+  {
+   "h": "Start with the lights off and a flashlight",
+   "p": [
+    "Engadget's first step needs no app: close the curtains, turn off the lights and sweep the room slowly with a flashlight. A lens reflects the light back, and some cameras have a small LED. It names smoke detectors, air purifiers, TVs, shower heads and lamps as places to look, and the areas around the bed and the shower first.",
+    "For a mirror you're not sure about, press a fingertip against the glass. On a normal mirror there's a small gap between your finger and its reflection; on a two-way mirror they seem to touch. Shining a flashlight at it helps too: a mirror reflects the light, while glass you can see through lets it pass."
+   ]
+  },
+  {
+   "h": "Let the phone's camera look for infrared",
+   "p": [
+    "Cameras with night vision give off infrared light that your eyes can't see, but a phone camera may show it as small purple or white dots. Test your phone first: point it at a TV remote and press a button. If you see the remote's light, your camera can pick up infrared. Engadget says the front camera is more likely to show it, so try both in a dark room."
+   ]
+  },
+  {
+   "h": "Scan the Wi-Fi and Bluetooth lists",
+   "p": [
+    "Many cameras are online. A network scanner app such as Fing, Net Analyzer or WiFiman lists the devices on the rental's Wi-Fi; names with \"cam\" or \"camera\" in them, or brands such as Wyze, Blink or TP-Link, are worth a closer look. Some cameras also make their own Wi-Fi network or connect over Bluetooth, so check the list of networks and the nearby Bluetooth devices in your phone's settings."
+   ]
+  },
+  {
+   "h": "What your phone can't find",
+   "p": [
+    "Scans give false alarms: printers, TVs and other smart appliances show up too. And a camera that saves to a memory card and never goes online won't appear in any scan; one without night vision won't show infrared either. Engadget's advice is to use all the checks together, because none of them catches everything on its own."
+   ]
+  },
+  {
+   "h": "If you find a camera",
+   "p": [
+    "Engadget says don't touch it, take a photo of it, and contact the police if you feel unsafe. Then tell the booking platform. Airbnb investigates reported cases and can remove the listing or the host's account. Expedia Group asks Vrbo guests to contact it right away and the local police if they're worried about their safety, and says guests may get a refund when a host's device affects their stay."
+   ]
+  }
+ ],
+ "means": "If you're staying in a holiday rental over the holidays, a few minutes with a flashlight and your phone can rule out the most common hidden cameras, but a clean scan doesn't prove there's no camera.",
+ "todo": "When you arrive, check the listing for disclosed outdoor cameras, then sweep the bedroom and bathroom with the lights off and a flashlight. Test your phone camera on a TV remote, then look for infrared dots. Check the Wi-Fi and Bluetooth lists for camera names. If you find something, don't touch it: photograph it, contact the platform, and call the police if you feel unsafe.",
+ "where": "Any phone; Airbnb and Vrbo rules apply worldwide",
+ "apps": [
+  "Airbnb",
+  "Vrbo",
+  "Fing"
+ ],
+ "sources": [
+  {
+   "name": "Airbnb Newsroom",
+   "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras"
+  },
+  {
+   "name": "Expedia Group",
+   "url": "https://expediagroup.com/en-us/marketplace-policies/use-of-surveillance-policy"
+  },
+  {
+   "name": "Engadget",
+   "url": "https://engadget.com/2300439/how-to-use-phone-find-hidden-cameras/"
+  }
+ ],
+ "idea": "competitor",
+ "traction": 0,
+ "thumb_words": "FIND HIDDEN CAMERAS WITH YOUR PHONE"
+}
