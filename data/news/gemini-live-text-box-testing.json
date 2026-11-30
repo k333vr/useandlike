@@ -4,11 +4,10 @@
  "added": "2026-11-30",
  "checked": "2026-11-30",
  "topic": "AI",
- "tag": "Quick",
- "quick": true,
+ "tag": "In testing",
  "rumor": true,
- "head": "Gemini Live is testing a text box so you can type instead of talk",
- "dek": "Android Authority found a text box and an Activity menu for background tasks in Google app 17.78.14 after turning them on by hand; Google hasn't said when they'll roll out.",
+ "head": "Gemini Live text box: Google is testing typing instead of talking",
+ "dek": "Android Authority turned on a hidden text box in Gemini Live, found in Google app version 17.78.14, that would let you type a prompt during a live session; Google hasn't announced it or said when it might arrive.",
  "apps": [
   "Gemini"
  ],
@@ -19,6 +18,11 @@
   }
  ],
  "item": 190943,
- "idea": "news",
- "traction": 15
+ "idea": "request",
+ "traction": 15,
+ "details": "The box would take the place of the blue voice animation and hold shortcuts for the plus menu, video, the microphone and exit. The same version has an Activity menu at the top of Gemini Live with two tabs, Tasks for one-time jobs and Scheduled for repeating ones like a daily news summary; neither showed entries in testing. Code from September pointed to a swipe-up keyboard instead. Features found in app code can change or never ship.",
+ "where": "Not available yet; found in Google app 17.78.14",
+ "means": "If you'd rather not speak out loud to Gemini Live in a quiet room or on the bus, typing may become an option, but nothing is confirmed.",
+ "todo": "Nothing to do yet; keep the Google app updated if you want to see it when it arrives.",
+ "thumb_words": "GEMINI LIVE MAY LET YOU TYPE"
 }

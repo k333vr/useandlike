@@ -4,10 +4,9 @@
  "added": "2026-11-30",
  "checked": "2026-11-30",
  "topic": "Android",
- "tag": "Quick",
- "quick": true,
- "head": "Pixel phones on T-Mobile still don't have the November update",
- "dek": "Many Pixel 6 to Pixel 11 owners on T-Mobile, Mint Mobile and Tello are still on the October build almost three weeks after Google's November Feature Drop began, Android Police reports; T-Mobile hasn't said why.",
+ "tag": "Heads-up",
+ "head": "Pixel November update not showing on T-Mobile phones",
+ "dek": "Pixel owners on T-Mobile, Mint Mobile and Tello say their phones are still on the October build and security patch, nearly three weeks after Google started rolling out Android 17 QPR2 with the November Feature Drop, Android Police reports.",
  "apps": [
   "Google Pixel",
   "T-Mobile"
@@ -16,9 +15,18 @@
   {
    "name": "Android Police",
    "url": "https://www.androidpolice.com/google-pixel-users-losing-patience-t-mobile-november-android-17-update-missing/"
+  },
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/11/10/android-17-qpr2-november-pixel-update/"
   }
  ],
  "item": 189141,
- "idea": "news",
- "traction": 15
+ "idea": "request",
+ "traction": 15,
+ "details": "Google's rollout began around 10 November, a month earlier than usual, for phones from the Pixel 6a to the Pixel 11 series. Reports of the missing update started around 11 November, and some unlocked Pixel owners say they don't have it either. The update brings the November security patches and fixes for a battery drain tied to sensor services and a Pixel 11 camera issue where photos sometimes didn't save. T-Mobile hasn't explained the delay.",
+ "where": "US, Pixel phones on T-Mobile, Mint Mobile and Tello",
+ "means": "If your Pixel is on one of these networks, you're missing the November security fixes and features for now, through no fault of your own.",
+ "todo": "Nothing to do but check for the update now and then; Google has posted the update files for sideloading, but that's only for people who know the process.",
+ "thumb_words": "PIXEL UPDATE MISSING ON T-MOBILE"
 }

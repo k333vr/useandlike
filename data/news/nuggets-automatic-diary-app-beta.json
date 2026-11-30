@@ -4,10 +4,9 @@
  "added": "2026-11-30",
  "checked": "2026-11-30",
  "topic": "Apps",
- "tag": "Quick",
- "quick": true,
- "head": "Nuggets beta turns where you've been into a diary on iPhone",
- "dek": "Nuggets, free and in open beta on TestFlight for iPhone, records the places you visit and matches your photos and calendar events to build a timeline, a heatmap and a weekly review; data stays on the phone, with no account.",
+ "tag": "New app",
+ "head": "Nuggets: automatic diary app for iPhone builds a timeline of your day",
+ "dek": "Nuggets, a free iPhone app in open beta on TestFlight, notes the places you visit, adds the photos you took and your calendar events, and turns them into a daily timeline, a heatmap and weekly trends without you writing anything.",
  "apps": [
   "Nuggets"
  ],
@@ -22,6 +21,11 @@
   }
  ],
  "item": 189294,
- "idea": "newcomer",
- "traction": 26
+ "idea": "request",
+ "traction": 26,
+ "details": "Each stay becomes a dot on a map sized by how long you were there, for a week or a whole year, and trends show time at home, distance travelled and new places. Everything stays on the phone: no account, no cloud, no ads, and crash reports only if you agree. It needs the Always location permission and iOS 15.5 or later. An Android version is being prepared; maker Martin Gummersbach says what is free now will stay free.",
+ "where": "iPhone, free open beta through TestFlight; Android in preparation",
+ "means": "If you've ever wondered where your week went, Nuggets builds that record for you, as long as you're fine giving it location access all the time.",
+ "todo": "Install Apple's TestFlight app and use the invite link on the Nuggets website to try it; deleting the app removes its data from the phone, but copies stay in iPhone backups.",
+ "thumb_words": "NUGGETS WRITES YOUR DIARY FOR YOU"
 }

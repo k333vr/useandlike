@@ -4,10 +4,9 @@
  "added": "2026-11-30",
  "checked": "2026-11-30",
  "topic": "Money",
- "tag": "Quick",
- "head": "CardPointers 8 adds Siri actions and nightly card offer syncing",
- "dek": "The credit card rewards app CardPointers 8 syncs offers each night for Amex, Chase, Citi, Bank of America, US Bank and Wells Fargo cards, and adds Siri actions, larger widgets and a Mac menu bar app.",
- "quick": true,
+ "tag": "Update",
+ "head": "CardPointers app 8 syncs Amex and Chase offers for you, adds Siri",
+ "dek": "Version 8 of CardPointers, the credit card rewards app, connects to your card accounts and adds their offers for you each night, and lets you use it through Siri.",
  "apps": [
   "CardPointers"
  ],
@@ -15,9 +14,18 @@
   {
    "name": "9to5Mac",
    "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/cardpointers-for-credit-cards/id1472875808"
   }
  ],
  "item": 190863,
- "idea": "news",
- "traction": 15
+ "idea": "request",
+ "traction": 15,
+ "details": "Offer syncing works with Amex, Chase, Citi, Bank of America, US Bank and Wells Fargo, with more than one account per bank. There are 36 new Siri actions, Visual Intelligence to point the camera at a store or receipt and see which card to use, eight extra-large Home Screen widgets, a savings dashboard and a Mac menu bar app. The app is free to download; 9to5Mac reports a Black Friday price of 50 dollars a year (usually 100) or 150 dollars for lifetime access.",
+ "where": "US cards; iPhone, iPad, Apple Watch and Mac",
+ "means": "If you have US credit cards with merchant offers, the app can now add them without you tapping through each bank's app, which means giving it access to those card accounts.",
+ "todo": "Update CardPointers from the App Store and connect only the card accounts you're comfortable linking.",
+ "thumb_words": "CARDPOINTERS ADDS YOUR CARD OFFERS"
 }

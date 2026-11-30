@@ -4,10 +4,9 @@
  "added": "2026-11-30",
  "checked": "2026-11-30",
  "topic": "Photo",
- "tag": "Quick",
- "quick": true,
- "head": "AI Object Remover erases people, cables and text from photos online",
- "dek": "The web tool fills in what you brush over, or clears text by itself, for JPG, PNG and WebP files up to 15 MB; two removals are free without an account, and higher quality takes paid credits.",
+ "tag": "New app",
+ "head": "AI object remover online: erase people and text from your photos",
+ "dek": "AI Object Remover is a website where you brush over people, cables or other things in a photo and AI fills in the background; a second mode clears text such as captions and date stamps on its own.",
  "apps": [
   "AI Object Remover"
  ],
@@ -17,11 +16,20 @@
    "url": "https://aiobjectremover.net/"
   },
   {
+   "name": "AI Object Remover pricing",
+   "url": "https://aiobjectremover.net/pricing"
+  },
+  {
    "name": "BetaList",
    "url": "https://betalist.com/startups/ai-object-remover"
   }
  ],
  "item": 191466,
- "idea": "newcomer",
- "traction": 15
+ "idea": "request",
+ "traction": 15,
+ "details": "It takes JPG, PNG and WebP files up to 15 MB, and you can try two removals without an account. More removals take credits: packs cost 19.90 dollars for 700 credits, 49.90 for 2,000 and 99.90 for 5,000, paid once, valid three to six months. Results from guests and free users are public and may be shown to promote the site; paid users can turn that off.",
+ "where": "Web, in any browser",
+ "means": "If you need a quick fix to a photo without installing an editor, it works in the browser, but on the free tier your edited picture isn't private.",
+ "todo": "Don't upload private or personal photos as a guest or free user; use a paid pack with public visibility off, or an editor on your device, for those.",
+ "thumb_words": "ERASE ANYTHING FROM PHOTOS ONLINE"
 }
