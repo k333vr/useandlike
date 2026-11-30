@@ -745,10 +745,12 @@ for (const s of NEWS) {
     s.details && !s.details_in_todo ? `<div class="details"><h2>The details</h2><p>${esc(s.details)}</p>` +
       (s.where ? `<p class="meta">Where and when: ${esc(s.where)}</p>` : "") + "</div>" : (s.where ? `<p class="meta">Where and when: ${esc(s.where)}</p>` : ""),
     s.video ? `<p class="watch"><a class="visit" href="https://www.youtube.com/watch?v=${esc(s.video)}&amp;list=${s.tag === "New app" ? NEWS_PLAYLISTS.newApps : NEWS_PLAYLISTS.latest}"${newTab}>${PLAY} Watch our video about this</a></p>` : "",
+    // Site test st1 (SITE_TEST in index.html, 30 Nov): version b shows the 3 related stories right after the story.
+    others.length ? `<section class="st1-near" aria-labelledby="mn2-h">${secHead("mn2-h", "More app news", '<a href="/news/">All app news ›</a>')}\n${storyRows(others)}</section>` : "",
     newsletterBox(),
     `<section aria-labelledby="ht-h">${secHead("ht-h", "How-tos from our channels", '<a href="/how-tos/">Search all how-tos ›</a>')}\n${grid(howtosFor(s, 3))}</section>`,
     DEALS.length ? `<section aria-labelledby="dl-h">${secHead("dl-h", "Deals we checked", `<a href="/deals/">All ${DEALS.length} ›</a>`)}\n${dealMinis(DEALS.slice(0, 4))}</section>` : "",
-    others.length ? `<section aria-labelledby="mn-h">${secHead("mn-h", "More app news", '<a href="/news/">All app news ›</a>')}\n${storyRows(others)}</section>` : "",
+    others.length ? `<section class="st1-end" aria-labelledby="mn-h">${secHead("mn-h", "More app news", '<a href="/news/">All app news ›</a>')}\n${storyRows(others)}</section>` : "",
     `<p class="src">We write every story in our own words from its source and check the facts before it goes up. Source: ${sourcesLine(s)}.</p>`,
     "</article>"
   ].filter(Boolean).join("\n");
@@ -922,12 +924,6 @@ function frontPage() {
   return [
     '<div class="front">',
     '<h1 class="sr-only">Use &amp; Like: app news, deals and how-tos</h1>',
-    // Site test fp1 (SITE_TEST in index.html): version b shows this search bar; it opens the How-tos page with the words.
-    '<form class="fp-search" action="/how-tos/" method="get" role="search">' +
-      '<label for="fpq">What app do you need help with?</label>' +
-      '<div class="sbox"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>' +
-      '<input id="fpq" name="q" type="search" placeholder="Try Wise, CapCut, VPN" autocomplete="off">' +
-      '<button type="submit" data-c="fp-search">Search</button></div></form>',
     `<section class="lead-story card" style="${cardColour(lead)}" data-lead-style="card" aria-labelledby="lead-h">` +
       `<a href="/${newsPath(lead)}" tabindex="-1" aria-hidden="true">${appMark(lead, "lg")}</a>` +
       `<div class="txt">${tagHtml(lead)}<h2 id="lead-h"><a href="/${newsPath(lead)}">${esc(lead.head)}</a></h2>` +

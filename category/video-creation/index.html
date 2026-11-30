@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test fp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st1: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "fp1", t = "";
+  var T = "st1", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -432,13 +432,10 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test fp1 (SITE_TEST): version b shows a how-to search bar at the top of the front page. */
-.fp-search { display: none; }
-html[data-test="fp1-b"] .fp-search { display: grid; justify-items: center; gap: 10px; margin: 4px 0 22px; text-align: center; }
-.fp-search label { font: 700 clamp(1.3rem, 3.6vw, 1.8rem)/1.15 var(--serif); }
-.fp-search .sbox { display: flex; gap: 8px; }
-.fp-search .sbox input { flex: 1; min-width: 0; }
-.fp-search .sbox button { flex: none; padding: 0 20px; border: 0; border-radius: 999px; background: var(--brand); color: #fff; font: 700 1rem var(--sans); cursor: pointer; }
+/* Site test st1 (SITE_TEST): version b shows "More app news" right after the story instead of at the end. */
+.st1-near { display: none; }
+html[data-test="st1-b"] .st1-near { display: block; }
+html[data-test="st1-b"] .st1-end { display: none; }
 .qchips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .qchips button, .more-hits button { padding: 9px 13px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); font: 600 .88rem/1 var(--sans); cursor: pointer; }
 .results { display: grid; gap: 12px; width: 100%; max-width: 680px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); text-align: left; }
@@ -593,7 +590,7 @@ html[data-test="fp1-b"] .fp-search { display: grid; justify-items: center; gap: 
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "fp1";
+  var SITE_T = "st1";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

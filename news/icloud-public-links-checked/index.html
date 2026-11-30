@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test fp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st1: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "fp1", t = "";
+  var T = "st1", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,13 +433,10 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test fp1 (SITE_TEST): version b shows a how-to search bar at the top of the front page. */
-.fp-search { display: none; }
-html[data-test="fp1-b"] .fp-search { display: grid; justify-items: center; gap: 10px; margin: 4px 0 22px; text-align: center; }
-.fp-search label { font: 700 clamp(1.3rem, 3.6vw, 1.8rem)/1.15 var(--serif); }
-.fp-search .sbox { display: flex; gap: 8px; }
-.fp-search .sbox input { flex: 1; min-width: 0; }
-.fp-search .sbox button { flex: none; padding: 0 20px; border: 0; border-radius: 999px; background: var(--brand); color: #fff; font: 700 1rem var(--sans); cursor: pointer; }
+/* Site test st1 (SITE_TEST): version b shows "More app news" right after the story instead of at the end. */
+.st1-near { display: none; }
+html[data-test="st1-b"] .st1-near { display: block; }
+html[data-test="st1-b"] .st1-end { display: none; }
 .qchips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .qchips button, .more-hits button { padding: 9px 13px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); font: 600 .88rem/1 var(--sans); cursor: pointer; }
 .results { display: grid; gap: 12px; width: 100%; max-width: 680px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); text-align: left; }
@@ -493,6 +490,12 @@ html[data-test="fp1-b"] .fp-search { display: grid; justify-items: center; gap: 
 <div class="callout"><h2>What it means for you</h2><p>If you share photos or files with a public iCloud link, Apple will look at what's behind that link.</p></div>
 <div class="todo"><h2>What to do</h2><p>For private sharing, choose &quot;People you choose&quot; instead of &quot;Anyone with the link&quot;.</p></div>
 <div class="details"><h2>The details</h2><p>Items shared only with &quot;People you choose&quot; aren't part of the change. If Apple flags shared content, it can move, refuse, remove or delete it, and may block the Apple Account behind it. iOS 27.3 is in beta now and due in December.</p><p class="meta">Where and when: iCloud public links, from version 27.3 (December)</p></div>
+<section class="st1-near" aria-labelledby="mn2-h"><div class="sec-head"><h2 id="mn2-h">More app news</h2><a href="/news/">All app news ›</a></div>
+<ul class="plain srows">
+<li style="--c:#85141a"><a href="/news/new-lifestyle-apps-2026-11-30/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/getyourvibeon.webp?v=d31b6eee" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/wins-garden.webp?v=8e67bdab" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">New app</span><h3><a href="/news/new-lifestyle-apps-2026-11-30/">10 new lifestyle apps climbing the App Store this week</a></h3><p class="one">If you want a small helper for your home, a hobby or your head, these are the new lifestyle apps people in the US bought this week, most of them for under five dollars.</p><p class="meta">30 Nov · App Store chart, App Store, App Store, App Store, App Store, App Store, App Store, App Store, App Store, App Store, App Store</p></div></li>
+<li style="--c:#be6c38"><a href="/news/new-graphics-and-design-apps-2026-11-30/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/doodleyak.webp?v=abb7afdf" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/pocket-paintbox.webp?v=f43fd702" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">New app</span><h3><a href="/news/new-graphics-and-design-apps-2026-11-30/">5 new graphics and design apps climbing the App Store this week</a></h3><p class="one">If you like to draw, paint or make things, these are the new creative apps people in the US paid for this week, each for a price between $1.99 and $4.99.</p><p class="meta">30 Nov · App Store chart, App Store, App Store, App Store, App Store, App Store</p></div></li>
+<li style="--c:#193980"><a href="/news/new-travel-apps-2026-11-30/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/marker-talker.webp?v=103df3e1" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/hopfinder-space-a-travel-app.webp?v=d2c8e9cf" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">New app</span><h3><a href="/news/new-travel-apps-2026-11-30/">6 new travel apps for iPhone climbing the App Store this week</a></h3><p class="one">If you're planning a road trip, a hike or a trip abroad, these are small new apps for a few dollars each, several of them working offline.</p><p class="meta">30 Nov · App Store chart, App Store, App Store, App Store, App Store, App Store, App Store</p></div></li>
+</ul></section>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -507,7 +510,7 @@ html[data-test="fp1-b"] .fp-search { display: grid; justify-items: center; gap: 
 <li class="dmini"><a href="/nordvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/nordvpn.webp" alt="" width="30" height="30" loading="lazy">NordVPN</span><span class="big">−78%</span><span class="offer">78% off + 3 extra months</span><span class="chk">Checked on NordVPN's site, 30 Nov</span></a></li>
 <li class="dmini"><a href="/hostinger" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/hostinger.webp" alt="" width="30" height="30" loading="lazy">Hostinger</span><span class="big">$1.99/mo</span><span class="offer">Black Friday: up to 85% off web hosting</span><span class="chk">Checked on Hostinger's site, 30 Nov</span></a></li>
 </ul></section>
-<section aria-labelledby="mn-h"><div class="sec-head"><h2 id="mn-h">More app news</h2><a href="/news/">All app news ›</a></div>
+<section class="st1-end" aria-labelledby="mn-h"><div class="sec-head"><h2 id="mn-h">More app news</h2><a href="/news/">All app news ›</a></div>
 <ul class="plain srows">
 <li style="--c:#85141a"><a href="/news/new-lifestyle-apps-2026-11-30/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/getyourvibeon.webp?v=d31b6eee" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/wins-garden.webp?v=8e67bdab" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">New app</span><h3><a href="/news/new-lifestyle-apps-2026-11-30/">10 new lifestyle apps climbing the App Store this week</a></h3><p class="one">If you want a small helper for your home, a hobby or your head, these are the new lifestyle apps people in the US bought this week, most of them for under five dollars.</p><p class="meta">30 Nov · App Store chart, App Store, App Store, App Store, App Store, App Store, App Store, App Store, App Store, App Store, App Store</p></div></li>
 <li style="--c:#be6c38"><a href="/news/new-graphics-and-design-apps-2026-11-30/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/doodleyak.webp?v=abb7afdf" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/pocket-paintbox.webp?v=f43fd702" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">New app</span><h3><a href="/news/new-graphics-and-design-apps-2026-11-30/">5 new graphics and design apps climbing the App Store this week</a></h3><p class="one">If you like to draw, paint or make things, these are the new creative apps people in the US paid for this week, each for a price between $1.99 and $4.99.</p><p class="meta">30 Nov · App Store chart, App Store, App Store, App Store, App Store, App Store</p></div></li>
@@ -592,7 +595,7 @@ html[data-test="fp1-b"] .fp-search { display: grid; justify-items: center; gap: 
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "fp1";
+  var SITE_T = "st1";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as
