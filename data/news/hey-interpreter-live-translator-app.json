@@ -1,0 +1,36 @@
+{
+ "slug": "hey-interpreter-live-translator-app",
+ "date": "2026-11-28",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "Live translator app for Apple Watch and iPhone: Hey Interpreter",
+ "dek": "Hey Interpreter is a new live voice translator for iPhone and Apple Watch that splits the screen between two people, so each reads the other's words in their own language as they talk. It covers 60 languages; an Android version is in beta on Google Play, with Wear OS support.",
+ "details": "In Talk mode you lay the phone flat on a table and the top half turns around for the person across from you, with no mic button to pass back and forth. Listen mode picks up the languages spoken in a room and shows subtitles in yours, with the original line underneath if you want it. On the watch you can start a session and read captions while the phone stays in your pocket. After a 3-minute preview it costs $59.99 a year with a 7-day free trial, or $14.99 once for a 14-day Trip Pass that doesn't renew.",
+ "where": "iPhone and Apple Watch on the App Store, out now; Android in beta on Google Play",
+ "means": "If you travel or talk with family in another language, this is a translator built for a conversation across a table, with a one-off pass for a single trip instead of a subscription.",
+ "todo": "Try the free 3-minute preview first. For one trip, the Trip Pass doesn't renew; if you start the yearly trial, cancel before day 8 to pay nothing.",
+ "thumb_words": "HEY INTERPRETER: 2-WAY LIVE TRANSLATOR",
+ "category": "Travel",
+ "apps": [
+  "Hey Interpreter"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/hey-interpreter/id6834263807"
+  },
+  {
+   "name": "Hey Interpreter",
+   "url": "https://heyinterpreter.com/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/hey-interpreter"
+  }
+ ],
+ "item": 192325,
+ "idea": "request",
+ "traction": 15
+}

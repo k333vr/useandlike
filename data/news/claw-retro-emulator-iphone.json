@@ -3,10 +3,9 @@
  "date": "2026-11-30",
  "added": "2026-12-01",
  "topic": "Games",
- "tag": "Quick",
- "head": "Claw emulator plays 3DS, DS and Game Boy games on iPhone",
+ "tag": "New app",
+ "head": "3DS emulator for iPhone: Claw plays DS, Game Boy and NES games",
  "dek": "Claw: Retro Emulator costs $1.99 and runs 3DS, DS, Game Boy Advance, Game Boy Color, Game Boy and NES games you import yourself; no games are included. It was #98 among paid Entertainment apps on the US App Store on 30 November.",
- "quick": true,
  "apps": [
   "Claw: Retro Emulator"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "checked": "2026-12-01",
- "idea": "newcomer",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "Salam Labs Inc. released it on 18 November for iPhone (iOS 17 or later); no in-app purchases are listed. Games come in from the Files app, including ZIP or 7z archives with one game; it has touch controls or a game controller, portrait and landscape layouts, save states, automatic snapshots and 2x or 4x speed. It includes no games, console keys, BIOS or firmware, some 3DS games need separately supplied console data, and the listing says to import only files you have the right to use. Games and saves stay on the phone, no account is needed, and the developer reports collecting no data; version 1.0.1 (24 November) reduced shader stutter and added an OLED display mode.",
+ "where": "iPhone, App Store, $1.99",
+ "means": "If you own games for these older systems, you can play your own copies on your iPhone with a controller or touch controls.",
+ "todo": "Get it on the App Store if you have game files you're allowed to use; nothing in the app comes with games.",
+ "thumb_words": "CLAW: 3DS GAMES ON IPHONE"
 }

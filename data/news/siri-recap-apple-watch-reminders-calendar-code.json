@@ -1,0 +1,33 @@
+{
+ "slug": "siri-recap-apple-watch-reminders-calendar-code",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Apple",
+ "tag": "Rumor",
+ "head": "Siri Recap on Apple Watch may suggest reminders and calendar events",
+ "dek": "Code in the iOS 27.3 beta 2 hints that Siri Recap on the Apple Watch could suggest a reminder, a calendar event or a place in Maps from a conversation it summed up, according to researcher pdfu. Apple hasn't announced it, and the switches are turned off.",
+ "details": "The three switched-off flags are called ReminderEntity, CalendarEntity and LocationEntity. Siri Recap today only writes summaries with a title and key points, shown in the Siri app's Recaps tab and deleted after up to seven days unless you save them, so reminders and events still go in by hand. It's opt-in, uses the watch's microphones, works on the Apple Watch Series 12 and Ultra 4 with an iPhone 16 or later (not the 16e), starts in English and isn't offered in the EU or China at first. iOS 27.3 is due in December, but a flag in the code doesn't mean the feature will come.",
+ "where": "Not confirmed; only in iOS 27.3 beta 2 code, switched off. Siri Recap: Apple Watch Series 12 and Ultra 4",
+ "means": "If you use Siri Recap, it may one day turn plans you talk about into reminders or calendar entries, but nothing changes for now.",
+ "todo": "Nothing to do yet. If you use Siri Recap, keep in mind that Apple says its summaries can be incomplete or wrong.",
+ "thumb_words": "SIRI RECAP: AUTO REMINDERS?",
+ "apps": [
+  "Apple Watch",
+  "Siri"
+ ],
+ "sources": [
+  {
+   "name": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Apple-Watch-could-soon-turn-everyday-conversations-into-reminders-and-calendar-events.1463254.0.html"
+  },
+  {
+   "name": "iThinkDifferent",
+   "url": "https://www.ithinkdiff.com/siri-recaps-suggest-reminders-calendar-maps-ios-27-3/"
+  }
+ ],
+ "rumor": true,
+ "item": 203543,
+ "idea": "request",
+ "traction": 18
+}

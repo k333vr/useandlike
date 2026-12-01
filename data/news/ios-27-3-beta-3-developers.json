@@ -4,10 +4,9 @@
  "added": "2026-12-01",
  "checked": "2026-12-01",
  "topic": "Apple",
- "tag": "Quick",
- "head": "iOS 27.3 beta 3 is out for developers",
- "dek": "Apple released the third developer beta of iOS 27.3 on 30 November, two weeks after beta 2; it carries the redesigned Health app, Siri answers about Health data and face unlock on the folded iPhone Duo. Apple hasn't given a date for the final release.",
- "quick": true,
+ "tag": "Update",
+ "head": "iOS 27.3 beta 3 new features: Health app redesign, iPhone Duo face unlock",
+ "dek": "Apple released the third developer beta of iOS 27.3 on 30 November, two weeks after beta 2, with a redesigned Health app, face unlock on the folded iPhone Duo and Siri AI answers about Health data. MacRumors reports iOS 27.3 is scheduled for December; Apple hasn't given a date.",
  "apps": [
   "iOS"
  ],
@@ -15,9 +14,18 @@
   {
    "name": "9to5Mac",
    "url": "https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone/"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/11/30/homepod-mini-2-siri-ai/"
   }
  ],
  "item": 203152,
- "idea": "news",
- "traction": 55
+ "idea": "request",
+ "traction": 55,
+ "details": "The Health app adds Insights for health trends and Longevity with a Health Age based on Apple Watch measurements. On iPhone Duo, face unlock works through the outer display's front camera when folded; payments, passwords and app sign-ins still need Touch ID or a passcode, and a new setting locks the phone when it's closed. Calendar's search and new-event buttons move to the bottom, Siri AI can use whole Safari pages as context, the Apple TV app adds video podcasts and vertical clips from Apple Originals, and Apple News+ puzzles reach more places. Earlier betas brought Safari vertical tabs, Adaptive Dark Mode, more StandBy clock options and Gym Strength plans in Fitness+.",
+ "where": "iPhone, developer beta now; final release scheduled for December (MacRumors)",
+ "means": "If you have an iPhone, these changes are what iOS 27.3 is set to bring when it comes out for everyone.",
+ "todo": "Most people can wait for the final update. Developers find the beta under Settings > General > Software Update > Beta Updates, by choosing iOS 27 Developer Beta.",
+ "thumb_words": "IOS 27.3 BETA 3: NEW HEALTH APP"
 }

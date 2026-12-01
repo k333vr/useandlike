@@ -3,10 +3,9 @@
  "date": "2026-11-30",
  "added": "2026-12-01",
  "topic": "Productivity",
- "tag": "Quick",
- "head": "Latent films a timelapse of you studying or working",
- "dek": "Latent, a free iPhone app from Weaive, records your work session and squeezes it into about ten seconds, with streaks, a Pomodoro timer and a heatmap. It was #84 among free Productivity apps on the US App Store on 30 November.",
- "quick": true,
+ "tag": "New app",
+ "head": "Latent: focus timelapse app films you studying or working",
+ "dek": "Latent, a free iPhone app from Weaive, records your work session while the app is open and squeezes it into about ten seconds, with streaks, a Pomodoro timer and a heatmap. It was #84 among free Productivity apps on the US App Store on 30 November.",
  "apps": [
   "Latent"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "checked": "2026-12-01",
- "idea": "newcomer",
- "traction": 15
+ "idea": "request",
+ "traction": 15,
+ "details": "It came out on 1 October for iPhone (iOS 17 or later) and lists no in-app purchases. Timers: stopwatch, goal timer or Pomodoro with focus and break rounds; a camera-off mode makes it a plain focus timer. Friends can follow each other's streaks in a feed and send kudos, comments and nudges; sessions stay private until shared. The listing says data linked to you includes name, email address, phone number and photos or videos; it's rated 13+ and had 4.9 stars from 937 ratings on 1 December.",
+ "where": "iPhone, App Store, free",
+ "means": "If you study or work alone and like seeing proof of your effort, it turns each session into a short clip and a streak.",
+ "todo": "Try it free from the App Store; use the camera-off mode if you only want the timer.",
+ "thumb_words": "LATENT FILMS YOU WHILE YOU WORK"
 }

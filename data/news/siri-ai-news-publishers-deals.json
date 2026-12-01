@@ -4,20 +4,28 @@
  "added": "2026-12-01",
  "checked": "2026-12-01",
  "topic": "Apple",
- "tag": "Quick",
- "quick": true,
- "head": "Siri AI gets news from AP, BBC, CNN and other publishers",
- "dek": "Apple announced deals on 30 November with publishers including the Associated Press, BBC, CNN, The Guardian and The Washington Post, so Siri AI can use their past and current reporting in its answers and link back to the articles. Apple says more publishers will follow as Siri AI adds languages.",
+ "tag": "Update",
+ "head": "Apple Siri AI gets news from AP, BBC, CNN and other publishers",
+ "dek": "Apple announced deals on 30 November with publishers including the Associated Press, BBC, CNN, The Guardian and The Washington Post, so Siri AI can use their past and live reporting in its answers and link back to the articles. Local papers such as The Detroit News and The Arizona Republic are part of the first group.",
  "apps": [
   "Siri"
  ],
  "sources": [
+  {
+   "name": "Apple Newsroom",
+   "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+  },
   {
    "name": "9to5Mac",
    "url": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/"
   }
  ],
  "item": 199076,
- "idea": "news",
- "traction": 40
+ "idea": "request",
+ "traction": 40,
+ "details": "Siri AI is a beta for Apple Intelligence devices on iOS, iPadOS, macOS, watchOS and visionOS 27.2 or later, in English, French, Japanese, Korean, Portuguese and Spanish. In the EU it isn't available on iPhone, iPad or Apple Watch; Apple says it is working with the EU on it. It isn't available to anyone under 13, it has daily limits, and Apple plans to offer more access for a fee later. More publishers, including regional ones, are to follow as Siri AI adds languages.",
+ "where": "Siri AI beta, rolling out worldwide on version 27.2 or later; not on iPhone, iPad or Apple Watch in the EU",
+ "means": "If you use the Siri AI beta, broad questions about current events can now be answered with these outlets' reporting, with links to read the full articles.",
+ "todo": "Nothing to do if Siri AI is already on. Tap the source links in an answer to read the article on the publisher's site.",
+ "thumb_words": "SIRI AI GETS NEWS FROM AP, BBC, CNN"
 }

@@ -1,0 +1,23 @@
+{
+ "slug": "shrugnote-no-read-receipt-messages",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "head": "Shrugnote sends hard-to-say notes with no read receipts",
+ "dek": "Shrugnote lets you write a thank-you, an apology or an \"I miss you\" and send it as one plain email, and you never learn whether it was read. It's free to start, for adults only, and early access went out through invite codes on BetaList.",
+ "quick": true,
+ "apps": [
+  "Shrugnote"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/shrugnote"
+  }
+ ],
+ "item": 199844,
+ "idea": "request",
+ "traction": 0
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "not24get-bookmark-manager-page-copies",
+ "date": "2026-11-29",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Productivity",
+ "tag": "New feature",
+ "head": "not24get bookmark manager now saves page copies and checks dead links",
+ "dek": "not24get, a bookmark manager from the Netherlands, relaunched on Product Hunt with a stored copy of every page you save, daily checks for dead links and search by meaning. It works in the browser and through an extension.",
+ "details": "The free plan has unlimited bookmarks and search by words and meaning in titles, notes and descriptions. Pro costs 4 euros a month or 36 euros a year and adds search inside the saved pages and answers with sources from your own library. It imports bookmarks from Chrome, Firefox, Safari, Pocket and Raindrop, exports to CSV, JSON, HTML or Markdown, and is hosted in the EU. The site doesn't mention phone apps.",
+ "where": "Web app and browser extension, free plan or Pro at 4 euros a month",
+ "means": "If old bookmarks keep leading to pages that are gone, a saved copy means you still have what you bookmarked.",
+ "todo": "Try the free plan with an export of your current bookmarks before paying; Pro is only needed for searching inside the pages.",
+ "apps": [
+  "not24get"
+ ],
+ "sources": [
+  {
+   "name": "not24get",
+   "url": "https://not24get.me/"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/not24get"
+  }
+ ],
+ "item": 197540,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "NOT24GET KEEPS COPIES OF BOOKMARKS"
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "droppy-android-mac-clipboard-sync",
+ "date": "2026-11-27",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Android",
+ "tag": "New app",
+ "head": "Mac and Android clipboard sync: Droppy app now on Google Play",
+ "dek": "Droppy, a Mac utility, now has a free Android companion app that syncs the Mac's clipboard history, files, notes and music controls to your phone. It has no ads, no subscription and no in-app purchases, and pairing needs no account.",
+ "details": "The phone pairs with the Mac through a pairing code in about a minute. Synced clips, files and notes are end-to-end encrypted, and the key travels in the pairing code, so the developer, Jordy Spruit, can't read them. The app has four home screen widgets, including Now Playing and Mac Status, and two Quick Settings tiles to send the clipboard to the Mac or keep the Mac awake. It needs Android 10 or later and a Mac running Droppy with Droppy Sync turned on, which uses the Mac's Droppy license.",
+ "where": "Android 10 or later on Google Play, out now since 27 November; needs Droppy on a Mac",
+ "means": "If you use a Mac with an Android phone, you can copy on one and paste on the other, and control the Mac's music from your phone, without signing up for anything.",
+ "todo": "Install Droppy for Android from Google Play, turn on Droppy Sync in Droppy on your Mac, then enter the pairing code. Note that Droppy for Mac may list the phone as an iPhone; the pairing guide explains it.",
+ "thumb_words": "DROPPY: MAC CLIPBOARD ON ANDROID",
+ "apps": [
+  "Droppy"
+ ],
+ "sources": [
+  {
+   "name": "Droppy",
+   "url": "https://getdroppy.app/blog/droppy-for-android"
+  },
+  {
+   "name": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=app.getdroppy.companion"
+  },
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/11/droppy-lands-on-android-bringing-your-mac-s-clipboard-files-and-controls-to-your-phone/"
+  }
+ ],
+ "item": 197548,
+ "idea": "request",
+ "traction": 15
+}

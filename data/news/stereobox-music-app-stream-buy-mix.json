@@ -1,0 +1,35 @@
+{
+ "slug": "stereobox-music-app-stream-buy-mix",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "Stereobox music app: stream free, buy tracks to keep, mix like a DJ",
+ "dek": "Stereobox is a new music app where every track streams free with ads, and you buy only the songs you want to keep offline. It's open to artists who make music with AI tools as well as everyone else.",
+ "details": "Downloads are paid from a prepaid Music Card balance, and each song has a fixed price; the site doesn't list the prices. The player has a three-band equalizer, beat-synced loops, automix between songs and two DJ decks with a crossfader. Artists can upload and sell their music, and the charts have a filter for generated music. It came to the App Store on 13 November, is made by Bikramjit Sarkar and was listed as an open beta on BetaList on 30 November.",
+ "where": "iPhone and iPad (iOS 16.4 or later) and Android; free with ads, songs to keep cost extra",
+ "means": "If you want to try new music, including AI-made songs, you can listen without a subscription and pay only for tracks you want to own.",
+ "todo": "Check a song's price before you buy it, and note that free listening comes with ads.",
+ "thumb_words": "STEREOBOX: STREAM FREE, BUY TO KEEP",
+ "apps": [
+  "Stereobox"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/stereobox/id6821881225"
+  },
+  {
+   "name": "Stereobox",
+   "url": "https://stereobox.io/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/stereobox"
+  }
+ ],
+ "item": 202843,
+ "idea": "request",
+ "traction": 15
+}

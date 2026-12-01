@@ -1,0 +1,31 @@
+{
+ "slug": "signthis-free-e-signature-pdf",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Business",
+ "tag": "New app",
+ "head": "SignThis: free e-signature for PDFs, no account needed to sign",
+ "dek": "SignThis is a new browser tool for sending a PDF or Word file to be signed: the people signing open an email link on any device and don't need an account. The free plan covers 3 documents a month.",
+ "details": "When everyone has signed, each person gets a sealed PDF with a timestamp and an audit certificate. You can set the signing order, add access codes, use templates and send reminders. Paid plans start at 8 dollars a month; a 49-dollar plan adds a palm check in the separate Very app for chosen signers. It doesn't offer notarization, ID checks or legal advice, so check what your document needs.",
+ "where": "In any browser; free plan with 3 documents a month and up to 10 signers each",
+ "means": "If you sometimes need a lease, a form or a small contract signed, you can do it without printing or making the other person sign up.",
+ "todo": "Start on the free plan, and check whether your document needs a notary or an ID check, which SignThis doesn't do.",
+ "thumb_words": "SIGNTHIS: FREE E-SIGNATURES",
+ "apps": [
+  "SignThis"
+ ],
+ "sources": [
+  {
+   "name": "SignThis",
+   "url": "https://signthis.pro/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/signthis"
+  }
+ ],
+ "item": 197702,
+ "idea": "request",
+ "traction": 0
+}

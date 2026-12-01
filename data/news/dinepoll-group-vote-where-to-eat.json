@@ -1,0 +1,35 @@
+{
+ "slug": "dinepoll-group-vote-where-to-eat",
+ "date": "2026-11-28",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Social",
+ "tag": "New app",
+ "head": "DinePoll app: let your group vote on where to eat with one link",
+ "dek": "DinePoll lets one person pick a few restaurants and share a single link in the group chat, and friends vote in their browser without an app or account. It's free and unlimited until 7 December.",
+ "details": "You search places by area and craving or type in your own, set voting to close in 15 minutes to 24 hours, and the winner comes with directions; on a tie, the organizer picks. Restaurant information comes from Yelp. After 7 December the free plan has 3 polls a month, DinePoll Plus removes that limit, and keeping one poll open an extra week costs 3 dollars; voting stays free. The iPhone app is made by Dominic Aguirre, and the site works in any browser.",
+ "where": "dinepoll.com in any browser and the iPhone app; voters need only a browser",
+ "means": "If your group chat never agrees on dinner, you can settle it with one vote instead of a long thread.",
+ "todo": "Try it before 7 December, when the free plan drops to 3 polls a month.",
+ "thumb_words": "DINEPOLL: GROUP VOTES ON DINNER",
+ "apps": [
+  "DinePoll"
+ ],
+ "sources": [
+  {
+   "name": "DinePoll",
+   "url": "https://dinepoll.com/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/dinepoll-decide-where-to-eat/id6761205811"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/dinepoll"
+  }
+ ],
+ "item": 191467,
+ "idea": "request",
+ "traction": 0
+}

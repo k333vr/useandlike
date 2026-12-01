@@ -4,10 +4,9 @@
  "added": "2026-12-01",
  "checked": "2026-12-01",
  "topic": "Android",
- "tag": "Quick",
- "head": "Samsung Good Lock may let you restyle your Galaxy with text prompts",
- "dek": "Files spotted by tipster Ice Universe in Good Lock's QuickStar module suggest Samsung is adding AI agents that change the Quick Panel and status bar from plain requests, like moving the clock to the right. Samsung hasn't confirmed it.",
- "quick": true,
+ "tag": "Leak",
+ "head": "Samsung Good Lock AI may restyle your Quick Panel from text prompts",
+ "dek": "Files spotted by tipster Ice Universe in Good Lock's QuickStar module suggest Samsung is adding AI agents that change the Quick Panel and status bar from plain requests, like a cherry blossom theme or moving the clock. Samsung hasn't confirmed it.",
  "rumor": true,
  "apps": [
   "Good Lock"
@@ -19,6 +18,11 @@
   }
  ],
  "item": 202060,
- "idea": "news",
- "traction": 15
+ "idea": "request",
+ "traction": 15,
+ "details": "The four hidden AI skill files are in QuickStar version 12.0.02.30, an update built for One UI 9.5. According to Android Headlines, they include seven starter palettes, checks for dark mode contrast and readable text, follow-ups like 'a little less' blur, and undo; the code also mentions Home Up, LockStar and Wonderland. The files show no paywall, though some rumors say advanced AI tools could need a paid Galaxy AI subscription. One UI 9.5 is expected with the Galaxy S27 series early next year.",
+ "where": "Not out; spotted in a QuickStar build for One UI 9.5",
+ "means": "If you customise your Galaxy with Good Lock, you may later be able to describe the look you want instead of changing each setting.",
+ "todo": "Nothing to do yet; keep Good Lock and its modules updated from the Galaxy Store.",
+ "thumb_words": "GOOD LOCK: STYLE BY TEXT PROMPT?"
 }

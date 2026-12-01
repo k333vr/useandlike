@@ -1,0 +1,24 @@
+{
+ "slug": "iphone-price-samsung-capacitor-report",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "Report: Samsung turned down Apple's request to cut iPhone part prices",
+ "dek": "Samsung Electro-Mechanics reportedly refused to lower prices for the small capacitors used in iPhones, IBTimes UK writes, citing BigGo Finance. Apple hasn't said it will raise iPhone prices, so any increase is speculation.",
+ "quick": true,
+ "rumor": true,
+ "apps": [
+  "iPhone"
+ ],
+ "sources": [
+  {
+   "name": "IBTimes UK",
+   "url": "https://www.ibtimes.co.uk/apple-samsung-electro-mechanics-iphone-component-costs-1835662"
+  }
+ ],
+ "item": 198618,
+ "idea": "request",
+ "traction": 0
+}

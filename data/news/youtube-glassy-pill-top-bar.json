@@ -4,10 +4,9 @@
  "added": "2026-12-01",
  "checked": "2026-12-01",
  "topic": "Video",
- "tag": "Quick",
- "quick": true,
- "head": "YouTube's phone app puts the chosen tab in a see-through pill",
- "dek": "In the strip under the header (Home, Subs, Music, Live and more), the selected tab now sits in a translucent pill instead of a solid chip with a red underline. 9to5Google says it's rolling out gradually through a server-side change.",
+ "tag": "Update",
+ "head": "YouTube new design: glassy pill tabs at the top of the phone app",
+ "dek": "In the strip under the header (Home, Subs, Music, Live, Playables, More), the selected tab now sits in a translucent pill instead of a solid chip with a red underline. 9to5Google says it's rolling out gradually through a server-side change.",
  "apps": [
   "YouTube"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 200226,
- "idea": "news",
- "traction": 21
+ "idea": "request",
+ "traction": 21,
+ "details": "Unselected tabs show as plain text. In light mode the pill looks like warm-tinted frosted glass; in dark mode it's a semi-transparent charcoal bubble with a faint glowing outline. It follows YouTube's move of the Subscriptions tab from the bottom bar to this top row. The bottom bar (Home, Shorts, Create, You) is unchanged; the report doesn't say whether it's Android, iPhone or both.",
+ "where": "YouTube phone app, rolling out gradually from YouTube's side",
+ "means": "If you use YouTube on your phone, the tabs at the top will look different, but they work as before.",
+ "todo": "Nothing to do: it's a server-side change, so no app update is needed. If you don't see it yet, it may still reach you.",
+ "thumb_words": "YOUTUBE ADDS GLASSY PILL TABS"
 }
