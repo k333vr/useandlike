@@ -1,0 +1,27 @@
+{
+ "slug": "meshy-agent-3d-print-moving-parts-mac",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Meshy AI desktop app turns a sentence into a 3D print with moving parts",
+ "dek": "Meshy's new Mac app has an AI agent that builds a 3D model with working gears and joints from a short description, then sets up the print in your slicer. It's in open beta for Macs with Apple chips.",
+ "details": "The agent writes code in Blender, the free 3D program, to make the moving parts, then checks your printer and filament, splits parts that are too big, matches colours and picks print settings. It runs on your computer and asks before it spends credits or sends anything to the printer. Making models uses credits from a paid Meshy plan. In Meshy's demo, a pelican riding a bike came out as 45 parts on six print plates with an 11-step assembly guide; a Windows version is planned, with no date given.",
+ "where": "Mac with Apple silicon, open beta; needs a paid Meshy plan, Blender and a 3D printer",
+ "means": "If you own a 3D printer, you can describe a toy with moving parts instead of modelling it yourself, but you'll pay in Meshy credits.",
+ "todo": "Install Blender first, then try the beta on an Apple-chip Mac; check the credit cost the agent shows before you approve it.",
+ "thumb_words": "MESHY: TYPE IT, PRINT A MOVING TOY",
+ "apps": [
+  "Meshy"
+ ],
+ "sources": [
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/meshy-agent-desktop-app-3d-printing-moving-parts"
+  }
+ ],
+ "item": 201022,
+ "idea": "news",
+ "traction": 15
+}

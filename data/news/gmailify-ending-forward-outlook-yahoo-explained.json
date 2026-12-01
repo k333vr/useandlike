@@ -1,0 +1,77 @@
+{
+ "slug": "gmailify-ending-forward-outlook-yahoo-explained",
+ "date": "2026-12-01",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Email",
+ "tag": "Explainer",
+ "category": "Email",
+ "head": "Gmailify ending: how to forward Outlook and Yahoo mail to Gmail",
+ "dek": "In January 2027 Gmail removes Gmailify, POP fetching and Send as for Outlook.com, Yahoo and other non-Google addresses, so mail from those accounts only keeps reaching your Gmail inbox if the other provider forwards it there.",
+ "sections": [
+  {
+   "h": "What Google is switching off",
+   "p": [
+    "Google's Gmail Help page lists three things that end in January 2027 for accounts that aren't Google's: Send as, which lets you write from a Hotmail or Yahoo address inside Gmail; Gmailify, which adds Gmail's spam filter and inbox sorting to those accounts; and POP fetching, the Check mail from other accounts setting on Gmail's website. Adding or syncing those accounts on the website ends too.",
+    "The page gives a schedule: a notice period with messages inside Gmail from the third quarter of 2026, a transition in the third and fourth quarters when Gmail may block new setups, and the full removal in January 2027. It names the month, not a day."
+   ]
+  },
+  {
+   "h": "What keeps working",
+   "p": [
+    "Mail you already pulled into Gmail stays in your mailbox. Other Gmail addresses, aliases and Google Workspace addresses still work with Send as. The Gmail app on Android, iPhone and iPad can still add and show Outlook, Yahoo and other accounts.",
+    "Forwarded mail still arrives as well. Google's page says you can keep receiving messages that a third-party account forwards to your Gmail address. That's the route for anyone who wants one inbox on a computer."
+   ]
+  },
+  {
+   "h": "Forwarding from Outlook.com",
+   "p": [
+    "Microsoft's support page puts the setting under Settings, Mail, Forwarding and IMAP. Turn on Enable forwarding, type your Gmail address and save. Outlook may ask you to sign in again before the Forwarding, POP and IMAP settings appear.",
+    "For Outlook on the web, the same page offers a Keep a copy of forwarded messages option, so the mail also stays in the original mailbox."
+   ]
+  },
+  {
+   "h": "Forwarding from Yahoo Mail",
+   "p": [
+    "Yahoo's help page says automatic forwarding needs Yahoo Mail Plus, its paid plan; if the option isn't in your settings, it isn't available for your account. Where it is, it sits under Settings, More Settings, Mailboxes: pick your mailbox, enter the address under Forwarding, click Verify, then confirm through the message Yahoo sends to that address.",
+    "Without the paid plan, the free routes Google suggests are the Yahoo Mail website or app, a desktop mail program, or the Gmail app on your phone."
+   ]
+  },
+  {
+   "h": "Replying from your other address",
+   "p": [
+    "Forwarding only brings mail in. After January, replying from your Outlook or Yahoo address inside Gmail's website stops. Google's suggestions are to send from the provider's own website or app, to use a desktop mail program such as Outlook, Thunderbird or Apple Mail set up with IMAP and SMTP, or to keep the account in the Gmail app.",
+    "In the Gmail app on iPhone and iPad, tap Profile at the top right of the search bar, then Add another account, and pick your provider, or Other (IMAP) if it isn't listed. Some accounts need an app password instead of the normal one. Google also warns that outside tools offering to replace Send as may ask for your password or sign-in tokens, and it can't vouch for them."
+   ]
+  }
+ ],
+ "means": "If you read your Outlook.com, Hotmail or Yahoo mail inside Gmail on a computer, that stops in January unless the other account forwards to Gmail, and replying from that address will have to happen somewhere else.",
+ "todo": "Make a list of the outside addresses you read or send from in Gmail. For Outlook.com, turn on forwarding under Settings, Mail, Forwarding and IMAP. For Yahoo, look for Forwarding under Mailboxes; if it isn't there, add the account to the Gmail app or use Yahoo's own app. Pick where you'll send from before January.",
+ "where": "Gmail on the web, everywhere; January 2027",
+ "thumb_words": "GMAILIFY ENDS: KEEP YOUR MAIL",
+ "apps": [
+  "Gmail",
+  "Outlook",
+  "Yahoo Mail"
+ ],
+ "sources": [
+  {
+   "name": "Gmail Help",
+   "url": "https://support.google.com/mail/answer/17101213"
+  },
+  {
+   "name": "Microsoft Support",
+   "url": "https://support.microsoft.com/en-us/office/turn-on-automatic-forwarding-in-outlook-7f2670a1-7fff-4475-8a3c-5822d63b0c8e"
+  },
+  {
+   "name": "Yahoo Help",
+   "url": "https://help.yahoo.com/kb/SLN29133.html"
+  },
+  {
+   "name": "Gmail Help: add an account",
+   "url": "https://support.google.com/mail/answer/6078445?hl=en"
+  }
+ ],
+ "idea": "explainer",
+ "traction": 0
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "meta-account-replaces-accounts-center",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Social",
+ "tag": "Heads-up",
+ "head": "Meta Account replaces Accounts Center on Facebook and Instagram",
+ "dek": "Meta is moving Facebook, Instagram, Messenger and Threads users from Accounts Center to a single Meta Account, and some users are now getting an email titled \"We updated you to a Meta Account on Meta apps\". The switch is rolling out gradually over a year that started with Meta's announcement in April.",
+ "details": "The Meta Account is where you manage your password, two-step login and account email for Facebook, Instagram, Messenger, Threads, Meta AI, Meta's AI glasses and Quest headsets. WhatsApp only joins if you had already added it to Accounts Center, and you can remove it. Settings like who sees your Facebook posts or who can tag you on Instagram stay in each app, and you can keep separate Meta Accounts for different apps. TalkAndroid found no way to refuse the switch, and Meta hasn't said which countries get it first.",
+ "where": "Facebook, Instagram, Messenger and Threads users, rolling out in stages over the next year, only in some countries so far",
+ "means": "If you get Meta's email, your profiles haven't merged: they stay separate, but your login, password and security settings now sit in one place. Scammers often copy real Meta announcements like this one.",
+ "todo": "Don't use buttons in the email: open the settings inside the Facebook or Instagram app instead. Check which profiles are grouped together, confirm your email and phone number, and turn on two-step login or a passkey. Ignore any message that asks for your password or a login code, or threatens to close your account within hours.",
+ "thumb_words": "FACEBOOK & INSTAGRAM: NEW META ACCOUNT",
+ "apps": [
+  "Facebook",
+  "Instagram"
+ ],
+ "sources": [
+  {
+   "name": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/04/meta-account/"
+  },
+  {
+   "name": "TalkAndroid",
+   "url": "https://www.talkandroid.com/536723-facebook-and-instagram-are-moving-you-to-a-meta-account-heres-what-to-do-87321-c1/"
+  }
+ ],
+ "item": 199316,
+ "idea": "news",
+ "traction": 15
+}

@@ -11,12 +11,18 @@
  "where": "iPhone and iPad with iOS 18 or later, on the App Store; full-screen dashboard in CarPlay",
  "means": "If you drive with CarPlay and want a bigger speed readout or trip figures on the car's screen, this app adds them for free.",
  "todo": "Search for Pelican Gauges in the App Store, pick a dial, and turn off the anonymous speed sharing in Settings if you'd rather not take part.",
- "apps": ["Pelican Gauges"],
+ "apps": [
+  "Pelican Gauges"
+ ],
  "sources": [
-  {"name": "App Store", "url": "https://apps.apple.com/us/app/pelican-gauges/id6833801202"}
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pelican-gauges/id6833801202"
+  }
  ],
  "item": 188076,
  "idea": "newcomer",
  "traction": 6,
- "thumb_words": "FREE CARPLAY SPEEDOMETER APP"
+ "thumb_words": "FREE CARPLAY SPEEDOMETER APP",
+ "video": "KE_kqXwP9nQ"
 }

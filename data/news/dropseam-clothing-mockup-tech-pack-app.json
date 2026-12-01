@@ -11,12 +11,18 @@
  "where": "iPhone and iPad with iOS 15 or later; $2.99 on the App Store",
  "means": "If you're starting a small clothing or streetwear brand, you can prepare the files a factory asks for on your phone instead of a desktop design program.",
  "todo": "Check fit and print placement on a physical sample before you order production, as the listing advises.",
- "apps": ["Dropseam"],
+ "apps": [
+  "Dropseam"
+ ],
  "sources": [
-  {"name": "App Store", "url": "https://apps.apple.com/us/app/dropseam/id6838293363"}
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/dropseam/id6838293363"
+  }
  ],
  "item": 188062,
  "idea": "newcomer",
  "traction": 0,
- "thumb_words": "CLOTHING TECH PACKS ON IPHONE"
+ "thumb_words": "CLOTHING TECH PACKS ON IPHONE",
+ "video": "HH1Pj_t17Ko"
 }

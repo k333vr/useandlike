@@ -1,0 +1,23 @@
+{
+ "slug": "torqwave-free-audio-editor-daw",
+ "date": "2026-11-29",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Music",
+ "tag": "Quick",
+ "head": "Torqwave: a free, open-source audio editor and music studio",
+ "dek": "Torqwave is a free audio editor and music workstation for Mac, Windows and Linux with no account or subscription, downloadable from its GitHub page. Its builds aren't signed, so Mac and Windows may show a warning on first launch.",
+ "quick": true,
+ "apps": [
+  "Torqwave"
+ ],
+ "sources": [
+  {
+   "name": "GitHub",
+   "url": "https://github.com/BobClawblaw/torqwave"
+  }
+ ],
+ "item": 193997,
+ "idea": "news",
+ "traction": 15
+}

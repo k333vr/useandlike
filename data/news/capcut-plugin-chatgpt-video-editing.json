@@ -1,0 +1,36 @@
+{
+ "slug": "capcut-plugin-chatgpt-video-editing",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Video",
+ "tag": "New feature",
+ "head": "CapCut ChatGPT plugin is live: make and edit videos by chatting",
+ "dek": "CapCut's plugin now works in ChatGPT and Codex, so you can describe a video or upload clips and get an editable CapCut draft back in the chat. You can then change it by typing, or open it in the full CapCut editor.",
+ "details": "CapCut's page says the plugin can generate images and clips from a prompt, write and edit captions, add effects, transitions and filters, and find templates, stock video and music for a style or platform. Requests like shortening scenes, reordering clips or swapping the music go through the chat. CapCut first showed the plugin at its creator event in Los Angeles on 24 October. CapCut doesn't give a price and says access and generation limits may depend on your account and region.",
+ "where": "ChatGPT and Codex; installed from the ChatGPT desktop app; access depends on account and region",
+ "means": "If you already plan videos in ChatGPT, you can now get a first CapCut edit without leaving the chat.",
+ "todo": "CapCut's page gives the steps: copy its install prompt, send it in the ChatGPT desktop app, approve the connection, then describe your video or upload clips. Check the limits shown in the app before you rely on it.",
+ "thumb_words": "CAPCUT NOW WORKS INSIDE CHATGPT",
+ "apps": [
+  "CapCut",
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "CapCut",
+   "url": "https://www.capcut.com/tools/capcut-x-codex"
+  },
+  {
+   "name": "CapCut",
+   "url": "https://www.capcut.com/features/chatgpt-video-editor-plugin"
+  },
+  {
+   "name": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-chatgpt-capcut-video-editing-integration/"
+  }
+ ],
+ "item": 203208,
+ "idea": "news",
+ "traction": 23
+}

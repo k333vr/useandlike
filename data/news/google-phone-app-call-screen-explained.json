@@ -1,0 +1,83 @@
+{
+ "slug": "google-phone-app-call-screen-explained",
+ "date": "2026-12-01",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Android",
+ "tag": "Explainer",
+ "head": "Google Phone app call screen feature explained: Hold for Me and more",
+ "dek": "The Phone by Google app can answer unknown callers for you, wait on hold and show phone menus as text, but most of these Call Assist tools work only on Pixel phones in a handful of countries, while caller ID and spam warnings reach more Android phones.",
+ "sections": [
+  {
+   "h": "Which phones get which parts",
+   "p": [
+    "Pixel phones come with the full Phone by Google app. Some other Android phones running Android 9 or later can download it from Google Play, but Google's help page says that version leaves out Call Screen, call recording and in-app voicemail. It only works once you set it as your default phone app.",
+    "What every version has is caller ID and spam protection, video calls through Meet and Verified Calls, which Google says help you avoid scams and fraud."
+   ]
+  },
+  {
+   "h": "Caller ID and spam warnings",
+   "p": [
+    "Caller ID and spam protection is on by default. When a number that isn't in your contacts calls you, or you call it, the number goes to Google so it can show a business name or a spam warning. Google says it doesn't get the numbers in your contact list.",
+    "You find it under More, Settings, Caller ID and spam. There you can also turn on Filter spam calls, which stops suspected spam from ringing; those calls still show in your call history. Fake call detection, which warns you when a caller hides who they are or pretends to be one of your contacts, needs Android 12 or later, Google's Phone, Contacts and Messages apps, and RCS turned on in Google Messages."
+   ]
+  },
+  {
+   "h": "Call Screen: let the phone answer first",
+   "p": [
+    "Call Screen asks an unknown caller who they are and why they're calling, and shows you a live transcript before you decide to pick up. Google says it runs on the phone itself and doesn't use Wi-Fi or mobile data.",
+    "Automatic screening, where spam is hung up on and other callers are asked first, is available on Pixel phones in Australia, Canada, Ireland, the UK and the US. Manual screening, where you tap Screen call yourself, reaches more countries, including France, Germany, Italy, Japan, Spain and India on the Pixel 10 and 11, plus selected Android phones in the US and Canada. Your SIM card has to be from one of those countries.",
+    "To set it up, open the Phone app and go to More, Settings, then Spam and Call Screen or Call Screen. On a Pixel 7 or later you choose which calls get screened: spam, possibly faked numbers or first-time callers. Each screened call leaves a transcript on your phone, not in your Google Account. Automatic screening doesn't run while you're roaming, and Google advises against using it with call forwarding, because screened calls aren't forwarded."
+   ]
+  },
+  {
+   "h": "Hold for Me and Direct My Call",
+   "p": [
+    "Hold for Me waits on hold when you call a business and tells you when a person picks up. It works on the Pixel 3 and newer in Australia, Canada, Japan, the UK and the US. Turn it on under More, Settings, Hold for Me, then on each call tap Hold for me and Start once the hold music begins. You can't play music or other audio on the phone while it waits, and Google notes it may not catch every hold.",
+    "Direct My Call shows what an automated phone menu says as text, with the options as buttons you can tap. It's available in English in the UK and the US. Google says the audio and transcripts stay on your phone and are deleted after 48 hours unless you choose to share them, in which case they're kept without personal details for 180 days."
+   ]
+  },
+  {
+   "h": "Call Notes and newer Pixels",
+   "p": [
+    "In a post on 20 February 2025, Google listed Call Notes among its Call Assist tools: summaries and full transcripts of calls, built with Gemini Nano, on the Pixel 9 and newer in the US only. On a Pixel 11 with a US SIM and English as the phone's language, Call Screen also lets you pick an action, answer or hang up while the caller is talking."
+   ]
+  }
+ ],
+ "means": "If you have a Pixel, your phone can already deal with spam calls, hold music and phone menus for you; on other Android phones the downloadable Phone app still adds caller ID, spam warnings and spam filtering, but not Call Screen.",
+ "todo": "Open the Phone app and look under More, then Settings: turn on Filter spam calls in Caller ID and spam, set up Call Screen if you see it, and switch on Hold for Me before your next call to a support line. If the Call Screen settings aren't there, your phone doesn't support it.",
+ "where": "Android; Call Screen and Hold for Me on Pixel phones in selected countries",
+ "thumb_words": "YOUR PHONE APP CAN SCREEN CALLS",
+ "apps": [
+  "Phone by Google",
+  "Google Pixel"
+ ],
+ "sources": [
+  {
+   "name": "Phone app Help: Call Screen",
+   "url": "https://support.google.com/phoneapp/answer/9118387?hl=en"
+  },
+  {
+   "name": "Phone app Help: Hold for Me",
+   "url": "https://support.google.com/phoneapp/answer/10071878?hl=en"
+  },
+  {
+   "name": "Phone app Help: Caller ID and spam",
+   "url": "https://support.google.com/phoneapp/answer/3459196?hl=en"
+  },
+  {
+   "name": "Phone app Help: Direct My Call data",
+   "url": "https://support.google.com/phoneapp/answer/10104618"
+  },
+  {
+   "name": "Phone app Help: Download the app",
+   "url": "https://support.google.com/phoneapp/answer/10070710?hl=en"
+  },
+  {
+   "name": "Google blog",
+   "url": "https://blog.google/products-and-platforms/devices/pixel/pixel-call-assist-call-notes-tips/"
+  }
+ ],
+ "idea": "competitor",
+ "traction": 0
+}

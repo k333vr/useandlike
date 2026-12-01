@@ -1,0 +1,32 @@
+{
+ "slug": "fairphone-6-android-17-update",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Android",
+ "tag": "Update",
+ "head": "Fairphone 6 Android 17 update rolling out; Fairphone 5 skips Android 16",
+ "dek": "Fairphone Gen 6 and Gen 6 Plus owners can download Android 17 from 30 November, in waves over the next few weeks. The Fairphone 5 won't get Android 16 at all: it goes straight from Android 15 to Android 17, aimed for the first half of 2027.",
+ "details": "The update adds App Lock for single apps, floating app bubbles for switching between apps, one-time location permissions and built-in parental controls for screen time with a local Parent PIN. Fairphone's own testing claims apps open up to 38% faster, standby lasts up to 17% longer and demanding games run at up to 17% higher frame rates and web pages load nearly 7% faster. The Fairphone 4 gets Android 16 over the coming weeks. Android Authority writes that Fairphone stopped its Android 16 work for the Fairphone 5 when Android 17 arrived.",
+ "where": "Fairphone Gen 6 and Gen 6 Plus, rolling out in waves from 30 November",
+ "means": "If you have a Fairphone Gen 6 or Gen 6 Plus, Android 17 may already be waiting for you or reach you in the next weeks. On a Fairphone 5 you'll stay on Android 15 until the first half of 2027.",
+ "todo": "Gen 6 owners: check for the update in your phone's settings; if it isn't there yet, it's coming in a later wave. Fairphone 5 and 4 owners: nothing to do yet.",
+ "thumb_words": "FAIRPHONE 6 GETS ANDROID 17",
+ "apps": [
+  "Fairphone",
+  "Android"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/fairphone-6-6-plus-android-17-update-3741264/"
+  },
+  {
+   "name": "Android Central",
+   "url": "https://www.androidcentral.com/phones/android-17-is-here-fairphone-gen-6-gen-6-plus-should-start-checking-their-devices"
+  }
+ ],
+ "item": 198901,
+ "idea": "news",
+ "traction": 32
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "siri-ai-news-publishers-deals",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Apple",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Siri AI gets news from AP, BBC, CNN and other publishers",
+ "dek": "Apple announced deals on 30 November with publishers including the Associated Press, BBC, CNN, The Guardian and The Washington Post, so Siri AI can use their past and current reporting in its answers and link back to the articles. Apple says more publishers will follow as Siri AI adds languages.",
+ "apps": [
+  "Siri"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/"
+  }
+ ],
+ "item": 199076,
+ "idea": "news",
+ "traction": 40
+}

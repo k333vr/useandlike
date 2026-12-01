@@ -1,0 +1,40 @@
+{
+ "slug": "google-search-history-ai-training-opt-out",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Privacy",
+ "tag": "Privacy",
+ "head": "Google Search history: new setting to opt out of AI training",
+ "dek": "Google is adding a setting that keeps your Search history on but stops your future activity from being used to train its generative AI models. Google announced it on 30 November and says it reaches users worldwide over the coming months.",
+ "details": "Until now, keeping AI training off meant turning Search history off as well, Android Central reports. The setting covers future activity in Google Search, Maps and Shopping; according to Android Central, activity Google already collected can still be used under your existing retention settings. History in Chrome, Gemini Apps, Google Assistant and YouTube has its own settings, iPhone in Canada notes. Earlier in November, Google gave the Gemini app a similar choice for chat history.",
+ "where": "Worldwide, rolling out over the coming months, for signed-in Google accounts; not available yet",
+ "means": "If you turned Search history off only to keep your searches out of Google's AI training, you'll soon be able to keep the history and still say no to training.",
+ "todo": "Nothing to do yet. Once the setting reaches your account, find it on the Search Services History page in Google's My Activity. You can also set history to delete itself after 3, 18 or 36 months.",
+ "thumb_words": "GOOGLE SEARCH: AI TRAINING OPT-OUT",
+ "apps": [
+  "Google Search",
+  "Google Maps"
+ ],
+ "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  },
+  {
+   "name": "Android Central",
+   "url": "https://www.androidcentral.com/apps-software/ai/you-can-soon-block-googles-ai-from-training-on-your-search-history"
+  },
+  {
+   "name": "iPhone in Canada",
+   "url": "https://www.iphoneincanada.ca/2026/11/30/google-now-lets-you-stop-search-history-from-training-its-ai/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-search-ai-training-opt-out-3741373/"
+  }
+ ],
+ "item": 201268,
+ "idea": "news",
+ "traction": 40
+}

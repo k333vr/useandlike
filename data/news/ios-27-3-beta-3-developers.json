@@ -1,0 +1,23 @@
+{
+ "slug": "ios-27-3-beta-3-developers",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "iOS 27.3 beta 3 is out for developers",
+ "dek": "Apple released the third developer beta of iOS 27.3 on 30 November, two weeks after beta 2; it carries the redesigned Health app, Siri answers about Health data and face unlock on the folded iPhone Duo. Apple hasn't given a date for the final release.",
+ "quick": true,
+ "apps": [
+  "iOS"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone/"
+  }
+ ],
+ "item": 203152,
+ "idea": "news",
+ "traction": 55
+}

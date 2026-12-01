@@ -1,0 +1,27 @@
+{
+ "slug": "blaire-budget-savings-goals-app",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Money",
+ "tag": "New app",
+ "head": "Blaire budget app: scan a purchase to see if it fits your week",
+ "dek": "Blaire is a free iPhone budget app with a black cat as its helper: you scan a barcode, a photo or a description of something before you buy it, and it tells you whether it fits this week's budget. It was #53 among free Finance apps on the US App Store on 30 November.",
+ "details": "You can link your bank through Plaid with read-only access to see what's safe to spend after bills and goals; the app says it can't move money, make payments or ask for card numbers. It has savings goals with photos, a rainy-day fund, alerts for subscription renewals and bank fees, and streaks and quests. Blaire Pro, at $9.99 a month or $69.99 a year with a 7-day free trial, adds Blaire Chat for money questions, unlimited goals and scans, insights, outfit and restaurant features. It's made by Timothy Iyere and came out on 28 October.",
+ "where": "iPhone and iPad (iOS 16.4 or later), US App Store, free with a Pro subscription",
+ "means": "If you often buy on impulse, you get a quick check against your weekly budget before you pay, and skipped purchases add up as money you didn't spend.",
+ "todo": "Try the demo-data mode first if you'd rather not link your bank right away.",
+ "thumb_words": "BLAIRE: ASK BEFORE YOU BUY",
+ "apps": [
+  "Blaire: Budget & Savings Goals"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/blaire-budget-savings-goals/id6812949147"
+  }
+ ],
+ "item": 204338,
+ "idea": "newcomer",
+ "traction": 3
+}

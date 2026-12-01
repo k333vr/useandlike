@@ -3,12 +3,13 @@
  "date": "2026-11-29",
  "added": "2026-11-30",
  "checked": "2026-11-30",
+ "updated": "2026-12-01",
  "topic": "Streaming",
  "tag": "Rumor",
  "rumor": true,
  "head": "Netflix BBC licence fee: UK may make streaming viewers pay £180",
  "dek": "UK subscribers to Netflix, Disney+ and Prime Video could have to pay the £180 TV licence fee even if they never watch the BBC, according to a Sunday Times report on government plans. The government says no final decisions have been made.",
- "details": "Today people who only watch on-demand streaming services don't need a licence. LBC lists Paramount+, Discovery+, NOW and HBO Max among the services that would also be covered, while YouTube, Instagram and TikTok reportedly would not. A government paper on the BBC's funding is expected before Christmas, as the BBC's current charter ends in 2026. A parliamentary petition against the idea had 178,594 signatures on 29 November, according to IBTimes UK.",
+ "details": "Today people who only watch on-demand streaming services don't need a licence. LBC lists Paramount+, Discovery+, NOW and HBO Max among the services that would also be covered, while YouTube, Instagram and TikTok reportedly would not. A government paper on the BBC's funding is expected before Christmas, ahead of the end of the BBC's current charter on 31 December 2027. A parliamentary petition against the idea had 178,594 signatures on 29 November, according to IBTimes UK.",
  "where": "UK only; a proposal, not decided",
  "means": "If you're in the UK and pay only for streaming services, you might one day need a TV licence on top, but nothing has changed yet.",
  "todo": "Nothing to do yet. The government's plans are expected before Christmas.",
@@ -30,7 +31,8 @@
   {
    "name": "kmfm",
    "url": "https://www.kmfm.co.uk/news/entertainment/streaming-service-users-will-have-to-pay-bbc-licence-fee-even-if-they-dont-watch-its-programmes-report/"
-  }
+  },
+  {"name": "GOV.UK: BBC Charter Review consultation", "url": "https://www.gov.uk/government/consultations/britains-story-the-next-chapter-the-bbc-royal-charter-review-green-paper-and-public-consultation"}
  ],
  "item": 191999,
  "idea": "news",

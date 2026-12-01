@@ -1,0 +1,23 @@
+{
+ "slug": "ios-27-3-two-factor-popup-redesign",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "iOS 27.3 gives the two-factor sign-in popup a new look",
+ "dek": "The prompt that appears on your trusted Apple devices when you sign in to your Apple Account turns into a cleaner card in iOS 27.3, as Aaron Perris spotted on 30 November. It replaces the older popup with a location pin graphic.",
+ "quick": true,
+ "apps": [
+  "iOS"
+ ],
+ "sources": [
+  {
+   "name": "iPhone in Canada",
+   "url": "https://www.iphoneincanada.ca/2026/11/30/ios-27-3-redesigns-the-two-factor-sign-in-popup-on-iphone/"
+  }
+ ],
+ "item": 201563,
+ "idea": "news",
+ "traction": 4
+}

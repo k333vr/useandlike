@@ -1,0 +1,31 @@
+{
+ "slug": "supermailbox-unified-inbox-ai-search",
+ "date": "2026-11-29",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Email",
+ "tag": "New app",
+ "head": "SuperMailbox puts Gmail, Outlook and iCloud Mail in one inbox",
+ "dek": "SuperMailbox is a new web inbox that gathers Gmail, iCloud Mail, Outlook, Yahoo Mail, Fastmail and other IMAP accounts in one place, with a search that finds emails by meaning across languages. It was featured on BetaList on 29 November.",
+ "details": "A free plan covers one mailbox with limited search; Personal costs 4.99 US dollars a month for 2 mailboxes, Plus 8.99 dollars for 5 and Pro 9.99 dollars for 20, and first paid plans may come with a 7-day trial. AI can summarize threads and draft replies, and paid plans can connect the inbox to ChatGPT, Claude and other AI apps that support MCP, with access you approve and can take back. You can also let a contractor cover your inbox without your password. It runs in the browser on computers and phones and is run by HARD TAB LLC.",
+ "where": "Web, on computers and phones; free for one mailbox, paid plans from 4.99 US dollars a month",
+ "means": "If you juggle a work Outlook, a personal Gmail and an old Yahoo address, you can try reading them in one place for free with one account, but more than one mailbox needs a paid plan.",
+ "todo": "Start with the free plan to see how it handles your mail before paying, and check which AI apps you allow to read or send email.",
+ "thumb_words": "ALL YOUR EMAIL IN ONE INBOX",
+ "apps": [
+  "SuperMailbox"
+ ],
+ "sources": [
+  {
+   "name": "SuperMailbox",
+   "url": "https://supermailbox.app/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/supermailbox"
+  }
+ ],
+ "item": 196864,
+ "idea": "newcomer",
+ "traction": 0
+}

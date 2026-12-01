@@ -1,0 +1,23 @@
+{
+ "slug": "what-are-we-ai-chat-relationship-report",
+ "date": "2026-11-29",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "What Are We? writes an AI report on a relationship from a chat",
+ "dek": "The web app reads an uploaded one-to-one WhatsApp chat export and writes a report on who tries harder and what changed; the full report is a one-time payment. Imports from iMessage, Instagram and Messenger are planned but not live.",
+ "quick": true,
+ "apps": [
+  "What Are We?"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/what-are-we"
+  }
+ ],
+ "item": 192817,
+ "idea": "newcomer",
+ "traction": 0
+}

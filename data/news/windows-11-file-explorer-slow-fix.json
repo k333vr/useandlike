@@ -1,0 +1,28 @@
+{
+ "slug": "windows-11-file-explorer-slow-fix",
+ "date": "2026-11-29",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Windows",
+ "tag": "Update",
+ "head": "Windows 11 File Explorer slow loading: Microsoft explains the cause",
+ "dek": "Microsoft says Windows 11's File Explorer hung because checks on the network and disk, such as whether a OneDrive file is available, ran on the same thread that draws the window. It has moved that work to separate threads and says Explorer now opens substantially faster than a few months ago.",
+ "details": "Core OS vice president Ian LeGrow said this at Microsoft Ignite 2026. Right-click menu items that kept showing \"loading\" while they fetched data from the network are now much faster, he said. Microsoft says it removed about 80% of the causes of the lag, so some hangs remain, and it gave no build numbers or dates. LeGrow also said Start, File Explorer, Task Manager, Quick Settings and Settings open about 20% faster on PCs with 8 GB of memory.",
+ "where": "Windows 11; in recent builds, no dates or build numbers given",
+ "means": "If File Explorer freezes or right-click menus say \"loading\" on your PC, especially with OneDrive or network drives, recent Windows 11 updates are meant to make that happen less often.",
+ "todo": "Keep Windows 11 up to date in Settings, Windows Update; Microsoft hasn't named the exact update.",
+ "thumb_words": "WHY FILE EXPLORER KEPT HANGING",
+ "apps": [
+  "Windows 11",
+  "File Explorer"
+ ],
+ "sources": [
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/11/29/loading-loading-loading-microsoft-reveals-why-windows-11s-file-explorer-kept-hanging-and-says-it-now-opens-substantially-faster/"
+  }
+ ],
+ "item": 192672,
+ "idea": "news",
+ "traction": 23
+}

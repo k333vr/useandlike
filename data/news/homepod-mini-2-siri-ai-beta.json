@@ -1,0 +1,24 @@
+{
+ "slug": "homepod-mini-2-siri-ai-beta",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "HomePod mini 2 gets Siri AI in the HomePod 27.3 beta",
+ "dek": "The third betas of HomePod Software 27.3 and iOS 27.3 add a switch for the Siri AI beta on the HomePod mini 2 in the Home app; personal requests need a paired iPhone or iPad that supports Apple Intelligence. The updates are expected for everyone in December.",
+ "quick": true,
+ "apps": [
+  "HomePod",
+  "Siri"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/11/30/homepod-mini-2-siri-ai/"
+  }
+ ],
+ "item": 203156,
+ "idea": "news",
+ "traction": 21
+}

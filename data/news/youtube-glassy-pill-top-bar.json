@@ -1,0 +1,23 @@
+{
+ "slug": "youtube-glassy-pill-top-bar",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Video",
+ "tag": "Quick",
+ "quick": true,
+ "head": "YouTube's phone app puts the chosen tab in a see-through pill",
+ "dek": "In the strip under the header (Home, Subs, Music, Live and more), the selected tab now sits in a translucent pill instead of a solid chip with a red underline. 9to5Google says it's rolling out gradually through a server-side change.",
+ "apps": [
+  "YouTube"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/11/30/youtube-on-mobile-adds-glassy-pill-navigation-buttons/"
+  }
+ ],
+ "item": 200226,
+ "idea": "news",
+ "traction": 21
+}

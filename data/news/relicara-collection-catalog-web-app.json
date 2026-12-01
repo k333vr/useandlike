@@ -1,0 +1,27 @@
+{
+ "slug": "relicara-collection-catalog-web-app",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Lifestyle",
+ "tag": "Quick",
+ "head": "Relicara catalogs collectibles with photos and value tracking",
+ "dek": "Relicara is a web app in public beta for logging collections with photos, condition, price paid and current value, plus a wishlist. One collection of 10 items is free; Pro costs $9.99 a month and adds barcode scanning and AI value estimates.",
+ "quick": true,
+ "apps": [
+  "Relicara"
+ ],
+ "sources": [
+  {
+   "name": "Relicara",
+   "url": "https://relicara.com/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/relicara"
+  }
+ ],
+ "item": 197703,
+ "idea": "newcomer",
+ "traction": 0
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "samsung-cloud-laptop-backup-code",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Samsung",
+ "tag": "Quick",
+ "head": "Samsung Cloud code hints at full backups for laptops",
+ "dek": "Android Authority found lines about backing up and restoring a laptop in Samsung Cloud 5.7.11.2 for Android, which may point to the rumored One UI \"Origin\" laptops. Samsung hasn't announced laptop backups, and the feature may never ship.",
+ "quick": true,
+ "rumor": true,
+ "apps": [
+  "Samsung Cloud"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-cloud-backups-laptops-3741452/"
+  }
+ ],
+ "item": 202357,
+ "idea": "news",
+ "traction": 0
+}

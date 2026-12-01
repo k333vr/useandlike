@@ -1,0 +1,82 @@
+{
+ "slug": "tv-licence-netflix-uk-rules-explained",
+ "date": "2026-12-01",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Streaming",
+ "tag": "Explainer",
+ "head": "TV licence and Netflix: UK rules for streaming explained",
+ "dek": "In the UK you need a £180 TV licence only for live TV on any channel or service and for BBC iPlayer, so Netflix, Disney+ and Prime Video watched on demand need none today; a report on 29 November says the government may change that, and it says no final decision has been made.",
+ "sections": [
+  {
+   "h": "What the licence covers today",
+   "p": [
+    "GOV.UK sets out two triggers. You need a licence if you watch or record live TV on any channel or service, or if you use BBC iPlayer. MoneySavingExpert adds that this applies on any device, from a TV to a phone or laptop.",
+    "You don't need one for streaming services such as Netflix and Disney+, for on-demand shows from services like Channel 4 and Amazon Prime Video, for videos on sites like YouTube, or for DVDs."
+   ]
+  },
+  {
+   "h": "Where streaming does need a licence",
+   "p": [
+    "The catch is the word live. MoneySavingExpert explains that watching a live stream on an online service counts as live TV: ITVX, Now and YouTube streams of broadcasts, and live events on Netflix such as boxing or darts. Watching the same programme on demand afterwards doesn't need a licence.",
+    "Pay-per-view events watched at the same time as other paying viewers need a licence too, and so does live foreign TV watched in the UK."
+   ]
+  },
+  {
+   "h": "What it costs and who pays less",
+   "p": [
+    "A colour licence costs £180 a year and a black and white one £60.50, according to GOV.UK. MoneySavingExpert says the colour licence went up to £180 in April 2026, from £174.50.",
+    "People aged 75 or over who get Pension Credit can get a free licence. Blind or severely sight-impaired people get 50% off, which makes a colour licence £90, and some care home residents pay £7.50. Watching live TV or iPlayer without a licence can lead to a fine of up to £1,000.",
+    "Students may be covered by their family's licence while away, but only when the out-of-term address is licensed and they watch on a battery-powered device that isn't plugged in or connected to an aerial."
+   ]
+  },
+  {
+   "h": "The plan reported on 29 November",
+   "p": [
+    "LBC, citing The Sunday Times, reported on 29 November that people who pay for Netflix, Prime Video, Disney+, Discovery+, Paramount+, NOW or HBO Max could have to pay the licence fee even if they never watch the BBC. YouTube, Instagram and TikTok reportedly would not count.",
+    "A Department for Culture, Media and Sport spokesperson told LBC that no final decisions have been made. Culture Secretary Lisa Nandy is expected to announce the new rules before Christmas, according to the report. LBC also notes that more than 500,000 people didn't renew their licence last year, citing the BBC's annual report."
+   ]
+  },
+  {
+   "h": "Where the official review stands",
+   "p": [
+    "The government opened its review of the BBC's Royal Charter with a Green Paper on 16 December 2025. It said it would look at reforming the licence fee, updating concessions and ways for the BBC to earn more commercial money. The public consultation closed on 10 March 2026, and the government's page says it is still analysing the feedback.",
+    "The current charter expires on 31 December 2027, and a new one is expected to start on 1 January 2028. The government said a White Paper would follow in 2026. Until a change is decided and passed, the rules above are the ones that apply."
+   ]
+  }
+ ],
+ "means": "If you only watch Netflix, Disney+ or Prime Video on demand, you don't need a TV licence today; the moment you watch live TV, a live event on a streaming service or anything on BBC iPlayer, you do.",
+ "todo": "Check what you actually watch: live channels, live sports or events on any app, and iPlayer all count. If you don't need a licence, TV Licensing has a form to tell them so; if you already pay and no longer need one, you can cancel it, and in some cases, such as moving abroad or into a home that already has a licence, ask for a refund. Nothing changes for streaming-only viewers until the government decides on its plans.",
+ "where": "UK only; current rules, with a reported change not yet decided",
+ "thumb_words": "TV LICENCE FOR NETFLIX: THE RULES",
+ "apps": [
+  "Netflix",
+  "BBC iPlayer",
+  "Disney+",
+  "Prime Video"
+ ],
+ "sources": [
+  {
+   "name": "GOV.UK: TV Licence",
+   "url": "https://www.gov.uk/tv-licence"
+  },
+  {
+   "name": "GOV.UK: BBC Charter Review consultation",
+   "url": "https://www.gov.uk/government/consultations/britains-story-the-next-chapter-the-bbc-royal-charter-review-green-paper-and-public-consultation"
+  },
+  {
+   "name": "GOV.UK press release",
+   "url": "https://www.gov.uk/government/news/government-launches-charter-review-to-future-proof-the-bbc"
+  },
+  {
+   "name": "MoneySavingExpert",
+   "url": "https://www.moneysavingexpert.com/broadband-and-tv/tv-licence/"
+  },
+  {
+   "name": "LBC",
+   "url": "https://www.lbc.co.uk/article/netflix-bbc-licence-fee-planned-overhaul-5Hjdngz_2/"
+  }
+ ],
+ "idea": "explainer",
+ "traction": 0
+}

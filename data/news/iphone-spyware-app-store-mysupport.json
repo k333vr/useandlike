@@ -1,0 +1,31 @@
+{
+ "slug": "iphone-spyware-app-store-mysupport",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "iPhone spyware sat in the App Store for months as a network test app",
+ "dek": "An iPhone app called MySupport, sold as a tool to test cell signal, call quality and internet speed, hid spyware that could switch on the microphone and track location. It was in Apple's App Store from April until the end of September, when Apple removed it.",
+ "details": "Its hidden features stayed locked until a person typed in a code to unlock a 'Pro' version; researchers think those codes were given to chosen targets by phone call or text. The spyware could also copy photos, videos and contacts, and a later version could read WhatsApp messages, media and group members on iPhones without Apple's August fix. Sensor Tower estimates fewer than 5,000 downloads, and the researchers found no confirmed victims. Italian digital rights group Osservatorio Nessuno found it and calls it UltraMob; an Android version spread through fake websites, not Google Play.",
+ "where": "iPhone App Store, April to end of September 2026; reported 30 November",
+ "means": "If you get a call or text asking you to enter a code into an app or unlock a 'Pro' version, treat it as a warning sign, even if the app came from the App Store.",
+ "todo": "Keep your iPhone updated, since the WhatsApp part only worked on phones without the August fix. Don't enter codes or upgrade apps because someone called or texted you, and on Android don't install apps from links or websites.",
+ "apps": [
+  "iPhone"
+ ],
+ "sources": [
+  {
+   "name": "404 Media",
+   "url": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/"
+  },
+  {
+   "name": "Raw Story",
+   "url": "https://www.rawstory.com/iphone-apple/"
+  }
+ ],
+ "item": 201831,
+ "idea": "news",
+ "traction": 15,
+ "thumb_words": "IPHONE SPY APP HID IN APP STORE"
+}

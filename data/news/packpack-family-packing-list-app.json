@@ -1,0 +1,28 @@
+{
+ "slug": "packpack-family-packing-list-app",
+ "date": "2026-11-30",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "PackPack packing list app for families: shared bags, no subscription",
+ "dek": "PackPack is a new packing list app for iPhone that lets a family share a trip and pack each bag together, with lists kept in your own iCloud. It costs $2.99 once, came out on 29 November and was #62 among paid Travel apps on the US App Store on 30 November.",
+ "details": "There are no accounts, ads, subscriptions or in-app purchases. You can choose per bag who sees it and who can help pack it, and bags set to \"Only Me\" stay private even on a shared trip; packing progress syncs through iCloud. Trips can be saved as templates, there are to-do lists for before you leave, and with Apple Intelligence it sorts items into categories and lets you add them in plain English, like \"5 pairs of socks and 3 shirts\". It's made by Brendan Morante, for iPhone and iPhone Duo.",
+ "where": "iPhone and iPhone Duo, App Store, $2.99",
+ "means": "If you pack for several people, everyone can tick off their own bag on their own phone instead of sharing one paper list, and there's no monthly fee.",
+ "todo": "Smart sorting and plain-English entry need Apple Intelligence, so check your iPhone supports it if those are the parts you want. It has no reviews yet.",
+ "thumb_words": "PACKPACK: PACK BAGS TOGETHER",
+ "apps": [
+  "PackPack: Packing Companion"
+ ],
+ "category": "Travel",
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/packpack-packing-companion/id6827610060"
+  }
+ ],
+ "item": 204339,
+ "idea": "newcomer",
+ "traction": 0
+}

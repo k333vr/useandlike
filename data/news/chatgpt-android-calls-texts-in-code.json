@@ -18,7 +18,7 @@
   }
  ],
  "item": 184245,
- "items": [190788],
+ "items": [190788, 203584],
  "idea": "request",
  "traction": 29,
  "details": "Permission prompts in the code ask whether ChatGPT may place calls from your phone and read and send text messages; others mention reading recent calls and looking up contacts. Music control would use Android's notification access to pause, resume or skip tracks, and screen reading sits behind a setting called \"Use screen and app data\". Two more settings hint that ChatGPT could work while the phone is locked and act as the phone's assistant. Today ChatGPT can already be set as the default assistant on Android, but only with Voice mode and text replies.",

@@ -1,0 +1,27 @@
+{
+ "slug": "culla-photo-culling-app-iphone",
+ "date": "2026-11-29",
+ "added": "2026-12-01",
+ "checked": "2026-12-01",
+ "topic": "Photo",
+ "tag": "New app",
+ "head": "Culla photo culling app sorts shoots on iPhone, iPad and Mac",
+ "dek": "Culla is a 14.99 dollar app for picking the keepers from a photo shoot on iPhone, iPad and Mac, straight from a memory card, an external disk, a folder in Files or a Photos album, with nothing to import first. It was #62 among paid Photo & Video apps on the US App Store on 29 November.",
+ "details": "You mark each photo as keep, reject or tag, and rejected photos go to a hidden folder instead of being deleted. Smart Cull points out weak shots and near-duplicates, and the app reads RAW files and writes XMP sidecars for Lightroom and other editors. It needs no account and, the listing says, never sends photos off the device. Alexander Grebenshchikov makes it; it came out on 7 October and needs iOS 26 on iPhone and iPad, and version 1.6 on 27 November added iCloud sync for tags and keyboard shortcuts.",
+ "where": "iPhone, iPad and Mac, App Store, 14.99 US dollars",
+ "means": "If you come home from a shoot with hundreds of photos, Culla lets you sort them on an iPhone or iPad before they ever reach your editing app.",
+ "todo": "Check that your iPhone or iPad runs iOS 26 before you buy; the app has no ratings yet.",
+ "thumb_words": "CULLA SORTS YOUR PHOTO SHOOTS",
+ "apps": [
+  "Culla — Fast Photo Culling"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/culla-fast-photo-culling/id6818320656"
+  }
+ ],
+ "item": 196301,
+ "idea": "newcomer",
+ "traction": 0
+}
