@@ -1,0 +1,23 @@
+{
+ "slug": "chatgpt-errors-december-1-status",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "ChatGPT had errors loading conversations on 1 December",
+ "dek": "OpenAI's status page listed elevated errors with ChatGPT conversations twice on 1 December, plus slower Dots and Chat; the earlier problems were resolved and the later one was mitigated and being watched.",
+ "quick": true,
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "OpenAI status",
+   "url": "https://status.openai.com/history"
+  }
+ ],
+ "item": 208408,
+ "idea": "news",
+ "traction": 18
+}

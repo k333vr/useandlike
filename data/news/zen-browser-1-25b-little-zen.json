@@ -1,0 +1,23 @@
+{
+ "slug": "zen-browser-1-25b-little-zen",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Browsers",
+ "tag": "Quick",
+ "head": "Zen browser 1.25b adds Little Zen, a small window for quick lookups",
+ "dek": "Zen 1.25b for Windows and Mac moves to Firefox 161 and adds Little Zen, a simplified window you open with a shortcut from any app, plus its own settings window and importing from Dia on Windows. Saving card security codes in autofill is rolling out gradually.",
+ "quick": true,
+ "apps": [
+  "Zen Browser"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/11/zen-web-browser-1-25b-launches-with-firefox-161-base-and-new-little-zen-companion-window/"
+  }
+ ],
+ "item": 209632,
+ "idea": "newcomer",
+ "traction": 0
+}

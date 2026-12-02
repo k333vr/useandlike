@@ -1,0 +1,36 @@
+{
+ "slug": "ask-family-link-gemini-parental-controls",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Google",
+ "tag": "New feature",
+ "head": "Ask Family Link: Gemini chat changes kids' screen time limits for parents",
+ "dek": "Google's Family Link app now has Ask Family Link, a Gemini chat where parents type things like \"lock Alex's phone for dinner\" and the setting changes right away. It's rolling out in the US, in English only, from 1 December.",
+ "details": "Parents can also ask how their kids use their devices and which apps they use most, and get suggestions based on the child's screen time data, such as setting up School Time or Parent-Managed Contacts. Google says chat history can be viewed and deleted, and that children's screen time data and control settings aren't used to train its AI models. More countries and languages are planned, with no dates; iPhone in Canada notes there's no Canadian launch date. It came with Google's December Android update, which also brings a Family Hub to Android settings.",
+ "where": "US, English, rolling out now in the Family Link app",
+ "means": "If you manage a child's phone with Family Link in the US, you can change downtime, lock the phone or give extra screen time by typing a sentence instead of going through menus.",
+ "todo": "Update the Family Link app and look for Ask Family Link; outside the US, nothing to do yet. You can delete the chat history in the app at any time.",
+ "thumb_words": "FAMILY LINK GETS A GEMINI CHAT",
+ "apps": [
+  "Family Link",
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-december-android-drop-ask-family-link-parental-controls-3741626/"
+  },
+  {
+   "name": "iPhone in Canada",
+   "url": "https://www.iphoneincanada.ca/2026/12/01/google-ask-family-link-parental-controls-canada/"
+  }
+ ],
+ "item": 208878,
+ "idea": "news",
+ "traction": 32
+}

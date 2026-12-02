@@ -1,0 +1,23 @@
+{
+ "slug": "dia-browser-peek-link-preview-mac",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Apps",
+ "tag": "Quick",
+ "head": "Dia browser adds Arc's Peek link previews on Mac, Windows later this week",
+ "dek": "Dia 1.59.0 for Mac opens links in a floating Peek window so you can check them without adding a tab, PiunikaWeb reports from unofficial release notes. The Browser Company told users Peek needs a few more days on Windows.",
+ "quick": true,
+ "apps": [
+  "Dia"
+ ],
+ "sources": [
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/01/dia-browser-peek-macos-windows-this-week/"
+  }
+ ],
+ "item": 206087,
+ "idea": "news",
+ "traction": 0
+}

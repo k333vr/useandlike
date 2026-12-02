@@ -1,0 +1,23 @@
+{
+ "slug": "ios-27-3-group-subscriptions-100-people",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "iOS 27.3 lets one person buy an app subscription for up to 100 people",
+ "dek": "Apple's new Group Purchases let a buyer pay for seats in an app subscription and invite others, who pay nothing; apps have to add it, and iOS 27.3 is still in beta.",
+ "quick": true,
+ "apps": [
+  "App Store"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/01/ios-27-3-subscriptions-for-groups/"
+  }
+ ],
+ "item": 208607,
+ "idea": "news",
+ "traction": 52
+}

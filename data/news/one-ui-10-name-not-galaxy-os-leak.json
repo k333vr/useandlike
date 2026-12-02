@@ -1,0 +1,24 @@
+{
+ "slug": "one-ui-10-name-not-galaxy-os-leak",
+ "date": "2026-11-30",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Android",
+ "tag": "Quick",
+ "rumor": true,
+ "head": "Leak: Samsung's next update still called One UI 10, not Galaxy OS",
+ "dek": "Leaker Ice Universe says One UI 9.5's system code mentions \"One UI 10\" many times and \"Galaxy OS\" not at all, against earlier talk of a rename. Samsung hasn't commented.",
+ "quick": true,
+ "apps": [
+  "One UI"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-one-ui-10-rebrand-not-happening-3741177/"
+  }
+ ],
+ "item": 197898,
+ "idea": "news",
+ "traction": 0
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "samsung-moisture-backup-warning-code",
+ "date": "2026-11-30",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Android",
+ "tag": "Quick",
+ "rumor": true,
+ "head": "Samsung may warn you to back up a Galaxy phone when it gets wet",
+ "dek": "Code in Samsung Cloud version 5.7.11.2, found by Android Authority, includes a \"Moisture detected\" alert with a \"Back up now\" button, possibly called Risk Alert. Samsung hasn't announced it and it isn't switched on yet.",
+ "quick": true,
+ "apps": [
+  "Samsung Cloud"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-water-backups-3741370/"
+  }
+ ],
+ "item": 201935,
+ "idea": "news",
+ "traction": 23
+}

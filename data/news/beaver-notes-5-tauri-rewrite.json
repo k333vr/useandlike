@@ -1,0 +1,23 @@
+{
+ "slug": "beaver-notes-5-tauri-rewrite",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Productivity",
+ "head": "Beaver Notes 5.0 rebuilds the free notes app with encrypted sync",
+ "dek": "The open-source notes app Beaver Notes 5.0 is a rewrite for desktop and mobile, with app-wide encryption, encrypted Beaver Sync and importers for Apple Notes, Notion, Evernote, Bear, Obsidian and Simplenote. It also adds a reader mode, backlinks and Spotlight support on iOS and macOS.",
+ "apps": [
+  "Beaver Notes"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/11/beaver-notes-5-0-arrives-with-complete-rewrite-from-electron-to-tauri-and-many-enhancements/"
+  }
+ ],
+ "item": 207642,
+ "idea": "newcomer",
+ "traction": 0
+}

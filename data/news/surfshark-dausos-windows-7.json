@@ -1,0 +1,23 @@
+{
+ "slug": "surfshark-dausos-windows-7",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Security",
+ "tag": "Quick",
+ "head": "Surfshark's Dausos protocol now on Windows",
+ "dek": "Surfshark 7.0.0 for Windows, out 1 December, adds the company's own Dausos VPN protocol, until now Mac-only, plus a screen that lists all protocols.",
+ "quick": true,
+ "apps": [
+  "Surfshark"
+ ],
+ "sources": [
+  {
+   "name": "Surfshark Windows changelog",
+   "url": "https://downloads.surfshark.com/windows/stable64/meta/windows-changelog.txt"
+  }
+ ],
+ "item": 208820,
+ "idea": "news",
+ "traction": 38
+}

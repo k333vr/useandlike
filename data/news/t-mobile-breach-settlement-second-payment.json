@@ -1,0 +1,23 @@
+{
+ "slug": "t-mobile-breach-settlement-second-payment",
+ "date": "2026-11-30",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Money",
+ "tag": "Quick",
+ "head": "T-Mobile breach settlement sends a second payment of about 108 dollars",
+ "dek": "People who filed a claim in T-Mobile's 350 million dollar settlement over the August 2021 data breach started getting leftover money on 30 November, by the same method as their first payment.",
+ "quick": true,
+ "apps": [
+  "T-Mobile"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/t-mobile-data-breach-settlement-second-payout-3741921/"
+  }
+ ],
+ "item": 208368,
+ "idea": "news",
+ "traction": 21
+}

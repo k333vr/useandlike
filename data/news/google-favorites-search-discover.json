@@ -1,0 +1,24 @@
+{
+ "slug": "google-favorites-search-discover",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Google",
+ "tag": "Quick",
+ "head": "Google Favorites lets you follow sites across Search, AI Mode and Discover",
+ "dek": "Google's new Favorites puts the sites and creators you pick higher in Top Stories, AI Overviews, AI Mode and the Discover feed. It merges Preferred Sources and Discover's Follow, and your existing ones become Favorites automatically.",
+ "quick": true,
+ "apps": [
+  "Google Search",
+  "Google Discover"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/01/google-search-ai-favorites/"
+  }
+ ],
+ "item": 207776,
+ "idea": "news",
+ "traction": 0
+}

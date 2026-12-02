@@ -1,0 +1,32 @@
+{
+ "slug": "claude-apple-watch-app-voice-mode",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Claude Apple Watch app: talk to Anthropic's AI from your wrist",
+ "dek": "Anthropic has released a Claude app for Apple Watch that opens straight into voice mode, so you can ask questions by speaking to your watch. It comes with the newest Claude iPhone app and works on every Claude plan, the free one included.",
+ "details": "The watch app lists your earlier chats, and tapping one carries on with its context. In settings you can pick the AI model, the voice, the language and the speaking speed, and a watch face complication opens voice mode directly. With Wi-Fi or cellular and a signed-in watch it works without the iPhone nearby, but the sign-in has to be refreshed through the iPhone about every two weeks. Claude can read your location, calendar and reminders if you allow it, but it can't create or change events or reminders.",
+ "where": "Apple Watch with watchOS 26 or later, paired with an iPhone on the latest Claude app; all plans",
+ "means": "If you already use Claude on your iPhone, you can now ask it things from your watch without taking the phone out.",
+ "todo": "Update the Claude app on your iPhone from the App Store, then find Claude in the watch's app list. Check that the watch runs watchOS 26 or later.",
+ "thumb_words": "CLAUDE COMES TO APPLE WATCH",
+ "apps": [
+  "Claude",
+  "Apple Watch"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/"
+  }
+ ],
+ "item": 209653,
+ "idea": "newcomer",
+ "traction": 29
+}

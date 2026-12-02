@@ -1,0 +1,23 @@
+{
+ "slug": "anthropic-next-claude-model-delay",
+ "date": "2026-11-30",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Anthropic delays training of its next Claude model to January",
+ "dek": "Anthropic CEO Dario Amodei said training of the company's next frontier Claude model moves from November to January, about six weeks later, to tighten security; he said no incident caused the delay.",
+ "quick": true,
+ "apps": [
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/"
+  }
+ ],
+ "item": 201015,
+ "idea": "news",
+ "traction": 0
+}

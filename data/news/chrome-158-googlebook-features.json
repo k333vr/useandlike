@@ -1,0 +1,23 @@
+{
+ "slug": "chrome-158-googlebook-features",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Google",
+ "tag": "Quick",
+ "head": "Chrome 158 on Googlebooks adds Ctrl + O to open files and floating autofill",
+ "dek": "Google detailed what Chrome 158 brings to Googlebooks: autofill suggestions that float next to the field you're filling in, Ctrl + O to open documents, images or PDFs in a tab, and a color picker web apps can use, plus 12 fixes for tabs, bookmarks and video playback.",
+ "quick": true,
+ "apps": [
+  "Google Chrome"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/01/chrome-158-googlebook/"
+  }
+ ],
+ "item": 209194,
+ "idea": "news",
+ "traction": 0
+}

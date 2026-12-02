@@ -1,0 +1,23 @@
+{
+ "slug": "ask-youtube-live-streams-catch-up",
+ "date": "2026-11-30",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Video",
+ "tag": "Quick",
+ "head": "Ask YouTube can now catch you up on live streams you join late",
+ "dek": "On some live streams, you can tap the Gemini sparkle icon next to Share and ask what you missed, with suggested questions and follow-ups. YouTube says answers cover the stream up to where you are watching, not the whole live stream.",
+ "quick": true,
+ "apps": [
+  "YouTube"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/ask-youtube-live-streams-3741466/"
+  }
+ ],
+ "item": 202977,
+ "idea": "news",
+ "traction": 0
+}

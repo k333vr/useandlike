@@ -1,0 +1,35 @@
+{
+ "slug": "google-authenticator-crashing-iphone-5-2-3-fix",
+ "date": "2026-11-30",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Security",
+ "tag": "Heads-up",
+ "head": "Google Authenticator crashing on iPhone: version 5.2.3 fixes it",
+ "thumb_words": "GOOGLE AUTHENTICATOR CRASH FIXED",
+ "dek": "Google Authenticator 5.2.2 for iPhone and iPad, released on 30 November, closed right after opening for many people, so they couldn't see their two-factor codes. Version 5.2.3 came out late the same night and appears to fix the crash, 9to5Mac reports.",
+ "details": "Reports named iPhones on iOS 27, 27.0.1, 27.1.1, 27.2.1 and the iOS 27.3 betas, plus some iPads. 9to5Mac saw the crash itself on an iPhone 17 Pro Max with iOS 27.3 beta 2. Google's App Store notes for 5.2.3 only say \"Bug fixes and improvements\", and the outlets name no statement from Google about the cause.",
+ "where": "iPhone and iPad, App Store; 5.2.3 out since the night of 30 November",
+ "means": "If Authenticator closed as soon as you opened it, an update should bring your codes back. Deleting the app can wipe codes that were never synced to a Google account.",
+ "todo": "Open the App Store and update Google Authenticator to 5.2.3. Don't delete the app to fix a crash. If you still can't get in, sign in with a backup code, a text message or another sign-in method you set up.",
+ "apps": [
+  "Google Authenticator"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/google-authenticator/id388497605"
+  },
+  {
+   "name": "Explosion",
+   "url": "https://www.explosion.com/227645/google-authenticator-5-2-2-is-crashing-on-iphones/"
+  }
+ ],
+ "item": 205274,
+ "idea": "news",
+ "traction": 23
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "linnstrument-app-iphone-ipad-mac",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Music",
+ "tag": "Quick",
+ "quick": true,
+ "head": "LinnStrument app puts the MIDI controller's pad grid on iPhone, iPad and Mac",
+ "dek": "Out on 1 December for 9.99 dollars, it runs the instrument's own firmware with a sound engine, sequencer and two Audio Unit plugins for apps like GarageBand; one purchase covers all three devices.",
+ "apps": [
+  "LinnStrument"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/linnstrument/id6829040906"
+  }
+ ],
+ "item": 211987,
+ "idea": "newcomer",
+ "traction": 0
+}

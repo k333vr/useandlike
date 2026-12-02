@@ -1,0 +1,23 @@
+{
+ "slug": "graphnotes-pdf-handwriting-ipad-beta",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Productivity",
+ "head": "GraphNotes beta links handwritten iPad notes to PDF passages",
+ "dek": "GraphNotes, a free iPhone and iPad app from Nate Rischling now in public beta on TestFlight, lets you read PDFs and write with Apple Pencil, linking each highlight and note to its exact passage. It needs no account and keeps notes on the device and in your iCloud.",
+ "apps": [
+  "GraphNotes"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/graphnotes"
+  }
+ ],
+ "item": 206968,
+ "idea": "newcomer",
+ "traction": 0
+}

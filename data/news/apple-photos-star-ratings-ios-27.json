@@ -1,0 +1,23 @@
+{
+ "slug": "apple-photos-star-ratings-ios-27",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Apple",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Apple Photos in iOS 27 has star ratings, switched off by default",
+ "dek": "Turn them on in Settings, Apps, Photos, View Options, Show Rating Controls; then a star button shows on each photo, and you can filter the library by rating, 9to5Mac points out.",
+ "apps": [
+  "Apple Photos"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/01/ios-27-gave-apple-photos-a-new-feature-photographers-have-long-wanted/"
+  }
+ ],
+ "item": 208604,
+ "idea": "news",
+ "traction": 21
+}

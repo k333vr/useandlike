@@ -1,0 +1,23 @@
+{
+ "slug": "netpool-travel-esim-euros",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Travel",
+ "tag": "Quick",
+ "head": "Netpool sells travel eSIM data paid in euros",
+ "dek": "Netpool is a new travel eSIM service: you pick a country, region or global plan, pay once in euros by card, Apple Pay or Google Pay, and the eSIM switches on when you land while your own number keeps calls and texts. A monthly Pool plan gives 25 GB to use in more than 180 destinations with no commitment; plans are managed on the web or in its iPhone app.",
+ "quick": true,
+ "apps": [
+  "Netpool"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/netpool"
+  }
+ ],
+ "item": 210675,
+ "idea": "newcomer",
+ "traction": 0
+}

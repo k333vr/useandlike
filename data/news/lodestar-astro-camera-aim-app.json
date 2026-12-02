@@ -1,0 +1,27 @@
+{
+ "slug": "lodestar-astro-camera-aim-app",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Photo",
+ "tag": "New app",
+ "head": "Lodestar astrophotography app for iPhone points your camera at stars",
+ "dek": "Lodestar: Astro Camera Aim is a new 2.99 dollar iPhone app that you mount on your camera: pick a planet, galaxy or star and arrows tell you which way to pan and tilt the tripod until it's in frame. It came out on 30 November and was #84 among paid Photo & Video apps on the US App Store on 1 December.",
+ "details": "It's made by Daniel Kuecker. The catalogue has over 9,000 stars, more than 690 galaxies, nebulae and clusters, the planets, the Moon and comets, and you can preview the sky up to 48 hours ahead. It also plans the night: dark hours, the Moon, meteor showers with the camera direction to use, and exposure, star-trail and time-lapse planners. Early support for GoTo telescope mounts over Wi-Fi is included, and the listing says it was tested on simulated mounts.",
+ "where": "iPhone, App Store, 2.99 dollars",
+ "means": "If you shoot the night sky with a camera on a tripod, your iPhone can act as a finder that tells you where to aim, instead of guessing in the dark.",
+ "todo": "Read the listing's device and mount notes first; for GoTo mounts, start with the built-in simulator as the maker suggests.",
+ "thumb_words": "LODESTAR AIMS YOUR CAMERA AT STARS",
+ "apps": [
+  "Lodestar: Astro Camera Aim"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/lodestar-astro-camera-aim/id6824069870"
+  }
+ ],
+ "item": 211976,
+ "idea": "newcomer",
+ "traction": 0
+}

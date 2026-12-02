@@ -1,0 +1,23 @@
+{
+ "slug": "pixel-watch-wear-os-7-1-december-update",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Google",
+ "tag": "Quick",
+ "head": "Wear OS 7.1 rolls out to Pixel Watch 3, 4 and 5",
+ "dek": "The December update lets a nearby Pixel 8 Pro or newer phone unlock the watch, and adds Create My Widget on Pixel Watch 4 and 5.",
+ "quick": true,
+ "apps": [
+  "Pixel Watch"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/01/wear-os-7-1-pixel-watch-update/"
+  }
+ ],
+ "item": 209350,
+ "idea": "news",
+ "traction": 0
+}

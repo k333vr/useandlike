@@ -1,0 +1,24 @@
+{
+ "slug": "pixel-11-pro-hilight-priority-notifications",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Google",
+ "tag": "Quick",
+ "head": "Pixel 11 Pro HiLight tests a glow for priority notifications",
+ "dek": "Android 17 QPR3 Beta 5 adds a Priority notifications option to HiLight that lights up the phone for time-sensitive alerts; it's in testing and Google hasn't said when it reaches everyone.",
+ "quick": true,
+ "rumor": true,
+ "apps": [
+  "Pixel 11 Pro"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/01/pixel-11-hilight-priority-notifications/"
+  }
+ ],
+ "item": 212008,
+ "idea": "news",
+ "traction": 0
+}

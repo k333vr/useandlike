@@ -1,0 +1,23 @@
+{
+ "slug": "gboard-sign-to-text-more-phones",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Gboard's sign-to-text for ASL reaches more Pixel, Samsung and Motorola phones",
+ "dek": "With the December Android Drop, Gboard's camera-based American Sign Language to text feature expands from the Pixel 11 to the Pixel 10 series, the Galaxy S26 series, this year's Galaxy foldables and the Motorola Signature 27. Phones need Android 17 and Gemini Intelligence.",
+ "quick": true,
+ "apps": [
+  "Gboard"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/gboard-sign-to-text-expand-3741829/"
+  }
+ ],
+ "item": 209370,
+ "idea": "news",
+ "traction": 18
+}

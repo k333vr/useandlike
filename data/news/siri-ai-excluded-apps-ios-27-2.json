@@ -1,0 +1,23 @@
+{
+ "slug": "siri-ai-excluded-apps-ios-27-2",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Apple",
+ "head": "How to stop Siri AI from reading or using an app on iPhone",
+ "dek": "Since iOS 27.2, an Excluded Apps list under Settings, Siri keeps chosen apps away from Siri AI: it can't read their screen, look things up in them or suggest actions for them. The same list is on iPad with iPadOS 27.2 and in System Settings on a Mac with macOS 27.2; a reinstalled app has to be added again.",
+ "apps": [
+  "Siri"
+ ],
+ "sources": [
+  {
+   "name": "iDownloadBlog",
+   "url": "https://www.idownloadblog.com/2026/12/01/exclude-apps-siri-ai/"
+  }
+ ],
+ "item": 209241,
+ "idea": "news",
+ "traction": 43
+}

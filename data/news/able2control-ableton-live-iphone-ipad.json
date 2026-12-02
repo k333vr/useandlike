@@ -1,0 +1,27 @@
+{
+ "slug": "able2control-ableton-live-iphone-ipad",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "Able2Control turns an iPhone or iPad into an Ableton Live controller",
+ "dek": "Able2Control is a 9.99-dollar app that controls Ableton Live 12 from an iPhone or iPad over Wi-Fi, with screens laid out like Live itself. It came out on 30 November and was #12 among paid Music apps on the US App Store on 1 December.",
+ "details": "It covers the Session View clip grid, a piano roll for MIDI notes, a mixer with meters, sends and group tracks, Live's own devices and third-party plugin settings, the arrangement view, note and drum pads, and transport with tempo and undo. A free Remote Script installs on the Mac or Windows computer and is picked as a Control Surface in Live. It needs iOS 26 or later. The developer, John Watson, says the app isn't affiliated with or endorsed by Ableton.",
+ "where": "App Store, iPhone and iPad, $9.99, needs Ableton Live 12 on a Mac or PC on the same Wi-Fi",
+ "means": "If you make music in Ableton Live 12, you can launch clips, mix and edit notes from a phone or tablet instead of a hardware controller.",
+ "todo": "Search Able2Control on the App Store, install the free Remote Script on your computer and choose it as a Control Surface in Live's settings.",
+ "apps": [
+  "Able2Control"
+ ],
+ "thumb_words": "IPHONE AS ABLETON LIVE CONTROLLER",
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/able2control/id6838387275"
+  }
+ ],
+ "item": 211988,
+ "idea": "newcomer",
+ "traction": 0
+}

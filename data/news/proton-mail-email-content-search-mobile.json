@@ -1,0 +1,28 @@
+{
+ "slug": "proton-mail-email-content-search-mobile",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Email",
+ "tag": "New feature",
+ "head": "Proton Mail search content now works in the iPhone and Android app",
+ "dek": "Proton Mail's phone apps can now search the text inside your emails, not just subjects and senders, with the search index kept encrypted on your phone. Proton says it is rolling out to all users on iOS and Android, with the web version following.",
+ "details": "When you turn content search on, the app downloads your past emails to the phone, decrypts them and builds an index, which Proton then encrypts and stores on the device; new emails are added automatically. Setup usually takes a few minutes but longer for big mailboxes, and keeping the app open and the phone charging speeds it up. Proton says the index takes about 50 MB for tens of thousands of emails, and you can delete it in settings. A new shortcut next to the search bar for earlier searches reaches all mobile users by the end of December.",
+ "where": "Proton Mail for iPhone and Android, rolling out now; web later",
+ "means": "If you use Proton Mail and struggled to find an old email by a word in it, the phone app can now find it without your emails leaving the device unencrypted.",
+ "todo": "Update the Proton Mail app and turn on content search when it offers it; keep the app open and the phone charging while it builds the index.",
+ "apps": [
+  "Proton Mail"
+ ],
+ "category": "Email",
+ "sources": [
+  {
+   "name": "Proton blog",
+   "url": "https://proton.me/blog/introducing-mobile-email-content-search"
+  }
+ ],
+ "item": 208627,
+ "idea": "news",
+ "traction": 38,
+ "thumb_words": "PROTON MAIL CAN SEARCH INSIDE EMAILS"
+}

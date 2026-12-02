@@ -1,0 +1,36 @@
+{
+ "slug": "chatgpt-custom-gpts-retire-december-11",
+ "date": "2026-12-01",
+ "rank": 1,
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "AI",
+ "tag": "Heads-up",
+ "head": "ChatGPT custom GPTs retire on 11 December: how to save yours",
+ "dek": "OpenAI is retiring custom GPTs in ChatGPT on 11 December 2026, and the GPTs and their pages go offline that day. People who built a GPT can move it to a plugin from My GPTs once that option reaches their account; old chats with GPTs stay in your history.",
+ "details": "A migration carries over the GPT's instructions (as a skill), knowledge files (as reference files) and connected apps. Custom actions, the chosen model, sharing settings and unpublished drafts don't move, and the new plugin starts out private. If you only used someone else's GPT, you can't migrate it; the maker decides whether a plugin replaces it. Some Enterprise and FedRAMP workspaces get a later date in 2027.",
+ "where": "All ChatGPT plans, 11 December 2026",
+ "means": "If you built a GPT you rely on, it stops working on 11 December unless you move it to a plugin or rebuild it as a project first.",
+ "todo": "Publish your last changes, then open My GPTs and choose Migrate to plugin if you see it. If not, create a project, paste the GPT's instructions into its settings and upload its files. Test the result with prompts you know, and share the plugin again with anyone who used the GPT.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "thumb_words": "CHATGPT CUSTOM GPTS END DEC 11",
+ "sources": [
+  {
+   "name": "OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+  },
+  {
+   "name": "Komando",
+   "url": "https://www.komando.com/tips/artificial-intelligence/how-to-save-your-chatgpt-custom-gpts-and-gemini-gems-before-they-disappear-in-december/"
+  },
+  {
+   "name": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-chatgpt-custom-gpt-retirement-migration/"
+  }
+ ],
+ "item": 207296,
+ "idea": "news",
+ "traction": 15
+}

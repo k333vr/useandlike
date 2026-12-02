@@ -1,0 +1,42 @@
+{
+ "slug": "android-december-drop-tap-to-share-gemini-auto",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "topic": "Android",
+ "tag": "New feature",
+ "head": "Android December feature drop: tap to share, Gemini on Android Auto, 3D emoji",
+ "dek": "Google's December Android Drop brings tap to share to more phones and Google Photos, lets Gemini on Android Auto summarize and star emails and move calendar events, and adds a video maker to Google Photos. Most of it works on current Android versions, while 3D emoji and Gboard's sign-to-text need Android 17.",
+ "details": "Tap to share, which sends photos, videos and contacts when two phones touch, now reaches the Xiaomi 17 and 18 Pro series, the Oppo Find X10 series and the Motorola Signature 27, with Samsung support coming later; it launched in August on the Pixel 6 and newer. Gemini on Android Auto needs Android 11 or newer and works where Android Auto and Gemini are offered. Google Photos' video maker, under the + Create menu, picks a template and soundtrack and cuts clips to the beat, and it's available worldwide. Ask Family Link, a chat helper for parents, starts in the US in English, and a Family Hub page in Android settings rolls out worldwide.",
+ "where": "Android phones, rolling out from 1 December; some parts US-only or Android 17 only",
+ "means": "If you drive with Android Auto, you can now have Gemini boil down a long email or shift a meeting without touching your phone. If you have one of the listed phones, you can share photos by touching phones together.",
+ "todo": "Update Google Photos, Gboard, Gemini and Android Auto from the Play Store; the features arrive in stages, so some may show up later.",
+ "apps": [
+  "Android",
+  "Google Photos",
+  "Android Auto",
+  "Gemini",
+  "Gboard"
+ ],
+ "sources": [
+  {
+   "name": "Google blog",
+   "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/"
+  },
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/01/december-android-drop-2026/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/gemini-android-auto-gmail-calendar-controls-3741734/"
+  }
+ ],
+ "item": 209354,
+ "items": [
+  209372
+ ],
+ "idea": "news",
+ "traction": 40,
+ "thumb_words": "ANDROID DECEMBER DROP IS HERE"
+}

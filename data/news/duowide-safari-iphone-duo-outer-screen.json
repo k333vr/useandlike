@@ -1,0 +1,23 @@
+{
+ "slug": "duowide-safari-iphone-duo-outer-screen",
+ "date": "2026-12-01",
+ "added": "2026-12-02",
+ "checked": "2026-12-02",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Apple",
+ "head": "DuoWide makes Safari pages fill the iPhone Duo's outer screen",
+ "dek": "DuoWide, a free script that runs in the free Userscripts app, stretches websites past the sidebar on the folded iPhone Duo's outer display, Engadget reports. It's still a beta and may not work in landscape; the free Wider app and the $2.99 Brim browser do a similar job.",
+ "apps": [
+  "Safari"
+ ],
+ "sources": [
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2329284/safari-extension-fix-iphone-duo-spacing-issues/"
+  }
+ ],
+ "item": 209091,
+ "idea": "news",
+ "traction": 0
+}
