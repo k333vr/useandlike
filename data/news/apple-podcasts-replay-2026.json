@@ -2,12 +2,16 @@
  "slug": "apple-podcasts-replay-2026",
  "date": "2026-11-30",
  "added": "2026-12-02",
- "checked": "2026-12-02",
- "quick": true,
- "tag": "Quick",
+ "checked": "2026-12-03",
  "topic": "Apple",
- "head": "Apple Podcasts Replay shows your top shows of 2026",
- "dek": "Apple Podcasts now has Replay, a set of shareable full-screen cards with a listener's top shows and categories of the year, for people who listened enough to qualify. Apple also published its 2026 charts, led in the US by Crime Junkie.",
+ "tag": "New feature",
+ "head": "Apple Podcasts Replay 2026: how to see your top shows of the year",
+ "dek": "Apple Podcasts now has Replay, full-screen cards with your top shows, top categories and other highlights of 2026, for iPhone and iPad users who played at least 8 hours of unique content. It's open from 1 December to 1 February.",
+ "details": "Open the Podcasts app on the latest iOS or iPadOS, go to the Search tab and tap Replay '26, or open podcasts.apple.com/replay on the device. The cards end with a recap made for sharing, and each card can be shared on its own. Availability varies by country or region. Apple's 2026 charts, in the app's New tab until the end of the year, have Crime Junkie, The Daily and The Joe Rogan Experience at the top in the US.",
+ "where": "iPhone and iPad on the latest iOS and iPadOS, 1 December to 1 February; varies by country",
+ "means": "If you listen to podcasts on an iPhone or iPad, your year in shows is ready to look back on and share.",
+ "todo": "Update to the latest iOS or iPadOS, open Podcasts, go to Search and tap Replay '26. No Replay? You may not have reached 8 hours of unique listening yet.",
+ "thumb_words": "APPLE PODCASTS REPLAY IS HERE",
  "apps": [
   "Apple Podcasts"
  ],
@@ -15,9 +19,13 @@
   {
    "name": "Apple Newsroom",
    "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/"
+  },
+  {
+   "name": "Apple Support",
+   "url": "https://support.apple.com/149167"
   }
  ],
  "item": 200490,
- "idea": "news",
+ "idea": "request",
  "traction": 0
 }

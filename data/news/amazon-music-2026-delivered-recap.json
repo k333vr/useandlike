@@ -4,10 +4,14 @@
  "added": "2026-12-03",
  "checked": "2026-12-03",
  "topic": "Music",
- "tag": "Quick",
- "quick": true,
- "head": "Amazon Music's 2026 Delivered recap is in the app",
- "dek": "Your 2026 Delivered shows your top artists, songs on repeat, podcasts and audiobooks of the year; open Library in the Amazon Music app and press play on it. Amazon's own charts put Taylor Swift as its top artist worldwide and Morgan Wallen in the US.",
+ "tag": "New feature",
+ "head": "Amazon Music 2026 Delivered: how to find your year in music",
+ "dek": "Amazon Music's 2026 Delivered recap is in the app now: open Library and press play on it to see your top artists, songs on repeat and most played podcasts of the year.",
+ "details": "It also gives you a festival persona with your own lineup poster. Amazon's 2026 charts put Taylor Swift first among artists worldwide and Morgan Wallen first in the US, with Ella Langley's Choosin' Texas the top song in both. NPR News Now led US podcasts and Mel Robbins' The Let Them Theory led audiobooks. Amazon didn't say which plans or countries get the recap.",
+ "where": "Amazon Music app, out now (plans and countries not stated)",
+ "means": "If you stream on Amazon Music, a recap of your year's listening is waiting in your Library.",
+ "todo": "Open the Amazon Music app, go to Library and tap play on 2026 Delivered; update the app if you don't see it.",
+ "thumb_words": "AMAZON MUSIC 2026 DELIVERED IS OUT",
  "apps": [
   "Amazon Music"
  ],
@@ -18,6 +22,6 @@
   }
  ],
  "item": 206961,
- "idea": "news",
+ "idea": "request",
  "traction": 0
 }

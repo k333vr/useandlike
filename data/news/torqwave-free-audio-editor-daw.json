@@ -2,12 +2,15 @@
  "slug": "torqwave-free-audio-editor-daw",
  "date": "2026-11-29",
  "added": "2026-12-01",
- "checked": "2026-12-01",
+ "checked": "2026-12-03",
  "topic": "Music",
- "tag": "Quick",
- "head": "Torqwave: a free, open-source audio editor and music studio",
- "dek": "Torqwave is a free audio editor and music workstation for Mac, Windows and Linux with no account or subscription, downloadable from its GitHub page. Its builds aren't signed, so Mac and Windows may show a warning on first launch.",
- "quick": true,
+ "tag": "New app",
+ "head": "Torqwave: free audio editor and DAW for Windows, Mac and Linux",
+ "dek": "Torqwave is a free, open-source program that combines an audio editor with noise and click repair and a multitrack music studio, with no account or subscription. It's still before version 1.0, and new versions came out almost every day this week.",
+ "details": "It has 36 built-in effects, four instruments (a wavetable synth, a drum machine, a sampler and a string instrument), a piano roll, MIDI import and export, and it loads VST3, AU, CLAP and LV2 plug-ins. It can import FL Studio projects but not export them. The project says its code is AI-generated and directed by a retired video game sound designer, and that the Windows and Linux versions haven't been tested much on real computers. An optional AI helper, Ask Torq, is off by default and needs your own local AI model.",
+ "where": "Free on GitHub for macOS 13 or later, 64-bit Windows 10 or later, and Linux; version 0.27.1 came out on 3 December",
+ "means": "If you clean up voice recordings or make music and don't want another subscription, this is one more free option to try, with the warnings of a young project.",
+ "todo": "Download it from the project's GitHub page. On a Mac, open it once and allow it under System Settings, Privacy & Security, because it isn't notarized; on Windows, choose More info and Run anyway if SmartScreen warns. Video playback needs ffmpeg installed separately.",
  "apps": [
   "Torqwave"
  ],
@@ -15,9 +18,14 @@
   {
    "name": "GitHub",
    "url": "https://github.com/BobClawblaw/torqwave"
+  },
+  {
+   "name": "GitHub releases",
+   "url": "https://github.com/BobClawblaw/torqwave/releases"
   }
  ],
  "item": 193997,
- "idea": "news",
- "traction": 15
+ "idea": "request",
+ "traction": 15,
+ "thumb_words": "TORQWAVE: FREE AUDIO EDITOR + DAW"
 }

@@ -4,20 +4,28 @@
  "added": "2026-12-03",
  "checked": "2026-12-03",
  "topic": "Android",
- "tag": "Quick",
- "quick": true,
- "head": "Android 17 December update adds a hue slider and colour presets",
- "dek": "Wallpaper and style gets a slider for finer colour control and four presets (Neutral, Soft, Bright, Bold), and supported apps can switch between light and dark themes on their own. It rolls out to supported phones and tablets over the coming months.",
+ "tag": "New feature",
+ "head": "Android 17 custom colors: hue slider and intensity presets arrive",
+ "dek": "Android 17's December release adds a slider for finer control over your theme's colour hue and four intensity presets, from toned-down to bold. Supported apps can also switch between light and dark themes by themselves.",
+ "details": "Until now, Wallpaper and style picked theme colours from your wallpaper or offered a set of preset colours. The presets are soft, bright, bold and a toned-down one, which Android Authority calls Neutral and Google's post calls natural. The same release brings Auracast voice broadcast in preview, hearing aid controls on the lock screen and a way to pause Advanced Protection for three hours. A slider and presets like these first showed up in a leaked video in May, Android Authority says.",
+ "where": "Supported Android phones and tablets, rolling out over the coming months from 1 December",
+ "means": "If the colours Android picks from your wallpaper never look quite right, you'll be able to tune the hue and how strong it is.",
+ "todo": "Check your phone's settings for a system update; Google says it reaches supported phones and tablets over the coming months.",
+ "thumb_words": "ANDROID 17 ADDS CUSTOM COLOR HUES",
  "apps": [
   "Android"
  ],
  "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/"
+  },
   {
    "name": "Android Authority",
    "url": "https://www.androidauthority.com/android-17-custom-hues-and-themes-3741751/"
   }
  ],
  "item": 209919,
- "idea": "news",
+ "idea": "request",
  "traction": 0
 }

@@ -4,20 +4,28 @@
  "added": "2026-12-03",
  "checked": "2026-12-03",
  "topic": "Android",
- "tag": "Quick",
- "head": "Android 17 voice broadcast streams your voice to Auracast earbuds",
- "dek": "A Voice broadcast tile in Quick Settings on Android 17 QPR2 sends your voice from the phone's mic to nearby Auracast listeners, with an optional password; it's still in preview, Android Authority reports. It works on the Pixel 8 series and newer, except the Pixel 8a and 9a.",
- "quick": true,
+ "tag": "New feature",
+ "head": "Auracast broadcast on Android 17: share your voice with nearby listeners",
+ "dek": "Android 17's December release lets you broadcast your voice over Auracast from a Voice broadcast tile in Quick Settings, using the phone's mic or a wired headset mic. The feature is still in preview.",
+ "details": "Nearby people listen with Auracast headphones, hearing devices or another compatible Android phone through the new Audio streams tile, joining by QR code or NFC tap-to-join. A private broadcast can have a password, Android Authority reports. Listeners get Live Captions and translation on screen, and a notification when a public broadcast is nearby. It works on the Pixel 8 series and newer, except the Pixel 8a and Pixel 9a.",
+ "where": "Pixel 8 and newer (not 8a or 9a) on Android 17 QPR2, in preview",
+ "means": "If you guide a group, teach a class or need to be heard somewhere noisy, your phone can send your voice straight to listeners' headphones or hearing devices.",
+ "todo": "On a supported Pixel, look for the Voice broadcast tile in Quick Settings; listeners need Auracast headphones, hearing devices or a compatible Android phone and the Audio streams tile.",
+ "thumb_words": "BROADCAST YOUR VOICE ON ANDROID 17",
  "apps": [
   "Android"
  ],
  "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/"
+  },
   {
    "name": "Android Authority",
    "url": "https://www.androidauthority.com/december-android-drop-auracast-voice-broadcast-preview-3741724/"
   }
  ],
  "item": 209374,
- "idea": "news",
+ "idea": "request",
  "traction": 0
 }

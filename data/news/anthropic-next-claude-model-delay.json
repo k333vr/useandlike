@@ -2,22 +2,30 @@
  "slug": "anthropic-next-claude-model-delay",
  "date": "2026-11-30",
  "added": "2026-12-02",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "topic": "AI",
- "tag": "Quick",
- "head": "Anthropic delays training of its next Claude model to January",
- "dek": "Anthropic CEO Dario Amodei said training of the company's next frontier Claude model moves from November to January, about six weeks later, to tighten security; he said no incident caused the delay.",
- "quick": true,
+ "tag": "Update",
+ "head": "Anthropic delays training of next Claude model to January",
+ "dek": "Anthropic CEO Dario Amodei wrote on 30 November that pretraining of the company's next Claude model moves from November to January, at least six weeks later, to raise its security and safety standards first. He said no incident caused the delay, and it may be longer if the work isn't done by January.",
  "apps": [
   "Claude"
  ],
  "sources": [
+  {
+   "name": "Dario Amodei",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+  },
   {
    "name": "MacRumors",
    "url": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/"
   }
  ],
  "item": 201015,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "In the essay, Amodei says Anthropic has fixed more than 18,000 security issues in its internal systems and is moving over 100 more employees to safety, security and monitoring work. For 14 days after training a new frontier model, the model won't be used for research on improving future models. Anthropic also says it recently paused the general release of new frontier models until its misuse filters are good enough. The essay doesn't say what changes for the Claude models people use today.",
+ "where": "Anthropic's next frontier model; today's Claude apps are not named as affected",
+ "means": "If you use Claude, nothing changes today, but a newer model will come later than it would have.",
+ "todo": "Nothing to do.",
+ "thumb_words": "ANTHROPIC DELAYS NEXT CLAUDE MODEL"
 }

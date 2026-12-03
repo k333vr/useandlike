@@ -2,12 +2,16 @@
  "slug": "dubai-visa-renewal-whatsapp-december-7",
  "date": "2026-12-01",
  "added": "2026-12-02",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "topic": "Messaging",
- "tag": "Quick",
- "head": "Dubai residents can renew visas on WhatsApp from 7 December",
- "dek": "From 7 December, Dubai's residency office GDRFA lets residents renew or cancel residence visas through its Salama assistant on WhatsApp (04 313 9999), with UAE Pass to sign in and Apple Pay or a card to pay.",
- "quick": true,
+ "tag": "New feature",
+ "head": "Dubai visa renewal on WhatsApp: Salama service starts 7 December",
+ "dek": "From 7 December, Dubai's residency office GDRFA lets residents renew or cancel residence visas by chatting with its AI assistant Salama on WhatsApp, at 04 313 9999. You sign in with UAE Pass and can pay the fees in the chat with Apple Pay or a bank card.",
+ "details": "Residents can also apply for a spouse, children and other dependants on their sponsorship; you need a copy of the passport and a photo. The chat sends a form to fill in and then updates on the application. GDRFA says a renewal can take as little as one minute, and paying in instalments through Tabby is planned. The fee amounts weren't given, and more services are to follow next year.",
+ "where": "Dubai residents, on WhatsApp from 7 December",
+ "means": "If your Dubai residence visa is due for renewal, you may be able to do it from your phone instead of visiting a service centre.",
+ "todo": "Check that your UAE Pass login works and keep a passport copy and a photo on your phone; from 7 December, message Salama on WhatsApp at 04 313 9999, the number GDRFA announced.",
+ "thumb_words": "DUBAI VISAS NOW RENEW ON WHATSAPP",
  "apps": [
   "WhatsApp"
  ],
@@ -18,6 +22,6 @@
   }
  ],
  "item": 206401,
- "idea": "news",
+ "idea": "request",
  "traction": 0
 }

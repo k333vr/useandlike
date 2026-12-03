@@ -3,11 +3,10 @@
  "date": "2026-12-01",
  "added": "2026-12-03",
  "checked": "2026-12-03",
- "topic": "Phones",
- "tag": "Quick",
- "quick": true,
- "head": "AT&T 12 Days of Connection giveaway runs until 12 December",
- "dek": "AT&T customers in the US aged 21 or older can enter a daily prize draw at att.com/connectiondays until 11:59 pm Central time on 12 December, with no purchase needed. It covers wireless, Fiber, Internet Air and copper customers who were with AT&T on 29 November.",
+ "topic": "Money",
+ "tag": "Offer",
+ "head": "AT&T 12 Days of Connection giveaway: how to enter by December 12",
+ "dek": "AT&T customers in the US aged 21 or older can enter a daily prize draw until 11:59 pm Central time on 12 December, with no purchase needed. There are up to 10,000 prizes, worth nearly 7 million dollars in all.",
  "apps": [
   "AT&T"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 213664,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "AT&T shows a different prize each day, from tech such as Samsung devices to travel and entertainment; five grand prize winners each get 200,000 American Airlines AAdvantage bonus miles, drawn on 12 December. Each daily entry also counts for the grand prize, and one person can win more than once. Prepaid and postpaid wireless, Fiber, Internet Air and copper customers count if they were with AT&T on 29 November and live in one of the 50 states or Washington, DC. Winners are told by email or phone and have three business days to answer.",
+ "where": "US, AT&T customers since 29 November, 1 to 12 December",
+ "means": "If you're an AT&T customer, you can enter once a day for free; a message saying you won should come by email or phone, and you have three business days to reply.",
+ "todo": "Sign in with your AT&T account at att.com/connectiondays (it opens AT&T's &More Benefits page) and enter each day until 12 December.",
+ "thumb_words": "AT&T GIVEAWAY ENDS DECEMBER 12"
 }

@@ -2,22 +2,30 @@
  "slug": "zen-browser-1-25b-little-zen",
  "date": "2026-12-01",
  "added": "2026-12-02",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "topic": "Browsers",
- "tag": "Quick",
- "head": "Zen browser 1.25b adds Little Zen, a small window for quick lookups",
- "dek": "Zen 1.25b for Windows and Mac moves to Firefox 161 and adds Little Zen, a simplified window you open with a shortcut from any app, plus its own settings window and importing from Dia on Windows. Saving card security codes in autofill is rolling out gradually.",
- "quick": true,
+ "tag": "Update",
+ "head": "Zen browser update adds Little Zen, a small window for quick lookups",
+ "dek": "Zen browser's 1.25b update brings Little Zen, a simpler window you can open with a keyboard shortcut from any app, even when Zen isn't in front. The free browser for Windows and Mac now also has its own settings window and is based on Firefox 161.",
+ "details": "You can set links from other apps to open in Little Zen, and Ctrl+Alt+click (Cmd+Option+click on Mac) opens a link there. Alt+click (Option+click on Mac) opens a link in split view. Windows users can now import from the Dia browser, and Chrome history imports keep how often you visited each site. Saving card security codes for autofill is rolling out gradually.",
+ "where": "Windows and Mac, Zen 1.25b, out since 27 November",
+ "means": "If you use Zen, you can look something up in a small separate window without opening a new tab in your main one.",
+ "todo": "Update Zen to 1.25b and try the Little Zen shortcut; if you're coming from Dia on Windows, use the new import.",
  "apps": [
   "Zen Browser"
  ],
  "sources": [
+  {
+   "name": "Zen Browser release notes",
+   "url": "https://zen-browser.app/release-notes/"
+  },
   {
    "name": "AlternativeTo",
    "url": "https://alternativeto.net/news/2026/11/zen-web-browser-1-25b-launches-with-firefox-161-base-and-new-little-zen-companion-window/"
   }
  ],
  "item": 209632,
- "idea": "newcomer",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "thumb_words": "ZEN BROWSER ADDS LITTLE ZEN"
 }

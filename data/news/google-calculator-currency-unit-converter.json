@@ -4,10 +4,9 @@
  "added": "2026-12-03",
  "checked": "2026-12-03",
  "topic": "Google",
- "tag": "Quick",
- "quick": true,
- "head": "Google Calculator 10.0 adds currency and unit conversion on Android",
- "dek": "Version 10.0 of Google's Calculator app is rolling out on Android with a Unit conversion mode next to Basic and Scientific: more than 130 currencies with Google Finance rates, plus length, weight, temperature, speed, data and other units.",
+ "tag": "New feature",
+ "head": "Google Calculator app adds currency converter and unit conversion",
+ "dek": "Version 10.0 of Google's Calculator app for Android has a new Unit conversion mode next to Basic and Scientific, with more than 130 currencies at exchange rates from Google Finance. It also converts length, weight, temperature, speed, data and other units.",
  "apps": [
   "Google Calculator"
  ],
@@ -18,6 +17,12 @@
   }
  ],
  "item": 217212,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "Three buttons at the top left of the keypad switch between Basic, Scientific and Unit conversion. For money, pick Currency in the category menu, then the two currencies; the first one starts as your local currency, a tap on the currency pill changes it, and swiping down refreshes the rates and shows when they were last updated. The other categories are length, weight, temperature, volume, speed, time, area, data, fuel, power, energy, pressure, angle and force. Ask Math, step-by-step explanations on Pixel 11 phones, isn't available yet.",
+ "where": "Android, rolling out through the Play Store with the November 2026 Pixel Drop; the conversion mode switches on from Google's side, so not everyone has it yet",
+ "means": "If you use Google's Calculator, you can convert prices while travelling or shopping abroad without opening a browser or a second app.",
+ "todo": "Update Google Calculator in the Play Store. If Unit conversion doesn't show after the update, 9to5Google suggests force-stopping the app from its App info page and opening it again.",
+ "thumb_words": "GOOGLE CALCULATOR CONVERTS CURRENCY",
+ "category": "Travel"
 }

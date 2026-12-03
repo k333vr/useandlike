@@ -2,22 +2,30 @@
  "slug": "beaver-notes-5-tauri-rewrite",
  "date": "2026-12-01",
  "added": "2026-12-02",
- "checked": "2026-12-02",
- "quick": true,
- "tag": "Quick",
+ "checked": "2026-12-03",
+ "tag": "Update",
  "topic": "Productivity",
- "head": "Beaver Notes 5.0 rebuilds the free notes app with encrypted sync",
- "dek": "The open-source notes app Beaver Notes 5.0 is a rewrite for desktop and mobile, with app-wide encryption, encrypted Beaver Sync and importers for Apple Notes, Notion, Evernote, Bear, Obsidian and Simplenote. It also adds a reader mode, backlinks and Spotlight support on iOS and macOS.",
+ "head": "Beaver Notes 5.0: free open-source notes app rebuilt for phones too",
+ "dek": "Beaver Notes 5.0 is a full rewrite of the free, open-source notes app, with one codebase for computers and phones, app-wide encryption and importers for Apple Notes, Notion, Evernote, Bear, Obsidian and Simplenote. Its encrypted sync service, Beaver Sync, opens to the public in January 2027.",
  "apps": [
   "Beaver Notes"
  ],
  "sources": [
+  {
+   "name": "Beaver Notes on GitHub",
+   "url": "https://github.com/Beaver-Notes/Beaver-Notes/releases"
+  },
   {
    "name": "AlternativeTo",
    "url": "https://alternativeto.net/news/2026/11/beaver-notes-5-0-arrives-with-complete-rewrite-from-electron-to-tauri-and-many-enhancements/"
   }
  ],
  "item": 207642,
- "idea": "newcomer",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "The release notes add iOS and Android support; the App Store release was due in the coming days, Google Play at least 10 days later, and Windows once the makers have a signed build. New are a reader mode with your own fonts and themes, word counts and goals, backlinks, resizable images, better tables and blocks for diagrams, audio, video, math, code and drawings, plus Spotlight search on iPhone and Mac. Notes from Beaver Notes 4 and plain Markdown files can be imported too. Beaver Sync waits for approval to take payments.",
+ "where": "Out now for computers, with Windows to follow once the makers have a signed build; App Store and Google Play versions to follow; Beaver Sync from January 2027",
+ "means": "If you want a free notes app that keeps your notes encrypted and can pull them in from Apple Notes, Notion or Evernote, this version makes the move easier.",
+ "todo": "Download it from the project's GitHub page and use the importer for your current notes app. On a phone, look for it in the App Store or Google Play once it's listed.",
+ "thumb_words": "BEAVER NOTES 5.0 REBUILT"
 }
