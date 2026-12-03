@@ -2,12 +2,11 @@
  "slug": "pixel-watch-wear-os-7-1-december-update",
  "date": "2026-12-01",
  "added": "2026-12-02",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "topic": "Google",
- "tag": "Quick",
- "head": "Wear OS 7.1 rolls out to Pixel Watch 3, 4 and 5",
- "dek": "The December update lets a nearby Pixel 8 Pro or newer phone unlock the watch, and adds Create My Widget on Pixel Watch 4 and 5.",
- "quick": true,
+ "tag": "Update",
+ "head": "Pixel Watch December update: Wear OS 7.1 adds unlock with your phone",
+ "dek": "Google is rolling out Wear OS 7.1 to the Pixel Watch 3, 4 and 5, so a nearby Pro Pixel phone can unlock the watch without a PIN. The Pixel Watch 4 and 5 also get Create My Widget.",
  "apps": [
   "Pixel Watch"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 209350,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "Phone unlock uses Ultra Wideband and works with the Pixel 8 Pro and the Pro models of the Pixel 9, 10 and 11, Pro Fold included; the watch has to be on your wrist, and the phone shows a prompt with a Cancel button. Create My Widget builds your own glance info beside the watch face from web search, Gmail and Google Calendar. Google's notes otherwise list general bug fixes. The Pixel Watch 2 doesn't get it, and Gemini Call Screen and notification summaries aren't in this update.",
+ "where": "Pixel Watch 3, 4 and 5, rolling out from 1 December",
+ "means": "If you wear a Pixel Watch 3 or newer with a Pro Pixel phone, you can skip typing the watch PIN while the unlocked phone is near.",
+ "todo": "Install the update when your watch offers it. If it hasn't shown up yet, it's still rolling out.",
+ "thumb_words": "PIXEL WATCH: UNLOCK WITH YOUR PHONE"
 }

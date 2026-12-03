@@ -2,22 +2,30 @@
  "slug": "ios-27-3-group-subscriptions-100-people",
  "date": "2026-12-01",
  "added": "2026-12-02",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "topic": "Apple",
- "tag": "Quick",
- "head": "iOS 27.3 lets one person buy an app subscription for up to 100 people",
- "dek": "Apple's new Group Purchases let a buyer pay for seats in an app subscription and invite others, who pay nothing; apps have to add it, and iOS 27.3 is still in beta.",
- "quick": true,
+ "tag": "New feature",
+ "head": "iOS 27.3 group subscriptions let one person pay for up to 100 people",
+ "dek": "Apple's Group Purchases let one person buy seats in an app subscription for up to 100 people and invite them, and the invited members pay nothing. Apple says the feature launches this winter; MacRumors reports it comes with iOS 27.3, which is in beta now.",
  "apps": [
   "App Store"
  ],
  "sources": [
+  {
+   "name": "Apple Developer",
+   "url": "https://developer.apple.com/news/?id=likeohx4"
+  },
   {
    "name": "MacRumors",
    "url": "https://www.macrumors.com/2026/12/01/ios-27-3-subscriptions-for-groups/"
   }
  ],
  "item": 208607,
- "idea": "news",
- "traction": 52
+ "idea": "request",
+ "traction": 52,
+ "details": "The buyer pays for every seat, used or not; extra seats can be added at any time for the days left before renewal, and fewer seats take effect at the next renewal. Removing a member frees the seat for someone else but doesn't lower the bill. Apps decide whether to offer it and may give lower prices per seat for bigger groups, in up to five price steps. Members don't have to be family; when Apple sends the invitations, everyone needs an Apple Account in the same App Store country or region.",
+ "where": "App Store subscriptions in apps that offer it; with iOS 27.3 (in beta), launch this winter",
+ "means": "If you pay for an app for a team, a club or friends, you may soon pay once for everyone instead of each person subscribing, as long as the app supports it.",
+ "todo": "Nothing to do yet. Once iOS 27.3 is out, look for a group option on the app's subscription screen; members are managed in your subscription settings.",
+ "thumb_words": "ONE SUBSCRIPTION FOR 100 PEOPLE"
 }

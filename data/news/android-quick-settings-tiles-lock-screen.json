@@ -2,12 +2,11 @@
  "date": "2026-12-01",
  "added": "2026-12-03",
  "checked": "2026-12-03",
- "tag": "Quick",
- "quick": true,
+ "tag": "New feature",
  "slug": "android-quick-settings-tiles-lock-screen",
  "topic": "Security",
- "head": "Android will make some Quick Settings tiles ask you to unlock first",
- "dek": "With the December Android Drop, Google announced that you can make chosen Quick Settings tiles ask you to unlock the phone first, so a thief can't simply switch off Wi-Fi or mobile data; which tiles and phones get it isn't confirmed yet.",
+ "head": "Android quick settings on lock screen will need an unlock to stop thieves",
+ "dek": "Google says you'll be able to make chosen Quick Settings tiles ask you to unlock the phone first, so a thief can't turn off Wi-Fi or mobile data to stop tracking. It announced the feature with the December Android Drop on 1 December.",
  "apps": [
   "Android"
  ],
@@ -15,9 +14,18 @@
   {
    "name": "Android Authority",
    "url": "https://www.androidauthority.com/android-quick-settings-lock-december-update-3741984/"
+  },
+  {
+   "name": "Droid Life",
+   "url": "https://www.droid-life.com/2026/10/20/new-android-17-update-adds-security-setting-i-didnt-realize-i-needed-so-badly/"
   }
  ],
  "item": 213219,
- "idea": "news",
- "traction": 18
+ "idea": "request",
+ "traction": 18,
+ "details": "Google hasn't said which tiles, which phones or when. In Android 17 QPR3 Beta 2 on Pixel phones, Droid Life found a Lock Quick Settings connectivity switch under Display & touch, Lock screen, which locks Wi-Fi, Bluetooth, Airplane mode and mobile data. Earlier test code had locked nearly every tile except the flashlight. The final version may differ from the beta.",
+ "where": "Android, announced 1 December 2026; phones and date not confirmed",
+ "means": "If your phone is stolen, a thief would have a harder time cutting it off the network before you can find it, but you'd also unlock first to switch on Airplane mode.",
+ "todo": "Nothing to do yet. Once it reaches your phone, look under the lock screen settings and turn it on.",
+ "thumb_words": "ANDROID LOCKS WI-FI TILE FROM THIEVES"
 }

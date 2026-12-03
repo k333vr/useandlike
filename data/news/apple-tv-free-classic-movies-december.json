@@ -2,12 +2,11 @@
  "slug": "apple-tv-free-classic-movies-december",
  "date": "2026-12-01",
  "added": "2026-12-02",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "topic": "Streaming",
- "tag": "Quick",
- "head": "Apple TV adds 14 classic movies for subscribers in December",
- "dek": "US Apple TV subscribers can stream films such as Titanic, The Great Gatsby, Shutter Island and The Karate Kid at no extra cost this month, 9to5Mac reports; the titles vary by region and usually stay for about a month.",
- "quick": true,
+ "tag": "Update",
+ "head": "Apple TV free movies with subscription: 14 classics added for December",
+ "dek": "Apple TV subscribers in the US can stream 14 more classic films at no extra cost this month, among them Titanic, The Great Gatsby, Shutter Island, Contact and The Karate Kid, 9to5Mac reports.",
  "apps": [
   "Apple TV"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 209535,
- "idea": "news",
- "traction": 18
+ "idea": "request",
+ "traction": 18,
+ "details": "The new ones: The Great Gatsby, The Notebook, A Few Good Men, Titanic, Pineapple Express, Friends with Benefits, The Last Samurai, Passengers, The Five-Year Engagement, Shutter Island, Contact, The Karate Kid, Magnolia and Austin Powers: International Man of Mystery. The Nice Guys, Interstellar, Get Smart, Dead Poets Society, Big and 12 Monkeys stay for December. Apple usually keeps these films for about a month, and the titles differ by country. Apple TV costs $14.99 a month, less in the Apple One bundle.",
+ "where": "US Apple TV subscribers, December 2026; other countries get a different list",
+ "means": "If you already pay for Apple TV, these films cost nothing extra, but they're likely gone in about a month.",
+ "todo": "Search the titles in the Apple TV app and watch the ones you want in the next few weeks.",
+ "thumb_words": "APPLE TV ADDS 14 CLASSIC MOVIES"
 }

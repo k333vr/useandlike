@@ -2,22 +2,30 @@
  "slug": "gboard-sign-to-text-more-phones",
  "date": "2026-12-01",
  "added": "2026-12-02",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "topic": "Android",
- "tag": "Quick",
- "head": "Gboard's sign-to-text for ASL reaches more Pixel, Samsung and Motorola phones",
- "dek": "With the December Android Drop, Gboard's camera-based American Sign Language to text feature expands from the Pixel 11 to the Pixel 10 series, the Galaxy S26 series, this year's Galaxy foldables and the Motorola Signature 27. Phones need Android 17 and Gemini Intelligence.",
- "quick": true,
+ "tag": "New feature",
+ "head": "Gboard sign language to text comes to more Pixel and Galaxy phones",
+ "dek": "Gboard's camera-based feature that turns American Sign Language into English text now works on the Pixel 10 series, the Galaxy S26 series, this year's Galaxy foldables and the Motorola Signature 27, not only the Pixel 11. Google announced it with the December Android Drop.",
  "apps": [
   "Gboard"
  ],
  "sources": [
+  {
+   "name": "Android",
+   "url": "https://www.android.com/drop/"
+  },
   {
    "name": "Android Authority",
    "url": "https://www.androidauthority.com/gboard-sign-to-text-expand-3741829/"
   }
  ],
  "item": 209370,
- "idea": "news",
- "traction": 18
+ "idea": "request",
+ "traction": 18,
+ "details": "The phone needs Android 17, Gemini Intelligence and Gboard. It translates ASL to English only, it has usage limits, and Google says results may vary and should be checked. According to Google, no video is saved. It came out with the Pixel 11 series earlier in 2026.",
+ "where": "Pixel 10 and 11 series, Galaxy S26 series and 2026 Galaxy foldables, Motorola Signature 27; Android 17 with Gemini Intelligence",
+ "means": "If you sign in ASL and own one of these phones, you can write messages and emails by signing into the camera instead of typing.",
+ "todo": "Update Gboard and your phone to Android 17, and check that Gemini Intelligence is on. Read the text before you send it.",
+ "thumb_words": "GBOARD TURNS SIGN LANGUAGE INTO TEXT"
 }

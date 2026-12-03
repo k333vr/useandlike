@@ -2,12 +2,11 @@
  "slug": "t-mobile-breach-settlement-second-payment",
  "date": "2026-11-30",
  "added": "2026-12-02",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "topic": "Money",
- "tag": "Quick",
- "head": "T-Mobile breach settlement sends a second payment of about 108 dollars",
- "dek": "People who filed a claim in T-Mobile's 350 million dollar settlement over the August 2021 data breach started getting leftover money on 30 November, by the same method as their first payment.",
- "quick": true,
+ "tag": "Heads-up",
+ "head": "T-Mobile settlement second payment of about 108 dollars goes out",
+ "dek": "People with a valid claim in T-Mobile's 350 million dollar settlement over the August 2021 data breach began getting a second payment on 30 November, paid from money left after the first round. It goes out the same way as the first payment.",
  "apps": [
   "T-Mobile"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 208368,
- "idea": "news",
- "traction": 21
+ "idea": "request",
+ "traction": 21,
+ "details": "Android Authority says 108 dollars looks like the usual amount, though the settlement website doesn't give a figure. Payment methods include Zelle deposits and virtual prepaid cards, and some people report Venmo or PayPal. The 2021 breach hit more than 76 million people in the US and exposed names, addresses, birthdates, driver's license numbers and Social Security numbers. Only people who filed a claim get money; the claim window closed long ago.",
+ "where": "US, people who filed a claim; payments from 30 November",
+ "means": "If you filed a claim, check the account or card you chose for your first payment: a second one may already be there.",
+ "todo": "Look in your Zelle account, email or prepaid card inbox for the payment. For questions, use the official settlement site, t-mobilesettlement.com, not links in unexpected emails.",
+ "thumb_words": "T-MOBILE SETTLEMENT: SECOND PAYMENT"
 }

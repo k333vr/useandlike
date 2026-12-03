@@ -2,12 +2,11 @@
  "slug": "samsung-wallet-dining-pass-uk",
  "date": "2026-12-01",
  "added": "2026-12-02",
- "checked": "2026-12-02",
- "quick": true,
- "tag": "Quick",
+ "checked": "2026-12-03",
+ "tag": "Offer",
  "topic": "Money",
- "head": "Samsung Wallet adds Dining Pass with tastecard and Coffee Club in the UK",
- "dek": "UK Galaxy users aged 18+ can join Dining Pass in Samsung Wallet for tastecard restaurant offers (2-for-1 meals, 25% off the bill or 50% off food) and 25% off barista drinks with Coffee Club. Samsung asks for a Samsung Wallet payment every 30 days (from 1p) to keep it, and the membership runs until 22 October 2027.",
+ "head": "Samsung Wallet Dining Pass brings tastecard offers to UK users",
+ "dek": "UK Galaxy users aged 18 or over can join Dining Pass in Samsung Wallet and get tastecard restaurant offers (2-for-1 meals, 25% off the bill or 50% off food) plus 25% off barista drinks with Coffee Club. To keep it, you make at least one Samsung Wallet payment every 30 days, from 1p.",
  "apps": [
   "Samsung Wallet"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 208630,
- "idea": "news",
- "traction": 18
+ "idea": "request",
+ "traction": 18,
+ "details": "Samsung's page names no membership fee; the condition is a payment card in Samsung Wallet and regular Wallet payments. The membership ends at 23:59 on 22 October 2027 and doesn't renew by itself. Restaurant offers are eat-in only, à la carte, and some places ask you to book at least 24 hours ahead or limit the days. In Scotland the 25% off the bill doesn't cover alcoholic drinks.",
+ "where": "UK, residents aged 18+, in the Samsung Wallet app",
+ "means": "If you pay with Samsung Wallet in the UK, you can get restaurant and coffee discounts as long as you keep using Wallet at least once a month.",
+ "todo": "Open Samsung Wallet, go to Dining Pass, tap Join now and accept the terms. Check each restaurant's rules in the app before you book, and mention your tastecard when you book.",
+ "thumb_words": "SAMSUNG WALLET: 2-FOR-1 MEALS IN UK"
 }

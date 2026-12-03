@@ -2,12 +2,11 @@
  "slug": "apple-photos-star-ratings-ios-27",
  "date": "2026-12-01",
  "added": "2026-12-02",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "topic": "Apple",
- "tag": "Quick",
- "quick": true,
- "head": "Apple Photos in iOS 27 has star ratings, switched off by default",
- "dek": "Turn them on in Settings, Apps, Photos, View Options, Show Rating Controls; then a star button shows on each photo, and you can filter the library by rating, 9to5Mac points out.",
+ "tag": "New feature",
+ "head": "Apple Photos star ratings in iOS 27: how to turn them on",
+ "dek": "iOS 27 brings star ratings to the Photos app, something Apple's old iPhoto had but Photos dropped. They're switched off by default, and once on you can rate any photo or video and filter your library by stars.",
  "apps": [
   "Apple Photos"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 208604,
- "idea": "news",
- "traction": 21
+ "idea": "request",
+ "traction": 21,
+ "details": "With the setting on, a star button sits at the top right when you view a photo or video, and the rating shows on thumbnails in the library. The filter can also show everything you haven't rated yet. 9to5Mac doesn't say how many stars there are or whether ratings sync to a Mac or iPad.",
+ "where": "Photos app on iPhone with iOS 27, off by default",
+ "means": "If you sort through lots of photos, you can now mark your keepers with stars and pull them up later with a filter.",
+ "todo": "Open Settings, Apps, Photos, View Options and turn on Show Rating Controls. Then tap the star at the top right of a photo to rate it.",
+ "thumb_words": "APPLE PHOTOS GETS STAR RATINGS"
 }

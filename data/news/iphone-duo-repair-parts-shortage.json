@@ -4,10 +4,9 @@
  "added": "2026-12-03",
  "checked": "2026-12-03",
  "topic": "Apple",
- "tag": "Quick",
- "quick": true,
- "head": "Apple Stores are short of iPhone Duo screens and repair parts",
- "dek": "Apple told store staff the shortage should end soon; until then, Duo owners with a cracked screen may be offered a replacement or a new phone, or have to wait, MacRumors reports, citing Bloomberg.",
+ "tag": "Heads-up",
+ "head": "iPhone Duo repair parts short at Apple Stores: what owners can expect",
+ "dek": "Apple Stores don't have enough iPhone Duo screens and other repair parts, and a memo to store staff this week says Apple expects the shortage to end soon, MacRumors reports, citing Bloomberg. Until then, a store without parts can offer a replacement phone or a new retail unit, and some owners may have to wait.",
  "apps": [
   "iPhone Duo"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 217611,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "Last week Apple started repairing cracked Duo screens instead of swapping the whole phone. Because the screen is tied to the hinge and batteries, a cracked screen means a new hinge, both batteries, the inner display and the matte cover layer. Staff also see hinges that seem to push up under the screen and enclosures that don't line up. Stock of new Duos is improving: early orders set for January are arriving before the holidays, and orders placed now should arrive before the end of December.",
+ "where": "Apple Stores; reported 2 December 2026",
+ "means": "If your iPhone Duo screen cracks now, your store may not be able to repair it on the spot, so you could get a replacement phone or be asked to wait.",
+ "todo": "Ask the store whether it has Duo parts before you go in, and ask whether a replacement or a new unit is possible if it doesn't.",
+ "thumb_words": "IPHONE DUO REPAIR PARTS RUN SHORT"
 }

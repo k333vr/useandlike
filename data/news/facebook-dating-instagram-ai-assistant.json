@@ -4,10 +4,9 @@
  "added": "2026-12-03",
  "checked": "2026-12-03",
  "topic": "Social",
- "tag": "Quick",
- "quick": true,
- "head": "Facebook Dating lets you build your profile from Instagram",
- "dek": "You can now connect Instagram when setting up Facebook Dating to pick photos and show your grid, and its AI dating assistant adds quizzes and a memory you can review in Dating Settings.",
+ "tag": "New feature",
+ "head": "Facebook Dating lets you build your profile from Instagram photos",
+ "dek": "Facebook Dating now lets you pick photos from Instagram while you set up your profile and show your Instagram grid on it. Meta's AI dating assistant also gets quizzes and a memory, with voice chats coming later.",
  "apps": [
   "Facebook",
   "Instagram"
@@ -19,6 +18,11 @@
   }
  ],
  "item": 216902,
- "idea": "news",
- "traction": 18
+ "idea": "request",
+ "traction": 18,
+ "details": "A new Interests step suggests interests from your Facebook and Instagram activity, and you can edit or remove them. The assistant's memory keeps your preferences between chats; you can see or change what it remembers on its memory page in Dating Settings. Meta says the assistant has more than 1 million daily users in the US and Canada. Facebook Dating is free inside the Facebook app, in the US and more than 50 countries.",
+ "where": "Facebook app, US and 50+ countries; Instagram link during setup, assistant updates in the US and Canada",
+ "means": "If you use Facebook Dating, your Instagram photos and grid can now be part of your dating profile, and the assistant keeps what you tell it.",
+ "todo": "To hide your grid, turn it off in Edit Profile. To check what the assistant remembers, open Dating Settings and its memory page.",
+ "thumb_words": "FACEBOOK DATING PULLS IN INSTAGRAM"
 }

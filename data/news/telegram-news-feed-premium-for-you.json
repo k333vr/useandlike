@@ -2,12 +2,11 @@
  "date": "2026-12-02",
  "added": "2026-12-03",
  "checked": "2026-12-03",
- "tag": "Quick",
- "quick": true,
+ "tag": "New feature",
  "slug": "telegram-news-feed-premium-for-you",
  "topic": "Messaging",
- "head": "Telegram adds a News tab with For You channel picks, Premium first",
- "dek": "Telegram's new News tab collects posts from the channels you follow and recommends others in a For You view; Premium subscribers in most countries get it first, with no date yet for everyone else.",
+ "head": "Telegram news feed: new News tab with For You picks, Premium first",
+ "dek": "Telegram's new News tab puts posts from the channels you follow in one stream and suggests other channels in a For You view, Pavel Durov showed on 2 December. Premium subscribers in most countries get it first.",
  "apps": [
   "Telegram"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 215580,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "The tab has two views, For You and Added, plus search and a picker for topics such as Games or Psychology. Followed channels can move into the News tab and out of your chat list. Durov said the feed favours educational and original posts and isn't made to be addictive. There's no date for users without Premium, and Telegram hasn't said how it ranks recommendations.",
+ "where": "Telegram Premium in most countries, rolling out; no date for others",
+ "means": "If you follow a lot of channels, they can leave your chat list and sit in one feed. Channels can also reach people who don't follow them.",
+ "todo": "Update Telegram, and if you have Premium, look for the News tab. Without Premium there's nothing to do yet.",
+ "thumb_words": "TELEGRAM ADDS A NEWS FEED"
 }

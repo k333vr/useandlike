@@ -2,12 +2,11 @@
  "slug": "google-favorites-search-discover",
  "date": "2026-12-01",
  "added": "2026-12-02",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "topic": "Google",
- "tag": "Quick",
- "head": "Google Favorites lets you follow sites across Search, AI Mode and Discover",
- "dek": "Google's new Favorites puts the sites and creators you pick higher in Top Stories, AI Overviews, AI Mode and the Discover feed. It merges Preferred Sources and Discover's Follow, and your existing ones become Favorites automatically.",
- "quick": true,
+ "tag": "New feature",
+ "head": "Google Favorites: follow your sites in Search, AI Mode and Discover",
+ "dek": "Google Favorites lets you mark publishers and creators you like so their stories show up higher in Search's Top Stories, AI Overviews, AI Mode and the Discover feed. It joins Preferred Sources and Discover's Follow into one feature.",
  "apps": [
   "Google Search",
   "Google Discover"
@@ -19,6 +18,11 @@
   }
  ],
  "item": 207776,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "Sites you already follow in Discover or picked as Preferred Sources become Favorites by themselves. A favourite carries a blue check mark and a label. Google says use of Preferred Sources grew more than seven times this year and people are twice as likely to click those sites. 9to5Google gives no rollout date or country list for Favorites.",
+ "where": "Google Search, AI Mode and Discover; rollout dates not given",
+ "means": "If you've picked favourite news sites in Google before, they now follow you into AI answers and Discover too, with nothing to set up again.",
+ "todo": "Nothing to do: your Preferred Sources and Discover follows carry over by themselves.",
+ "thumb_words": "GOOGLE FAVORITES FOR YOUR SITES"
 }

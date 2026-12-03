@@ -4,20 +4,28 @@
  "added": "2026-12-03",
  "checked": "2026-12-03",
  "topic": "Privacy",
- "tag": "Quick",
- "head": "iOS 27.2 lets you confirm your age with a selfie",
- "dek": "Where Apple asks you to confirm you're an adult, iOS 27.2 can check your age from a selfie taken from four angles, which Apple says is deleted right after, 9to5Mac reports. Age checks may apply in Australia, Brazil, Singapore, South Korea, the UK and Texas, and the selfie option isn't offered everywhere.",
- "quick": true,
+ "tag": "Privacy",
+ "head": "iOS 27.2 age verification: confirm you're an adult with a selfie",
+ "dek": "With iOS 27.2 or later, iPhone owners asked to prove they're adults can do it with a selfie instead of a credit card or ID, where Apple offers the option. Apple says the selfie is deleted right after the check and isn't kept in any form.",
  "apps": [
   "iOS"
  ],
  "sources": [
+  {
+   "name": "Apple Support",
+   "url": "https://support.apple.com/en-us/149095"
+  },
   {
    "name": "9to5Mac",
    "url": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie/"
   }
  ],
  "item": 218054,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "You move your head right, left, up and down so the phone captures four angles, and an age-estimation model guesses your age on the device and on Apple's Private Cloud Compute. Apple says nobody can see the selfie, not even Apple. Age checks may come up when you create an Apple Account, update software, download apps or change some settings, in places such as Australia, Brazil, Singapore, South Korea, the UK and Texas, 9to5Mac reports. Once you've confirmed, you aren't asked again.",
+ "where": "iPhone and iPad with iOS or iPadOS 27.2, where Apple offers the selfie option",
+ "means": "If your iPhone asks you to confirm your age, you no longer have to hand over a card number or scan your ID: a short selfie can do it.",
+ "todo": "When asked, pick the selfie option and tap Get Started. Use even light, take off a hat, mask or sunglasses, and keep only your face in the frame. If it fails, check you're online and try again, or use a credit card or ID.",
+ "thumb_words": "IPHONE AGE CHECK WITH A SELFIE"
 }

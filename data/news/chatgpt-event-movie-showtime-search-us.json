@@ -4,20 +4,28 @@
  "added": "2026-12-03",
  "checked": "2026-12-03",
  "topic": "AI",
- "tag": "Quick",
- "quick": true,
- "head": "ChatGPT can now find concerts and movie showtimes in the US",
- "dek": "US users can ask ChatGPT for live events through Ticketmaster and JamBase and for nearby showtimes through Fandango, with links to buy tickets on those sites. Some US accounts can also buy ChatGPT gift cards in Settings on the web and desktop app.",
+ "tag": "New feature",
+ "head": "ChatGPT movie showtimes and concert search arrive in the US",
+ "dek": "ChatGPT can now find live events such as concerts, sports, comedy and theater through Ticketmaster and JamBase, and nearby movie showtimes through Fandango. Both are rolling out gradually in the US, and tickets are still bought on those sites.",
  "apps": [
   "ChatGPT"
  ],
  "sources": [
+  {
+   "name": "OpenAI release notes",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
   {
    "name": "TestingCatalog",
    "url": "https://www.testingcatalog.com/chatgpt-adds-live-event-search-movie-showtimes-and-gift-cards/"
   }
  ],
  "item": 214775,
- "idea": "news",
- "traction": 21
+ "idea": "request",
+ "traction": 21,
+ "details": "Event search is for free and paid users, but not Team, Business or Enterprise accounts, and needs no Ticketmaster account; Ticketmaster results leave out fairs and festivals. Movie search works on Free, Go and Plus and without signing in, shows runtimes and ratings, and doesn't check seats. A result doesn't hold a ticket. Some US accounts can also buy ChatGPT gift cards under Settings on the web and desktop app; they're in dollars, don't expire, and work only for subscriptions and credits on ChatGPT's website, not through the App Store or Google Play.",
+ "where": "US, rolling out gradually; events from 30 November, movies and gift cards from 1 December",
+ "means": "If you're in the US, you can ask ChatGPT what's on near you and get a link to buy, but nothing is booked until you finish on Ticketmaster or Fandango.",
+ "todo": "Ask ChatGPT for events in your city or a venue, or for showtimes nearby, then follow the link to buy on the seller's site. If it doesn't work yet, it may not have reached your account.",
+ "thumb_words": "CHATGPT NOW FINDS MOVIE SHOWTIMES"
 }

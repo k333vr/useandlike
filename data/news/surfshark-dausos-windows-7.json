@@ -2,12 +2,11 @@
  "slug": "surfshark-dausos-windows-7",
  "date": "2026-12-01",
  "added": "2026-12-02",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "topic": "Security",
- "tag": "Quick",
- "head": "Surfshark's Dausos protocol now on Windows",
- "dek": "Surfshark 7.0.0 for Windows, out 1 December, adds the company's own Dausos VPN protocol, until now Mac-only, plus a screen that lists all protocols.",
- "quick": true,
+ "tag": "Update",
+ "head": "Surfshark Dausos protocol now on Windows in Surfshark 7.0",
+ "dek": "Surfshark 7.0.0 for Windows, released on 1 December, adds Dausos, the company's own VPN protocol that was only in the Mac app until now. The update also brings a new screen listing all protocols and a one-click way to add a dedicated IP.",
  "apps": [
   "Surfshark"
  ],
@@ -15,9 +14,18 @@
   {
    "name": "Surfshark Windows changelog",
    "url": "https://downloads.surfshark.com/windows/stable64/meta/windows-changelog.txt"
+  },
+  {
+   "name": "Surfshark Support",
+   "url": "https://support.surfshark.com/hc/en-us/articles/34333469217682"
   }
  ],
  "item": 208820,
- "idea": "news",
- "traction": 38
+ "idea": "request",
+ "traction": 38,
+ "details": "Surfshark says Dausos gives each connection its own tunnel and is built to stay secure against future quantum computers, and claims up to 30% faster connections; these are the company's claims. Dausos is still marked as a beta protocol, and Surfshark's help page says connection or speed problems may happen, with WireGuard or OpenVPN as the fallback. Surfshark says Cure53 audited the protocol. Version 7.0.0 also adds a way to join Surfshark's beta program in the app's settings.",
+ "where": "Surfshark app for Windows, version 7.0.0, out now",
+ "means": "If you use Surfshark on a Windows PC, you can now try its own protocol there; if a connection acts up, switching back to WireGuard is the safe choice.",
+ "todo": "Update the Surfshark app on Windows, then pick Dausos on the protocols screen in the VPN settings. If it won't connect, switch to WireGuard or OpenVPN or restart the app.",
+ "thumb_words": "SURFSHARK DAUSOS COMES TO WINDOWS"
 }

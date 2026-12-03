@@ -4,10 +4,9 @@
  "added": "2026-12-03",
  "checked": "2026-12-03",
  "topic": "Android",
- "tag": "Quick",
- "quick": true,
- "head": "Huawei's wide foldable Pura X Max gets a launch event outside China",
- "dek": "Huawei holds its \"Widen the Wow\" event in Istanbul on 10 December to take the Pura X Max, so far sold only in China, to more countries; which ones and the price aren't confirmed yet.",
+ "tag": "Heads-up",
+ "head": "Huawei Pura X Max global release: launch event in Istanbul on 10 December",
+ "dek": "Huawei takes its wide foldable Pura X Max, so far sold only in China, to more countries at a \"Widen the Wow\" event in Istanbul on 10 December, T3 reports. In the UAE, pre-orders open on 23 December, Gulf News reports.",
  "apps": [
   "Huawei"
  ],
@@ -15,9 +14,18 @@
   {
    "name": "T3",
    "url": "https://www.t3.com/tech/android-phones/huawei-plans-to-expand-its-iphone-duo-rival-to-other-regions-including-europe-the-age-of-the-wider-foldable-has-firmly-arrived"
+  },
+  {
+   "name": "Gulf News",
+   "url": "https://gulfnews.com/technology/huawei-pura-x-max-uae-launch-date-top-features-unveiled-pre-orders-from-december-23-price-coming-soon-1.500764374"
   }
  ],
  "item": 215251,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "The phone has a 7.7-inch inner screen and a 5.4-inch cover screen, is 5.2 mm thin open and weighs 229 grams, with a Kirin 9030 Pro chip, a 5,300 mAh battery, 66-watt wired and 50-watt wireless charging. It runs Huawei's own software without Google services. Prices outside China aren't set; Huawei's Middle East and Africa marketing chief told Gulf News the price will be competitive with the iPhone Duo. Which countries get it is not confirmed, and the battery may differ abroad.",
+ "where": "Event in Istanbul, 10 December; UAE pre-orders from 23 December; other countries not confirmed",
+ "means": "If you want a wide foldable but don't want an iPhone Duo, the Pura X Max may reach your country soon, but it comes without Google services.",
+ "todo": "Wait for the 10 December prices and country list, and check that the apps you need work without Google services before you buy.",
+ "thumb_words": "HUAWEI PURA X MAX GOES GLOBAL"
 }
