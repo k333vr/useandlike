@@ -1,0 +1,23 @@
+{
+ "slug": "windows-11-firewall-error-kb5127936",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Windows",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Windows 11 26H2 logs a firewall error at startup after KB5127936",
+ "dek": "After the 28 October preview update KB5127936, Windows 11 26H2 can log a Windows Firewall error (Event ID 2042) at startup, but Microsoft says the firewall still protects the PC and a fix will come in a later update. Separately, files synced with Autodesk Desktop Connector can download partly unreadable after November's update.",
+ "apps": [
+  "Windows 11"
+ ],
+ "sources": [
+  {
+   "name": "The Register",
+   "url": "https://www.theregister.com/os-platforms/2026/12/02/windows-updates-trigger-false-firewall-alarms-and-garble-autodesk-downloads/5313924"
+  }
+ ],
+ "item": 214679,
+ "idea": "news",
+ "traction": 0
+}

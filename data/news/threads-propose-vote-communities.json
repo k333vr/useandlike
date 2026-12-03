@@ -1,0 +1,23 @@
+{
+ "slug": "threads-propose-vote-communities",
+ "date": "2026-12-01",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Social",
+ "tag": "Quick",
+ "head": "Threads lets you propose new communities and vote on them",
+ "dek": "Anyone on Threads can now suggest a topic as a community and others can vote for it, with Meta reviewing each one before it goes live; the iPhone and Android apps also start suggesting communities in Search and the For You feed.",
+ "quick": true,
+ "apps": [
+  "Threads"
+ ],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/"
+  }
+ ],
+ "item": 208406,
+ "idea": "news",
+ "traction": 0
+}

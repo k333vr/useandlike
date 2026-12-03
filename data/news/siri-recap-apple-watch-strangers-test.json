@@ -1,0 +1,24 @@
+{
+ "slug": "siri-recap-apple-watch-strangers-test",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Privacy",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Siri Recap on Apple Watch summed up strangers' talk in a 404 Media test",
+ "dek": "404 Media reporter Joseph Cox found that Siri Recap on the new Apple Watch transcribed and summarised a chat with a barista who didn't know, and talks of other cafe guests he wasn't part of. The summaries showed up on the Watch and iPhone about ten minutes later.",
+ "apps": [
+  "Apple Watch",
+  "Siri"
+ ],
+ "sources": [
+  {
+   "name": "404 Media",
+   "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/"
+  }
+ ],
+ "item": 215235,
+ "idea": "news",
+ "traction": 0
+}

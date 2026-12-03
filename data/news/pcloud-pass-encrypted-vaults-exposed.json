@@ -1,0 +1,28 @@
+{
+ "slug": "pcloud-pass-encrypted-vaults-exposed",
+ "date": "2026-11-30",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Security",
+ "tag": "Safety",
+ "category": "VPN & Privacy",
+ "head": "pCloud Pass hack: attackers saw encrypted copies of password vaults",
+ "dek": "pCloud now says the attackers behind last week's pCloud Pass breach could see users' email addresses and fully encrypted copies of their Pass data, which holds passwords, card details and notes. It first said only some email addresses were exposed.",
+ "details": "pCloud says the data can't be read without each user's master password, and that master passwords weren't exposed because it doesn't receive or store them. It says only pCloud Pass was hit, not its cloud storage. It hasn't said how many users are affected or whether the encrypted data was downloaded.",
+ "where": "pCloud Pass users; pCloud cloud storage not affected, the company says",
+ "means": "If you use pCloud Pass, an attacker may hold a locked copy of your vault, so its safety depends on how strong your master password is.",
+ "todo": "Watch for phishing emails that pretend to be pCloud and don't tap links in them. If your master password is short or used anywhere else, change it, and change the passwords of your most important accounts, starting with email and banking.",
+ "apps": [
+  "pCloud"
+ ],
+ "sources": [
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
+  }
+ ],
+ "item": 218318,
+ "idea": "news",
+ "traction": 15,
+ "thumb_words": "PCLOUD PASS VAULTS EXPOSED"
+}

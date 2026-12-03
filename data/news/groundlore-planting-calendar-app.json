@@ -1,0 +1,27 @@
+{
+ "slug": "groundlore-planting-calendar-app",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Home",
+ "tag": "New app",
+ "head": "Groundlore gardening app tells you what to plant by ZIP code",
+ "dek": "Groundlore: Plants & Gardening is a new 3 dollar iPhone app that tells you what to start, sow and harvest each month for your part of the United States, from your ZIP code or state. It came out on 1 December and was #39 among paid Reference apps on the US App Store on 2 December.",
+ "details": "It's made by Girish Kumar Krishnan. The app places you in one of 205 growing regions and works out planting windows from average frost dates and the USDA hardiness zone, with a year calendar for 215 vegetables, herbs, fruits and flowers, companion planting, pruning times, pests and native plants. You can log what you planted to get a harvest estimate and optional reminders, and notes come back the next year. All data is built in and works offline; the listing says there's no account, no ads and no tracking.",
+ "where": "iPhone, App Store, 3 dollars, US only",
+ "means": "If you grow vegetables or flowers in the US, you get a planting calendar for your own area instead of general advice that may not fit your frost dates.",
+ "todo": "The dates are estimates from average frost dates, so check the forecast before you put tender plants outside.",
+ "thumb_words": "WHAT TO PLANT, BY ZIP CODE",
+ "apps": [
+  "Groundlore: Plants & Gardening"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/groundlore-plants-gardening/id6840731194"
+  }
+ ],
+ "item": 219436,
+ "idea": "newcomer",
+ "traction": 0
+}

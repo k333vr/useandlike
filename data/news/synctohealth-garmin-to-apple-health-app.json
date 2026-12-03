@@ -1,0 +1,29 @@
+{
+ "slug": "synctohealth-garmin-to-apple-health-app",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "Garmin to Apple Health sync: SyncToHealth imports full workouts",
+ "dek": "SyncToHealth is a $9.99 iPhone app that copies your Garmin Connect activities into Apple Health with the whole recording, such as the route, every heart-rate sample, power and cadence. It was #81 among paid Health & Fitness apps on the US App Store on 2 December.",
+ "details": "You create a Personal API key on the Garmin Connect website and add it in the app; it then imports the last 30 days and each new activity, while manual activities are skipped. It also takes FIT files shared from the Garmin Connect app, the Bosch Flow e-bike app, a Garmin account export or a watched iCloud folder, and it doesn't create duplicates. There's no account and no server: files are read on the phone. It's a one-time purchase with no subscription or in-app purchases, needs iOS 27 and is made by Ricardo Dantas Goncalves.",
+ "where": "iPhone with iOS 27, $9.99 once, App Store",
+ "means": "If you train with a Garmin watch but keep your health data in Apple Health, this app brings over the full workout instead of a summary.",
+ "todo": "Check that your watch's activities are in Garmin Connect and that you can create a Personal API key there before you buy.",
+ "apps": [
+  "SyncToHealth",
+  "Garmin Connect",
+  "Apple Health"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/synctohealth/id6815667407"
+  }
+ ],
+ "item": 219420,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "GARMIN WORKOUTS INTO APPLE HEALTH"
+}

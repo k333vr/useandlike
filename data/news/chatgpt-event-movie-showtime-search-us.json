@@ -1,0 +1,23 @@
+{
+ "slug": "chatgpt-event-movie-showtime-search-us",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "ChatGPT can now find concerts and movie showtimes in the US",
+ "dek": "US users can ask ChatGPT for live events through Ticketmaster and JamBase and for nearby showtimes through Fandango, with links to buy tickets on those sites. Some US accounts can also buy ChatGPT gift cards in Settings on the web and desktop app.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/chatgpt-adds-live-event-search-movie-showtimes-and-gift-cards/"
+  }
+ ],
+ "item": 214775,
+ "idea": "news",
+ "traction": 21
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "google-calculator-currency-unit-converter",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Google",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Google Calculator 10.0 adds currency and unit conversion on Android",
+ "dek": "Version 10.0 of Google's Calculator app is rolling out on Android with a Unit conversion mode next to Basic and Scientific: more than 130 currencies with Google Finance rates, plus length, weight, temperature, speed, data and other units.",
+ "apps": [
+  "Google Calculator"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/02/google-calculator-10-0-convert/"
+  }
+ ],
+ "item": 217212,
+ "idea": "news",
+ "traction": 0
+}

@@ -1,0 +1,36 @@
+{
+ "slug": "facebook-messenger-apple-carplay-app",
+ "date": "2026-12-01",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Messaging",
+ "tag": "New feature",
+ "head": "Facebook Messenger on Apple CarPlay: chats and calls on your car screen",
+ "dek": "Messenger now shows up on CarPlay with a Chats tab and a Calls tab, so you can hear new messages read out and answer by voice through Siri. It came with Messenger version 589.0.0 for iPhone.",
+ "details": "The Chats tab lists recent conversations and has a New message button; the Calls tab shows your call history and lets you place calls. Siri reads incoming messages aloud one at a time, and reads your dictated reply back before you send it. Meta's WhatsApp has worked with CarPlay since 2018 and Meta AI since August.",
+ "where": "iPhone with CarPlay, Messenger 589.0.0 or later",
+ "means": "If you use Messenger and drive with CarPlay, you can keep up with chats without picking up your phone.",
+ "todo": "Update Messenger from the App Store and allow it to use Siri; the Messenger icon then appears on your CarPlay screen.",
+ "apps": [
+  "Messenger",
+  "CarPlay"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/01/apple-carplay-now-supports-metas-facebook-messenger-app/"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/02/facebook-messenger-now-works-with-apple-carplay/"
+  },
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2333368/facebook-adds-messenger-support-to-carplay/"
+  }
+ ],
+ "item": 209191,
+ "idea": "news",
+ "traction": 29,
+ "thumb_words": "MESSENGER COMES TO CARPLAY"
+}

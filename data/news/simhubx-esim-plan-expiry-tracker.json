@@ -1,0 +1,27 @@
+{
+ "slug": "simhubx-esim-plan-expiry-tracker",
+ "date": "2026-12-01",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "SIMHubX: eSIM tracker app that warns before plans and subscriptions expire",
+ "dek": "SIMHubX is a new $1.99 iPhone and iPad app that keeps your eSIMs, phone plans and paid subscriptions in one list and reminds you before any of them runs out. It was #57 among paid Utilities apps on the US App Store on 2 December.",
+ "details": "You add an eSIM by scanning its QR code, from a photo or by hand, and each card shows the carrier, country, number, price and expiry date. Reminders come as notifications, with email and Telegram alerts as options, and it can track numbers that need a top-up now and then to stay alive. The listing says your data stays on the phone with no account, with optional manual iCloud sync, and that the app doesn't sell or install eSIMs. It's made by SIMKIT LTD and came out on 1 December.",
+ "where": "iPhone and iPad, $1.99",
+ "means": "If you buy travel eSIMs or keep a second number alive, this shows in one place what runs out next.",
+ "todo": "Add the eSIM or number you'd lose first, such as one tied to your bank or messaging apps, and turn on its reminder.",
+ "thumb_words": "ESIM TRACKER WARNS BEFORE EXPIRY",
+ "apps": [
+  "SIMHubX"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/simhubx/id6840863423"
+  }
+ ],
+ "item": 219409,
+ "idea": "newcomer",
+ "traction": 0
+}

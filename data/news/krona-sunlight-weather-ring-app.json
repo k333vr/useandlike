@@ -1,0 +1,27 @@
+{
+ "slug": "krona-sunlight-weather-ring-app",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Weather",
+ "tag": "New app",
+ "head": "Krona Sunlight weather app shows the next 24 hours as one ring",
+ "dek": "Krona Sunlight is a new 4.99 dollar weather app for iPhone and Apple Watch that draws the next 24 hours as a ring: temperature inside, rain and snow outside. It came out on 1 December and was #34 among paid Weather apps on the US App Store on 2 December.",
+ "details": "It's made by Krona Werke. Three pages show temperature and rain, wind and gusts, and humidity and UV, with a three-day chart under each; you drag along the ring to read any hour, and the Apple Watch app has the same rings and complications. The one-time price uses Open-Meteo data updated every three hours, or your own OpenWeatherMap key; a Premium subscription with a 7-day free trial adds a forecast blended from several services, widgets and minute-by-minute rain alerts up to four hours ahead. Official weather warnings come on every plan, and the listing says there's no account, no ads and no tracking.",
+ "where": "iPhone and Apple Watch, App Store, 4.99 dollars, optional subscription",
+ "means": "If you check the weather several times a day, you can read the whole day at a glance on your wrist or Home Screen instead of scrolling an hourly list.",
+ "todo": "Note that widgets and rain alerts are part of the subscription, not the 4.99 dollar purchase.",
+ "thumb_words": "WEATHER AS ONE 24-HOUR RING",
+ "apps": [
+  "Krona Sunlight: Weather Ring"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/krona-sunlight-weather-ring/id6826720040"
+  }
+ ],
+ "item": 219430,
+ "idea": "newcomer",
+ "traction": 0
+}

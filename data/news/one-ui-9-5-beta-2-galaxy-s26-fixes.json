@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "tag": "Quick",
+ "quick": true,
+ "slug": "one-ui-9-5-beta-2-galaxy-s26-fixes",
+ "topic": "Android",
+ "head": "One UI 9.5 Beta 2 reaches Galaxy S26 phones with 10 fixes",
+ "dek": "Samsung's second One UI 9.5 beta for the Galaxy S26 series fixes 10 bugs, among them an Android Auto navigation error and Bluetooth problems with some devices; it is rolling out to beta testers, the US included.",
+ "apps": [
+  "One UI",
+  "Galaxy S26"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/02/samsungs-second-one-ui-9-5-beta-is-rolling-out-with-these-fixes/"
+  }
+ ],
+ "item": 214337,
+ "idea": "news",
+ "traction": 0
+}

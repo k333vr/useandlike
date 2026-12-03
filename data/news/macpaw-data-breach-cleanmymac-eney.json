@@ -1,0 +1,32 @@
+{
+ "slug": "macpaw-data-breach-cleanmymac-eney",
+ "date": "2026-12-01",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "MacPaw data breach: CleanMyMac customer emails and Eney chats taken",
+ "dek": "MacPaw, the maker of CleanMyMac, says attackers took email and IP addresses of some CleanMyMac customers and chats from the early beta of its Eney assistant. It found the break-in on 25 November and is contacting the people affected.",
+ "details": "A poisoned version of an open-source AI library, installed by one of MacPaw's internal tools on 21 October, stole an access key that the attackers used to copy many of its internal code repositories. Contact details from industry events and work data of MacPaw staff were also taken. MacPaw says it has no evidence that customer account databases, payment or license systems were reached, and no sign its apps were changed.",
+ "where": "Some CleanMyMac customers and early Eney beta users; MacPaw is emailing them",
+ "means": "If you use CleanMyMac or tried the Eney beta, your email address may be in attackers' hands, so expect phishing that looks like it comes from MacPaw.",
+ "todo": "Trust incident emails only from an @macpaw.com address, and never send a password or card details by email. Download MacPaw apps only from its own website, Setapp or the App Store. If you typed a password into an early Eney chat, change it.",
+ "apps": [
+  "CleanMyMac",
+  "Eney"
+ ],
+ "sources": [
+  {
+   "name": "MacPaw",
+   "url": "https://macpaw.com/news/security-incident-update"
+  },
+  {
+   "name": "dev.ua",
+   "url": "https://dev.ua/en/news/macpaw-vytik-danykh-1796222104"
+  }
+ ],
+ "item": 218913,
+ "idea": "news",
+ "traction": 11,
+ "thumb_words": "CLEANMYMAC MAKER HACKED"
+}

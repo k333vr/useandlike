@@ -1,0 +1,27 @@
+{
+ "slug": "guarantee-musician-invoicing-app",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Money",
+ "tag": "New app",
+ "head": "Guarantee is a $3.99 invoice app for musicians and gig workers",
+ "dek": "Guarantee lets musicians and other gig workers write and send an invoice from an iPhone or iPad and track who has paid, for a one-time $3.99. It came out on 1 December and was #88 among paid Business apps on the US App Store on 2 December.",
+ "details": "It has starter items for gigs, rehearsals, sessions, lessons, mileage and travel, templates, estimates that turn into invoices, discounts and two tax rates. Invoices go out as PDFs with your logo, with tap-to-pay links for PayPal, Venmo and Cash App, and you can attach a W-9 or a rider. It shows what's owed and paid, sends overdue reminders and exports CSV reports. There's no account, subscription or ads; data stays on your devices and in iCloud. A working bass player made it (BassEducation, LLC).",
+ "where": "iPhone and iPad, $3.99 once, App Store",
+ "means": "If you play gigs or do freelance work, you can bill a client from your phone right after the job without paying a monthly fee.",
+ "todo": "Add your payment methods once so they print on every invoice.",
+ "apps": [
+  "Guarantee: Musician Invoicing"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/guarantee-musician-invoicing/id6835672241"
+  }
+ ],
+ "item": 219432,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "INVOICE APP FOR MUSICIANS"
+}

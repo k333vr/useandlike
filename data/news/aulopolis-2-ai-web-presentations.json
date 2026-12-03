@@ -1,0 +1,23 @@
+{
+ "slug": "aulopolis-2-ai-web-presentations",
+ "date": "2026-12-01",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Aulopolis 2.0 turns a prompt into a web slide deck",
+ "dek": "The web app builds an interactive presentation from a text prompt and lets you put live websites, videos and forms into slides, shared by link. It has a free option and a paid Pro plan.",
+ "apps": [
+  "Aulopolis"
+ ],
+ "sources": [
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/aulopolis-slides"
+  }
+ ],
+ "item": 206450,
+ "idea": "newcomer",
+ "traction": 0
+}

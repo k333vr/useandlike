@@ -1,0 +1,27 @@
+{
+ "slug": "android-scam-protection-developer-options-calls",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Android scam protection update locks developer options during calls",
+ "dek": "Google is rolling out new Android protections against scams: you can't open developer options while you're on a call, and Advanced Protection gets an Expert features menu. On Pixel phones in the US, Call Screen can now ask callers sharper follow-up questions.",
+ "details": "The call rule extends an existing one that already stops you from turning off Google Play Protect during a call with an unknown contact. Instruction logging, USB protection and Wi-Fi protection move into the new Expert features menu, so they no longer switch on by themselves with Advanced Protection; Google plans to add more options there. Call Screen uses Gemini to answer incoming calls and filter spam, and it's meant to sound more conversational. Android Central reports Google timed it for the holidays, when scams aimed at shoppers and older relatives tend to rise.",
+ "where": "Android, rolling out now; the Call Screen change on Pixel in the US",
+ "means": "If a caller tells you to open hidden phone settings, Android now blocks that during the call, which takes away one trick scammers use to get into your phone.",
+ "todo": "Never change settings or install anything because a caller asks you to. If you look after a relative's phone, check the Expert features menu in Advanced Protection.",
+ "thumb_words": "ANDROID BLOCKS A SCAM CALL TRICK",
+ "apps": [
+  "Android"
+ ],
+ "sources": [
+  {
+   "name": "Android Central",
+   "url": "https://www.androidcentral.com/apps-software/android-os/google-is-cracking-down-on-ai-scams-with-its-latest-android-security-upgrade-which-includes-a-big-bonus-for-pixel-owners"
+  }
+ ],
+ "item": 214770,
+ "idea": "news",
+ "traction": 15
+}

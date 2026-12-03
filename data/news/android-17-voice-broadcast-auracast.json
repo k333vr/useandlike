@@ -1,0 +1,23 @@
+{
+ "slug": "android-17-voice-broadcast-auracast",
+ "date": "2026-12-01",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Android 17 voice broadcast streams your voice to Auracast earbuds",
+ "dek": "A Voice broadcast tile in Quick Settings on Android 17 QPR2 sends your voice from the phone's mic to nearby Auracast listeners, with an optional password; it's still in preview, Android Authority reports. It works on the Pixel 8 series and newer, except the Pixel 8a and 9a.",
+ "quick": true,
+ "apps": [
+  "Android"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/december-android-drop-auracast-voice-broadcast-preview-3741724/"
+  }
+ ],
+ "item": 209374,
+ "idea": "news",
+ "traction": 0
+}

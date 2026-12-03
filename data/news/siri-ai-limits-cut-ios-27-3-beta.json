@@ -1,0 +1,29 @@
+{
+ "slug": "siri-ai-limits-cut-ios-27-3-beta",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Apple",
+ "tag": "Leak",
+ "rumor": true,
+ "head": "Siri AI daily limit may drop to 20 requests in iOS 27.3",
+ "dek": "The iOS 27.3 beta cuts Siri AI's daily limit from 320 requests per device to 20 on free and 50 GB iCloud plans, according to numbers a developer known as pdfu shared on X. Apple hasn't published request counts, and the beta numbers could change before release.",
+ "details": "Bigger iCloud+ plans add a shared pool for every device on the account: up to 40 requests a day with 200 GB, 100 with 2 TB, 200 with 6 TB and 400 with 12 TB, so only the 12 TB plan tops the old 320 on one device. Image Playground, Clean Up, Extend and Reframe share 10 requests a day instead of 120, and cloud model actions in Shortcuts drop from 140 to 5. Everyday requests such as timers keep working after the limit, and limits reset around midnight. The EU, UK, Brazil and South Korea keep the iOS 27.2 limits, pdfu says.",
+ "where": "iOS 27.3 beta 2; US, Canada, Australia, Japan, India and other regions, not the EU or UK",
+ "means": "If you lean on Siri AI or Image Playground every day, you may run out far sooner once iOS 27.3 comes out, unless the numbers change.",
+ "todo": "Nothing to do yet. If you use the AI features heavily, check how much your iCloud+ plan adds before you pay for a bigger one, since these are beta numbers.",
+ "apps": [
+  "Siri",
+  "iOS 27"
+ ],
+ "sources": [
+  {
+   "name": "Cult of Mac",
+   "url": "https://www.cultofmac.com/news/siri-ai-daily-limits-ios-27-3-leak"
+  }
+ ],
+ "item": 212339,
+ "idea": "news",
+ "traction": 45,
+ "thumb_words": "SIRI AI LIMIT CUT TO 20 A DAY?"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "minitool-partition-wizard-14-windows",
+ "date": "2026-11-30",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Windows",
+ "tag": "Update",
+ "head": "MiniTool Partition Wizard 14: new design, dark theme, data recovery fixes",
+ "dek": "MiniTool released version 14 of Partition Wizard, its disk and partition tool for Windows, on 30 November. It brings a new layout, a dark theme and changes to file recovery.",
+ "details": "The main screen now splits into Partition Management, Disk Clone, Partition Recovery, Data Recovery and Duplicate Cleaner. The dark theme follows Windows at install and can be switched later. Space Analyzer can scan several partitions at once, and Data Recovery no longer lets you save recovered files onto the drive you're recovering from. Version 14 also fixes video preview crashes and wrong disk numbers seen in version 13.9.",
+ "where": "Windows, out now",
+ "means": "If you use Partition Wizard to clone a drive or get back lost files, the tools are easier to find and recovery is harder to get wrong.",
+ "todo": "Download version 14 from MiniTool's own site, and save recovered files to a different drive than the one you're scanning.",
+ "apps": [
+  "MiniTool Partition Wizard"
+ ],
+ "sources": [
+  {
+   "name": "MiniTool via PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/minitool-partition-wizard-14-new-ui-smarter-analysis--recovery-302953200.html"
+  }
+ ],
+ "item": 204946,
+ "idea": "news",
+ "traction": 18,
+ "thumb_words": "PARTITION WIZARD 14 IS OUT"
+}

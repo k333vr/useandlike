@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-01",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "tag": "Quick",
+ "quick": true,
+ "slug": "android-quick-settings-tiles-lock-screen",
+ "topic": "Security",
+ "head": "Android will make some Quick Settings tiles ask you to unlock first",
+ "dek": "With the December Android Drop, Google announced that you can make chosen Quick Settings tiles ask you to unlock the phone first, so a thief can't simply switch off Wi-Fi or mobile data; which tiles and phones get it isn't confirmed yet.",
+ "apps": [
+  "Android"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/android-quick-settings-lock-december-update-3741984/"
+  }
+ ],
+ "item": 213219,
+ "idea": "news",
+ "traction": 18
+}

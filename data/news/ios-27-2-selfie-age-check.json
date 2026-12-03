@@ -1,0 +1,23 @@
+{
+ "slug": "ios-27-2-selfie-age-check",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Privacy",
+ "tag": "Quick",
+ "head": "iOS 27.2 lets you confirm your age with a selfie",
+ "dek": "Where Apple asks you to confirm you're an adult, iOS 27.2 can check your age from a selfie taken from four angles, which Apple says is deleted right after, 9to5Mac reports. Age checks may apply in Australia, Brazil, Singapore, South Korea, the UK and Texas, and the selfie option isn't offered everywhere.",
+ "quick": true,
+ "apps": [
+  "iOS"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie/"
+  }
+ ],
+ "item": 218054,
+ "idea": "news",
+ "traction": 0
+}

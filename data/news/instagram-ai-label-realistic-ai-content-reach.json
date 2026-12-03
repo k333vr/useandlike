@@ -1,0 +1,32 @@
+{
+ "slug": "instagram-ai-label-realistic-ai-content-reach",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Social",
+ "tag": "Heads-up",
+ "head": "Instagram AI label now needed on realistic AI posts, or reach drops",
+ "dek": "From 2 December, Instagram stops recommending realistic AI photos, videos and audio that carry no AI label. Accounts that keep posting unlabeled AI content can lose recommendations for their whole profile.",
+ "details": "The rule covers anything people could mistake for a real photo, video or audio recording; cartoons, animation and minor AI edits don't need a label. Instagram also reads AI signals that tools write into files (C2PA and IPTC) and shows a notice before you post in Instagram or Edits. Instagram says the label itself doesn't lower reach. On Facebook, the \"AI creator\" label for Pages with AI-made people becomes \"AI-generated Page\", and Pages that skip it may reach fewer people, TechCrunch reports.",
+ "where": "Instagram worldwide, starting 2 December; Facebook Pages too",
+ "means": "If you post realistic AI images or videos without the label, fewer new people will see them. A label alone won't cost you reach.",
+ "todo": "Turn on the \"Add AI label\" option when you post realistic AI content, and check your profile status for posts that need one. If Instagram flagged a real photo by mistake, ask for a review.",
+ "apps": [
+  "Instagram",
+  "Facebook"
+ ],
+ "sources": [
+  {
+   "name": "Instagram Creators blog",
+   "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+  }
+ ],
+ "item": 215871,
+ "idea": "news",
+ "traction": 40,
+ "thumb_words": "INSTAGRAM: LABEL AI OR LOSE REACH"
+}

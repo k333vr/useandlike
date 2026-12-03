@@ -1,0 +1,28 @@
+{
+ "slug": "paramount-plus-live-tv-guide-redesign",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Streaming",
+ "tag": "Update",
+ "head": "Paramount Plus live TV guide gets a Pluto TV-style grid on phones",
+ "dek": "The Paramount+ app for iPhone and Android now shows live TV in a grid guide like Pluto TV's, with channels down the side and schedules running across. It's rolling out in phases with new app versions.",
+ "details": "You can favorite channels so they show up higher, look at schedules more than a day ahead, restart a show that's on now from the beginning and jump to related on-demand titles where they exist. An on-now carousel and search are built in. Channels include CBS News 24/7 and CBS Sports HQ. Paramount+ and the free Pluto TV now run on shared app code but keep separate brands and libraries, Cord Cutters News reports.",
+ "where": "Paramount+ app on iPhone and Android, rolling out in phases",
+ "means": "If you watch live channels in the Paramount+ phone app, the guide will look different, and you can start a show you joined late from the top.",
+ "todo": "Update the Paramount+ app; the new guide arrives with the app update, not all at once. Star the channels you watch most.",
+ "apps": [
+  "Paramount+",
+  "Pluto TV"
+ ],
+ "sources": [
+  {
+   "name": "Cord Cutters News",
+   "url": "https://cordcuttersnews.com/paramount-pluto-tv-apps-continue-merging-together/"
+  }
+ ],
+ "item": 217019,
+ "idea": "news",
+ "traction": 0,
+ "thumb_words": "PARAMOUNT+ GETS A NEW LIVE GUIDE"
+}

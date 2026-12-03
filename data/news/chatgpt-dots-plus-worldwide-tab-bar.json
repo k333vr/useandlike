@@ -1,0 +1,27 @@
+{
+ "slug": "chatgpt-dots-plus-worldwide-tab-bar",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "AI",
+ "tag": "Big news",
+ "head": "ChatGPT dots for Plus users now worldwide, plus a new app tab bar",
+ "dek": "OpenAI's dots, proactive assistants that take on ongoing tasks for you, are now part of ChatGPT Plus, Pro, Business Standard and Business Premium plans around the world, including the EEA, the UK and Switzerland. The mobile app also gets a tab bar where you can pin the features you use and a new More tab.",
+ "details": "OpenAI says a dot learns your preferences and can, for example, flag a recurring bill that went up and look for a cheaper deal, spot a price drop on something you bought and start a refund or price-match request, or watch listings that fit your budget. It asks for your approval before buying anything or sending an email. Dots are included in those plans with temporarily extended usage, and work a dot starts in Codex or ChatGPT Work counts toward the plan's usage. You can reach your dot in ChatGPT, in Slack and by phone call in ChatGPT or Apple CarPlay; texting it over iMessage or RCS is for eligible Pro users only, and a dot email address and meeting help are still to come. Dots connect to email, calendar, Google Drive and apps such as Slack, and to partners such as OpenTable, Instacart, DoorDash and Walmart.",
+ "where": "Worldwide on ChatGPT Plus, Pro, Business Standard and Business Premium; Wallet checkout US only (Plus and Pro)",
+ "means": "If you pay for ChatGPT Plus, you now get an assistant that can keep an eye on bills, prices and other errands without you asking each time, and the app's bottom bar looks different.",
+ "todo": "Open the ChatGPT app, pin the features you use to the new tab bar, and look in the More tab for the rest. Check what your dot is allowed to do before connecting your email or calendar.",
+ "thumb_words": "CHATGPT DOTS NOW FOR ALL PLUS USERS",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "OpenAI",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+  }
+ ],
+ "item": 215729,
+ "idea": "news",
+ "traction": 18
+}

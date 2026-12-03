@@ -1,0 +1,28 @@
+{
+ "slug": "chrome-update-229-security-fixes-21-critical",
+ "date": "2026-12-01",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Chrome security update: 229 fixes, 21 critical, for Windows, Mac and Android",
+ "dek": "Google released a Chrome security update on 1 December with 229 fixes, 21 of them rated critical, the highest level. It's rolling out over the coming days and weeks on Windows, Mac, Linux and Android.",
+ "details": "The new versions are 158.0.8127.107 or .108 on Windows and Mac, 158.0.8127.107 on Linux and 158.0.8127.107 on Android through Google Play. Several of the critical fixes are in ANGLE, the part of Chrome that draws WebGL and other graphics, according to Malwarebytes, which explains that ANGLE runs in Chrome's graphics process, so flaws there can be chained with others to break out of the browser's sandbox. Malwarebytes doesn't say whether any of the flaws are being used in attacks.",
+ "where": "Windows, Mac, Linux and Android, rolling out from 1 December",
+ "means": "If you use Chrome, your browser has 21 serious holes that this update closes, so it's worth making sure you have it rather than waiting.",
+ "todo": "On a computer, open Chrome's three-dot menu, go to Help, then About Google Chrome, let it download and click Relaunch. On Android, update Chrome in Google Play. Chrome can lag behind if you never fully close it or an extension blocks the update.",
+ "thumb_words": "CHROME FIXES 21 CRITICAL FLAWS",
+ "apps": [
+  "Google Chrome"
+ ],
+ "category": "VPN & Privacy",
+ "sources": [
+  {
+   "name": "Malwarebytes",
+   "url": "https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update"
+  }
+ ],
+ "item": 215564,
+ "idea": "news",
+ "traction": 21
+}

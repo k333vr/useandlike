@@ -1,0 +1,27 @@
+{
+ "slug": "uber-motional-driverless-las-vegas",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Travel",
+ "tag": "Quick",
+ "head": "Uber in Las Vegas now matches riders with driverless Motional robotaxis",
+ "dek": "Motional's robotaxis on Uber in Las Vegas now run with nobody in the driver's seat, the company said on 2 December; they pick up on the Strip, downtown and in other shopping and dining areas. Since March they had a vehicle operator behind the wheel, and Uber lets riders switch to a regular ride when they're matched with one.",
+ "quick": true,
+ "apps": [
+  "Uber"
+ ],
+ "sources": [
+  {
+   "name": "Motional",
+   "url": "https://motional.com/news"
+  },
+  {
+   "name": "Uber",
+   "url": "https://www.uber.com/us/en/newsroom/motional-on-uber"
+  }
+ ],
+ "item": 215008,
+ "idea": "news",
+ "traction": 0
+}

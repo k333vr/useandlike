@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "tag": "Quick",
+ "quick": true,
+ "slug": "telegram-news-feed-premium-for-you",
+ "topic": "Messaging",
+ "head": "Telegram adds a News tab with For You channel picks, Premium first",
+ "dek": "Telegram's new News tab collects posts from the channels you follow and recommends others in a For You view; Premium subscribers in most countries get it first, with no date yet for everyone else.",
+ "apps": [
+  "Telegram"
+ ],
+ "sources": [
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/telegram-unveils-news-feed-with-for-you-recommendations/"
+  }
+ ],
+ "item": 215580,
+ "idea": "news",
+ "traction": 0
+}

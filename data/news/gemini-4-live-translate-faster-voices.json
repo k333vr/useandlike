@@ -1,0 +1,33 @@
+{
+ "slug": "gemini-4-live-translate-faster-voices",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "AI",
+ "tag": "Big news",
+ "head": "Gemini 4 Live: faster voice chats and Live Translate in 70+ languages",
+ "dek": "Google's new Gemini 4 Live model now runs Gemini Live in the Gemini app and starts answering in about 0.39 seconds, more than three times faster than the model before it. Its sister model, Gemini 4 Live Translate, starts translating in under two seconds across more than 70 languages in the Google Translate app.",
+ "details": "Google announced both models on 2 December. The Gemini app also adds voices with local accents from the US, UK, India, Indonesia, South Korea and Brazil. Search Live in Google Search gets Gemini 4 Live with visual answers over the coming weeks, worldwide. Live Translate also cuts out echo so it doesn't translate its own speaker, works with any headphones in the Translate app, and powers speech translation in Google Meet for eligible Google AI subscribers.",
+ "where": "Gemini app (Gemini Live) and Google Translate on Android and iPhone, worldwide; Search Live over the coming weeks",
+ "means": "If you talk to Gemini Live or use Translate's conversation mode, replies should start sooner, and you can pick a voice with a local accent.",
+ "todo": "Update the Gemini and Google Translate apps, then start a voice chat in Gemini Live or a conversation in Translate.",
+ "thumb_words": "GEMINI LIVE GETS 3X FASTER",
+ "apps": [
+  "Gemini",
+  "Google Translate"
+ ],
+ "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  {
+   "name": "MobileSyrup",
+   "url": "https://mobilesyrup.com/2026/12/02/google-introduces-gemini-4-live-and-faster-translation/"
+  }
+ ],
+ "item": 216148,
+ "items": [217616],
+ "idea": "news",
+ "traction": 50
+}

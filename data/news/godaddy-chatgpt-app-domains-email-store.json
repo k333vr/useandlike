@@ -1,0 +1,24 @@
+{
+ "slug": "godaddy-chatgpt-app-domains-email-store",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "GoDaddy's ChatGPT app now handles domains, business email and store orders",
+ "dek": "GoDaddy's app inside ChatGPT, which used to only search for domain names, now adds domain registration, business email, web hosting and online store tasks such as stock levels, listings and orders, with more than 50 functions in all, TechRadar reports.",
+ "apps": [
+  "GoDaddy",
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "TechRadar",
+   "url": "https://www.techradar.com/pro/website-building/godaddy-want-users-to-turn-to-chatgpt-to-help-pick-a-new-domain-name"
+  }
+ ],
+ "item": 215874,
+ "idea": "news",
+ "traction": 15
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "android-17-custom-hues-theme-presets",
+ "date": "2026-12-01",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Android",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Android 17 December update adds a hue slider and colour presets",
+ "dek": "Wallpaper and style gets a slider for finer colour control and four presets (Neutral, Soft, Bright, Bold), and supported apps can switch between light and dark themes on their own. It rolls out to supported phones and tablets over the coming months.",
+ "apps": [
+  "Android"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/android-17-custom-hues-and-themes-3741751/"
+  }
+ ],
+ "item": 209919,
+ "idea": "news",
+ "traction": 0
+}

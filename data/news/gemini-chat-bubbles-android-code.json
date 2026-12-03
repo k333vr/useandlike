@@ -1,0 +1,24 @@
+{
+ "slug": "gemini-chat-bubbles-android-code",
+ "date": "2026-12-01",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Gemini may show answers in floating chat bubbles on Android",
+ "dek": "A Chat bubbles switch spotted by Android Authority in the Google app's code would put Gemini's replies in a floating bubble you can open over other apps to ask follow-ups. It's work in progress and Google hasn't confirmed it.",
+ "quick": true,
+ "rumor": true,
+ "apps": [
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/gemini-responses-floating-chat-bubbles-apk-teardown-3741987/"
+  }
+ ],
+ "item": 213305,
+ "idea": "news",
+ "traction": 0
+}

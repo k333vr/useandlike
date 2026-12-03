@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "tag": "Quick",
+ "quick": true,
+ "slug": "cocomusic-ai-songs-text-lyrics-image",
+ "topic": "AI",
+ "head": "CocoMusic makes AI songs from a prompt, your lyrics or a picture",
+ "dek": "CocoMusic, featured on BetaList on 2 December, generates songs and instrumentals with AI and lets you remix, extend or split parts; signing up is free with monthly credits, while downloads and commercial use need a paid plan.",
+ "apps": [
+  "CocoMusic"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/cocomusic"
+  }
+ ],
+ "item": 216147,
+ "idea": "newcomer",
+ "traction": 0
+}

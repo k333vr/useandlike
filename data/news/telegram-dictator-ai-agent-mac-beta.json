@@ -1,0 +1,23 @@
+{
+ "slug": "telegram-dictator-ai-agent-mac-beta",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Telegram releases Dictator, an AI agent for Mac, in beta",
+ "dek": "Telegram released Dictator in beta for Macs with Apple silicon and macOS 14 or later: an AI agent you chat with in Telegram's AI Assistant tab, with templates such as call notes and translation, your own AI provider's key or a model on your Mac.",
+ "quick": true,
+ "apps": [
+  "Telegram"
+ ],
+ "sources": [
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/telegram-launches-dictator-ai-agent-in-beta-for-macos/"
+  }
+ ],
+ "item": 218537,
+ "idea": "news",
+ "traction": 0
+}

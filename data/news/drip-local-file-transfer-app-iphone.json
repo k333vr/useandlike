@@ -1,0 +1,27 @@
+{
+ "slug": "drip-local-file-transfer-app-iphone",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "DRIP LOCAL: transfer files from iPhone to iPad without internet",
+ "dek": "DRIP LOCAL is a new $1.99 app that sends photos and files straight between your own iPhone and iPad over the same Wi-Fi network, with nothing uploaded to a server. It was at #65 in Utilities on the US App Store's paid chart on 2 December.",
+ "details": "Two devices find each other when DRIP is open on both; the first time, both show a six-digit code to confirm the pairing. Transfers are encrypted, and every file is checked on arrival before it lands in a DRIP folder in the Files app. It needs no account and works without an internet connection, but the app must be open on screen to receive, and some guest and public Wi-Fi networks block devices from seeing each other. The listing says the one purchase also covers the Mac; the maker is Kez Khou, and it came out on 30 November.",
+ "where": "iPhone and iPad with iOS 16 or later, App Store, $1.99 once",
+ "means": "If you move photos between your own Apple devices and don't want them going through a cloud service, this does it over your home network.",
+ "todo": "Install it on both devices, keep both on the same Wi-Fi, open DRIP on each and match the six-digit code. Photos keep any location data they already have, so remove it first if that matters.",
+ "thumb_words": "DRIP LOCAL: FILES WITHOUT THE CLOUD",
+ "apps": [
+  "DRIP LOCAL"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/drip-local/id6835241786"
+  }
+ ],
+ "item": 219410,
+ "idea": "newcomer",
+ "traction": 0
+}

@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "tag": "Quick",
+ "quick": true,
+ "slug": "gemini-skills-from-past-chats-code",
+ "topic": "AI",
+ "rumor": true,
+ "head": "Gemini may soon make skills from your past chats on its own",
+ "dek": "Code in Google app version 17.80.13 points to Gemini turning repeated requests from your chat history into reusable skills, Android Authority found; Google hasn't confirmed it, and the feature couldn't be turned on yet.",
+ "apps": [
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/gemini-proactive-skill-creation-apk-teardown-3742039/"
+  }
+ ],
+ "item": 213835,
+ "idea": "news",
+ "traction": 0
+}

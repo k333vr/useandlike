@@ -1,0 +1,33 @@
+{
+ "slug": "opera-browser-connector-chatgpt-claude-tabs",
+ "date": "2026-12-02",
+ "added": "2026-12-03",
+ "checked": "2026-12-03",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Opera Browser Connector lets ChatGPT and Claude work with your tabs",
+ "dek": "Opera One on desktop has a new Browser Connector that lets ChatGPT or Claude list your open tabs, read pages, take tab screenshots and open new pages. Opera announced it on 2 December; it is free, optional and works with free ChatGPT and Claude accounts.",
+ "details": "Listing tabs, reading pages, screenshots and opening pages are switched on by default; searching your browsing history and closing tabs are off until you allow them. You need the latest Opera One, an Opera account and a ChatGPT or Claude account. It isn't on Opera's phone apps. PiunikaWeb's tester found it slow: ChatGPT took about 30 seconds to close 10 tabs he closed by hand in under five.",
+ "where": "Opera One on desktop, out now; not on mobile",
+ "means": "If you use Opera on a computer, you can ask ChatGPT or Claude to compare products or trips across your open tabs, but the assistant then sees what's on those pages.",
+ "todo": "To try it: update Opera One, go to Settings > Opera AI, click Install next to Browser Connector, sign in to your Opera account, choose ChatGPT or Claude and approve the connection. Change what the assistant may do under Settings > Opera AI > Browser Connector.",
+ "apps": [
+  "Opera",
+  "ChatGPT",
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "Opera blog",
+   "url": "https://blogs.opera.com/news/2026/12/connecting-chatgpt-and-claude-to-opera-7-ways-to-help-your-everyday-browsing/"
+  },
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/02/opera-now-lets-chatgpt-claude-work-directly-with-open-tabs/"
+  }
+ ],
+ "item": 214985,
+ "idea": "news",
+ "traction": 21,
+ "thumb_words": "OPERA LETS CHATGPT USE YOUR TABS"
+}
