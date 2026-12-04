@@ -4,12 +4,12 @@
  "added": "2026-12-04",
  "checked": "2026-12-04",
  "topic": "Social",
- "tag": "Quick",
- "head": "Meta promises Canada easier Facebook account recovery",
- "dek": "After 60 complaints from locked-out users, Meta told Canada's privacy commissioner it will make reasonable efforts to help people get hacked or suspended accounts back, ask for less information and make appeals easier.",
- "quick": true,
+ "tag": "Update",
+ "head": "Facebook account recovery: Meta promises Canadians easier appeals",
+ "dek": "Meta told Canada's privacy commissioner it will make reasonable efforts to help people get hacked or suspended Facebook and Instagram accounts back. It also says appeals are now easier and ask for less information.",
  "apps": [
-  "Facebook"
+  "Facebook",
+  "Instagram"
  ],
  "sources": [
   {
@@ -18,6 +18,11 @@
   }
  ],
  "item": 225264,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "The commissioner had received 60 complaints from people locked out of their accounts. Some said they couldn't reach a person after a hack, lost their photos and messages, or got no clear answer about a disabled account. Meta signed the commitment, called an undertaking, in California a week before it was announced on 3 December. The commissioner can reopen the investigation if Meta doesn't keep it; no dates for the changes were given.",
+ "where": "Canada; Facebook and Instagram accounts, no dates given",
+ "means": "If you're in Canada and locked out of a hacked or suspended account, Meta has now promised the privacy commissioner to try harder to help you get it back.",
+ "todo": "If you're locked out of a hacked or suspended account in Canada, try Meta's appeal again: it should now ask for less information than before.",
+ "thumb_words": "META: EASIER FACEBOOK RECOVERY"
 }

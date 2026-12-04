@@ -217,7 +217,7 @@
   "id": 967040652,
   "store_name": "Affirm: Buy now, pay over time",
   "developer": "Affirm, Inc.",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/20/26/17202658-6c8b-528f-3996-12ee161ce106/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/25/12/a025124e-94e7-b242-9a73-16b10875df8a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Afterpay": {
@@ -331,7 +331,7 @@
   "id": 966460837,
   "store_name": "Alfred Camera: Home Security",
   "developer": "Alfred Systems Inc.",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/f7/87/74f787a5-3226-09e1-d89c-196bc11db81c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/23/de/6223deb3-f09c-fde2-9477-e30388645008/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Alfred: Local AI": {
@@ -2585,7 +2585,7 @@
   "note": "picked automatically: check it"
  },
  "E-ZPass": {
-  "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
+  "note": "left as a letter: the closest App Store app, E-ZPass DE by TransCore, may be another app. Pick one here if you know the right one"
  },
  "each.place": {
   "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
@@ -2598,7 +2598,7 @@
   "id": 6502012127,
   "store_name": "earnify",
   "developer": "BP North America",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/a0/82/0fa08257-9f0a-4c61-5f75-dd3c756956eb/AppIcon-US-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/27/06/38270676-7065-2cd1-28a9-3b280d4b8a79/AppIcon-US-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Ears Up": {
@@ -2775,7 +2775,7 @@
   "id": 886492891,
   "store_name": "ExpressVPN · Secure & Fast VPN",
   "developer": "Express VPN",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/1a/52/721a52d1-b86b-c680-631a-f47fa766ce40/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/09/7f/53097fec-0a7a-af15-f6fc-a44c95d11c83/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Eyes Down": {
@@ -3019,9 +3019,9 @@
   "color": "#d9a840",
   "v": "22dbb21c",
   "id": 6818168418,
-  "store_name": "Flipcorder: Retro Camcorder",
+  "store_name": "Flipcorder: VHS Camcorder",
   "developer": "Lotus Apps, LLC",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/01/5f/33015faa-a563-c088-282d-d9f92c29b915/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/75/c9/5b75c98b-39b5-3ffc-6bab-c61daec4bc91/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Flipcorder: Retro Camcorder": {
@@ -3030,9 +3030,9 @@
   "color": "#d9a840",
   "v": "22dbb21c",
   "id": 6818168418,
-  "store_name": "Flipcorder: Retro Camcorder",
+  "store_name": "Flipcorder: VHS Camcorder",
   "developer": "Lotus Apps, LLC",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/01/5f/33015faa-a563-c088-282d-d9f92c29b915/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/75/c9/5b75c98b-39b5-3ffc-6bab-c61daec4bc91/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Flit": {
@@ -3659,7 +3659,7 @@
   "id": 6737527615,
   "store_name": "Gemini Notebook",
   "developer": "Google",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/9e/16/299e1606-fdfa-4de6-eb7f-3405261553c8/gemini_notebook_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/16/a8/e816a8b5-1175-63a9-3d33-f4466e2a4b21/gemini_notebook_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Get There! Virtual Walks": {
@@ -6500,12 +6500,12 @@
  "Notes from the Field": {
   "source": "appstore",
   "file": "img/apps/notes-from-the-field.webp",
-  "color": "#774422",
-  "v": "4993abfb",
+  "color": "#86401a",
+  "v": "55ed1a66",
   "id": 6819523307,
   "store_name": "Notes from the Field",
   "developer": "OFF-GRID SMART LAB LLC",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/59/81/6e598183-a8dd-21a0-30a6-fc278d50cd76/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/09/99/e5099927-9a86-b9cd-737d-b7d09a47f32c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Nothing": {
@@ -7900,7 +7900,15 @@
   "note": "picked automatically: check it"
  },
  "Restock: Grocery Forecast": {
-  "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
+  "source": "appstore",
+  "file": "img/apps/restock-grocery-forecast.webp",
+  "color": "#2d6c3e",
+  "v": "53488fc9",
+  "id": 6838863255,
+  "store_name": "Restock: Grocery Forecast",
+  "developer": "Hawat Labs LLC",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/f6/3f/d7f63fef-59a3-d050-1501-d17b119e4072/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
  },
  "RetroArch": {
   "source": "appstore",
@@ -8370,7 +8378,7 @@
   "id": 1663047912,
   "store_name": "Screens 5: VNC Remote Desktop",
   "developer": "Edovia Inc.",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/9b/25/eb9b2515-3502-e737-753b-7218cbfc4bdf/AppIcon-iOS-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/60/3e/91603e3f-e961-82be-3322-6119984bc163/AppIcon-iOS-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "SeaStatus": {
@@ -9210,7 +9218,7 @@
   "id": 1391782046,
   "store_name": "Surfshark VPN: Fast & Private",
   "developer": "SURFSHARK LTD",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/bf/4e/47bf4ef1-9ca5-825b-10e3-706665e05784/iOS_AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/2a/53/4d2a53e6-e638-52a3-d8e3-2c40bcbdb9aa/iOS_AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Sweetgreen": {
@@ -9622,9 +9630,9 @@
   "color": "#a29176",
   "v": "32e35c1b",
   "id": 6818804647,
-  "store_name": "Tracery: AR Drawing & Tracing",
+  "store_name": "Tracery: Trace & Sketch",
   "developer": "Hiroaki Tajima",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/a9/7d/ada97d15-fccd-c0ec-5f80-1d9bd6739ae6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/2d/15/382d1568-ab85-ace2-07e3-1047e81a1829/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Tracery: AR Trace & Draw": {
@@ -9973,7 +9981,7 @@
   "id": 588013838,
   "store_name": "VSCO: Photo & Video Editor",
   "developer": "Visual Supply Company",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/b8/9a/5cb89a70-c6a2-8785-e22a-efaabb9401a0/app-icon-production-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/5b/65/5f5b6542-685f-a5f5-f6ed-204111e59b4d/app-icon-production-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "VU303": {
@@ -10130,7 +10138,7 @@
   "id": 6837460306,
   "store_name": "WaveCast Podcast Player",
   "developer": "Stephen Robles",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/5e/dc/ae5edcba-8df7-e785-24fe-c7ca899e9720/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/15/ef/9215ef56-2848-a76f-98a6-d53637f7531b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "WAY: COLOR YOUR WAY": {
@@ -10630,7 +10638,7 @@
   "id": 888530356,
   "store_name": "YouTube Studio",
   "developer": "Google",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/20/9f/48209f77-39f6-1de6-66fb-b6d233d6033c/logo_youtube_studio_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/a7/f8/a3a7f84a-764a-1d7e-fedf-87ff9909a0dd/logo_youtube_studio_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "YouTube TV": {
@@ -10726,7 +10734,7 @@
   "id": 1588801295,
   "store_name": "Zoox",
   "developer": "Zoox Inc.",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/15/0a/f8150ac7-a802-3358-db2c-312114b65854/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/da/27/ceda2702-a56e-c319-4db0-bc251ee8c6d9/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "¡Hola Ola!": {

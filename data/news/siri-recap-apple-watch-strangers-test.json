@@ -2,12 +2,15 @@
  "slug": "siri-recap-apple-watch-strangers-test",
  "date": "2026-12-02",
  "added": "2026-12-03",
- "checked": "2026-12-03",
+ "checked": "2026-12-04",
  "topic": "Privacy",
- "tag": "Quick",
- "quick": true,
- "head": "Siri Recap on Apple Watch summed up strangers' talk in a 404 Media test",
- "dek": "404 Media reporter Joseph Cox found that Siri Recap on the new Apple Watch transcribed and summarised a chat with a barista who didn't know, and talks of other cafe guests he wasn't part of. The summaries showed up on the Watch and iPhone about ten minutes later.",
+ "tag": "Privacy",
+ "head": "Siri Recap on Apple Watch summed up strangers' chats in a 404 Media test",
+ "dek": "A 404 Media reporter wore an Apple Watch with Siri Recap to a cafe, and it summed up his chat with a barista who didn't know it was listening, plus talks between other guests he wasn't part of. The summaries reached his Watch and iPhone about ten minutes later.",
+ "details": "Siri Recap takes notes on conversations through the day and turns them into short AI summaries, not transcripts. Apple's support page says no audio is stored, speakers aren't named, it favours the conversation you're in, and summaries may be incomplete or wrong. Reporter Joseph Cox says the summaries also covered other guests' holiday plans and a group of friends who had been drinking. It works on Apple Watch Series 12 and Ultra 4 with watchOS 27.3, in beta, in English, for adults only.",
+ "where": "Apple Watch Series 12 and Ultra 4, watchOS 27.3 beta, English; not in the EU or China at first",
+ "means": "If you wear one of the new watches, Siri Recap may pick up people near you who never agreed to it. If someone near you wears one, your chat may end up in their summary.",
+ "todo": "Siri Recap is off unless you turn it on. If you use it, set a schedule in the Watch app on your iPhone (for example only at work) or switch it off in Control Center in cafes and other shared places. Delete summaries you don't want in the Siri app's Recaps tab.",
  "apps": [
   "Apple Watch",
   "Siri"
@@ -16,10 +19,17 @@
   {
    "name": "404 Media",
    "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/"
+  },
+  {
+   "name": "Apple Support",
+   "url": "https://support.apple.com/148354"
   }
  ],
+ "thumb_words": "SIRI RECAP HEARD STRANGERS",
  "item": 215235,
- "items": [221656],
- "idea": "news",
+ "items": [
+  221656
+ ],
+ "idea": "request",
  "traction": 0
 }

@@ -4,10 +4,9 @@
  "added": "2026-12-04",
  "checked": "2026-12-04",
  "topic": "Android",
- "tag": "Quick",
- "head": "Android's Tap to Share reaches more phones, Samsung 'coming soon'",
- "dek": "Google's updated Tap to Share support list adds the Xiaomi 18 Pro and Pro Max, Oppo Find X10 phones and the Motorola Signature 27 next to Pixel 6 and later. No Samsung phone is on it yet; Google says Samsung support is coming soon.",
- "quick": true,
+ "tag": "New feature",
+ "head": "Android Tap to Share supported phones grow, Samsung still coming soon",
+ "dek": "Tap to Share, which sends contacts, photos and videos when two Android phones touch, now works on some Xiaomi, Oppo and Motorola phones besides Pixels. Samsung phones aren't on Google's list yet; Google says they're coming soon.",
  "apps": [
   "Android"
  ],
@@ -15,9 +14,22 @@
   {
    "name": "Tech Advisor",
    "url": "https://www.techadvisor.com/article/3304637/android-17-tap-to-share-rollout-doesnt-include-samsung-galaxy.html"
+  },
+  {
+   "name": "Digital Trends",
+   "url": "https://www.digitaltrends.com/phones/google-tap-to-share-xiaomi-oppo-motorola/"
+  },
+  {
+   "name": "Google",
+   "url": "https://blog.google/products-and-platforms/platforms/android/tap-to-share-android/"
   }
  ],
  "item": 222031,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "Google's list now has the Pixel 6 and later, the Xiaomi 18 Pro and 18 Pro Max, the Oppo Find X10 phones and the Motorola Signature 27. Google first named the Galaxy Z Fold 8, Fold 8 Ultra and Flip 8 when it launched the feature on Pixels on 12 August. Google Photos now uses it too: with a photo or video open, bring another Android phone close to send it. Tech Advisor guesses Samsung support may come with One UI 9.5 in early 2027; Samsung hasn't given a date.",
+ "where": "Pixel 6 and later, Xiaomi 18 Pro, Oppo Find X10, Motorola Signature 27; Samsung later",
+ "means": "If you have one of these phones, you can swap contacts or send photos to another supported Android phone by holding them together. Samsung owners have to wait.",
+ "todo": "Turn on NFC in Settings (it's already on if you use tap to pay). Open the photo or tap Share, bring the phones together until you see the glow, and the other person accepts the transfer.",
+ "thumb_words": "TAP TO SHARE: MORE PHONES, NOT SAMSUNG"
 }

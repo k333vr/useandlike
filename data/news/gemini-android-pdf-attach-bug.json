@@ -4,10 +4,9 @@
  "added": "2026-12-04",
  "checked": "2026-12-04",
  "topic": "AI",
- "tag": "Quick",
- "quick": true,
- "head": "Some Gemini Android users can't attach PDFs in the app",
- "dek": "PDFs picked in Gemini's file picker don't attach for some Android users, Android Authority reports; clearing the Google app's cache helps for a short while, and sharing the PDF from the Files app or using Gemini on the web works.",
+ "tag": "Heads-up",
+ "head": "Gemini not uploading PDF files on Android for some users",
+ "dek": "On some Android phones, a PDF picked in the Gemini app's file picker never shows up in the chat, and no error appears, Android Authority reported on 3 December. Photos and screenshots still attach.",
  "apps": [
   "Gemini"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 223468,
- "idea": "news",
- "traction": 47
+ "idea": "request",
+ "traction": 47,
+ "details": "The first report on Google's support forum is from 1 December; Android Authority names a Pixel 10 and a HONOR Magic V6 among the affected phones. Other documents fail too, not only PDFs. The cause is unknown, and Google hadn't answered Android Authority's question when the story went up. Android Authority's own tests on Android and iPhone worked.",
+ "where": "Some Android phones, several brands; the cause is still unknown",
+ "means": "If a PDF or other document won't attach in Gemini on your Android phone, the problem is likely on Google's side, not your phone.",
+ "todo": "Open the PDF in your Files app and use Share to send it to Gemini, or use Gemini in a web browser. Clearing the Google app's cache helps for a short while, but the problem reportedly comes back.",
+ "thumb_words": "GEMINI WON'T ATTACH PDFS"
 }

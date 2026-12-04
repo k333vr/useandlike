@@ -4,10 +4,9 @@
  "added": "2026-12-04",
  "checked": "2026-12-04",
  "topic": "AI",
- "tag": "Quick",
- "head": "Copilot answers come to Windows 11 Search, off by default",
- "dek": "Microsoft plans to add Copilot answers to the new Windows 11 Search box later this year in select markets, only for people who switch it on, Windows Latest reports. The new Search itself reaches more PCs with the 8 December update.",
- "quick": true,
+ "tag": "Update",
+ "head": "Windows 11 new search bar: Copilot answers will be opt-in",
+ "dek": "Microsoft is bringing Copilot answers into the new Windows 11 Search box, but only for people who switch them on, starting in select markets later this year, Windows Latest reports. Copilot stays off by default.",
  "apps": [
   "Copilot",
   "Windows 11"
@@ -19,6 +18,11 @@
   }
  ],
  "item": 220361,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "With it on, Search shows short AI answers and can open the full Copilot app for a longer chat. It replaces the separate Ask Copilot taskbar box that testers got from 31 October 2025, which Microsoft paused on 14 August 2026 after feedback. The new Search finds files and apps on the PC and shows Bing web results, which you can turn off; Windows Latest expects it on more PCs with the 8 December update. Microsoft hasn't named the markets.",
+ "where": "Windows 11; new Search with the 8 December update, Copilot answers opt-in in select markets later this year",
+ "means": "If you don't want AI in your Windows search, you don't have to do anything: Copilot answers only appear if you turn them on.",
+ "todo": "Nothing to do for Copilot: leave it off and it stays off. When the new Search reaches your PC, which may happen with the 8 December update, you can switch off its web results if you only want your own files and apps.",
+ "thumb_words": "COPILOT IN WINDOWS SEARCH: OPT-IN"
 }

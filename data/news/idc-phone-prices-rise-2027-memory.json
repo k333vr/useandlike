@@ -4,10 +4,9 @@
  "added": "2026-12-04",
  "checked": "2026-12-04",
  "topic": "Android",
- "tag": "Quick",
- "head": "IDC expects phone prices to rise 10-30% in 2027",
- "dek": "Research firm IDC expects major phone brands to raise prices by 10 to 30 percent in 2027 because of the memory shortage, with the average phone price up 16.5 percent to 682 dollars, Android Central reports. About 100 million phones under 200 dollars could disappear, mostly Android.",
- "quick": true,
+ "tag": "Price change",
+ "head": "Phone price increase in 2027: IDC expects 10-30% hikes",
+ "dek": "Research firm IDC expects every major phone brand to raise prices by 10 to 30 percent in 2027 because of the memory chip shortage, Android Central reported on 3 December.",
  "apps": [
   "Android"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 225596,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "IDC puts the average phone price at 682 dollars in 2027, up 16.5 percent. About 100 million phones under 200 dollars could disappear, with Android hit hardest. IDC now expects memory supply to recover in 2028, not 2027, with a real turnaround not before the second half of 2028. Other parts, such as phone chips, are getting more expensive too.",
+ "where": "Worldwide, all major brands, through 2027 (a forecast, not set prices)",
+ "means": "If you plan to buy a new phone, especially a cheap Android phone, 2027 models may cost more than this year's, and there may be fewer phones under 200 dollars.",
+ "todo": "Nothing you must do. If you already planned to replace your phone soon, compare today's prices before next year's models come out.",
+ "thumb_words": "PHONE PRICES UP 10-30% IN 2027"
 }
