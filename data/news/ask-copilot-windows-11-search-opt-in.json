@@ -1,0 +1,24 @@
+{
+ "slug": "ask-copilot-windows-11-search-opt-in",
+ "date": "2026-12-03",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Copilot answers come to Windows 11 Search, off by default",
+ "dek": "Microsoft plans to add Copilot answers to the new Windows 11 Search box later this year in select markets, only for people who switch it on, Windows Latest reports. The new Search itself reaches more PCs with the 8 December update.",
+ "quick": true,
+ "apps": [
+  "Copilot",
+  "Windows 11"
+ ],
+ "sources": [
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/03/nobody-loves-copilot-but-microsoft-is-still-putting-it-inside-windows-11s-taskbar-search-before-the-year-ends-only-for-those-who-opt-in/"
+  }
+ ],
+ "item": 220361,
+ "idea": "news",
+ "traction": 0
+}

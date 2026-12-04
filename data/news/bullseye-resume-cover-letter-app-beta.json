@@ -1,0 +1,23 @@
+{
+ "slug": "bullseye-resume-cover-letter-app-beta",
+ "date": "2026-12-02",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Bullseye drafts a résumé and cover letter from a job posting link",
+ "dek": "Bullseye, in public beta through TestFlight on iPhone, iPad and Mac, writes a tailored résumé and cover letter from a job link and your profile, exports them to Word or PDF and tracks your applications; no price is listed yet.",
+ "quick": true,
+ "apps": [
+  "Bullseye"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/bullseyeyourjob"
+  }
+ ],
+ "item": 219474,
+ "idea": "newcomer",
+ "traction": 0
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "gemini-android-pdf-attach-bug",
+ "date": "2026-12-03",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Some Gemini Android users can't attach PDFs in the app",
+ "dek": "PDFs picked in Gemini's file picker don't attach for some Android users, Android Authority reports; clearing the Google app's cache helps for a short while, and sharing the PDF from the Files app or using Gemini on the web works.",
+ "apps": [
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/gemini-android-file-attachment-bug-3742657/"
+  }
+ ],
+ "item": 223468,
+ "idea": "news",
+ "traction": 47
+}

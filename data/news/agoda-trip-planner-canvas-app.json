@@ -1,0 +1,28 @@
+{
+ "slug": "agoda-trip-planner-canvas-app",
+ "date": "2026-12-03",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "Travel",
+ "tag": "New feature",
+ "category": "Travel",
+ "head": "Agoda trip planner: new Trip Planner Canvas puts your trip on one timeline",
+ "dek": "Agoda's app has a new Trip Planner Canvas that lays out your booked flights, hotels and activities day by day, with travel times and distances between stops. It works with Agoda's AI Assistant and was announced on 3 December.",
+ "details": "Hotels, flights and activities you saved but haven't booked sit in a separate section, where you can compare prices, book them or add them to a day along with your own plans and notes. A map shows every stop as a pin you can filter by booked or saved, with cards below that follow the timeline. Travel times between stops come from Google Maps. Agoda didn't say which countries get it first.",
+ "where": "Agoda mobile app; countries not stated",
+ "means": "If you book trips on Agoda, you can see flights, stays and activities together and spot gaps or long transfers between them.",
+ "todo": "Update the Agoda app and open a trip to look for the planner. Check times against your booking confirmations before you travel.",
+ "thumb_words": "AGODA ADDS A TRIP PLANNER",
+ "apps": [
+  "Agoda"
+ ],
+ "sources": [
+  {
+   "name": "IT Brief",
+   "url": "https://itbrief.co.nz/story/agoda-launches-ai-trip-planner-canvas-in-mobile-app"
+  }
+ ],
+ "item": 220483,
+ "idea": "news",
+ "traction": 15
+}

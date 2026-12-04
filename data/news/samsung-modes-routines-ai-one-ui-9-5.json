@@ -19,6 +19,7 @@
   }
  ],
  "item": 172280,
+ "items": [220569],
  "idea": "request",
  "traction": 0,
  "details": "The \"Ask AI assistant\" action works only with Perplexity and Gemini, and only when their apps are installed; Perplexity sent the prompt and read the answer aloud, while Gemini opened with the prompt typed in and needed a tap on Send. The presets are Pomodoro timer, Monthly media cleanup, Screenshot translation, Morning news briefing, Meeting recorder, Plank workout routine and Monthly storage cleanup. New actions also summarize text (on Samsung's servers, with a Samsung account), translate text on the phone, read text from images and repeat steps. Tested on a Galaxy S26 Ultra with Modes and Routines 5.2.00.69.",

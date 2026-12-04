@@ -1,0 +1,27 @@
+{
+ "slug": "superbot-ai-agent-app-mac-iphone",
+ "date": "2026-12-03",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Superbot AI agent app runs tasks on your computer from your phone",
+ "dek": "Superbot from EZO Labs is an AI agent that does jobs on your computer through its desktop app and repeats them on a schedule, for example sorting downloads every Friday or tracking flight prices. The iPhone app, out since 10 November, was #42 among free Productivity apps on the US App Store on 3 December.",
+ "details": "You set up an automation by asking in chat or under Settings, Automations, and the same chats carry over between desktop, phone and the web. It asks before it uses your computer, and linking a computer is confirmed with Face ID or your passcode. The download is free; the listing mentions paid plans and credit packs without showing their prices. A Smart Routing setting, on by default, may send some data to other AI providers and can be switched off.",
+ "where": "iPhone, Mac with an M1 chip or later, Apple Vision Pro and the web; free download, paid plans",
+ "means": "If you repeat the same computer chores every week, Superbot can take them over, but it needs access to your computer and some data may go to other AI companies.",
+ "todo": "Try it in the browser first, and check the Smart Routing setting if you don't want your data passed on to other AI providers.",
+ "apps": [
+  "superbot.gg"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/superbot-gg/id6812126412"
+  }
+ ],
+ "item": 227402,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "SUPERBOT: AI THAT USES YOUR COMPUTER"
+}

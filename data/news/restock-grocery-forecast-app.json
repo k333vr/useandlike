@@ -1,0 +1,27 @@
+{
+ "slug": "restock-grocery-forecast-app",
+ "date": "2026-12-02",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "Shopping",
+ "tag": "New app",
+ "head": "Restock grocery list app suggests items before you run out",
+ "thumb_words": "RESTOCK GUESSES YOUR GROCERIES",
+ "dek": "Restock: Grocery Forecast is a new $1.99 grocery list app for iPhone and iPad that learns how often you buy things and suggests them when you're due to run low. It came out on 2 December and was #55 among paid Productivity apps on the US App Store on 3 December.",
+ "details": "The listing says it also learns seasonal items, things you usually buy together, and where items are in the stores you shop at, colour-coding the list by place in the store. Tapping a suggestion shows when it's next due and how often you buy it. There's no account, no ads and no tracking, and your list and purchase history stay on your phone. It's made by Hawat Labs LLC and needs iOS 18 or later.",
+ "where": "App Store, iPhone and iPad, $1.99",
+ "means": "If you often forget the same things at the shop, this list fills itself in from what you've bought before, after a few trips.",
+ "todo": "Look at the screenshots and the listing on the App Store before paying the $1.99; it learns from use, so suggestions come after a few shopping trips.",
+ "apps": [
+  "Restock: Grocery Forecast"
+ ],
+ "item": 227403,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/restock-grocery-forecast/id6838863255"
+  }
+ ]
+}

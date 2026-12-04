@@ -1,0 +1,32 @@
+{
+ "slug": "galaxy-s23-fe-one-ui-9-update-missing",
+ "date": "2026-12-03",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "Android",
+ "tag": "Rumor",
+ "rumor": true,
+ "head": "Samsung S23 FE One UI 9 update may be dropped, reports say",
+ "thumb_words": "S23 FE LOSING ONE UI 9?",
+ "dek": "The Galaxy S23 FE still hasn't got its One UI 9 update, and Samsung Hong Kong's update list leaves it out while the rest of the S23 series is marked as done. SammyGuru says that adds to talk that Samsung could drop it from the Android 17 update; Samsung hasn't said so.",
+ "details": "Samsung Hong Kong's One UI 9.0 notice lists the Galaxy S23, S23+ and S23 Ultra as updated on 22 October, and the S23 FE in neither the finished nor the planned list. SammyGuru notes that Samsung included the S23 FE in its first One UI 9 announcement, and that Android 17 would be its last promised major update. Some people on X point to its Exynos 2200 chip, also used in the Galaxy S22 series, which doesn't get Android 17; that's their guess, not a reason Samsung gave.",
+ "where": "Galaxy S23 FE, all regions; not confirmed by Samsung",
+ "means": "If you have a Galaxy S23 FE, One UI 9 may come late or not at all; nothing is official yet.",
+ "todo": "Nothing to do yet. Keep installing the updates your phone offers, and look out for One UI 9 in its software updates.",
+ "apps": [
+  "Samsung"
+ ],
+ "item": 221589,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Samsung Hong Kong",
+   "url": "https://www.samsung.com/hk_en/support/newsalert/129982/"
+  },
+  {
+   "name": "SammyGuru",
+   "url": "https://sammyguru.com/galaxy-s23-fe-missing-one-ui-9-update-list/"
+  }
+ ]
+}

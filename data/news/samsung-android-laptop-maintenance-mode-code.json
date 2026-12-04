@@ -1,0 +1,24 @@
+{
+ "slug": "samsung-android-laptop-maintenance-mode-code",
+ "date": "2026-12-03",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Samsung's Android laptops may get Maintenance mode",
+ "dek": "Code in the One UI 9.5 beta 2, found by SammyGuru, adds setup steps for a laptop Maintenance mode that hides your data during repairs, and a moisture warning mentions wireless charging. Samsung hasn't announced the laptops or these features.",
+ "quick": true,
+ "rumor": true,
+ "apps": [
+  "Samsung"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-android-laptops-maintenance-mode-wireless-charging-leak-3742682/"
+  }
+ ],
+ "item": 224289,
+ "idea": "news",
+ "traction": 0
+}

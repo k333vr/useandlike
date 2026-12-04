@@ -1,0 +1,31 @@
+{
+ "slug": "mastodon-5-new-composer-custom-feeds",
+ "date": "2026-12-02",
+ "added": "2026-12-04",
+ "topic": "Social",
+ "tag": "Update",
+ "head": "Mastodon 5.0 update: new post composer, custom feeds and themes",
+ "thumb_words": "MASTODON 5.0 GETS A NEW LOOK",
+ "dek": "Mastodon released version 5.0 on 2 December, with a post composer that opens in a centred window and a sidebar where you can make and switch between your own feeds. You can also mute accounts or follow hashtags straight from a post.",
+ "details": "Settings for who sees a post, its language and quotes now sit in a toolbar above the text. New options hide your own posts and boosts from your home feed and hide like and boost counts. There are five theme colours that work with light, dark and high-contrast modes, and the main font changes from Roboto to Inter. Your server's name now comes first in the side column, and server admins can add their own icon.",
+ "where": "Mastodon 5.0, released 2 December 2026",
+ "means": "If you use Mastodon, writing a post and moving between feeds look different in version 5.0.",
+ "todo": "Nothing to do. When the new look arrives, try the theme colours and the option to hide counts in your settings.",
+ "apps": [
+  "Mastodon"
+ ],
+ "item": 224861,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Mastodon blog",
+   "url": "https://blog.joinmastodon.org/2026/12/mastodon-5.0/"
+  },
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/mastodon-5-0-launches-with-a-redesigned-composer-better-navigation-and-quick-actions/"
+  }
+ ],
+ "checked": "2026-12-04"
+}

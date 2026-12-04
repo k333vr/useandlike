@@ -1,0 +1,27 @@
+{
+ "slug": "kiosk-lab-film-photo-editor-app",
+ "date": "2026-12-02",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "Photo",
+ "tag": "New app",
+ "head": "Kiosk Lab app: film look photo editor styled like a lab machine",
+ "thumb_words": "KIOSK LAB: FILM LAB PHOTO EDITOR",
+ "dek": "Kiosk Lab is a new $4.99 photo editor for iPhone and iPad that gives your photos a film look with controls modelled on an old film lab machine. It came out on 2 December and was #78 among paid Photo & Video apps on the US App Store on 3 December.",
+ "details": "You balance cyan, magenta and yellow with a colour mixer and adjust density, grain, bloom, halation and sharpness, and you can add a date stamp. It opens photos from your library, including supported RAW files, and saves them as JPEG or PNG. The listing says it's one purchase with all features and no subscription. It's made by Marko Zamurovic and needs iOS 18.6 or later.",
+ "where": "App Store, iPhone and iPad, $4.99 one-time",
+ "means": "If you like the look of film photos, this is a paid editor without a subscription that works on pictures already on your phone.",
+ "todo": "Check the App Store screenshots first; it costs $4.99 once and needs iOS 18.6 or later.",
+ "apps": [
+  "Kiosk Lab"
+ ],
+ "item": 227409,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/kiosk-lab/id6841932432"
+  }
+ ]
+}

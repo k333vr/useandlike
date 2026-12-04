@@ -1,0 +1,25 @@
+{
+ "slug": "gemini-android-auto-reads-gmail-aloud",
+ "date": "2026-12-02",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Gemini in Android Auto can read and summarize your Gmail while you drive",
+ "dek": "With Google's December Android update, Gemini in Android Auto can read unread emails aloud, sum up long ones, star messages and add events from an email to your calendar by voice; it may roll out gradually.",
+ "quick": true,
+ "apps": [
+  "Gemini",
+  "Android Auto",
+  "Gmail"
+ ],
+ "sources": [
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/gemini-on-android-auto-can-handle-your-gmail-while-youre-driving.html"
+  }
+ ],
+ "item": 219718,
+ "idea": "news",
+ "traction": 0
+}

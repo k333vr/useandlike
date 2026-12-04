@@ -24,5 +24,6 @@
  "where": "Firefox 163 Nightly, Windows and Mac; not in the regular Firefox yet",
  "means": "If you share a computer or leave it unattended, your private tabs could soon stay hidden until you sign in again.",
  "todo": "In Firefox Nightly, open Settings, then Privacy and security, and turn it on under Additional protections, below the Firefox Relay toggle. In the regular Firefox, wait for the update.",
- "thumb_words": "FIREFOX CAN LOCK PRIVATE WINDOWS"
+ "thumb_words": "FIREFOX CAN LOCK PRIVATE WINDOWS",
+ "video": "UXz4FWONBAo"
 }

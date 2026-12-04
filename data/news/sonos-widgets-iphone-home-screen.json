@@ -1,0 +1,27 @@
+{
+ "slug": "sonos-widgets-iphone-home-screen",
+ "date": "2026-12-02",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "Music",
+ "tag": "New feature",
+ "head": "Sonos widgets for iPhone: start music from your Home Screen",
+ "thumb_words": "SONOS ADDS IPHONE WIDGETS",
+ "dek": "The Sonos app for iPhone now has Home Screen widgets that start a Preset, a Sonos favorite or something you played recently with one tap. They came with Sonos app version 27.5, released on 2 December.",
+ "details": "Presets, added to the app on 3 November, start saved music in chosen rooms at a set volume. The same update adds a \"Play to…\" option in the More menu on iPhone and Android, so you can start playback in another room or group. On Android, the queue now shows right on the Now Playing screen, and the Help Center gets a System Health section with possible problems and fixes. Sonos says its app updates reach people over several days, sometimes weeks.",
+ "where": "Sonos app 27.5 for iPhone (widgets); rolling out from 2 December 2026",
+ "means": "If you play music on Sonos speakers, you can start your saved music from the Home Screen without opening the app first.",
+ "todo": "Update the Sonos app from the App Store. Once you have version 27.5, add a Sonos widget to your Home Screen the way you add any other widget.",
+ "apps": [
+  "Sonos"
+ ],
+ "item": 226194,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Sonos release notes",
+   "url": "https://support.sonos.com/en-us/article/release-notes-for-sonos-s2"
+  }
+ ]
+}

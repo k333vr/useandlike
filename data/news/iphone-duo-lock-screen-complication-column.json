@@ -19,12 +19,15 @@
   }
  ],
  "item": 152432,
- "items": [163158],
+ "items": [
+  163158
+ ],
  "idea": "request",
  "traction": 0,
  "details": "The column sits above the flashlight and camera buttons, below the network status icons, and pdfu says it can work together with the existing widget row at the bottom. It's controlled by an internal setting and was first found in iOS 27.1. No later code changes have been spotted, so it's unclear whether Apple is still working on it, MacRumors reports.",
  "where": "iPhone Duo; hidden in iOS 27.1, not switched on",
  "means": "If you own an iPhone Duo, you may one day get two more Lock Screen widgets, but nothing changes on your phone now.",
  "todo": "Nothing to do; the column can't be turned on in normal iOS settings.",
- "thumb_words": "IPHONE DUO: MORE LOCK SCREEN WIDGETS?"
+ "thumb_words": "IPHONE DUO: MORE LOCK SCREEN WIDGETS?",
+ "video": "xTIRc2fvXOo"
 }

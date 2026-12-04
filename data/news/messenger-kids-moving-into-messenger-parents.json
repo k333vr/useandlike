@@ -1,0 +1,32 @@
+{
+ "slug": "messenger-kids-moving-into-messenger-parents",
+ "date": "2026-12-03",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "Messaging",
+ "tag": "Big news",
+ "head": "Messenger Kids app is moving into Messenger: what parents need to do",
+ "dek": "Meta is retiring the separate Messenger Kids app and turning existing accounts into Messenger Kids profiles inside the main Messenger app over the coming months. Parents also get a daily time limit and can now see text, audio and GIFs in their child's chats in Family Center.",
+ "details": "Until now parents could see photos and videos and schedule breaks; the daily limit is new. Contacts and messages carry over, and the old app stops working once an account moves. Kids' profiles don't create a Facebook account, can't be found by people who aren't contacts, and have no AI, ads, feed, notes or disappearing messages. Their chats are not end-to-end encrypted, as before; Meta says it keeps checking for harmful messages.",
+ "where": "Families using Messenger Kids; accounts move gradually over the coming months, Meta gave no dates",
+ "means": "If your child uses Messenger Kids, their account will move into Messenger, and you'll need to make the switch for them when Meta tells you it's time.",
+ "todo": "Watch for Meta's email and in-app notice. To move the account, sign in to Messenger on your phone or your child's, and switch to the Messenger Kids profile; going back to your own profile needs your password. If you don't want the move, you can delete the child's account instead.",
+ "thumb_words": "MESSENGER KIDS APP IS GOING AWAY",
+ "apps": [
+  "Messenger Kids",
+  "Messenger"
+ ],
+ "sources": [
+  {
+   "name": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/"
+  },
+  {
+   "name": "MakeUseOf",
+   "url": "https://www.makeuseof.com/messenger-kids-moving-into-messenger-parents-read-chats/"
+  }
+ ],
+ "item": 226328,
+ "idea": "news",
+ "traction": 34
+}

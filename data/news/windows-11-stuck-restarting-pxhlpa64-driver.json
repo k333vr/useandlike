@@ -1,0 +1,31 @@
+{
+ "slug": "windows-11-stuck-restarting-pxhlpa64-driver",
+ "date": "2026-12-03",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "Windows",
+ "tag": "Heads-up",
+ "head": "Windows 11 stuck restarting after update: old disc-burning driver to blame",
+ "dek": "Microsoft confirms that some Windows 11 PCs with an old disc-burning driver, PxHlpa64.sys, keep restarting, freeze at the Windows logo or open the recovery screen after updates from 28 October (KB5127936) on. It happens when virtualization-based security is on and the driver is version 3.1.16 or older.",
+ "details": "The driver comes with Adobe Photoshop Elements 9 and older Roxio, Corel or Sonic disc-burning software. Version 3.1.17 and later are not affected. It affects Windows 11 versions 24H2, 25H2, 26H1 and 26H2, not Windows Server. Microsoft says a fix is planned in the coming days.",
+ "where": "Windows 11 24H2, 25H2, 26H1 and 26H2 PCs with the old driver; fix planned in the coming days",
+ "means": "If you have old Roxio, Corel or Photoshop Elements 9 software on your PC, a Windows update can stop it from starting until the driver is updated or removed.",
+ "todo": "Before updating, check the version of PxHlpa64.sys in C:\\Windows\\System32\\drivers (right-click, Properties, Details). If it's 3.1.16 or older, update that software or uninstall it in Settings, Apps, Installed apps. If the PC won't start, Microsoft's steps rename the driver from the recovery Command Prompt (Troubleshoot, Advanced options); have your BitLocker recovery key ready.",
+ "thumb_words": "OLD DRIVER STOPS WINDOWS 11 BOOTING",
+ "apps": [
+  "Windows 11"
+ ],
+ "sources": [
+  {
+   "name": "Microsoft Windows release health",
+   "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2"
+  },
+  {
+   "name": "The Register",
+   "url": "https://www.theregister.com/os-platforms/2026/12/03/old-disc-burning-driver-sends-windows-11-pcs-into-a-spin/5314197"
+  }
+ ],
+ "item": 222792,
+ "idea": "news",
+ "traction": 37
+}

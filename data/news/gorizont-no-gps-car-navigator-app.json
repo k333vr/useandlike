@@ -1,0 +1,23 @@
+{
+ "slug": "gorizont-no-gps-car-navigator-app",
+ "date": "2026-12-02",
+ "added": "2026-12-04",
+ "checked": "2026-12-04",
+ "topic": "Travel",
+ "tag": "Quick",
+ "head": "Gorizont car navigator keeps your position when GPS drops out",
+ "dek": "Gorizont: No-GPS Navigator, a new 2 dollar iPhone app, estimates where your car is from an OBD-II adapter's speed reading and the phone's gyroscope when GPS is jammed or spoofed; the adapter is sold separately and the app's screens are in Russian.",
+ "quick": true,
+ "apps": [
+  "Gorizont: No-GPS Navigator"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/gorizont-no-gps-navigator/id6840547326"
+  }
+ ],
+ "item": 227424,
+ "idea": "newcomer",
+ "traction": 0
+}
