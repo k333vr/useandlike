@@ -4,10 +4,9 @@
  "added": "2026-12-05",
  "checked": "2026-12-05",
  "topic": "Apple",
- "tag": "Quick",
- "quick": true,
- "head": "Apple: over 400,000 apps now fit the iPhone Duo's screens",
- "dek": "Apple's Greg Joswiak said on 3 December that more than 400,000 apps are now made for the iPhone Duo's inner and outer screens, up from 200,000 on 16 November. Apps not yet updated can still look cramped when the phone is unfolded.",
+ "tag": "Update",
+ "head": "iPhone Duo apps: over 400,000 now optimized for both screens",
+ "dek": "More than 400,000 apps now fill both of the iPhone Duo's screens properly, Apple's Greg Joswiak said on X on 3 December, up from 200,000 on 16 November. Apps that aren't updated yet can still show empty space at the sides when the phone is unfolded.",
  "apps": [
   "iPhone Duo"
  ],
@@ -21,6 +20,11 @@
  "items": [
   228058
  ],
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "The iPhone Duo, Apple's first foldable phone, went on sale in late October for around $2,000 and has a 7.6-inch inner screen. Apps built with the iOS 27.1 SDK or newer use the full width of the inner and outer screens and line up with the phone's status bar controls. Apple hasn't set a deadline for that SDK, but from April 2027 app updates and new apps must be built with the iOS 27 SDK. In early November the count was just over 100,000.",
+ "where": "iPhone Duo owners, in apps their makers have updated",
+ "means": "If an app looks narrow or boxed in on your unfolded iPhone Duo, an update from its maker may already fix that; apps that haven't been updated can stay that way for months.",
+ "todo": "Update your apps in the App Store to get the newer layouts. If one still looks cramped unfolded, its maker hasn't updated it yet.",
+ "thumb_words": "400,000 APPS NOW FIT IPHONE DUO"
 }

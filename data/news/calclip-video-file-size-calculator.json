@@ -4,20 +4,24 @@
  "added": "2026-12-05",
  "checked": "2026-12-05",
  "topic": "Video",
- "tag": "Quick",
- "head": "CalClip app shows how big your video files will be before you shoot",
- "dek": "CalClip, a new $2.99 iPhone and iPad app, estimates file size, data rate and storage per hour for your camera's settings, and how long moving the files will take; it works offline with no account or ads.",
- "quick": true,
+ "tag": "New app",
+ "head": "CalClip: video file size calculator app for iPhone and iPad",
+ "dek": "CalClip, a new $2.99 app by Chris Moore, estimates how big your video files will be and how much storage a shoot day needs for your camera's settings. It also works out how long copying and uploading the footage will take.",
  "apps": [
   "CalClip"
  ],
  "item": 235593,
- "idea": "newcomer",
+ "idea": "request",
  "traction": 0,
  "sources": [
   {
    "name": "App Store",
    "url": "https://apps.apple.com/us/app/calclip/id6842261226"
   }
- ]
+ ],
+ "details": "It covers cinema, mirrorless, phone, action and drone cameras by codec, resolution and frame rate, with a custom bitrate option. For copying, it names the slowest link between the card, the cable or network and the drive. It works offline, with no account, ads or tracking. The figures are estimates from makers' data rates and typical speeds; version 1.0 came out on 3 December and needs iOS 17 or newer.",
+ "where": "iPhone and iPad with iOS 17 or newer, $2.99 on the App Store",
+ "means": "If you film a lot, you can see before a shoot how many cards and how much drive space you'll need, and how long the copying will take afterwards.",
+ "todo": "Get it on the App Store for $2.99. Treat its numbers as estimates and keep some spare space on your cards.",
+ "thumb_words": "CALCLIP SIZES YOUR VIDEO FILES"
 }

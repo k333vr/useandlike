@@ -4,20 +4,29 @@
  "added": "2026-12-05",
  "checked": "2026-12-05",
  "topic": "AI",
- "tag": "Quick",
- "quick": true,
- "head": "Chrome's auto browse comes to Google AI Plus in the US and India",
- "dek": "Chrome's auto browse, where Gemini carries out multi-step web tasks for you, now works for Google AI Plus subscribers in the US and India, not only AI Pro and Ultra, Google's Jacob Bank said on 3 December. AI Plus subscribers in other countries don't get it yet.",
+ "tag": "Update",
+ "head": "Chrome auto browse now on Google AI Plus in the US and India",
+ "dek": "Google AI Plus subscribers in the US and India can now use auto browse in Chrome, where Gemini works through multi-step web tasks such as long forms for you. Until now it was only part of the AI Pro and Ultra plans.",
  "apps": [
-  "Chrome"
+  "Chrome",
+  "Gemini"
  ],
  "sources": [
+  {
+   "name": "Google Chrome Help",
+   "url": "https://support.google.com/chrome/answer/16821166?hl=en"
+  },
   {
    "name": "Android Authority",
    "url": "https://www.androidauthority.com/chrome-auto-browse-expands-to-ai-plus-3743070/"
   }
  ],
  "item": 232230,
- "idea": "news",
- "traction": 21
+ "idea": "request",
+ "traction": 21,
+ "details": "Google's Jacob Bank announced the change on X on 3 December; he said he used auto browse to fill in a school lottery form of more than 10 pages for his daughter. AI Plus is sold in more than 160 countries and territories, but auto browse isn't, and Google hasn't said whether it will expand. Google's help page says auto browse works in Chrome on computers only, for people 18 and over with the device language set to English, and is rolling out gradually. Chrome asks before Gemini submits forms, sends messages or signs in for you, and you finish payments yourself.",
+ "where": "AI Plus subscribers in the US and India (plus AI Pro and Ultra); Chrome on computers, rolling out gradually",
+ "means": "If you pay for Google AI Plus in the US or India, Chrome can now click through long web tasks for you without moving to a pricier plan.",
+ "todo": "Open Chrome on your computer, click Ask Gemini at the top, describe the task, check Gemini's plan and click Start Task. To switch it off: Settings > AI Innovations > Gemini in Chrome, turn off \"Let Gemini browse for you\".",
+ "thumb_words": "CHROME AUTO BROWSE COMES TO AI PLUS"
 }

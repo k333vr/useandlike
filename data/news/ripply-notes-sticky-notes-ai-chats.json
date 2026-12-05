@@ -4,20 +4,28 @@
  "added": "2026-12-05",
  "checked": "2026-12-05",
  "topic": "AI",
- "tag": "Quick",
- "quick": true,
- "head": "Ripply Notes: free sticky notes inside ChatGPT, Claude and Gemini chats",
- "dek": "Ripply Notes is a new free Chrome extension that lets you highlight, comment on or pin a sticky note to any line of a ChatGPT, Claude, Gemini or Grok chat, and jump back to it from a dashboard. It also works on most other websites.",
+ "tag": "New app",
+ "head": "Ripply Notes adds sticky notes to ChatGPT, Claude and Gemini chats",
+ "dek": "Ripply Notes is a new Chrome extension that lets you highlight, comment on or pin a sticky note to any line of a ChatGPT, Claude, Gemini or Grok chat, then jump back to it from a dashboard. The free plan keeps everything on your device and needs no account.",
  "apps": [
   "Ripply Notes"
  ],
  "sources": [
+  {
+   "name": "Ripply",
+   "url": "https://ripplynotes.com"
+  },
   {
    "name": "Product Hunt",
    "url": "https://www.producthunt.com/products/ripply-notes"
   }
  ],
  "item": 229729,
- "idea": "newcomer",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "It also works on articles, docs pages and most other websites, and is off by default on banking, email, sign-in pages and social feeds. The free plan has unlimited highlights and notes and exports to Markdown, HTML, JSON and plain text; Pro adds cloud backup and sync across browsers for ₹349 a month or ₹2,999 a year. Edge and Arc can install it from the Chrome Web Store, and Brave and Firefox versions are listed as coming soon. It's made by Raj Kumar Rawat.",
+ "where": "Chrome on computers (Edge and Arc through the Chrome Web Store); free, optional Pro plan",
+ "means": "If good answers keep getting lost in long AI chats, you can mark them and find them again later without scrolling back.",
+ "todo": "Add it to Chrome from ripplynotes.com. Press Alt+R (Option+R on a Mac) to open the sidebar with the page's notes.",
+ "thumb_words": "STICKY NOTES FOR YOUR AI CHATS"
 }
