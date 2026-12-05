@@ -1,0 +1,23 @@
+{
+ "slug": "calclip-video-file-size-calculator",
+ "date": "2026-12-03",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Video",
+ "tag": "Quick",
+ "head": "CalClip app shows how big your video files will be before you shoot",
+ "dek": "CalClip, a new $2.99 iPhone and iPad app, estimates file size, data rate and storage per hour for your camera's settings, and how long moving the files will take; it works offline with no account or ads.",
+ "quick": true,
+ "apps": [
+  "CalClip"
+ ],
+ "item": 235593,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/calclip/id6842261226"
+  }
+ ]
+}

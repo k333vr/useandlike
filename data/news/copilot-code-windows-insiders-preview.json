@@ -1,0 +1,23 @@
+{
+ "slug": "copilot-code-windows-insiders-preview",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Copilot Code preview builds small apps from a description on Windows",
+ "dek": "Windows Insiders in the US and Canada with Microsoft 365 Premium or Pro can now try Copilot Code in the Copilot app (version 157.0.4341.60 or later), which builds tools, websites and scripts on your PC from a plain-language request. It's in the Code tab and uses your AI allowance.",
+ "quick": true,
+ "apps": [
+  "Microsoft Copilot"
+ ],
+ "item": 233054,
+ "idea": "news",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "Windows Blog",
+   "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/"
+  }
+ ]
+}

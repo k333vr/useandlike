@@ -1,0 +1,27 @@
+{
+ "slug": "grimms-weather-custom-dashboard-app",
+ "date": "2026-12-03",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "Grimm's Weather app: build your own weather dashboard on iPhone",
+ "thumb_words": "BUILD YOUR OWN WEATHER APP",
+ "dek": "Grimm's Weather is a new 99-cent weather app for iPhone and iPad where you pick which weather tiles to show, size and colour them, and give each place its own layout. It came out on 3 December and was #32 among paid Weather apps on the US App Store on 4 December.",
+ "details": "Tiles include temperature, conditions, rain, wind, and sun and moon times, with hourly, 7-day and 10-day forecasts and minute-by-minute rain where it's available. You can follow your current location plus up to 12 others, get official weather warnings and optional alerts before rain, snow or storms. It has Home Screen widgets, an Apple Watch app and complication, and iMessage stickers; the data comes from Apple Weather. The listing says there are no ads, no tracking, no account and nothing extra to unlock; it needs iOS 27.",
+ "where": "App Store, iPhone, iPad and Apple Watch, $0.99",
+ "means": "If the built-in Weather app shows too much or too little, this one lets you keep only the parts you look at, for each place you follow.",
+ "todo": "It needs iOS 27, so check your iPhone's version first. After buying, set up one location's layout, then add widgets to your Home Screen.",
+ "apps": [
+  "Grimm's Weather"
+ ],
+ "item": 235618,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/grimms-weather/id6839620925"
+  }
+ ]
+}

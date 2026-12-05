@@ -21,12 +21,15 @@
   }
  ],
  "item": 218054,
- "items": [226712],
+ "items": [
+  226712
+ ],
  "idea": "request",
  "traction": 0,
  "details": "You move your head right, left, up and down so the phone captures four angles, and an age-estimation model guesses your age on the device and on Apple's Private Cloud Compute. Apple says nobody can see the selfie, not even Apple. Age checks may come up when you create an Apple Account, update software, download apps or change some settings, in places such as Australia, Brazil, Singapore, South Korea, the UK and Texas, 9to5Mac reports. Once you've confirmed, you aren't asked again.",
  "where": "iPhone and iPad with iOS or iPadOS 27.2, where Apple offers the selfie option",
  "means": "If your iPhone asks you to confirm your age, you no longer have to hand over a card number or scan your ID: a short selfie can do it.",
  "todo": "When asked, pick the selfie option and tap Get Started. Use even light, take off a hat, mask or sunglasses, and keep only your face in the frame. If it fails, check you're online and try again, or use a credit card or ID.",
- "thumb_words": "IPHONE AGE CHECK WITH A SELFIE"
+ "thumb_words": "IPHONE AGE CHECK WITH A SELFIE",
+ "video": "VYRbjhZbPxg"
 }

@@ -1,0 +1,28 @@
+{
+ "slug": "copilot-cowork-weekly-limit-microsoft-365",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Microsoft 365 Premium and Pro get a weekly limit for Copilot Cowork",
+ "dek": "Since 1 December, Cowork and Code in the Copilot app have a weekly limit for Microsoft 365 Premium and Pro subscribers in the US and Canada; it resets every seven days and Pro gets more. US subscribers can buy Copilot Credits for extra use, and Personal and Family plans don't change.",
+ "quick": true,
+ "apps": [
+  "Microsoft Copilot",
+  "Microsoft 365"
+ ],
+ "item": 232344,
+ "idea": "news",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "Microsoft Support",
+   "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/understand-copilot-credits-microsoft-365"
+  },
+  {
+   "name": "MLQ.ai",
+   "url": "https://mlq.ai/news/microsoft-puts-weekly-limits-on-copilot-cowork-for-365-subscribers/"
+  }
+ ],
+ "checked": "2026-12-05"
+}

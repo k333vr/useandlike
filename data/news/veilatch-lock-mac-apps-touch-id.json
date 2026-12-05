@@ -1,0 +1,31 @@
+{
+ "slug": "veilatch-lock-mac-apps-touch-id",
+ "date": "2026-12-03",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Privacy",
+ "tag": "New app",
+ "head": "Veilatch: lock Mac apps with Touch ID, Apple Watch or a password",
+ "thumb_words": "VEILATCH LOCKS YOUR MAC APPS",
+ "dek": "Veilatch is a new Mac menu bar app that locks the apps you choose, such as Messages, Photos, Mail or a banking app, so they open only after your password, Touch ID or Apple Watch. It costs $24 once after a 14-day free trial.",
+ "details": "Each app can have its own unlock method, relock timing, schedule and lock screen. Private files go into encrypted vaults made from standard AES-256 macOS disk images, which still open in Finder with their password if you remove the app. It needs macOS 13 Ventura or later, runs on Apple silicon and Intel Macs, has no account or cloud, and one licence covers two Macs. It's made by Incision in Poland and was featured on BetaList on 3 December.",
+ "where": "Mac, macOS 13 or later; download from the maker's site, 14-day trial, then $24 one-time",
+ "means": "If you share a Mac with family or coworkers, you can keep chosen apps and files behind Touch ID without setting up separate user accounts.",
+ "todo": "Try it for 14 days from the maker's website before paying; after the trial, existing locks stay on but adding apps or vaults needs a licence.",
+ "apps": [
+  "Veilatch"
+ ],
+ "item": 228166,
+ "idea": "newcomer",
+ "traction": 23,
+ "sources": [
+  {
+   "name": "Veilatch",
+   "url": "https://veilatch.com/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/veilatch"
+  }
+ ]
+}

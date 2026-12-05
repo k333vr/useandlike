@@ -1,0 +1,27 @@
+{
+ "slug": "pocket-mac-lab-control-mac-from-iphone",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "Pocket Mac Lab app lets you control your Mac from iPhone or iPad",
+ "thumb_words": "YOUR MAC ON YOUR IPHONE",
+ "dek": "Pocket Mac Lab streams your own Mac's screen and sound to an iPhone, iPad or iPhone Duo, so you can use the Mac from your phone. The $5.99 app was #7 among paid Productivity apps on the US App Store on 4 December.",
+ "details": "You control the Mac with touch, an on-screen keyboard, a trackpad or a compatible Bluetooth or USB keyboard and mouse, and you can save several Macs. It also works away from home, as long as the Mac stays awake, online, signed in and runs the maker's companion app, which needs macOS 15 or later and permissions for screen sharing, screen and audio recording and accessibility. Pairing asks for your Mac login and a matching code. The app is a one-time purchase with no subscription or in-app purchases, needs iOS 17 or later, and is made by developer Declann Tan; it came out on 1 November.",
+ "where": "App Store, iPhone and iPad (Mac companion app needed), $5.99",
+ "means": "If you sometimes need a file or an app that's only on your Mac, you can reach it from your phone instead of going back to the computer.",
+ "todo": "Check that your Mac runs macOS 15 or later before paying, then install the companion app on the Mac and pair it with your Mac login. Read the recent reviews on the listing first.",
+ "apps": [
+  "Pocket Mac Lab"
+ ],
+ "item": 235581,
+ "idea": "newcomer",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pocket-mac-lab/id6826478625"
+  }
+ ]
+}

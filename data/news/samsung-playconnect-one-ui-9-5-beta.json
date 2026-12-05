@@ -1,0 +1,23 @@
+{
+ "slug": "samsung-playconnect-one-ui-9-5-beta",
+ "date": "2026-12-03",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Samsung",
+ "tag": "Quick",
+ "head": "Samsung PlayConnect links games to Calendar and Messages in One UI 9.5 beta",
+ "dek": "PlayConnect, in testing on Galaxy S26 phones in South Korea, puts game events in Samsung Calendar, keeps in-game friends in Contacts and Messages, and sums up game news in Now Brief. It works with a few games such as MapleStory M and Mabinogi Mobile for now.",
+ "quick": true,
+ "apps": [
+  "One UI"
+ ],
+ "item": 228314,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "GSMArena",
+   "url": "https://www.gsmarena.com/samsungs_playconnect_helps_you_stay_in_touch_with_gaming_friends_and_gamerelated_news-news-75763.php"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "chatgpt-tax-checkup-free-estimate",
+ "date": "2026-12-03",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "ChatGPT tax estimate: new Tax Checkup for US users, also on Free",
+ "thumb_words": "CHATGPT NOW ESTIMATES YOUR TAXES",
+ "dek": "ChatGPT's new Tax Checkup gives a rough estimate of what you may owe or get back for the 2026 tax year and looks for tax breaks that may apply to you. OpenAI started rolling it out on 3 December to eligible US users on the Free, Go, Plus and Pro plans.",
+ "details": "You can start without tax documents or a linked bank account, by typing details such as filing status, household, expected income and taxes already paid, or by uploading a pay stub. OpenAI says the estimate gets more accurate as you add details. Tax Checkup doesn't file your return or make payments. OpenAI says to check important details against your records and to ask a qualified tax professional for advice about your situation.",
+ "where": "US, rolling out in ChatGPT to eligible Free, Go, Plus and Pro users from 3 December 2026",
+ "means": "If you file US taxes, you can get a rough idea of a refund or a bill before the year ends, at no cost on the Free plan, but it's a planning estimate, not a filed return.",
+ "todo": "Ask ChatGPT to run a tax checkup, or go to Finances, then Taxes, then Estimate my taxes on the ChatGPT website. Check the numbers against your own records.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "item": 232343,
+ "idea": "news",
+ "traction": 46,
+ "sources": [
+  {
+   "name": "OpenAI (ChatGPT release notes)",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "name": "Wisevoter",
+   "url": "https://wisevoter.com/world/us/2026/12/04/openai-chatgpt-tax-checkup-2026-estimates"
+  }
+ ]
+}

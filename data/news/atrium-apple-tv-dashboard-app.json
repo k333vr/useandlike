@@ -1,0 +1,27 @@
+{
+ "slug": "atrium-apple-tv-dashboard-app",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "Atrium app turns Apple TV into a family calendar and home dashboard",
+ "thumb_words": "ATRIUM: CALENDAR DASHBOARD ON APPLE TV",
+ "dek": "Atrium is a new app that shows your calendars, reminders, weather, traffic, home cameras and HomeKit devices together on an Apple TV screen. It costs 99 cents until 31 December, then $4.99, and its iPhone companion was #83 among paid Productivity apps on the US App Store on 4 December.",
+ "details": "The iPhone companion picks which calendars and reminder lists appear on the TV and keeps them in sync; one purchase covers both. You add, resize and move widgets with the Apple TV remote. Camera views are still images that refresh often, not live video, and cameras and accessories need to work with HomeKit. It's made by Shareez Peerbhai and came out on 29 November.",
+ "where": "App Store, Apple TV with iPhone companion; $0.99 until 31 December 2026, then $4.99",
+ "means": "If your family keeps a shared calendar or shopping list, this puts it on the living room or kitchen TV where everyone can see it.",
+ "todo": "If you want it, the lower price runs until 31 December. Check that your cameras and smart home devices work with HomeKit first.",
+ "apps": [
+  "Atrium TV Dashboard"
+ ],
+ "item": 235586,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/atrium-tv-dashboard/id6838806344"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "balsio-whatsapp-group-chats-eu",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "head": "Balsio app adds group chats with WhatsApp users in Europe",
+ "dek": "Work chat app Balsio, formerly BirdyChat, now lets its users add WhatsApp contacts to group chats in its iPhone and Android apps; it works in the European Economic Area, only with WhatsApp users who've turned on third-party chats, and they don't need a Balsio account.",
+ "quick": true,
+ "apps": [
+  "Balsio",
+  "WhatsApp"
+ ],
+ "item": 230852,
+ "idea": "newcomer",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "The Baltic Times",
+   "url": "https://www.baltictimes.com/balsio_becomes_first_app_to_launch_group_chats_with_whatsapp_users_under_eu_s_digital_markets_act/"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "ripply-notes-sticky-notes-ai-chats",
+ "date": "2026-12-03",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Ripply Notes: free sticky notes inside ChatGPT, Claude and Gemini chats",
+ "dek": "Ripply Notes is a new free Chrome extension that lets you highlight, comment on or pin a sticky note to any line of a ChatGPT, Claude, Gemini or Grok chat, and jump back to it from a dashboard. It also works on most other websites.",
+ "apps": [
+  "Ripply Notes"
+ ],
+ "sources": [
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/ripply-notes"
+  }
+ ],
+ "item": 229729,
+ "idea": "newcomer",
+ "traction": 0
+}

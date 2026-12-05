@@ -1,0 +1,27 @@
+{
+ "slug": "disk-finder-offline-drive-catalog-app",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "Disk Finder app finds files on external drives, even unplugged ones",
+ "thumb_words": "WHICH DRIVE IS THAT FILE ON?",
+ "dek": "Disk Finder keeps a catalog of every drive you own, so you can type a file name on your iPhone or iPad and see which drive it's on, even when that drive isn't plugged in. The $9.99 app came out on 4 December and was #92 among paid Utilities apps on the US App Store that day.",
+ "details": "The included Mac app catalogs drives on its own when you plug them in and syncs the catalog to iPhone and iPad through iCloud; you can also catalog a drive over USB-C or a network share in the Files app. The Mac app also cleans up render files from Final Cut Pro, Premiere Pro and DaVinci Resolve and finds duplicates. It's a one-time purchase with no subscription, made by developer Lucas Stanus, and needs iOS 26 or later.",
+ "where": "App Store, iPhone, iPad and Mac, $9.99 one-time",
+ "means": "If you keep work or photos on several external drives, you can look up where a file is from your phone instead of plugging in drive after drive.",
+ "todo": "Install the Mac app first and plug in each drive once so it gets cataloged; then search from your iPhone or iPad.",
+ "apps": [
+  "Disk Finder - Offline Catalog"
+ ],
+ "item": 235590,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/disk-finder-offline-catalog/id6834516751"
+  }
+ ]
+}

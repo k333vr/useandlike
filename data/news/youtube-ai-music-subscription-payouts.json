@@ -1,0 +1,28 @@
+{
+ "slug": "youtube-ai-music-subscription-payouts",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "topic": "Music",
+ "tag": "Quick",
+ "head": "YouTube stops subscription payouts for fully AI-generated songs",
+ "dek": "YouTube is rolling out a change that leaves fully AI-generated tracks out of YouTube Music and Premium subscription payouts, and labels songs where AI played a big part. A new tool also lets artists who opt in find AI copies of their singing voice and ask for removal.",
+ "quick": true,
+ "apps": [
+  "YouTube Music",
+  "YouTube"
+ ],
+ "item": 234623,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "YouTube Blog",
+   "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+  },
+  {
+   "name": "MLQ.ai",
+   "url": "https://mlq.ai/news/youtube-cuts-off-subscription-royalties-for-fully-ai-generated-music-and-adds-vocal-likeness-detection/"
+  }
+ ],
+ "checked": "2026-12-05"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "national-bank-wise-transfers-canada",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Money",
+ "tag": "Quick",
+ "quick": true,
+ "head": "National Bank of Canada will add Wise transfers to its banking app",
+ "dek": "National Bank of Canada's personal banking customers will be able to send money abroad through Wise from their own accounts, without the Wise app, showing up front how much arrives and when. No launch date, fees or currencies have been announced; today's transfers through the bank cost 5.95 dollars each.",
+ "apps": [
+  "Wise",
+  "National Bank"
+ ],
+ "sources": [
+  {
+   "name": "iPhone in Canada",
+   "url": "https://www.iphoneincanada.ca/2026/12/04/national-bank-wise-international-transfers-canada/"
+  }
+ ],
+ "item": 232128,
+ "idea": "news",
+ "traction": 18
+}

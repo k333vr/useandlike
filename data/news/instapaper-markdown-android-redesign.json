@@ -1,0 +1,31 @@
+{
+ "slug": "instapaper-markdown-android-redesign",
+ "date": "2026-12-02",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Productivity",
+ "tag": "Update",
+ "head": "Instapaper update: Markdown files, tables and a new Android app design",
+ "thumb_words": "INSTAPAPER ADDS MARKDOWN + NEW ANDROID",
+ "dek": "The read-later app Instapaper can now save Markdown and plain text files, shows tables in articles as real tables, and has a redesigned Android app. Instapaper announced it on 2 December.",
+ "details": "Markdown keeps its headings, lists, links and code, and saved files work with highlights, notes and text-to-speech. Saving a file from a web address is free; uploading your own files by drag and drop, the share sheet or email needs Instapaper Premium. On Android, the article list gets a condensed mode, folders and tags sit in one menu with counts and sorting, and there are two new reading fonts, Literata and Atkinson Hyperlegible. Android also gets right-to-left support for languages such as Arabic and Hebrew.",
+ "where": "Web, iPhone, Mac and Android; file uploads need Premium",
+ "means": "If you save notes or documents as Markdown or text files, you can now read them in Instapaper next to your saved articles. On Android, the app now looks and works more like the iPhone version.",
+ "todo": "Update Instapaper on your phone. To upload your own files, drag them onto instapaper.com or use the share sheet; that part needs Premium.",
+ "apps": [
+  "Instapaper"
+ ],
+ "sources": [
+  {
+   "name": "Instapaper Blog",
+   "url": "https://blog.instapaper.com/2026/12/02/markdown-text-tables-android/"
+  },
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/instapaper-rolls-out-markdown-and-plain-text-support-tables-and-a-major-android-overhaul/"
+  }
+ ],
+ "item": 231512,
+ "idea": "news",
+ "traction": 0
+}

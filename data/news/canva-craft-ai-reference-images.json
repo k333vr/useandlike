@@ -1,0 +1,27 @@
+{
+ "slug": "canva-craft-ai-reference-images",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Canva Craft AI now takes up to 12 reference images for a design",
+ "thumb_words": "CANVA CRAFT: ADD 12 REFERENCE IMAGES",
+ "dek": "Canva's Craft AI can now use up to 12 of your own images, such as product photos, sketches, portraits or colour palettes, to guide a design it makes from your prompt. The feature launched on 4 December.",
+ "details": "Craft plans the layout first, then splits the images into parts like textures, logos and backgrounds and combines them. The result can be changed afterwards with Canva's Magic Layers, without starting over. Small Business Trends reports it's available worldwide in Dream Lab inside Canva and through Canva's API; it doesn't say which plans include it.",
+ "where": "Worldwide, in Canva's Dream Lab and Canva's API",
+ "means": "If you make posts or product images in Canva, you can show Craft your own photos and colours instead of describing them in words.",
+ "todo": "Open Dream Lab in Canva and attach your reference images to the prompt; start with a few clear ones and say in the prompt how each should be used.",
+ "apps": [
+  "Canva"
+ ],
+ "sources": [
+  {
+   "name": "Small Business Trends",
+   "url": "https://smallbiztrends.com/canva-enhances-craft-allows-users-to-add-reference-images-for-custom-designs/"
+  }
+ ],
+ "item": 235329,
+ "idea": "news",
+ "traction": 18
+}

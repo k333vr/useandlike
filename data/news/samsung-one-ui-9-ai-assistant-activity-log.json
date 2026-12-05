@@ -1,0 +1,23 @@
+{
+ "slug": "samsung-one-ui-9-ai-assistant-activity-log",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Android",
+ "tag": "Quick",
+ "quick": true,
+ "head": "One UI 9 shows which apps your AI assistant used",
+ "dek": "Samsung's One UI 9 has an AI assistant activity log under Settings, Security and privacy, listing which apps an assistant such as Google's accessed, what it did and when, for the last 24 hours or 7 days. It needs Galaxy AI, Personal data intelligence and a Samsung account.",
+ "apps": [
+  "One UI 9"
+ ],
+ "sources": [
+  {
+   "name": "How-To Geek",
+   "url": "https://www.howtogeek.com/samsungs-one-ui-9-shows-you-what-its-ai-is-doing-behind-your-back/"
+  }
+ ],
+ "item": 231414,
+ "idea": "news",
+ "traction": 18
+}

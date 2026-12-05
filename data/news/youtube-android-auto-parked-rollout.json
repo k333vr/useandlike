@@ -1,0 +1,32 @@
+{
+ "slug": "youtube-android-auto-parked-rollout",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Video",
+ "tag": "New feature",
+ "head": "YouTube on Android Auto: app rolling out, videos play only while parked",
+ "thumb_words": "YOUTUBE ARRIVES ON ANDROID AUTO",
+ "dek": "The official YouTube app has started appearing on Android Auto for some drivers, and videos play only while the car is parked. If the car starts moving, playback stops and the app shows that it isn't available while driving.",
+ "details": "Google announced YouTube for Android Auto at Google I/O in May, with video up to 1080p at 60 frames a second, and said YouTube Premium subscribers would get audio while driving. In a test in a Volvo, 9to5Google found that this background audio doesn't work yet, and the app only opened with the parking brake on. Android Authority lists supported cars from BMW, Ford, Genesis, Hyundai, Kia, Mahindra, Mercedes-Benz, Renault, Škoda, Tata and Volvo. One user reported getting it on the Android Auto 18.3 beta; the rollout is gradual.",
+ "where": "Rolling out slowly to some Android Auto cars from 4 December 2026; parked only",
+ "means": "If your car runs Android Auto, you may soon be able to watch YouTube on the car screen while you wait, for example while charging, but not while driving.",
+ "todo": "Look for the YouTube icon in the Android Auto app dock while parked. If it isn't there yet, keep Android Auto and YouTube updated; the rollout reaches cars over time.",
+ "apps": [
+  "YouTube",
+  "Android Auto"
+ ],
+ "item": 231644,
+ "idea": "news",
+ "traction": 48,
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/android-auto-youtube-app-3743098/"
+  }
+ ]
+}

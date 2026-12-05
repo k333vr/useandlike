@@ -1,0 +1,25 @@
+{
+ "slug": "up-bank-chatgpt-claude-banking-data",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Money",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Up bank customers in Australia can link their accounts to ChatGPT and Claude",
+ "dek": "Australian bank Up launched Up MCP, an optional, read-only link that lets AI tools such as ChatGPT and Claude answer questions about your spending and balances; they can't move money, and Up's terms say some Australian privacy protections don't apply to data shared overseas.",
+ "apps": [
+  "Up",
+  "ChatGPT",
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "SmartCompany",
+   "url": "https://www.smartcompany.com.au/artificial-intelligence/up-bank-mcp-connect-customer-banking-data-chatgpt-claude-australian-first/"
+  }
+ ],
+ "item": 228816,
+ "idea": "news",
+ "traction": 0
+}

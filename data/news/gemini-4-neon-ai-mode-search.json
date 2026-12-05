@@ -1,0 +1,24 @@
+{
+ "slug": "gemini-4-neon-ai-mode-search",
+ "date": "2026-12-03",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Gemini 4 Neon now in Google Search AI Mode for AI Pro and Ultra",
+ "dek": "Google is rolling out its Gemini 4 Neon model in AI Mode in Search for Google AI Pro and Ultra subscribers; it shows up as a model choice next to Gemini 4 Hydrogen.",
+ "quick": true,
+ "apps": [
+  "Gemini",
+  "Google Search"
+ ],
+ "item": 222125,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Search Engine Roundtable",
+   "url": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html"
+  }
+ ]
+}

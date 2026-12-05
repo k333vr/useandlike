@@ -1,0 +1,28 @@
+{
+ "slug": "claude-web-new-look-beta-sidebar",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "AI",
+ "tag": "In testing",
+ "rumor": true,
+ "head": "Claude new look on the web in beta: pinned chats, sections, Library",
+ "dek": "Some Claude users on the web are being offered a beta of a new look with pinned items, chat sections and a Library for older chats, TestingCatalog reports. Anthropic hasn't posted about the web redesign, and users can go back to the old layout.",
+ "details": "A \"Welcome to the new look\" prompt lets you try it out or revert to the old experience. Recents shows only your latest chats, and \"Show All\" opens the rest in the Library, which also holds artifacts. You can sort chats into sections such as Work, Ideas or Personal, and plugins and connectors move into Explore. It's not clear who gets the beta or when.",
+ "where": "Claude on the web, beta for some users",
+ "means": "If you use Claude in a browser, your sidebar may look different the next time you open it, and older chats may sit in the Library instead of Recents.",
+ "todo": "If the new look appears and you don't like it, the old one stays available in the account menu. Nothing to do if you don't see the prompt.",
+ "apps": [
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/"
+  }
+ ],
+ "item": 231620,
+ "idea": "news",
+ "traction": 60,
+ "thumb_words": "CLAUDE TESTS A NEW LOOK ON THE WEB"
+}

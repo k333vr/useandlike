@@ -1,0 +1,23 @@
+{
+ "slug": "calibre-9-20-page-animations-pdf",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Apps",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Calibre 9.20 adds page-turn animations to its e-book viewer",
+ "dek": "The free e-book manager Calibre 9.20 brings optional slide, cover, fade and page-curl animations to its viewer, and its PDF import can now read the hidden text in scanned PDFs or turn each page into an image.",
+ "apps": [
+  "Calibre"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/calibre-9-20-adds-page-animations-and-improved-pdf-input/"
+  }
+ ],
+ "item": 233888,
+ "idea": "newcomer",
+ "traction": 0
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "ray-ban-meta-calls-android-17-bug",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Ray-Ban Meta calls play on the phone speaker after Android 17 on some phones",
+ "dek": "On some Motorola phones and the Nothing Phone 3 with Android 17, calls come out of the phone instead of Ray-Ban Meta glasses, while music still works. Nothing says a fix is planned for its December update; Motorola has given no date.",
+ "quick": true,
+ "apps": [
+  "Ray-Ban Meta"
+ ],
+ "item": 231417,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/ray-ban-meta-android-17-calling-issues-3743027/"
+  }
+ ]
+}

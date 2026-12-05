@@ -1,0 +1,27 @@
+{
+ "slug": "super-c80-synth-app-iphone-ipad-mac",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "Super C80 synth app: a CS-80-style synthesizer for iPhone, iPad and Mac",
+ "dek": "Super C80 is a new 7.99-dollar synthesizer app from AudioKit Pro, inspired by Yamaha's 1977 CS-80, with its colored tone buttons and pitch ribbon on the screen. It came out on 4 December and was #19 among all paid apps on the US App Store that day.",
+ "details": "It supports MPE and polyphonic aftertouch, so sliding a finger on a held note changes its sound, on the on-screen keyboard or a MIDI controller. It also has an arpeggiator, a 16-step sequencer, a ring modulator, microtonal tunings, MIDI Learn and VoiceOver support for blind musicians. One purchase covers iPhone, iPad, Mac and the AUv3 plug-in, with no ads, subscription or in-app purchases, and presets sync across devices. AudioKit Pro says it isn't affiliated with Yamaha.",
+ "where": "iPhone, iPad and Mac, 7.99 dollars, App Store",
+ "means": "If you make music on an iPhone, iPad or Mac, you get a vintage-style polysynth for a one-time price instead of a subscription.",
+ "todo": "Hold a chord and slide one finger up the keyboard to hear the aftertouch, then try the presets.",
+ "thumb_words": "SUPER C80: A CLASSIC SYNTH ON IPHONE",
+ "apps": [
+  "Super C80"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/super-c80-epic-synth-mpe/id6830418753"
+  }
+ ],
+ "item": 234038,
+ "idea": "newcomer",
+ "traction": 0
+}

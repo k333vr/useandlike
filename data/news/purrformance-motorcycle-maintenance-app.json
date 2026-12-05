@@ -1,0 +1,27 @@
+{
+ "slug": "purrformance-motorcycle-maintenance-app",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "Purrformance motorcycle maintenance app tracks service by mileage",
+ "dek": "Purrformance is a new iPhone app that tells motorcycle riders when the next service is due based on the odometer reading. It was #50 in Utilities on the US App Store's paid chart on December 4.",
+ "details": "You log each job with its cost and receipt, and every bike gets its own history that you can export. It also records inspections, symptoms and modifications, keeps your riding gear in one list and stores insurance and registration details. It costs 99 cents, is made by Daniel Brian Threatt, came out on December 3 and needs iOS 17 or later.",
+ "where": "iPhone and iPad, App Store, 99 cents",
+ "means": "If you ride and keep service dates in your head or on paper, this puts the mileage, the costs and the receipts for each bike in one place.",
+ "todo": "Enter your current odometer reading first, so the app can work out when the next service is due.",
+ "apps": [
+  "Purrformance"
+ ],
+ "sources": [
+  {
+   "name": "App Store: Purrformance",
+   "url": "https://apps.apple.com/us/app/purrformance/id6842055987"
+  }
+ ],
+ "item": 235589,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "NEW APP TRACKS MOTORCYCLE SERVICE"
+}

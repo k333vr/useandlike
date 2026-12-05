@@ -1,0 +1,24 @@
+{
+ "slug": "pixel-december-2026-update-android-17",
+ "date": "2026-12-02",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Pixel December update rolling out with 8 fixes and a lock screen option",
+ "dek": "Google's December Android 17 update with the December security patch is rolling out to Pixel phones from the Pixel 6a to the Pixel 11 series; it brings eight fixes and an option to require an unlock before changing the Wi-Fi, Bluetooth, Airplane mode or mobile data tiles.",
+ "quick": true,
+ "apps": [
+  "Pixel",
+  "Android"
+ ],
+ "item": 235409,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/02/android-17-december-pixel-update/"
+  }
+ ]
+}

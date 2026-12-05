@@ -1,0 +1,32 @@
+{
+ "slug": "whatsapp-ios-update-required-old-iphones",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "checked": "2026-12-05",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "WhatsApp \"iOS update required\": old iPhones must update to keep using it",
+ "dek": "WhatsApp now shows an \"iOS update required\" alert to iPhone users on older iOS versions, and says that over the coming weeks everyone on a vulnerable version will have to update iOS to keep using the app. It points to malware that can infect an old iPhone through a website, with no click needed.",
+ "details": "The affected versions, as listed by 9to5Mac, are iOS 15 to 15.8.6, iOS 16 to 16.7.14, iOS 17 to 17.4.4 and iOS 18.4 to 18.7.6; iOS 15.8.7, 16.7.15, 17.5 and 18.7.7 have the fix. WhatsApp says the flaw is in the iPhone's software, not in WhatsApp, and that it will log people out when it sees signs of an attack and ask them to update before signing back in. New accounts will also need an updated iOS. WhatsApp's head Kunal Shah urged users on X on 30 November to update that day and help parents and friends do the same; no exact cutoff date has been given.",
+ "where": "iPhones on older iOS versions, alert in WhatsApp now, required update over the coming weeks",
+ "means": "If WhatsApp shows you this alert, you'll lose access to the app unless you update your iPhone; the alert alone doesn't mean your phone was hacked.",
+ "todo": "Open Settings, then General, then Software Update, and install the version offered. WhatsApp also advises removing apps you don't trust, avoiding unofficial WhatsApp versions and jailbroken phones, and being careful with unknown links and files.",
+ "thumb_words": "WHATSAPP: UPDATE IOS OR LOSE ACCESS",
+ "apps": [
+  "WhatsApp",
+  "iPhone"
+ ],
+ "sources": [
+  {
+   "name": "WhatsApp Help Center",
+   "url": "https://faq.whatsapp.com/239772381906374/?cms_platform=iphone"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/"
+  }
+ ],
+ "item": 233777,
+ "idea": "news",
+ "traction": 18
+}

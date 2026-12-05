@@ -17,11 +17,13 @@
   }
  ],
  "item": 208604,
+ "items": [233052],
  "idea": "request",
  "traction": 21,
  "details": "With the setting on, a star button sits at the top right when you view a photo or video, and the rating shows on thumbnails in the library. The filter can also show everything you haven't rated yet. 9to5Mac doesn't say how many stars there are or whether ratings sync to a Mac or iPad.",
  "where": "Photos app on iPhone with iOS 27, off by default",
  "means": "If you sort through lots of photos, you can now mark your keepers with stars and pull them up later with a filter.",
  "todo": "Open Settings, Apps, Photos, View Options and turn on Show Rating Controls. Then tap the star at the top right of a photo to rate it.",
- "thumb_words": "APPLE PHOTOS GETS STAR RATINGS"
+ "thumb_words": "APPLE PHOTOS GETS STAR RATINGS",
+ "video": "fT4erv87ddY"
 }

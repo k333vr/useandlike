@@ -1,0 +1,24 @@
+{
+ "slug": "iphone-wallpaper-suggestions-storage",
+ "date": "2026-12-04",
+ "added": "2026-12-05",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "iPhone wallpaper suggestions in iOS 27 can take up hundreds of megabytes",
+ "dek": "A blogger found that 27 wallpaper suggestions used about 500MB on one iPhone running iOS 27.2.1. Turning off Show Featured Content and Show Holiday Events in Settings, Apps, Photos stops them and removes the saved ones.",
+ "quick": true,
+ "apps": [
+  "iPhone",
+  "Photos"
+ ],
+ "item": 234752,
+ "idea": "news",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/New-iPhone-wallpaper-suggestions-feature-can-quietly-take-up-gigabytes-of-storage.1467968.0.html"
+  }
+ ],
+ "checked": "2026-12-05"
+}
