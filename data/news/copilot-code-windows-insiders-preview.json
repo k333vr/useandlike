@@ -4,20 +4,24 @@
  "added": "2026-12-05",
  "checked": "2026-12-05",
  "topic": "AI",
- "tag": "Quick",
- "head": "Copilot Code preview builds small apps from a description on Windows",
- "dek": "Windows Insiders in the US and Canada with Microsoft 365 Premium or Pro can now try Copilot Code in the Copilot app (version 157.0.4341.60 or later), which builds tools, websites and scripts on your PC from a plain-language request. It's in the Code tab and uses your AI allowance.",
- "quick": true,
+ "tag": "New feature",
+ "head": "Copilot Code app preview builds small apps on Windows from a description",
+ "thumb_words": "COPILOT CODE BUILDS APPS FOR YOU",
+ "dek": "Microsoft is rolling out Copilot Code to some Windows Insiders in the US and Canada: you describe a tool, website or script in plain words and the Copilot app builds it on your PC. It needs a personal Microsoft account with Microsoft 365 Premium or Pro.",
+ "details": "Microsoft's examples include a reading tracker, a weekly spending dashboard, an event website with a sign-up form and a script that sorts the Downloads folder by month. You can start from a spreadsheet, PDF, picture or folder, pick models from Anthropic or OpenAI, and see a live preview. By default it asks before leaving the project folder, going online, running a command or deleting files, and it runs in a sandbox. It uses your Microsoft 365 AI allowance, and the first start downloads about 300 MB.",
+ "where": "Some Windows Insiders in the US and Canada, Microsoft 365 Premium or Pro, Copilot app 157.0.4341.60 or later",
+ "means": "If you've wanted a small tool for your own use but can't code, you can describe it and test it on your PC. Microsoft says it can make mistakes, so try what it builds before you rely on it.",
+ "todo": "Update the Copilot app in the Microsoft Store, sign in with your personal Microsoft account, choose Code in the left side panel and describe what you want.",
  "apps": [
   "Microsoft Copilot"
  ],
- "item": 233054,
- "idea": "news",
- "traction": 18,
  "sources": [
   {
    "name": "Windows Blog",
    "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/"
   }
- ]
+ ],
+ "item": 233054,
+ "idea": "request",
+ "traction": 18
 }

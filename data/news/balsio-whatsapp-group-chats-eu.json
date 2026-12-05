@@ -4,21 +4,29 @@
  "added": "2026-12-05",
  "checked": "2026-12-05",
  "topic": "Messaging",
- "tag": "Quick",
- "head": "Balsio app adds group chats with WhatsApp users in Europe",
- "dek": "Work chat app Balsio, formerly BirdyChat, now lets its users add WhatsApp contacts to group chats in its iPhone and Android apps; it works in the European Economic Area, only with WhatsApp users who've turned on third-party chats, and they don't need a Balsio account.",
- "quick": true,
+ "tag": "New feature",
+ "head": "WhatsApp third-party chats in Europe: Balsio adds group chats",
+ "dek": "Work chat app Balsio, formerly BirdyChat, now lets you put WhatsApp contacts into group chats in its iPhone and Android apps. It works only in the European Economic Area, with WhatsApp users who have turned on third-party chats, and they don't need a Balsio account.",
  "apps": [
   "Balsio",
   "WhatsApp"
  ],
  "item": 230852,
- "idea": "newcomer",
+ "idea": "request",
  "traction": 18,
  "sources": [
   {
    "name": "The Baltic Times",
    "url": "https://www.baltictimes.com/balsio_becomes_first_app_to_launch_group_chats_with_whatsapp_users_under_eu_s_digital_markets_act/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/ie/app/balsio-work-chat/id6447080746"
   }
- ]
+ ],
+ "details": "Before, Balsio could only chat with WhatsApp users one to one. Balsio says it's the first app with group chats across to WhatsApp under the EU's Digital Markets Act, and its CEO Rolands Mesters says about one in three messages from its users went to WhatsApp contacts in the last six months. Balsio is free on the App Store, made by Fyello Productivity SIA, and lets you message people by their work email instead of a phone number. Its Workspaces and AI agents don't work with WhatsApp chats.",
+ "where": "European Economic Area, iPhone and Android, out now",
+ "means": "If you're in Europe and want work chats away from your personal apps, you can now run a group with WhatsApp users from Balsio, as long as they've switched on third-party chats.",
+ "todo": "WhatsApp contacts need to turn on third-party chats in WhatsApp's settings first; then add them to a group in Balsio.",
+ "thumb_words": "BALSIO ADDS WHATSAPP GROUP CHATS"
 }

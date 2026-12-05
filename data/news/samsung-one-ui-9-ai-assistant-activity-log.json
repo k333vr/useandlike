@@ -4,12 +4,17 @@
  "added": "2026-12-05",
  "checked": "2026-12-05",
  "topic": "Android",
- "tag": "Quick",
- "quick": true,
- "head": "One UI 9 shows which apps your AI assistant used",
- "dek": "Samsung's One UI 9 has an AI assistant activity log under Settings, Security and privacy, listing which apps an assistant such as Google's accessed, what it did and when, for the last 24 hours or 7 days. It needs Galaxy AI, Personal data intelligence and a Samsung account.",
+ "tag": "New feature",
+ "head": "One UI 9 privacy: AI assistant activity log shows what Gemini did",
+ "thumb_words": "ONE UI 9 LOGS WHAT YOUR AI DOES",
+ "dek": "Samsung's One UI 9 adds an AI assistant activity page that lists which apps an assistant such as Gemini used, what it did there and when. You find it under Settings, Security and privacy.",
+ "details": "The log covers eligible actions only, such as Gemini saving a note in Samsung Notes or adding a Calendar event, not everything an assistant does. You can filter by the last 24 hours or the last 7 days and tap an entry for details. It needs Galaxy AI, Personal data intelligence and a Samsung account on a supported Galaxy phone with One UI 9. The log doesn't block access or delete data: permissions stay in the assistant's own settings.",
+ "where": "Supported Galaxy phones on One UI 9; varies by device, region and software",
+ "means": "If you let Gemini work in Samsung's apps, you can now check afterwards which apps it touched and what it changed. An entry doesn't prove the task was done right.",
+ "todo": "Turn on Personal data intelligence under Settings, Security and privacy, More privacy settings. Then open Settings, Security and privacy, AI assistant activity, pick the assistant and a time range. To cut an app off, use Gemini's Connected Apps settings.",
  "apps": [
-  "One UI 9"
+  "One UI 9",
+  "Gemini"
  ],
  "sources": [
   {
@@ -18,6 +23,6 @@
   }
  ],
  "item": 231414,
- "idea": "news",
+ "idea": "request",
  "traction": 18
 }

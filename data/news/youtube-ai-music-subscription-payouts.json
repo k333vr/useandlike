@@ -2,17 +2,22 @@
  "slug": "youtube-ai-music-subscription-payouts",
  "date": "2026-12-04",
  "added": "2026-12-05",
+ "checked": "2026-12-05",
  "topic": "Music",
- "tag": "Quick",
- "head": "YouTube stops subscription payouts for fully AI-generated songs",
- "dek": "YouTube is rolling out a change that leaves fully AI-generated tracks out of YouTube Music and Premium subscription payouts, and labels songs where AI played a big part. A new tool also lets artists who opt in find AI copies of their singing voice and ask for removal.",
- "quick": true,
+ "tag": "Update",
+ "head": "YouTube Music AI songs lose subscription payouts and get labels",
+ "thumb_words": "YOUTUBE CUTS PAY FOR AI SONGS",
+ "dek": "YouTube is rolling out a change that leaves fully AI-generated songs out of the money paid to artists from YouTube Music and YouTube Premium subscriptions. Songs where AI played a big part now carry a label on YouTube and YouTube Music.",
+ "details": "YouTube announced it on 4 December and gave no end date for the rollout. According to MLQ.ai, music partners tag each track as Fully Gen AI, Partly Gen AI or No Gen AI; only fully AI tracks lose subscription payouts and are shown less in recommendations, and tools like Auto-Tune don't count against a song. YouTube is also starting to roll out a tool for artists who take part that finds AI copies of their singing voice, so they can ask for removal or leave the video up. MLQ.ai notes Deezer and Tidal made similar moves.",
+ "where": "YouTube and YouTube Music, rolling out now",
+ "means": "If you listen on YouTube Music, you'll start seeing labels on songs made largely with AI and fewer low-effort AI tracks in recommendations. If you make music with AI, fully AI tracks won't earn from subscriptions.",
+ "todo": "Nothing to do as a listener. Artists who use AI should check how their tracks are tagged with their distributor or label.",
  "apps": [
   "YouTube Music",
   "YouTube"
  ],
  "item": 234623,
- "idea": "news",
+ "idea": "request",
  "traction": 0,
  "sources": [
   {
@@ -23,6 +28,5 @@
    "name": "MLQ.ai",
    "url": "https://mlq.ai/news/youtube-cuts-off-subscription-royalties-for-fully-ai-generated-music-and-adds-vocal-likeness-detection/"
   }
- ],
- "checked": "2026-12-05"
+ ]
 }

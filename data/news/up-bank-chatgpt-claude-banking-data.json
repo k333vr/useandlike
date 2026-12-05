@@ -4,22 +4,26 @@
  "added": "2026-12-05",
  "checked": "2026-12-05",
  "topic": "Money",
- "tag": "Quick",
- "quick": true,
- "head": "Up bank customers in Australia can link their accounts to ChatGPT and Claude",
- "dek": "Australian bank Up launched Up MCP, an optional, read-only link that lets AI tools such as ChatGPT and Claude answer questions about your spending and balances; they can't move money, and Up's terms say some Australian privacy protections don't apply to data shared overseas.",
+ "tag": "New feature",
+ "head": "Up bank connects to ChatGPT and Claude for spending questions",
+ "thumb_words": "UP BANK LINKS TO CHATGPT",
+ "dek": "Australian digital bank Up launched Up MCP on 4 December, an optional link that lets ChatGPT and Claude read your transactions and balances so you can ask them about your spending and savings. The link is read-only: the AI tools can't make payments, move money or change settings.",
+ "details": "Customers choose whether to connect and approve the link themselves. Up's terms say that agreeing to share data overseas means giving up some Australian privacy protections, and whether the AI company keeps the data or trains on it depends on that company's own policies and settings. Up suggests checking AI answers against the Up app. Up has more than 1.3 million customers and calls it an Australian banking first.",
+ "where": "Up customers in Australia, out now, optional",
+ "means": "If you bank with Up, you can ask ChatGPT or Claude things like where your money went this month, but your transaction history then goes to that AI company.",
+ "todo": "Read Up's MCP terms before you connect, check your AI tool's data and training settings, and compare any answer with the Up app.",
  "apps": [
   "Up",
   "ChatGPT",
   "Claude"
  ],
+ "item": 228816,
+ "idea": "request",
+ "traction": 0,
  "sources": [
   {
    "name": "SmartCompany",
    "url": "https://www.smartcompany.com.au/artificial-intelligence/up-bank-mcp-connect-customer-banking-data-chatgpt-claude-australian-first/"
   }
- ],
- "item": 228816,
- "idea": "news",
- "traction": 0
+ ]
 }

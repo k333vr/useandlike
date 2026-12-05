@@ -4,10 +4,14 @@
  "added": "2026-12-05",
  "checked": "2026-12-05",
  "topic": "Money",
- "tag": "Quick",
- "quick": true,
- "head": "National Bank of Canada will add Wise transfers to its banking app",
- "dek": "National Bank of Canada's personal banking customers will be able to send money abroad through Wise from their own accounts, without the Wise app, showing up front how much arrives and when. No launch date, fees or currencies have been announced; today's transfers through the bank cost 5.95 dollars each.",
+ "tag": "Update",
+ "head": "National Bank international transfers to run on Wise in its app",
+ "thumb_words": "NATIONAL BANK ADDS WISE TRANSFERS",
+ "dek": "National Bank of Canada will let personal banking customers send money abroad through Wise from their own accounts, inside the bank's app, without opening a Wise account. The bank says the amount that arrives and the arrival time will show before you send.",
+ "details": "No launch date, fees or starting currencies have been announced; more currencies are planned over time. Today the bank's international transfers go through Mastercard and Interac and cost 5.95 dollars each, and other banks may add their own fees. Wealthsimple and EQ Bank already offer Wise-powered transfers in Canada.",
+ "where": "Canada, National Bank personal banking customers; launch date not announced",
+ "means": "If you bank with National Bank and send money abroad, you may get a Wise-based option in the app you already use. Until fees are announced, you can't compare it with today's 5.95 dollar transfers.",
+ "todo": "Nothing to do yet. Keep using today's options and check the fee and exchange rate shown before you send once the Wise option appears.",
  "apps": [
   "Wise",
   "National Bank"
@@ -19,6 +23,6 @@
   }
  ],
  "item": 232128,
- "idea": "news",
+ "idea": "request",
  "traction": 18
 }

@@ -3,11 +3,10 @@
  "date": "2026-12-04",
  "added": "2026-12-05",
  "checked": "2026-12-05",
- "topic": "Streaming",
- "tag": "Quick",
- "quick": true,
- "head": "Nigeria taxes foreign streaming and app companies from 1 January 2027",
- "dek": "A new Nigerian order makes foreign digital companies that earn 100 million naira or more a year there, Netflix, Spotify and YouTube included, pay income tax from 1 January; Netflix, Spotify and YouTube haven't announced price changes, YNaija reports.",
+ "topic": "Money",
+ "tag": "Heads-up",
+ "head": "Netflix, Spotify and YouTube taxed in Nigeria from January 2027",
+ "dek": "Nigeria's new Significant Economic Presence order makes foreign digital companies that earn 100 million naira or more a year from Nigerian customers pay income tax there from 1 January 2027. Netflix, Spotify and YouTube haven't said whether subscription prices will change.",
  "apps": [
   "Netflix",
   "Spotify",
@@ -20,6 +19,11 @@
   }
  ],
  "item": 232679,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "Finance Minister Taiwo Oyedele signed the order in Abuja; it replaces a 2020 rule whose threshold was 25 million naira. It covers streaming, online ads, marketplaces, gaming, cloud, software, AI tools and payment apps, and the tax can't fall below 4% of gross revenue where no tax is withheld at source. At 4%, that's 260 naira on Netflix's 6,500 naira Standard plan, 64 naira on Spotify's 1,600 naira plan and 68 naira on YouTube Premium's 1,700 naira plan. The order taxes the companies and says nothing about prices; the tax service still has to publish its guidance.",
+ "where": "Nigeria, from 1 January 2027",
+ "means": "If you pay for Netflix, Spotify or YouTube Premium in Nigeria, nothing changes automatically on 1 January, but the companies could add the tax to your bill later.",
+ "todo": "Watch your billing emails from your streaming apps in the coming weeks for any price notice.",
+ "thumb_words": "NIGERIA TAXES NETFLIX AND SPOTIFY"
 }

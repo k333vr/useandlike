@@ -4,20 +4,28 @@
  "added": "2026-12-05",
  "checked": "2026-12-05",
  "topic": "Apps",
- "tag": "Quick",
- "quick": true,
- "head": "Calibre 9.20 adds page-turn animations to its e-book viewer",
- "dek": "The free e-book manager Calibre 9.20 brings optional slide, cover, fade and page-curl animations to its viewer, and its PDF import can now read the hidden text in scanned PDFs or turn each page into an image.",
+ "tag": "Update",
+ "head": "Calibre update 9.20 adds page-turn animations and better PDF import",
+ "dek": "Calibre 9.20, out on 4 December, gives its e-book viewer optional slide, cover, fade and page-curl animations for page turns. Its PDF import now reads the hidden text in scanned PDFs made searchable by OCR tools.",
  "apps": [
   "Calibre"
  ],
  "sources": [
+  {
+   "name": "calibre",
+   "url": "https://calibre-ebook.com/whats-new"
+  },
   {
    "name": "AlternativeTo",
    "url": "https://alternativeto.net/news/2026/12/calibre-9-20-adds-page-animations-and-improved-pdf-input/"
   }
  ],
  "item": 233888,
- "idea": "newcomer",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "A new images engine turns each PDF page into a picture, for scans with no text or badly extracted text. The viewer also gets a sleep timer for Read aloud, a jump to a percentage of the book and tables in a popup on right-click. Word exports now keep footnotes and endnotes as real Word notes. Calibre is free and open source; on Linux it now needs glibc 2.38 or newer.",
+ "where": "Free, for Windows, Mac and Linux, out now",
+ "means": "If you read or convert e-books with Calibre, page turns can look more like a real book, and scanned PDFs are less likely to turn into empty books.",
+ "todo": "Update Calibre to 9.20. The animations are optional, so look for them in the e-book viewer's settings.",
+ "thumb_words": "CALIBRE ADDS PAGE-TURN ANIMATIONS"
 }

@@ -4,15 +4,19 @@
  "added": "2026-12-05",
  "checked": "2026-12-05",
  "topic": "Android",
- "tag": "Quick",
- "head": "Ray-Ban Meta calls play on the phone speaker after Android 17 on some phones",
- "dek": "On some Motorola phones and the Nothing Phone 3 with Android 17, calls come out of the phone instead of Ray-Ban Meta glasses, while music still works. Nothing says a fix is planned for its December update; Motorola has given no date.",
- "quick": true,
+ "tag": "Heads-up",
+ "head": "Ray-Ban Meta calls not working after Android 17 on some phones",
+ "thumb_words": "ANDROID 17 BREAKS RAY-BAN META CALLS",
+ "dek": "After the Android 17 update, some Motorola and Nothing Phone 3 owners say phone and WhatsApp calls play through the phone's speaker instead of their Ray-Ban Meta glasses. Music from Spotify and WhatsApp voice messages still play through the glasses.",
+ "details": "Android Authority found reports from owners of the Motorola Edge 70, Edge 70 Fusion and Motorola Signature, and from Nothing Phone 3 owners on Nothing OS 5.0. The call setting for the glasses stays switched on, and the same glasses still take calls on other phones; there are no confirmed reports from Pixel or Galaxy phones. A Nothing team member wrote that the fix will come in the December update; a Motorola representative said the problem was passed on internally, with no date.",
+ "where": "Some Motorola phones and the Nothing Phone 3 on Android 17",
+ "means": "If you take calls on Ray-Ban Meta glasses with a Motorola or Nothing phone, Android 17 may send them to the phone's speaker until a fix arrives.",
+ "todo": "If you're still on Android 16 and use the glasses for calls, consider waiting with the update. One Motorola owner got calls back by pairing the glasses in the phone's Bluetooth settings instead of the Meta app; it may not work for everyone. Nothing Phone 3 owners: install the December update when it arrives.",
  "apps": [
   "Ray-Ban Meta"
  ],
  "item": 231417,
- "idea": "news",
+ "idea": "request",
  "traction": 0,
  "sources": [
   {

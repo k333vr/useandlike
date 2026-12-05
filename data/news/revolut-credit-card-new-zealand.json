@@ -4,20 +4,24 @@
  "added": "2026-12-05",
  "checked": "2026-12-05",
  "topic": "Money",
- "tag": "Quick",
- "quick": true,
- "head": "Revolut launches a credit card in New Zealand at 14.99% interest",
- "dek": "Revolut Bank New Zealand opened applications for its first credit card in the app on 4 December, with a 14.99% purchase rate, up to 60 days interest-free when you pay in full, and limits set from your open banking data.",
+ "tag": "New feature",
+ "head": "Revolut credit card in NZ: 14.99% rate, up to 60 days interest-free",
+ "thumb_words": "REVOLUT CREDIT CARD COMES TO NZ",
+ "dek": "Revolut Bank New Zealand opened applications for its first credit card on 4 December, inside the Revolut app. It charges 14.99% a year on purchases and gives up to 60 interest-free days when you pay the full balance by the due date.",
+ "details": "You apply in the app and connect your bank accounts through Akahu, an open banking service; Revolut sets your limit from that data and decides in minutes, subject to assessment. The card works with every Revolut plan, including the Standard plan with no monthly fee, and earns RevPoints, from 2 points per NZ$16 on Standard and Plus to 1.25 points per NZ$1 on Ultra. You can lower your limit, pick payment dates and amounts, and use virtual cards. It comes about four weeks after Revolut became a registered bank in New Zealand.",
+ "where": "New Zealand, in the Revolut app, out now",
+ "means": "If you live in New Zealand and use Revolut, you can now get a credit card in the same app, but interest at 14.99% applies when you don't pay the full balance.",
+ "todo": "Compare the 14.99% rate and your plan's rewards with your current card before applying, and pay the full balance by the due date to avoid interest.",
  "apps": [
   "Revolut"
  ],
+ "item": 229535,
+ "idea": "request",
+ "traction": 0,
  "sources": [
   {
    "name": "IT Brief New Zealand",
    "url": "https://itbrief.co.nz/story/revolut-launches-its-first-credit-card-in-new-zealand"
   }
- ],
- "item": 229535,
- "idea": "news",
- "traction": 0
+ ]
 }

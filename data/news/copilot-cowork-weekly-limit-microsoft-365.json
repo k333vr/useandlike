@@ -2,18 +2,20 @@
  "slug": "copilot-cowork-weekly-limit-microsoft-365",
  "date": "2026-12-04",
  "added": "2026-12-05",
+ "checked": "2026-12-05",
  "topic": "AI",
- "tag": "Quick",
- "head": "Microsoft 365 Premium and Pro get a weekly limit for Copilot Cowork",
- "dek": "Since 1 December, Cowork and Code in the Copilot app have a weekly limit for Microsoft 365 Premium and Pro subscribers in the US and Canada; it resets every seven days and Pro gets more. US subscribers can buy Copilot Credits for extra use, and Personal and Family plans don't change.",
- "quick": true,
+ "tag": "Price change",
+ "head": "Copilot Cowork usage limit: weekly cap for Microsoft 365 Premium and Pro",
+ "thumb_words": "COPILOT COWORK GETS A WEEKLY LIMIT",
+ "dek": "Since 1 December, Cowork and Code in the Copilot app have a weekly usage limit for Microsoft 365 Premium and Pro subscribers in the US and Canada. It resets every seven days, and Pro gets a higher limit than Premium.",
+ "details": "Usage depends on how much work a request takes, not the number of prompts: long or complex tasks and more advanced models use more. When you hit the limit only Cowork and Code stop, and a task still running doesn't finish. In the US, you can buy Copilot Credits packs in the app, up to 400 dollars in total; they don't renew, are non-refundable except where the law says otherwise, and expire. Microsoft 365 Personal and Family don't change for now.",
+ "where": "US and Canada, Microsoft 365 Premium and Pro, since 1 December 2026; Copilot Credits US only",
+ "means": "If you hand long jobs to Copilot Cowork, you can now run out partway through the week and wait for the reset, upgrade to Pro or pay for credits.",
+ "todo": "Check your usage in the Copilot app under Settings, Usage. When you're close to the limit, start long tasks after the reset date the app shows.",
  "apps": [
   "Microsoft Copilot",
   "Microsoft 365"
  ],
- "item": 232344,
- "idea": "news",
- "traction": 18,
  "sources": [
   {
    "name": "Microsoft Support",
@@ -24,5 +26,7 @@
    "url": "https://mlq.ai/news/microsoft-puts-weekly-limits-on-copilot-cowork-for-365-subscribers/"
   }
  ],
- "checked": "2026-12-05"
+ "item": 232344,
+ "idea": "request",
+ "traction": 18
 }

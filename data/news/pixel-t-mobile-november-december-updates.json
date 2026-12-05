@@ -4,20 +4,24 @@
  "added": "2026-12-05",
  "checked": "2026-12-05",
  "topic": "Android",
- "tag": "Quick",
- "head": "Pixel phones on T-Mobile now get the November and December updates",
- "dek": "After about a month's delay, Pixel phones on T-Mobile, Mint Mobile and Tello are getting the November Pixel Drop and the December update back to back; some jump straight from October to December. Some November features, such as Create My Widget, are still rolling out in stages.",
- "quick": true,
+ "tag": "Update",
+ "head": "T-Mobile Pixel update: November and December updates arrive together",
+ "dek": "Pixel phones on T-Mobile, Mint Mobile and Tello are getting the November Pixel Drop about a month late, many with the December update in the same go. Some owners skip straight from the October update to December.",
  "apps": [
   "Google Pixel"
  ],
  "item": 234202,
- "idea": "news",
+ "idea": "request",
  "traction": 0,
  "sources": [
   {
    "name": "Android Authority",
    "url": "https://www.androidauthority.com/t-mobile-pixel-november-december-update-rollout-3743139/"
   }
- ]
+ ],
+ "details": "Owners of several Pixel generations report the update, including a Pixel 10 Pro and a Pixel 10 Pro Fold. The November Pixel Drop brought Gemini-made widgets, Pixel Solver, Family Hub and new custom icon styles. Create My Widget is still rolling out in stages in some regions and languages, so some phones get the update without it. No reason for the delay has been given.",
+ "where": "US, Pixel phones on T-Mobile, Mint Mobile and Tello, rolling out now",
+ "means": "If your Pixel on T-Mobile, Mint or Tello was stuck on the October update, the missing security patches and November features should now reach you, though not every feature at once.",
+ "todo": "Open Settings, then System, then Software updates to check for the update. If Create My Widget is missing afterwards, it may still be on its way.",
+ "thumb_words": "T-MOBILE PIXELS GET 2 UPDATES AT ONCE"
 }
