@@ -1,0 +1,31 @@
+{
+ "slug": "airsync-android-mac-continuity-app",
+ "date": "2026-12-03",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "Android",
+ "tag": "New feature",
+ "head": "AirSync app connects an Android phone to a Mac like iPhone Continuity",
+ "thumb_words": "ANDROID ON YOUR MAC WITH AIRSYNC",
+ "dek": "AirSync shows an Android phone's notifications on a Mac, lets you reply to them there and shares the clipboard between the two. How-To Geek tried it on 3 December; the Android app is on Google Play and the Mac app on GitHub.",
+ "details": "The free version covers notifications, clipboard sync and the phone's wallpaper view. AirSync+ adds mirroring of the phone and its apps on the Mac, Android's desktop mode in a Mac window, media and call controls and a file browser, for $2.49 a month or $50 once. Both devices connect over the same Wi-Fi or a private network like Tailscale, data is encrypted and no cloud server is used, the developer says. It's made by Sameera Wijerathna, works on Macs only (not Windows) and had over 5,000 downloads and 4.6 stars on Google Play, according to How-To Geek.",
+ "where": "Android (Google Play) and Mac (GitHub); free, AirSync+ $2.49 a month or $50 once",
+ "means": "If you use an Android phone with a Mac, you can read and answer phone notifications and copy text across without picking up the phone.",
+ "todo": "Install AirSync on the phone and the Mac, put both on the same Wi-Fi, then scan the QR code the Mac shows to pair them.",
+ "apps": [
+  "AirSync"
+ ],
+ "item": 225589,
+ "idea": "news",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "AirSync (developer)",
+   "url": "https://sameerasw.netlify.app/airsync"
+  },
+  {
+   "name": "How-To Geek",
+   "url": "https://www.howtogeek.com/airsync-is-androids-answer-to-iphone-continuity-and-i-love-it/"
+  }
+ ]
+}

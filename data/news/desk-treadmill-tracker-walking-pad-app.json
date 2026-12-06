@@ -1,0 +1,27 @@
+{
+ "slug": "desk-treadmill-tracker-walking-pad-app",
+ "date": "2026-12-04",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "Walking pad app for Apple Watch logs desk treadmill walks to Apple Health",
+ "thumb_words": "WALKING PAD STEPS INTO APPLE HEALTH",
+ "dek": "Desk Treadmill Tracker connects to Bluetooth walking pads and treadmills and saves each walk as a workout in Apple Health, so it counts toward your Activity rings. The $4.99 app was #69 among paid Health & Fitness apps on the US App Store on 4 December.",
+ "details": "It starts, pauses and stops FTMS-compatible walking pads and changes the speed, and the incline on treadmills that have one. Speed, distance and incline come from the treadmill, heart rate from an Apple Watch or AirPods with heart-rate sensing, and a walk pauses and saves with the belt. There's an Apple Watch layout, a Live Activity on the Lock Screen and in the Dynamic Island, a weekly summary and a manual mode without a connected treadmill. It's made by Rivers Edge Software, came out on 24 October, needs iOS 26 and says it collects no data.",
+ "where": "App Store, iPhone and Apple Watch (iOS 26, watchOS 26), $4.99 one-time",
+ "means": "If your under-desk walking pad's own app doesn't talk to Apple Health, this one can log those steps and workouts there.",
+ "todo": "Check that your walking pad supports the Bluetooth FTMS standard before you buy; the app also has a manual mode if it doesn't.",
+ "apps": [
+  "Desk Treadmill Tracker"
+ ],
+ "item": 235605,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/desk-treadmill-tracker/id6818920454"
+  }
+ ]
+}

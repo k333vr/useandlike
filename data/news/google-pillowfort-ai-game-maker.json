@@ -1,0 +1,33 @@
+{
+ "slug": "google-pillowfort-ai-game-maker",
+ "date": "2026-12-03",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "AI",
+ "tag": "New app",
+ "category": "AI Tools",
+ "head": "Google Pillowfort turns a sketch or an idea into a game you can play",
+ "thumb_words": "GOOGLE PILLOWFORT MAKES GAMES FROM SKETCHES",
+ "dek": "Pillowfort is a new Google Labs tool in the browser that builds 2D and 3D games from a text idea, a hand-drawn sketch or someone else's game. It opened on 3 December for adults in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines.",
+ "details": "It runs on Google's Gemini 4 models and asks guided questions about the idea, the rules, the player and the look before it makes a first version. To change the game, you can pause it and circle, sketch or pin a comment on the screen, or just type what you want. Finished games can be shared as a link that plays in a browser, remixed by others or downloaded as a ZIP file; Google says uploads aren't used to train its models. Android Authority reports unlimited promotional use until 14 December, and Google calls Pillowfort an early experiment.",
+ "where": "Web (labs.google/pillowfort), 18 and over, US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines; waitlist elsewhere",
+ "means": "If you've ever doodled a game idea, you can now get a playable version in your browser without writing code, and share it with a link.",
+ "todo": "If you're in one of the seven countries, try it before 14 December while use is unlimited; elsewhere, join the waitlist on the Pillowfort page.",
+ "apps": [
+  "Pillowfort",
+  "Google Labs"
+ ],
+ "item": 226905,
+ "idea": "news",
+ "traction": 40,
+ "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-pillowfort-build-3d-games-ai-3742947/"
+  }
+ ]
+}

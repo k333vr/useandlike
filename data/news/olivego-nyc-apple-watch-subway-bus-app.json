@@ -1,0 +1,27 @@
+{
+ "slug": "olivego-nyc-apple-watch-subway-bus-app",
+ "date": "2026-12-03",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "OliveGo NYC: Apple Watch app shows which subway or bus comes first",
+ "thumb_words": "NYC SUBWAY TIMES ON YOUR WATCH",
+ "dek": "OliveGo NYC is a new Apple Watch app for New York that compares live arrivals of the one or two MTA subway or bus lines you use between two places you travel often. It costs $0.99 and was #57 among paid Navigation apps on the US App Store on 3 December.",
+ "details": "A swipe up shows the arrivals after that. You can save up to eight journeys, like home to work or the gym, and swipe between them; the app remembers the last one. Setup happens on the watch, no iPhone is needed, and the listing says your location stays on the watch. It marks live predictions apart from scheduled times and says so when data is missing, and there's a watch face complication. It covers direct trips without transfers only and doesn't plan routes; it comes from developer Simon Weaver and isn't linked to the MTA.",
+ "where": "App Store, Apple Watch, $0.99; New York City MTA subway and buses only",
+ "means": "If you ride the same subway or bus lines in New York every day, you can see on your wrist which one arrives first without opening a full trip planner.",
+ "todo": "Add the two places you travel between most, pick your one or two direct lines and put the complication on your watch face.",
+ "apps": [
+  "OliveGo NYC"
+ ],
+ "item": 227425,
+ "idea": "request",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/olivego-nyc/id6819894591"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "slug": "ai-hub-chatgpt-claude-gemini-one-android-app",
+ "date": "2026-12-03",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "AI Hub Android app puts ChatGPT, Claude and Gemini in one place",
+ "thumb_words": "CHATGPT, CLAUDE, GEMINI: ONE APP",
+ "dek": "AI Hub is a free, open-source Android app that opens ChatGPT, Claude, Gemini and other AI chat services as tabs in one app, so you switch between them without jumping between apps. It's on F-Droid, not the Play Store.",
+ "details": "The app loads each service's own web version, so you sign in to each one and keep its chat history; paid plans and higher limits still come from each service. Android Police lists Grok, Duck AI, Brave Leo, Venice and Lumo among the services, and local models can be added by pointing the app at their web page. You can turn services off, reorder the tabs and change the font size; it blocks third-party trackers and has no telemetry or cloud sync. F-Droid lists it under the GPL-3.0 licence from Silent Coder, version 3.0.1, for Android 8.0 or later.",
+ "where": "Android 8.0 or later, free on F-Droid",
+ "means": "If you use two or three AI chatbots, you can keep them in one app instead of several, without a new subscription. Each service's own privacy rules still apply inside its tab.",
+ "todo": "Install F-Droid, search for AI Hub, turn off the services you don't use and sign in to the ones you do.",
+ "apps": [
+  "AI Hub",
+  "ChatGPT",
+  "Claude",
+  "Gemini"
+ ],
+ "item": 226221,
+ "idea": "request",
+ "traction": 48,
+ "sources": [
+  {
+   "name": "F-Droid",
+   "url": "https://f-droid.org/en/packages/com.foss.aihub/"
+  },
+  {
+   "name": "Android Police",
+   "url": "https://www.androidpolice.com/ai-hub-foss-chatgpt-claude-gemini-android/"
+  }
+ ]
+}

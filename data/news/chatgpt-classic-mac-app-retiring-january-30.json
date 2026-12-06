@@ -1,0 +1,31 @@
+{
+ "slug": "chatgpt-classic-mac-app-retiring-january-30",
+ "date": "2026-12-05",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "AI",
+ "tag": "Shutdown",
+ "head": "ChatGPT Classic Mac app shutting down on January 30, 2027",
+ "thumb_words": "CHATGPT CLASSIC ENDS JANUARY 30",
+ "dek": "OpenAI will retire the ChatGPT Classic desktop app for Mac on January 30, 2027, according to a banner that shows when you open it. The banner points to the new ChatGPT app and says your full chat history comes with you.",
+ "details": "ChatGPT Classic is the original desktop app, renamed when OpenAI released a new ChatGPT app that puts Chat, Work and Codex in one window. 9to5Mac reported the banner on 2 November; clicking it opens the ChatGPT downloads page. On 5 December Daring Fireball's John Gruber wrote that the new app doesn't have Classic's \"Work With Apps\" feature, which lets ChatGPT read open windows in apps like Apple Notes or Terminal. OpenAI also plans to test a combined Chat and Work view with a small group of users.",
+ "where": "ChatGPT Classic desktop app for Mac; retires January 30, 2027",
+ "means": "If you still open ChatGPT Classic on your Mac, it stops on January 30, and you'll need the new ChatGPT app, where your chats carry over, or the website.",
+ "todo": "Click the banner in ChatGPT Classic to get the new ChatGPT app before January 30, then check that your chat history is there. If you rely on Work With Apps, look for another way before then.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "item": 238113,
+ "idea": "request",
+ "traction": 45,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/"
+  },
+  {
+   "name": "Daring Fireball",
+   "url": "https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement"
+  }
+ ]
+}

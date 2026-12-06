@@ -1,0 +1,36 @@
+{
+ "slug": "gptzero-linkedin-ai-posts-42-percent",
+ "date": "2026-12-03",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "AI",
+ "tag": "Big news",
+ "head": "LinkedIn posts AI generated: GPTZero flags about 42% of them",
+ "thumb_words": "42% OF LINKEDIN POSTS FLAGGED AS AI",
+ "dek": "GPTZero's detector labelled 41.6% of the 5.5 million LinkedIn posts it scanned from June to October as written by AI, with another 5.4% marked as mixed. The figures come from people who use its AI Vision browser extension, which labels posts while they scroll.",
+ "details": "In the same report of 3 December, Facebook came next at 24.8%, then X at 13.1%, YouTube at 5.1% and Reddit at 4.4%. Across five platforms the share has stayed at about 18 to 19% since July. GPTZero says its numbers can't show how often its labels are wrong, that most posts scanned were in English, and that its users' feeds may not match everyone's. AI Vision is a Chrome extension that marks posts as Human, AI Detected, AI Polished or Mixed.",
+ "where": "Report published 3 December; AI Vision runs in Chrome on LinkedIn, X and Reddit",
+ "means": "If you read advice or job posts on LinkedIn, a large share may come from AI tools, and a detector can only give an estimate, not proof.",
+ "todo": "If you want labels in your own feed, AI Vision is in the Chrome Web Store; treat its verdicts as a hint, not a fact about who wrote a post.",
+ "apps": [
+  "GPTZero",
+  "LinkedIn"
+ ],
+ "item": 224836,
+ "idea": "request",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "Unite.AI",
+   "url": "https://www.unite.ai/?p=546927"
+  },
+  {
+   "name": "Social Media Today",
+   "url": "https://socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372"
+  },
+  {
+   "name": "GPTZero",
+   "url": "https://gptzero.me/news/ai-vision/"
+  }
+ ]
+}
