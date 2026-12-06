@@ -1,0 +1,24 @@
+{
+ "slug": "save-to-spotify-sharing-imports-test",
+ "date": "2026-12-04",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "Music",
+ "tag": "Quick",
+ "head": "Save to Spotify may let you share your imported shows",
+ "dek": "Code in Spotify for Android 9.2.10.31 points to a \"Share with others\" option for files you add with Save to Spotify, which are private today, Android Authority found; Spotify hasn't announced it.",
+ "quick": true,
+ "rumor": true,
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/save-to-spotify-sharing-3743079/"
+  }
+ ],
+ "item": 233641,
+ "idea": "news",
+ "traction": 0
+}

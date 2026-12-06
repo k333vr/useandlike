@@ -1,0 +1,31 @@
+{
+ "slug": "donemax-recorder-auto-zoom-windows",
+ "date": "2026-12-04",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "Video",
+ "tag": "New app",
+ "head": "Donemax Recorder: auto zoom screen recorder for Windows",
+ "dek": "Donemax has released a screen recorder for Windows 10 and 11 that zooms in on your clicks and key actions by itself, so tutorials and demos need less editing. Recording is free to try; a licence from $19.99 a month removes the export limits.",
+ "details": "The app smooths the cursor and lets you change its style and speed after recording, and it records the screen, webcam, microphone and system sound as separate tracks. Videos export in 16:9, 4:3, 9:16, 1:1, 3:4 or a custom size. Licences: $19.99 for a month on one PC, $59.99 a year or $99.99 once for up to three PCs. Donemax, a Chinese maker of data recovery and disk cloning software, announced it on 4 December.",
+ "where": "Windows 10 and Windows 11, from Donemax's website; a Mac version is listed too",
+ "means": "If you record how-to videos or product demos on a PC, this does the zoom-ins you'd otherwise add by hand in an editor.",
+ "todo": "Try the free version first to see the export limits before you pay; the monthly licence covers one PC, the yearly and lifetime ones up to three.",
+ "apps": [
+  "Donemax Recorder"
+ ],
+ "sources": [
+  {
+   "name": "Donemax",
+   "url": "https://www.donemax.com/recorder/windows-recorder.html"
+  },
+  {
+   "name": "openPR",
+   "url": "https://www.openpr.com/news/4708593/donemax-launches-ai-auto-zoom-screen-recorder-for-windows"
+  }
+ ],
+ "item": 238132,
+ "idea": "news",
+ "traction": 0,
+ "thumb_words": "SCREEN RECORDER THAT ZOOMS BY ITSELF"
+}

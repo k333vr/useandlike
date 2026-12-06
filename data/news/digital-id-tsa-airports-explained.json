@@ -46,7 +46,9 @@
   "Samsung Wallet"
  ],
  "category": "Travel",
- "items": [146393],
+ "items": [
+  146393
+ ],
  "idea": "explainer",
  "traction": 0,
  "thumb_words": "DIGITAL ID AT TSA: WHAT WORKS",
@@ -83,5 +85,6 @@
    "name": "Connecticut DMV",
    "url": "https://portal.ct.gov/dmv/mobile-id"
   }
- ]
+ ],
+ "video": "8qP6FyJu6fk"
 }

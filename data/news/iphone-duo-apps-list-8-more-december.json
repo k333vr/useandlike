@@ -1,0 +1,104 @@
+{
+ "slug": "iphone-duo-apps-list-8-more-december",
+ "date": "2026-12-05",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "iPhone Duo apps list: 8 more small apps that use the foldable's screens",
+ "dek": "TechCrunch picked eight more apps from small developers that do something useful with the iPhone Duo's fold, from a desk sign that shows when you're on a call to a three-item to-do list on the Lock Screen. Most are free to try, with paid upgrades.",
+ "details": "The list came out on 5 December, after Apple's Greg Joswiak said 400,000 apps are now optimized for the Duo. Several apps change their layout when the phone is propped up like a tent or opened like a book: Callsign stands on the desk as a sign, Glimshelf shows two comic pages side by side and Tripod puts the player next to the queue. Prices below are from the apps' App Store listings and TechCrunch's review.",
+ "where": "iPhone Duo (most also run on other iPhones), App Store",
+ "means": "If you own an iPhone Duo and most of your apps just look like bigger iPhone apps, these use the fold for something you can see.",
+ "todo": "The free ones can be tried before you pay; Post Club and Triple Tack are one-time purchases.",
+ "thumb_words": "8 MORE APPS FOR THE IPHONE DUO",
+ "list": [
+  {
+   "name": "Actually Read: Focus Reader",
+   "what": "An e-book reader that blocks distractions, runs focus sessions and can show the book's cover on the outer screen.",
+   "price": "Free, in-app purchases",
+   "maker": "Prism32 LLC",
+   "url": "https://apps.apple.com/us/app/actually-read-focus-reader/id6796197302"
+  },
+  {
+   "name": "Callsign: Desk Busy Sign",
+   "what": "Turns the half-folded phone into a desk sign that shows whether you're on a call, using your Google or Outlook calendar.",
+   "price": "Free, Pro $6.99 once",
+   "maker": "Moosa BV",
+   "url": "https://apps.apple.com/us/app/callsign-desk-busy-sign/id6816474457"
+  },
+  {
+   "name": "Finalist: Daily Planner",
+   "what": "A planner with tasks, calendar, notes, habits and a journal on one screen, with its own layout for each way the Duo is folded.",
+   "price": "Free, in-app purchases",
+   "maker": "Diversion Marketing Inc",
+   "url": "https://apps.apple.com/us/app/finalist-daily-planner/id6447014685"
+  },
+  {
+   "name": "Glimshelf: Comic, Manga Reader",
+   "what": "Reads comics, manga and books from your own Komga, Kavita or OPDS server or local folders, two pages at a time on the open Duo.",
+   "price": "Free, Pro $9.99 a year or $24.99 once",
+   "maker": "Nimblor LLC",
+   "url": "https://apps.apple.com/us/app/glimshelf-comic-manga-reader/id6802456311"
+  },
+  {
+   "name": "IdleLines: Art Tracing App",
+   "what": "Lets you trace over pictures with pen, pencil or charcoal tools, with haptics and paper sounds; works with Apple Pencil on the Duo.",
+   "price": "Free, $4.99 a month or $19.99 a year",
+   "maker": "Pixite Inc.",
+   "url": "https://apps.apple.com/us/app/idlelines-art-tracing-app/id6807560962"
+  },
+  {
+   "name": "Post Club: Pocket Typewriter",
+   "what": "A typewriter for short notes you decorate with photos, stickers and doodles, then save as a photo or PDF.",
+   "price": "$4.99",
+   "maker": "Larry Le Chen",
+   "url": "https://apps.apple.com/us/app/post-club-pocket-typewriter/id6820756745"
+  },
+  {
+   "name": "Triple Tack",
+   "what": "A to-do list of only three items, with a checklist on the Lock Screen and a corkboard view when the Duo is open.",
+   "price": "$5.99",
+   "maker": "Aidan Quigley",
+   "url": "https://apps.apple.com/us/app/triple-tack/id6836316558"
+  },
+  {
+   "name": "Tripod — Podcast Player",
+   "what": "A podcast player that sends new episodes to an inbox to queue, snooze or delete, with player and queue side by side on the Duo.",
+   "price": "Free, $2.99 a month or $19.99 a year",
+   "maker": "Ben McCarthy",
+   "url": "https://apps.apple.com/us/app/tripod-podcast-player/id6824844745"
+  }
+ ],
+ "apps": [
+  "Actually Read: Focus Reader",
+  "Callsign: Desk Busy Sign",
+  "Finalist: Daily Planner",
+  "Glimshelf: Comic, Manga Reader",
+  "IdleLines: Art Tracing App",
+  "Post Club: Pocket Typewriter",
+  "Triple Tack",
+  "Tripod — Podcast Player"
+ ],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/actually-read-focus-reader/id6796197302"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/callsign-desk-busy-sign/id6816474457"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/finalist-daily-planner/id6447014685"
+  }
+ ],
+ "item": 237514,
+ "idea": "news",
+ "traction": 42
+}

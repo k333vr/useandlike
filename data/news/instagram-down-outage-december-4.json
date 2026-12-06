@@ -1,0 +1,31 @@
+{
+ "slug": "instagram-down-outage-december-4",
+ "date": "2026-12-04",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "Social",
+ "tag": "Heads-up",
+ "head": "Instagram down: app, posting and feed problems on December 4",
+ "dek": "Instagram stopped working for some users on Friday afternoon, 4 December, with Downdetector logging 1,071 problem reports by 4:30 p.m. ET. Most reports were about getting into the app, then posting and the feed.",
+ "details": "Reports started around 3:30 p.m. ET, according to Downdetector. Of the reports, 42% were about app access, 27% about posting and 17% about the feed. Fox's local stations said they asked Instagram for comment; no reply was reported, and the reports didn't say when the problems ended.",
+ "where": "Instagram users, Friday 4 December, from about 3:30 p.m. ET",
+ "means": "If Instagram wouldn't load, post or refresh your feed on Friday afternoon, the problem was most likely on Instagram's side, not your phone or your account.",
+ "todo": "During an outage, wait and try again later rather than deleting the app or changing your password. If Instagram still doesn't work for you now, update the app and restart your phone.",
+ "apps": [
+  "Instagram"
+ ],
+ "sources": [
+  {
+   "name": "KTVU FOX 2",
+   "url": "https://www.ktvu.com/news/instagram-down-users-report-issues-social-media-platform"
+  },
+  {
+   "name": "FOX 11 Los Angeles",
+   "url": "https://www.foxla.com/news/instagram-down-users-report-issues-social-media-platform"
+  }
+ ],
+ "item": 234305,
+ "idea": "news",
+ "traction": 37,
+ "thumb_words": "INSTAGRAM DOWN ON FRIDAY"
+}

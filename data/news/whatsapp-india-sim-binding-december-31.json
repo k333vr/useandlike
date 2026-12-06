@@ -1,0 +1,23 @@
+{
+ "slug": "whatsapp-india-sim-binding-december-31",
+ "date": "2026-12-02",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "head": "WhatsApp gets 31 December deadline for India's SIM-binding rule",
+ "dek": "India wants WhatsApp, Telegram and Signal to stop working when the SIM used to register is no longer in the phone, and to log users out on computers from time to time. WhatsApp offered to apply it to only 3-4% of high-risk users, which a government panel turned down, Reuters reported.",
+ "quick": true,
+ "apps": [
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "Khaleej Times (Reuters)",
+   "url": "https://www.khaleejtimes.com/world/asia/whatsapp-resists-indias-sim-card-rule-for-messaging-apps-in-latest-regulatory-row"
+  }
+ ],
+ "item": 236999,
+ "idea": "trend",
+ "traction": 0
+}

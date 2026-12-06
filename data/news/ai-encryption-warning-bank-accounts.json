@@ -1,0 +1,33 @@
+{
+ "slug": "ai-encryption-warning-bank-accounts",
+ "date": "2026-12-03",
+ "rank": 1,
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "Security",
+ "tag": "Heads-up",
+ "category": "VPN",
+ "head": "AI encryption warning: what it means for your bank account",
+ "thumb_words": "AI ENCRYPTION WARNING: ARE YOU SAFE?",
+ "dek": "US officials say recent AI discoveries about encryption don't pose an immediate, widespread threat to your bank accounts or messages. Apple, Google, Microsoft, Amazon, Anthropic, OpenAI, Cloudflare and Oracle still urge organizations to move to stronger, post-quantum encryption as soon as possible.",
+ "details": "The NSA said on 2 December that leading AI companies had disclosed discoveries that affect some encryption in use today, and called it a significant threat; a second statement with CISA and the Office of the National Cyber Director said it isn't immediate or widespread. What exactly is vulnerable hasn't been made public. NIST said on 3 December it still trusts its post-quantum standards after reviewing Anthropic's research, and will soon set a faster timeline to phase out weaker encryption. Apple already uses post-quantum protection in parts of its systems, including iMessage since 2024.",
+ "where": "Worldwide; the upgrade is up to banks, apps and other companies, not users",
+ "means": "You can't change your bank's or your apps' encryption yourself, and officials say there's no immediate danger to everyday accounts.",
+ "todo": "Keep your phone and apps updated, use strong, different passwords with two-step sign-in, and ignore unexpected texts or emails that ask you to verify or secure your account.",
+ "apps": [
+  "iMessage"
+ ],
+ "item": 229321,
+ "idea": "news",
+ "traction": 32,
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/"
+  },
+  {
+   "name": "WVTM 13",
+   "url": "https://www.wvtm13.com/article/is-your-bank-account-safe-from-ai-what-to-know-about-the-nsas-encryption-warning/74616877"
+  }
+ ]
+}

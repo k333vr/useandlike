@@ -1,0 +1,24 @@
+{
+ "slug": "youtube-tv-hulu-nexstar-local-feeds-outage",
+ "date": "2026-12-04",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "Streaming",
+ "tag": "Quick",
+ "quick": true,
+ "head": "YouTube TV and Hulu + Live TV lose some local Nexstar stations",
+ "dek": "A technical failure cut some Nexstar local stations, including Grand Rapids' WOOD-TV, from YouTube TV, Hulu + Live TV and other live TV services, which show a national feed instead. Antennas and cable aren't affected, and there's no date yet for the fix.",
+ "apps": [
+  "YouTube TV",
+  "Hulu"
+ ],
+ "item": 236170,
+ "idea": "news",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "Cord Cutters News",
+   "url": "https://cordcuttersnews.com/youtube-tv-hulu-live-tv-lose-some-local-tv-station-feeds/"
+  }
+ ]
+}

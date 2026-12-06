@@ -1,0 +1,23 @@
+{
+ "slug": "chrome-p256-certificate-warning-march-2027",
+ "date": "2026-12-04",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "Security",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Chrome will block some sites with a warning from March 15, 2027",
+ "dek": "From March 15, 2027, Chrome will show a full-page warning instead of sites whose security certificates come from a certificate authority key of the P-256 type, Google announced on 4 December. The change is aimed at site owners, who need a replacement certificate before that date.",
+ "apps": [
+  "Google Chrome"
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+  }
+ ],
+ "item": 230640,
+ "idea": "news",
+ "traction": 0
+}

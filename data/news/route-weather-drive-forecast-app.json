@@ -1,0 +1,27 @@
+{
+ "slug": "route-weather-drive-forecast-app",
+ "date": "2026-12-05",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "Route Weather app shows the forecast along your drive, mile by mile",
+ "thumb_words": "WEATHER FOR YOUR WHOLE DRIVE",
+ "dek": "Route Weather is a new road weather app that matches hourly forecasts, ice risk and weather alerts to the time you'll reach each part of your drive. It costs $6.99 once, came out on 28 November and was #69 among paid Navigation apps on the US App Store on 5 December.",
+ "details": "A departure slider shows how storms move across the route if you leave earlier or later, with an hourly risk graph. It finds mountain passes on the way and shows freezing levels, summit temperatures and ice risk windows, and you can compare other highways by drive time, highest pass, gusts and hazards. It plans trips up to seven days ahead, with several stops or several days, and saved trips sync through iCloud. US routes show National Weather Service alert timing; the listing says there's no subscription, no in-app purchases, no ads and no account.",
+ "where": "App Store, iPhone, iPad and Mac, $6.99; needs iOS 18 or later",
+ "means": "If you're driving over the holidays, you can see the weather you'll hit at each stretch of the road, not only at home and at the destination.",
+ "todo": "Before a long drive, enter the route and move the departure slider to see which start time has the calmest weather, then check again on the day.",
+ "apps": [
+  "Route Weather"
+ ],
+ "item": 239586,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/route-weather-drive-forecast/id6839356441"
+  }
+ ]
+}

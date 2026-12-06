@@ -1,0 +1,27 @@
+{
+ "slug": "tapjournal-ai-journal-app-iphone",
+ "date": "2026-12-05",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "TapJournal AI journal app for iPhone writes entries from your taps",
+ "thumb_words": "TAPS IN, JOURNAL ENTRY OUT",
+ "dek": "TapJournal turns a few taps about your day into a written journal entry, using Apple Intelligence on the phone itself. The $9.99 app came out on 1 December and was #79 among paid Productivity apps on the US App Store on 5 December.",
+ "details": "You pick events and add context from your day, and an on-device AI model writes the entry. The listing says all AI processing runs on the device through Apple Intelligence's Foundation Models framework, and your entries stay on the phone unless you export them. It's made by developer Nick Cunningham and works on iPhone and iPad.",
+ "where": "App Store, iPhone and iPad, $9.99",
+ "means": "If you want to keep a journal but don't like writing long entries, this app drafts them for you without sending your notes to a server.",
+ "todo": "The app relies on Apple Intelligence, so check that it's available and turned on for your iPhone or iPad before you pay.",
+ "apps": [
+  "TapJournal"
+ ],
+ "item": 239561,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/tapjournal/id6760216187"
+  }
+ ]
+}

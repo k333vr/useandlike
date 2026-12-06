@@ -1,0 +1,24 @@
+{
+ "slug": "whatsapp-group-description-formatting-beta",
+ "date": "2026-12-05",
+ "added": "2026-12-06",
+ "checked": "2026-12-06",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "WhatsApp tests formatting for group descriptions on Android",
+ "dek": "Some Android beta testers (version 2.26.48.5) can now use bold, italic, lists and links with their own text when editing a group's description, The News reports; WhatsApp hasn't said when everyone gets it.",
+ "apps": [
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "The News International",
+   "url": "https://www.thenews.com.pk/latest/1426485-whatsapp-brings-new-group-description-formatting-tools-on-android"
+  }
+ ],
+ "item": 237714,
+ "idea": "news",
+ "traction": 0
+}

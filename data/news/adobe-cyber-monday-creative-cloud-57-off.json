@@ -1,34 +1,35 @@
 {
-  "slug": "adobe-cyber-monday-creative-cloud-57-off",
-  "date": "2026-11-27",
-  "added": "2026-11-29",
-  "checked": "2026-11-29",
-  "topic": "Money",
-  "tag": "Offer",
-  "category": "Productivity & Design",
-  "head": "Adobe Cyber Monday deal: Creative Cloud Pro 57% off until December 6",
-  "dek": "Adobe's Creative Cloud Pro offer of 29.99 dollars a month for the first year, which MacRumors reported would end on 27 November, now runs as a Cyber Monday deal until 6 December. Adobe's plans page also shows lower first-year prices for teams and students and six months off Firefly plans.",
-  "details": "The regular price of Creative Cloud Pro is 69.99 dollars a month on an annual plan billed monthly; MacRumors says the offer is for first-time subscribers and the plan renews at the standard rate after the first year. Creative Cloud Pro includes more than 20 apps, among them Photoshop, Illustrator, Premiere Pro and Acrobat Pro. Teams pay 44.99 dollars a month per license instead of 99.99 for the first year, and qualified students and teachers 15.99 dollars a month for the first year, then 39.99. Firefly Pro is 9.99 dollars a month instead of 19.99 and Firefly Pro Plus 19.99 instead of 49.99, each for the first 6 months.",
-  "where": "Adobe's US plans page, until 6 December 2026",
-  "means": "If you were going to pay for Photoshop or other Adobe apps, the first year costs 40 dollars a month less than usual until 6 December. From the second year the regular price applies unless you cancel or change the plan.",
-  "todo": "Check the price and end date on Adobe's own plans page before you buy, and put the renewal date in your calendar.",
-  "apps": [
-    "Adobe Creative Cloud",
-    "Photoshop",
-    "Adobe Firefly"
-  ],
-  "sources": [
-    {
-      "name": "Adobe",
-      "url": "https://www.adobe.com/creativecloud/plans.html?plan=individual"
-    },
-    {
-      "name": "MacRumors",
-      "url": "https://www.macrumors.com/2026/11/16/adobes-black-friday-sale-2026/"
-    }
-  ],
-  "thumb_words": "ADOBE DEAL RUNS TO DECEMBER 6",
-  "item": 187989,
-  "idea": "news",
-  "traction": 15
+ "slug": "adobe-cyber-monday-creative-cloud-57-off",
+ "date": "2026-11-27",
+ "added": "2026-11-29",
+ "checked": "2026-11-29",
+ "topic": "Money",
+ "tag": "Offer",
+ "category": "Productivity & Design",
+ "head": "Adobe Cyber Monday deal: Creative Cloud Pro 57% off until December 6",
+ "dek": "Adobe's Creative Cloud Pro offer of 29.99 dollars a month for the first year, which MacRumors reported would end on 27 November, now runs as a Cyber Monday deal until 6 December. Adobe's plans page also shows lower first-year prices for teams and students and six months off Firefly plans.",
+ "details": "The regular price of Creative Cloud Pro is 69.99 dollars a month on an annual plan billed monthly; MacRumors says the offer is for first-time subscribers and the plan renews at the standard rate after the first year. Creative Cloud Pro includes more than 20 apps, among them Photoshop, Illustrator, Premiere Pro and Acrobat Pro. Teams pay 44.99 dollars a month per license instead of 99.99 for the first year, and qualified students and teachers 15.99 dollars a month for the first year, then 39.99. Firefly Pro is 9.99 dollars a month instead of 19.99 and Firefly Pro Plus 19.99 instead of 49.99, each for the first 6 months.",
+ "where": "Adobe's US plans page, until 6 December 2026",
+ "means": "If you were going to pay for Photoshop or other Adobe apps, the first year costs 40 dollars a month less than usual until 6 December. From the second year the regular price applies unless you cancel or change the plan.",
+ "todo": "Check the price and end date on Adobe's own plans page before you buy, and put the renewal date in your calendar.",
+ "apps": [
+  "Adobe Creative Cloud",
+  "Photoshop",
+  "Adobe Firefly"
+ ],
+ "sources": [
+  {
+   "name": "Adobe",
+   "url": "https://www.adobe.com/creativecloud/plans.html?plan=individual"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/11/16/adobes-black-friday-sale-2026/"
+  }
+ ],
+ "thumb_words": "ADOBE DEAL RUNS TO DECEMBER 6",
+ "item": 187989,
+ "idea": "news",
+ "traction": 15,
+ "video": "TJUyVyNNLHE"
 }
