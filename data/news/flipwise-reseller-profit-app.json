@@ -1,23 +1,27 @@
 {
  "slug": "flipwise-reseller-profit-app",
  "date": "2026-12-06",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
  "topic": "Money",
- "head": "Flipwise app helps resellers work out profit before they buy",
- "dek": "Flipwise ($1.99, iPhone) estimates an item's total cost and possible profit, and tracks inventory, expenses and sales; it was #33 in paid Business on the US App Store on 6 December.",
+ "tag": "New app",
+ "head": "Flipwise: reseller profit tracker app works out profit before you buy",
+ "thumb_words": "FLIPWISE: BUY OR PASS?",
+ "dek": "Flipwise is a $1.99 reseller profit tracker app for iPhone that estimates an item's total cost and possible profit before you buy it, then tracks your inventory, expenses and sales. It was #33 in paid Business apps on the US App Store on 6 December.",
+ "details": "Its cost estimate counts the purchase price, taxes, marketplace fees, shipping and other costs. You can save item photos, barcodes, storage spots and notes, log expenses and trip distances, and record the sale price when an item sells; reports show profit, ROI, sales and expenses. It can open eBay sold-listing searches and export your records. No account is needed, the developer says the data stays on your device, and the listing says profit figures are estimates.",
+ "where": "iPhone and iPad (iOS 17 or later), $1.99, App Store; made by Alaa Farhat, out since 12 November",
+ "means": "If you flip items from thrift stores or yard sales, Flipwise puts fees and shipping into the sum before you pay, so a low price tag doesn't hide a loss.",
+ "todo": "Look at the App Store listing first; it costs $1.99 up front. Check its fee and profit numbers against what your marketplace actually charges, since the app only gives estimates.",
  "apps": [
   "Flipwise"
  ],
+ "item": 242713,
+ "idea": "request",
+ "traction": 0,
  "sources": [
   {
    "name": "App Store",
    "url": "https://apps.apple.com/us/app/flipwise/id6830334607"
   }
- ],
- "item": 242713,
- "idea": "newcomer",
- "traction": 0,
- "added": "2026-12-07",
- "checked": "2026-12-07",
- "tag": "Quick",
- "quick": true
+ ]
 }

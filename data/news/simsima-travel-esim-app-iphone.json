@@ -1,0 +1,28 @@
+{
+ "slug": "simsima-travel-esim-app-iphone",
+ "date": "2026-12-05",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Travel",
+ "tag": "New app",
+ "category": "Travel",
+ "head": "Simsima travel eSIM app for iPhone covers 190+ destinations",
+ "dek": "The free iPhone app sells prepaid data-only eSIMs for trips abroad, from 100 MB to unlimited and from a few days to a year, with no contract or subscription. It shows the data left in a widget and in the Dynamic Island.",
+ "details": "A plan starts when it first connects at your destination, and your own number stays on the phone for calls. Trip Packs combine 2 to 8 destinations for up to 15% off, and one order can hold up to 5 eSIMs. With an account, each activated eSIM gives 4% back in SimCoins (100 SimCoins = €1, valid 12 months). The listing promises a full refund within 30 days if the eSIM hasn't been activated, and says some unlimited plans slow down after a daily allowance.",
+ "where": "Carrier-unlocked iPhone XS, XR and later, App Store (app is free, plans are paid)",
+ "means": "If you travel, you can buy mobile data before you leave instead of paying your carrier's roaming charges or buying a SIM at the airport.",
+ "todo": "Check that your iPhone is unlocked and supports eSIM (the app checks before you buy), install the eSIM on Wi-Fi before the trip, then turn on the eSIM line and data roaming when you land.",
+ "thumb_words": "SIMSIMA: TRAVEL DATA IN 190+ PLACES",
+ "apps": [
+  "Simsima"
+ ],
+ "item": 242404,
+ "idea": "request",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/prepaid-travel-esim-simsima/id6817054471"
+  }
+ ]
+}

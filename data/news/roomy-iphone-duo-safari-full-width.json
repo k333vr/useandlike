@@ -2,8 +2,8 @@
  "slug": "roomy-iphone-duo-safari-full-width",
  "date": "2026-12-06",
  "topic": "Apple",
- "head": "Roomy lets websites use the full width of the iPhone Duo front screen",
- "dek": "Roomy for Duo, a $0.99 Safari extension, fills the empty space beside Safari's sidebar on the iPhone Duo front screen, set per website; it was #58 in paid Utilities on the US App Store on 6 December.",
+ "head": "iPhone Duo Safari full screen: Roomy lets websites use the whole width",
+ "dek": "Roomy for Duo is a 99-cent Safari extension that lets websites fill the empty strip beside Safari's sidebar on the iPhone Duo's front screen, set one site at a time. It was #58 among paid Utilities apps on the US App Store on 6 December.",
  "apps": [
   "Roomy for Duo: Full Width"
  ],
@@ -14,10 +14,14 @@
   }
  ],
  "item": 242685,
- "idea": "newcomer",
+ "idea": "request",
  "traction": 0,
  "added": "2026-12-07",
  "checked": "2026-12-07",
- "tag": "Quick",
- "quick": true
+ "tag": "New app",
+ "thumb_words": "ROOMY: FULL-WIDTH SAFARI ON IPHONE DUO",
+ "details": "For each website you can pick full width, hide the bars while you read, or stretch narrow text columns. On the unfolded inner screen it steps aside by itself, and a companion app keeps your saved site settings. It's a one-time purchase by Julian Christopher Siebert with no subscription, needs iOS 27.1 or later, and the listing says it collects no data and that results vary by website.",
+ "where": "iPhone Duo, App Store, 0.99 dollars",
+ "means": "If websites on your iPhone Duo's front screen leave a blank strip next to Safari's sidebar, this extension can give that space back to the page.",
+ "todo": "Get Roomy for Duo from the App Store, turn it on as a Safari extension, then choose a layout for the sites you read most. Some sites may not change."
 }

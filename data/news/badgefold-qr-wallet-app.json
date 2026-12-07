@@ -4,15 +4,24 @@
  "added": "2026-12-07",
  "checked": "2026-12-07",
  "topic": "Business",
- "tag": "Quick",
- "quick": true,
- "head": "Badgefold keeps your meeting and event QR codes in one deck",
- "dek": "The new $4.99 iPhone and iPad app stores QR codes for links and contacts, turns a photographed business card into a contact code and can show a card on a Home Screen widget or an Apple Watch. It was #32 among paid Business apps on the US App Store on 6 December.",
- "apps": ["Badgefold QR Wallet"],
- "sources": [
-  {"name": "App Store", "url": "https://apps.apple.com/us/app/badgefold-qr-wallet/id6841259437"}
+ "tag": "New app",
+ "head": "Badgefold QR Wallet puts business card QR codes on your Apple Watch",
+ "dek": "The $4.99 iPhone and iPad app keeps the QR codes you share at meetings and events in one deck, and can turn a photo of a printed business card into a contact code. Rich Washburn released it on 6 December.",
+ "details": "You can make a code from a link or a contact, or scan one you already use, and give each card a name and colours. A favourite code can sit on the Home Screen as a widget, and on a paired Apple Watch the Digital Crown switches between cards. For trade shows a code can sit next to a message, website or a looping video from Files; on iPad a second panel can show a schedule. It was #32 among paid Business apps on the US App Store on 6 December.",
+ "where": "iPhone, iPad and Apple Watch, App Store, $4.99 (iOS 17 or later)",
+ "means": "If you hand out your contact details at events, you can show a code from your phone or wrist instead of carrying printed cards.",
+ "todo": "Check the App Store listing first: it's a one-time $4.99 and has no reviews yet. Website panels and YouTube previews need internet; local videos work offline.",
+ "thumb_words": "BUSINESS CARD QR ON YOUR WATCH",
+ "apps": [
+  "Badgefold QR Wallet"
  ],
- "idea": "newcomer",
+ "item": 242712,
+ "idea": "request",
  "traction": 0,
- "item": 242712
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/badgefold-qr-wallet/id6841259437"
+  }
+ ]
 }

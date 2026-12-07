@@ -1,0 +1,32 @@
+{
+ "slug": "nordvpn-post-quantum-encryption-default",
+ "date": "2026-12-03",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Security",
+ "tag": "Update",
+ "category": "VPN & Privacy",
+ "head": "NordVPN post-quantum encryption to be on by default in all apps",
+ "thumb_words": "NORDVPN: POST-QUANTUM ON BY DEFAULT",
+ "dek": "NordVPN said on 3 December that post-quantum encryption will be switched on by default in all its apps in an upcoming update. Until then it stays off unless you turn it on yourself.",
+ "details": "Co-founder Tomas Okmanas told TechRadar that it is now the normal setting for VPNs. NordVPN has offered the feature as an option in all its apps since May 2025; it only works with the NordLynx protocol and can't be used together with Meshnet or a dedicated IP. The move came after eight tech companies, including Apple, Google and Microsoft, urged on 2 December that systems move to post-quantum encryption; US agencies said recent AI findings are not an immediate, widespread threat. NordVPN hasn't given a date for the update.",
+ "where": "All NordVPN apps (Windows, Mac, Linux, Android, iPhone, Apple TV, Android TV); default switch in an upcoming update, date not given",
+ "means": "If you use NordVPN, the stronger encryption will come on by itself after the update, so the traffic it protects today is harder to decrypt later.",
+ "todo": "You can turn it on now. iPhone: tap the profile icon, Settings, then the Post-quantum toggle. Android: profile icon, Settings, Post-quantum encryption, Turn on encryption. Windows: Settings, Connections. Mac: Settings, General. It needs NordLynx, and you'll have to turn it off to use Meshnet or a dedicated IP.",
+ "apps": [
+  "NordVPN"
+ ],
+ "item": 239376,
+ "idea": "request",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "NordVPN Support",
+   "url": "https://support.nordvpn.com/hc/en-us/articles/30046321712529"
+  },
+  {
+   "name": "TechRadar",
+   "url": "https://www.techradar.com/vpn/vpn-privacy-security/pqe-on-by-default-is-the-new-normal-nordvpn-and-rivals-react-to-big-techs-post-quantum-encryption-push"
+  }
+ ]
+}

@@ -4,15 +4,24 @@
  "added": "2026-12-07",
  "checked": "2026-12-07",
  "topic": "Health",
- "tag": "Quick",
- "quick": true,
- "head": "Seyethe Noise plays white, pink, brown and fan noise offline",
- "dek": "The new $3 iPhone app has four noise sounds, sleep and focus timers and a fade-out at the end, with no ads and no internet needed. It was #74 among paid Health & Fitness apps on the US App Store on 6 December.",
- "apps": ["Seyethe Noise"],
- "sources": [
-  {"name": "App Store", "url": "https://apps.apple.com/us/app/seyethe-noise/id6827294730"}
+ "tag": "New app",
+ "head": "Seyethe Noise: white noise and fan noise app for iPhone, works offline",
+ "thumb_words": "SEYETHE NOISE: FAN SOUNDS OFFLINE",
+ "dek": "Seyethe Noise is a new $3 iPhone and iPad app that makes white, pink, brown and fan noise on the device, with no ads, no subscriptions and no internet needed. It was #74 among paid Health & Fitness apps on the US App Store on 6 December.",
+ "details": "The four sounds can be mixed, the fan can be turned from a light desk fan to a deep box-fan hum, and three mixes can be saved as presets. A timer stops the sound after a set time or at a set clock time, fading out over 30 seconds. The maker, Seyethe LLC, says the app needs no account, collects no data and starts muted. It came out on 2 December and needs iOS 15.6 or later.",
+ "where": "iPhone and iPad, App Store, $3 one-time",
+ "means": "If you fall asleep to a fan or white noise video, this plays those sounds offline for a one-time $3, with no subscription.",
+ "todo": "Search Seyethe Noise in the App Store. It has no ratings yet, so read the listing before you buy; the maker says it isn't a medical device for sleep problems.",
+ "apps": [
+  "Seyethe Noise"
  ],
- "idea": "newcomer",
+ "item": 242692,
+ "idea": "request",
  "traction": 0,
- "item": 242692
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/seyethe-noise/id6827294730"
+  }
+ ]
 }

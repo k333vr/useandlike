@@ -1,0 +1,27 @@
+{
+ "slug": "iwrote-markdown-writing-app-iphone",
+ "date": "2026-12-04",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Productivity",
+ "tag": "New app",
+ "head": "iWrote: Markdown app for iPhone with focus mode and style check",
+ "thumb_words": "IWROTE: QUIET WRITING APP",
+ "dek": "iWrote is a 49-cent Markdown app for iPhone and iPad for drafts, notes and long writing, with a focus mode that highlights the sentence you're on. It was #82 in paid Productivity apps on the US App Store on 4 December.",
+ "details": "A style check flags filler words, clutter, cliches and typos, an outline view lets you move sections around, and revision history restores earlier checkpoints of a draft. It has a reader mode, themes, and Markdown import and export. Updates in November added iPhone Duo support, more languages and inline math. The developer says it collects no data, and the listing shows no in-app purchases.",
+ "where": "iPhone and iPad, $0.49 on the App Store; made by Tsz Chung Chau, out since 2 November",
+ "means": "If you write long texts on your phone and find notes apps cluttered, iWrote is a cheap way to try a plain Markdown editor with a few writing aids.",
+ "todo": "Look at the App Store listing; it costs 49 cents once. If you already keep notes in Markdown files, you can import them and export them again.",
+ "apps": [
+  "iWrote"
+ ],
+ "item": 235585,
+ "idea": "request",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/iwrote-markdown-writer-app/id6791637234"
+  }
+ ]
+}

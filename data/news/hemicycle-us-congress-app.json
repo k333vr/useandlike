@@ -1,0 +1,27 @@
+{
+ "slug": "hemicycle-us-congress-app",
+ "date": "2026-12-04",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "Hemicycle app shows the US Congress seat by seat on iPhone",
+ "dek": "The $4.99 iPhone and iPad app draws all 435 House and 100 Senate seats as a semicircle you can filter by party, state or committee, and finds your own representative and senators from an address or ZIP code. It came out on 30 November.",
+ "details": "Version 1.1 on 4 December added a widget that tracks where watched bills stand, the House floor schedule, a committee browser and optional on-device alerts for new roll-call votes. Member pages show votes with or against their party, office contacts and financial disclosure files. The listing says it has no ads, no tracking and no accounts, and that it isn't linked to the US government. It was #23 among paid Reference apps on the US App Store on 4 December.",
+ "where": "iPhone and iPad, App Store, $4.99 (iOS 17 or later)",
+ "means": "If you want to see how your representative votes or where a bill stands, this puts that on your Home Screen for a one-time price.",
+ "todo": "Read the listing before buying; it's new and has no reviews yet. Your address stays on your device, according to the listing.",
+ "thumb_words": "US CONGRESS, SEAT BY SEAT",
+ "apps": [
+  "Hemicycle: US Congress"
+ ],
+ "item": 235639,
+ "idea": "request",
+ "traction": 12,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/hemicycle-us-congress/id6838640924"
+  }
+ ]
+}

@@ -4,10 +4,9 @@
  "added": "2026-12-07",
  "checked": "2026-12-07",
  "topic": "Lifestyle",
- "tag": "Quick",
- "head": "Advent Wreath: Four Candles lights a candle for each Advent Sunday",
- "dek": "This 1.99 dollar iPhone and iPad app by Sven Schafermeier shows an Advent wreath that lights one more candle each Advent Sunday until 26 December, works offline, and was #100 among paid Lifestyle apps on the US App Store on 6 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "Advent wreath app lights a candle each Advent Sunday on iPhone and iPad",
+ "dek": "Advent Wreath: Four Candles is a 1.99 dollar app that shows a wreath whose candles follow the calendar: one on the first Sunday of Advent, two on the second, and all four from the fourth Sunday until 26 December. It was #100 among paid Lifestyle apps on the US App Store on 6 December.",
  "apps": [
   "Advent Wreath: Four Candles"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 242691,
- "idea": "newcomer",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "thumb_words": "ADVENT WREATH APP: ONE CANDLE A WEEK",
+ "details": "You can tap a candle to light or put it out, and one tap sets the wreath back to today's date. The screen stays on while a candle burns, and after 26 December the app counts down to the next Advent. It works offline, collects no data according to its listing, and version 1.1 added a button that makes a picture of the wreath to send to someone. It's a one-time purchase by Sven Schafermeier, out since 29 November, for iOS and iPadOS 17 or later, in nine languages.",
+ "where": "iPhone and iPad, App Store, 1.99 dollars",
+ "means": "If you'd like an Advent wreath on a tablet or phone, for example on a table or to send to family far away, this app keeps the candles in step with the Sundays for you.",
+ "todo": "Find Advent Wreath: Four Candles on the App Store; it's a single purchase with no in-app purchases listed."
 }

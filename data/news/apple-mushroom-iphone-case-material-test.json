@@ -1,24 +1,28 @@
 {
  "slug": "apple-mushroom-iphone-case-material-test",
  "date": "2026-12-06",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
  "topic": "Apple",
+ "tag": "Rumor",
  "rumor": true,
- "head": "Apple is reportedly testing a mushroom-based material for iPhone cases",
- "dek": "Bloomberg's Mark Gurman reports that Apple is testing a leather-like material made from mycelium as a possible successor to FineWoven and TechWoven; the work is at an early stage and Apple hasn't confirmed it.",
+ "head": "Apple iPhone case material: mushroom-based leather reportedly in testing",
+ "thumb_words": "MUSHROOM IPHONE CASES?",
+ "dek": "Apple is testing a leather-like material grown from mycelium, the root network of fungi, as a possible new material for iPhone cases, according to Bloomberg's Mark Gurman. The work is at an early stage and Apple hasn't confirmed it.",
+ "details": "Gurman wrote about it in his Power On newsletter on 6 December; the work reportedly comes from Apple's soft-goods team in Boulder, Colorado. Apple dropped leather accessories in 2023 and replaced them with FineWoven, then TechWoven with the iPhone 17 Pro in 2025, which it kept for the iPhone 18 Pro. Apple hasn't committed to selling a mycelium case, and there's no name, date or price.",
+ "where": "Not announced; a report about early testing at Apple",
+ "means": "If you miss Apple's old leather cases, a closer match may come one day, but nothing is confirmed and it may never ship.",
+ "todo": "Nothing to do yet. If you want a case now, Apple sells TechWoven, silicone and clear cases for the iPhone 18 Pro.",
  "apps": [
   "iPhone"
  ],
+ "item": 241225,
+ "idea": "request",
+ "traction": 0,
  "sources": [
   {
    "name": "iPhone in Canada",
    "url": "https://www.iphoneincanada.ca/2026/12/06/apple-mushroom-leather-iphone-cases-techwoven/"
   }
- ],
- "item": 241225,
- "idea": "news",
- "traction": 0,
- "added": "2026-12-07",
- "checked": "2026-12-07",
- "tag": "Quick",
- "quick": true
+ ]
 }

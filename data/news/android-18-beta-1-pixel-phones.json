@@ -2,20 +2,34 @@
  "slug": "android-18-beta-1-pixel-phones",
  "date": "2026-12-04",
  "added": "2026-12-06",
- "checked": "2026-12-06",
+ "checked": "2026-12-07",
  "topic": "Android",
- "tag": "Quick",
- "quick": true,
- "head": "Android 18 Beta 1 is out for Pixel phones",
- "dek": "Google's first Android 18 beta is live in the Android Beta Program for the Pixel 7 series and newer, the Pixel Fold and the Pixel Tablet; the Pixel 6a isn't included. Pixel owners can opt in on Google's beta page, then check for a system update.",
+ "tag": "Update",
+ "head": "Android 18 Beta 1 for Pixel: which phones get it and how to install",
+ "thumb_words": "ANDROID 18 BETA 1 LANDS ON PIXEL",
+ "dek": "Google released the first Android 18 beta on 4 December for the Pixel 7 series and newer, the Pixel Fold and the Pixel Tablet; the Pixel 6a isn't on the list. Owners can join through the Android Beta Program and get it as a normal system update.",
+ "details": "Google says most of Beta 1's changes are under the hood: limits on how much memory apps running in the background can hold, so more apps stay open, and a Photo Picker option that turns HEIF photos into JPEG copies. New beta updates are planned about every two weeks, and Google aims for Platform Stability in February, with the final release later next year. 9to5Google lists a known bug: Microsoft Teams can freeze on its welcome screen.",
+ "where": "Pixel 7 and newer, Pixel Fold and Pixel Tablet, through the Android Beta Program; out now",
+ "means": "If you have a recent Pixel and like trying new versions early, you can install Android 18 now, but it's a test build, so expect bugs in some apps.",
+ "todo": "To join, open google.com/android/beta, tap Opt in next to your phone, then go to Settings, System, Software updates, System update and check for an update. Skip the Android Flash Tool unless you're fine with a factory reset. If you're on the Android 17 QPR3 beta and want to leave without wiping your phone, don't install Beta 1: opt out on the same page, ignore the downgrade update and wait for the stable release.",
  "apps": [
   "Android"
  ],
  "item": 236016,
- "items": [237158],
- "idea": "news",
- "traction": 0,
+ "items": [
+  237158
+ ],
+ "idea": "request",
+ "traction": 61,
  "sources": [
+  {
+   "name": "Android Developers Blog",
+   "url": "https://developer.android.com/about/versions/18/blog-beta1"
+  },
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/"
+  },
   {
    "name": "Droid Life",
    "url": "https://www.droid-life.com/2026/12/04/how-to-download-android-18-on-your-pixel-phone/"

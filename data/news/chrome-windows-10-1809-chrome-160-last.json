@@ -2,8 +2,8 @@
  "slug": "chrome-windows-10-1809-chrome-160-last",
  "date": "2026-12-06",
  "topic": "Google",
- "head": "Chrome 160 is the last Chrome for Windows 10 versions before 1809",
- "dek": "Google says Chrome 160 will be the final version for Windows 10 releases older than version 1809 from 2018; Windows 10 22H2 stays supported for now.",
+ "head": "Chrome Windows 10 support ends after Chrome 160 on versions before 1809",
+ "dek": "Google's Chrome release notes say Chrome 160 will be the last version for Windows 10 releases older than version 1809, which came out in 2018, Windows Latest reports. Windows 10 22H2 keeps getting Chrome updates for now.",
  "apps": [
   "Chrome"
  ],
@@ -14,10 +14,14 @@
   }
  ],
  "item": 241445,
- "idea": "news",
+ "idea": "request",
  "traction": 0,
  "added": "2026-12-07",
  "checked": "2026-12-07",
- "tag": "Quick",
- "quick": true
+ "tag": "Heads-up",
+ "thumb_words": "CHROME 160: LAST FOR OLD WINDOWS 10",
+ "details": "Chrome won't stop opening on those older PCs, but it won't get updates after Chrome 160, Windows Latest reports. Google hasn't said it plans to drop Windows 10 22H2, which gets Microsoft's Extended Security Updates until October 2027. Windows Latest also found that Chrome on Windows 10 checks at startup whether the PC could run Windows 11 (memory, storage, TPM 2.0, Secure Boot) and records the answer as an anonymized usage statistic; the check doesn't block Chrome. No release date for Chrome 160 is given.",
+ "where": "Windows 10 PCs on versions older than 1809",
+ "means": "If your PC still runs a Windows 10 version from before late 2018, Chrome will soon stop getting security fixes there.",
+ "todo": "Check which Windows 10 version your PC runs. If it's older than 1809, update Windows 10 to 22H2 if your PC allows it, and keep Chrome updated while updates still come."
 }
