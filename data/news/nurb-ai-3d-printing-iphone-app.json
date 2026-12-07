@@ -1,0 +1,31 @@
+{
+ "slug": "nurb-ai-3d-printing-iphone-app",
+ "date": "2026-12-04",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "nurb: AI 3D printing app for iPhone turns a photo into a printable part",
+ "dek": "nurb, a free app for designing 3D-printable parts by chatting with an AI, is now on iPhone and iPad. You type, dictate or photograph what a part has to fit, and nurb on your Mac builds it.",
+ "details": "It needs the free nurb app on a Mac and a plan with one of the AI tools it works with, such as Claude, Codex, Gemini, Cursor or Grok. iPhones with LiDAR can scan an object in 3D so the part is shaped around it, and each version is checked for overhangs and thin walls. Finished parts open in Bambu Studio, OrcaSlicer or PrusaSlicer on the Mac or can be shared as a 3MF file. It's made by Ordinary Systems, needs no account, and needs iOS 18 or later.",
+ "where": "iPhone and iPad, free, with nurb on a Mac",
+ "means": "If you own a 3D printer and a Mac, you can describe or photograph what you need from your phone instead of drawing it in a CAD program.",
+ "todo": "Install nurb on your Mac from its website first, then the iPhone app, and connect them by scanning the code on the Mac. The app has a demo you can try before connecting.",
+ "apps": [
+  "nurb"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/nurb/id6842592369"
+  },
+  {
+   "name": "nurb",
+   "url": "https://nurb.app/"
+  }
+ ],
+ "item": 242087,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "NURB: PHOTO TO 3D-PRINTED PART"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "windows-10-upgrade-prompt-esu-copilot-pc",
+ "date": "2026-12-06",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Windows",
+ "tag": "Heads-up",
+ "head": "Windows 10 upgrade prompt: decline Windows 11 and it offers ESU or a new PC",
+ "thumb_words": "WINDOWS 10: UPGRADE, PAY OR NEW PC",
+ "dek": "A full-screen Windows 10 upgrade prompt now offers Windows 11 for free, and if you decline, it suggests Extended Security Updates until October 2027 or buying a Copilot+ PC. Windows Latest saw it on a Windows 10 PC after the November Patch Tuesday update.",
+ "details": "The first screen says Windows 10 support has ended and has two buttons, Decline Upgrade and Agree and Continue. Declining opens a second screen titled \"Microsoft recommends Windows 11 for your PC\" with the two other options, and it has a Decline Upgrade button too. Windows 11 needs 4GB of memory, while a Copilot+ PC needs 16GB, a 256GB drive and an NPU of 40 TOPS or more; Microsoft's 8GB Surface Laptop at $949.99 doesn't count as one. Windows Latest couldn't confirm that the update caused the prompt.",
+ "where": "Windows 10 PCs, seen after the November 2026 Patch Tuesday update",
+ "means": "If you're still on Windows 10, you can say no to this screen and keep your PC as it is, but security updates now depend on Extended Security Updates, which run until October 2027.",
+ "todo": "Read both screens before you click: Decline Upgrade keeps Windows 10; check whether your PC is enrolled in Extended Security Updates if you plan to stay.",
+ "apps": [
+  "Windows 10",
+  "Windows 11"
+ ],
+ "item": 240426,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/06/just-buy-a-copilot-pc-microsoft-tells-windows-10-users-who-decline-windows-11-even-as-ram-prices-soar-and-it-pitches-cheap-8gb-laptops-to-everyone-else/"
+  }
+ ]
+}

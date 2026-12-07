@@ -1,0 +1,98 @@
+{
+ "slug": "new-navigation-apps-2026-12-07",
+ "date": "2026-12-07",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "6 new navigation apps climbing the App Store this week",
+ "dek": "Six navigation apps from the last eight weeks rose into the US App Store's Navigation charts this week, among them a car navigator that keeps working without GPS and a drive forecast that times the weather to your route. The others are an offline emergency plan, a New York transit app for Apple Watch, a motorcycle speedometer and CarPlay widgets.",
+ "where": "iPhone (OliveGo NYC on Apple Watch; CarMood on CarPlay), US App Store Navigation charts (paid, plus CarMood in free) this week",
+ "means": "For drivers, riders and commuters, these are the new navigation apps people in the US picked up this week; five are paid, from 99 cents to $6.99, and CarMood is free with in-app purchases.",
+ "todo": "Check the listing for what you'll need: Gorizont reads your car's speed through an OBD-II adapter, OliveGo NYC runs on Apple Watch, and CarMood is made for the CarPlay widget screen in iOS 26.",
+ "apps": [
+  "Gorizont: No-GPS Navigator",
+  "Lima Charlie: Off-Grid",
+  "OliveGo NYC",
+  "Fireroad: Speedometer",
+  "Route Weather: Drive Forecast",
+  "CarMood: Widgets for CarPlay"
+ ],
+ "list": [
+  {
+   "name": "Gorizont: No-GPS Navigator",
+   "what": "A car navigator with voice guidance that keeps tracking your car when GPS drops out or is wrong, using an OBD-II adapter, the phone's gyroscope and the road map.",
+   "price": "$1.99",
+   "maker": "Zviad Sichinava",
+   "url": "https://apps.apple.com/us/app/gorizont-no-gps-navigator/id6840547326"
+  },
+  {
+   "name": "Lima Charlie: Off-Grid",
+   "what": "One shared emergency plan and offline map for your family or group that work with no signal, internet or account.",
+   "price": "$5.99",
+   "maker": "Twila, Inc.",
+   "url": "https://apps.apple.com/us/app/lima-charlie-off-grid/id6839779116"
+  },
+  {
+   "name": "OliveGo NYC",
+   "what": "Compare live arrivals of your usual New York subway or bus services on your Apple Watch, for up to eight saved journeys.",
+   "price": "$0.99",
+   "maker": "Simon Weaver",
+   "url": "https://apps.apple.com/us/app/olivego-nyc/id6819894591"
+  },
+  {
+   "name": "Fireroad: Speedometer",
+   "what": "A GPS speedometer for dual sport motorcycles with four gauge styles and colors that change between day and night.",
+   "price": "$0.99",
+   "maker": "Better Together Collaborations LLC",
+   "url": "https://apps.apple.com/us/app/fireroad-speedometer/id6818293318"
+  },
+  {
+   "name": "Route Weather: Drive Forecast",
+   "what": "Matches hourly forecasts, road-ice indicators and severe weather alerts to when you'll reach each mile of a drive, up to seven days ahead.",
+   "price": "$6.99",
+   "maker": "ObjectGraph LLC",
+   "url": "https://apps.apple.com/us/app/route-weather-drive-forecast/id6839356441"
+  },
+  {
+   "name": "CarMood: Widgets for CarPlay",
+   "what": "Widgets and one-tap themes for the CarPlay screen, plus logs of your trips and fill-ups.",
+   "price": "Free, in-app purchases",
+   "maker": "THINKAD INC",
+   "url": "https://apps.apple.com/us/app/carmood-widgets-for-carplay/id6816907338"
+  }
+ ],
+ "thumb_words": "6 NEW NAVIGATION APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6010"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/gorizont-no-gps-navigator/id6840547326"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/lima-charlie-off-grid/id6839779116"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/olivego-nyc/id6819894591"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/fireroad-speedometer/id6818293318"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/route-weather-drive-forecast/id6839356441"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/carmood-widgets-for-carplay/id6816907338"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

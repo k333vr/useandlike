@@ -1,0 +1,23 @@
+{
+ "slug": "delaware-e-zpass-mobile-app",
+ "date": "2026-12-06",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Travel",
+ "tag": "Quick",
+ "head": "Delaware E-ZPass gets its own mobile app for iPhone and Android",
+ "dek": "DelDOT's new Delaware E-ZPass app lets customers check transactions, add funds, update vehicle and plate details and get text alerts about payments.",
+ "quick": true,
+ "apps": [
+  "E-ZPass"
+ ],
+ "item": 241130,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "WDEL",
+   "url": "https://www.wdel.com/news/deldot-launches-new-delaware-e-zpass-mobile-app/article_30fca836-d403-5b79-9d7e-a8490c9a63ff.html"
+  }
+ ]
+}

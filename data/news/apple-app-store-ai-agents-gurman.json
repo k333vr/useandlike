@@ -1,0 +1,19 @@
+{
+ "slug": "apple-app-store-ai-agents-gurman",
+ "date": "2026-12-06",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Apple",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "Apple has discussed an App Store for AI agents, Gurman reports",
+ "dek": "According to Bloomberg's Mark Gurman, Apple has talked internally about letting an iPhone app bring its own AI agent along when you install it, much like iMessage extensions come with apps. Apple hasn't announced such a store or said when one might open.",
+ "apps": ["App Store"],
+ "sources": [
+  {"name": "iPhone in Canada", "url": "https://www.iphoneincanada.ca/2026/12/06/apple-weighing-app-store-for-ai-agents/"}
+ ],
+ "idea": "news",
+ "traction": 0,
+ "item": 240935
+}

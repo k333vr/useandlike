@@ -1,0 +1,23 @@
+{
+ "slug": "chrome-windows-10-1809-chrome-160-last",
+ "date": "2026-12-06",
+ "topic": "Google",
+ "head": "Chrome 160 is the last Chrome for Windows 10 versions before 1809",
+ "dek": "Google says Chrome 160 will be the final version for Windows 10 releases older than version 1809 from 2018; Windows 10 22H2 stays supported for now.",
+ "apps": [
+  "Chrome"
+ ],
+ "sources": [
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/07/chrome-quietly-checks-if-your-windows-10-pc-can-run-windows-11-and-google-will-now-stop-updating-it-on-versions-older-than-2018s-1809-starting-after-chrome-160/"
+  }
+ ],
+ "item": 241445,
+ "idea": "news",
+ "traction": 0,
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "tag": "Quick",
+ "quick": true
+}

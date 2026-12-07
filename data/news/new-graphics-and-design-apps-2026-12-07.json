@@ -1,0 +1,110 @@
+{
+ "slug": "new-graphics-and-design-apps-2026-12-07",
+ "date": "2026-12-07",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "7 new graphics and design apps climbing the App Store this week",
+ "dek": "Seven graphics and design apps from the last seven weeks rose into the US App Store's paid Graphics & Design chart this week, from a miniature-painting desk to a 3D CAD app and a tracing projector. The others are a hand-printing press, a watercolor box for iPhone Duo, a digital spray-paint instrument and an app that turns handwriting into video.",
+ "where": "iPhone (most also iPad; Squish made for iPhone Duo), US App Store paid Graphics & Design chart this week",
+ "means": "If you draw, paint or make things, these are the new creative apps people in the US paid for this week, from $1.99 to $39.99.",
+ "todo": "Look at the price before you tap: most cost a few dollars, but HandCAD is $19.99 and Movable Script $39.99; Tracey says it has no in-app purchases.",
+ "apps": [
+  "Miniature Studio",
+  "PrintPress",
+  "Squish: Watercolor Paint Box",
+  "HandCAD",
+  "Cyber Graffiti",
+  "Tracey: Trace any image",
+  "Movable Script"
+ ],
+ "list": [
+  {
+   "name": "Miniature Studio",
+   "what": "Paint miniature models freehand on iPhone and iPad, from a built-in model library or your own STL files.",
+   "price": "$2.99",
+   "maker": "Jake Ellis",
+   "url": "https://apps.apple.com/us/app/miniature-studio/id6821610088"
+  },
+  {
+   "name": "PrintPress",
+   "what": "Carve a lino block from a photo or set a line of wood type, then ink it and press a print by hand, with no undo.",
+   "price": "$1.99",
+   "maker": "Robert Bjarke",
+   "url": "https://apps.apple.com/us/app/printpress/id6826630989"
+  },
+  {
+   "name": "Squish: Watercolor Paint Box",
+   "what": "A childhood watercolor box for iPhone Duo: eight paint cakes, a water cup and mixing wells below, the paper above.",
+   "price": "$4.99",
+   "maker": "Jason Killmeyer",
+   "url": "https://apps.apple.com/us/app/squish-watercolor-paint-box/id6822541269"
+  },
+  {
+   "name": "HandCAD",
+   "what": "Parametric 3D CAD on iPhone: sketch, add dimensions and constraints and turn them into printable models with a full history.",
+   "price": "$19.99",
+   "maker": "Jeremiah Andrew Beatham",
+   "url": "https://apps.apple.com/us/app/handcad/id6833451968"
+  },
+  {
+   "name": "Cyber Graffiti",
+   "what": "Spray-paint art made on the GPU, with live filters that redraw the canvas as ASCII characters and other early computer-graphics effects.",
+   "price": "$9.99",
+   "maker": "Andrew Lee Rosinski",
+   "url": "https://apps.apple.com/us/app/cyber-graffiti/id6803995323"
+  },
+  {
+   "name": "Tracey: Trace any image",
+   "what": "Turns the iPhone into a tracing projector: lay an image over the camera view and follow its lines on paper.",
+   "price": "$3.99",
+   "maker": "Sergio Navarrete Maldonado",
+   "url": "https://apps.apple.com/us/app/tracey-trace-any-image/id6839846790"
+  },
+  {
+   "name": "Movable Script",
+   "what": "Write a message by hand and share it as a video of the writing, with moving pictures and sound.",
+   "price": "$39.99",
+   "maker": "Hum Garden Inc.",
+   "url": "https://apps.apple.com/us/app/movable-script/id6832421615"
+  }
+ ],
+ "thumb_words": "7 NEW GRAPHICS & DESIGN APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6027"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/miniature-studio/id6821610088"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/printpress/id6826630989"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/squish-watercolor-paint-box/id6822541269"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/handcad/id6833451968"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/cyber-graffiti/id6803995323"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/tracey-trace-any-image/id6839846790"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/movable-script/id6832421615"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "samsung-one-ui-9-slow-phone-fixes",
+ "date": "2026-12-06",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Android",
+ "tag": "Heads-up",
+ "head": "Samsung phone slow after One UI 9 update: six fixes to try",
+ "dek": "Some Galaxy owners say their phone got slower after the Android 17-based One UI 9 update, and Engadget lists steps that can help. The update rebuilds internal caches and reoptimizes apps, which can slow a phone for a while.",
+ "details": "Engadget says owners of the Galaxy S24 and older phones report shorter battery life and slower app switching. Some Galaxy S26 Ultra units became unusable after a factory reset following the update, according to Notebookcheck; Samsung's community forum suggests switching from mobile data to Wi-Fi and signing out of the Samsung account before trying setup again. The update is about 4 GB, and it reaches phones by region and carrier.",
+ "where": "Galaxy phones on One UI 9, rolling out by region and carrier",
+ "means": "If your Galaxy feels slow right after the update, that can be normal for the first day or two while apps are reoptimized.",
+ "todo": "Wait 24 to 48 hours, then restart. Open Settings, Device Care and tap Optimize Now. Update your apps in the Play Store and Galaxy Store. Clear the cache of slow apps in Settings, Apps, the app, Storage. Turn off microphone or location access apps don't need. Only as a last step, back up with Samsung Cloud or Smart Switch and factory reset (not if you have the S26 Ultra setup problem).",
+ "apps": [
+  "One UI 9",
+  "Samsung"
+ ],
+ "sources": [
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/"
+  }
+ ],
+ "item": 242754,
+ "idea": "news",
+ "traction": 18,
+ "thumb_words": "ONE UI 9 SLOW? 6 FIXES"
+}

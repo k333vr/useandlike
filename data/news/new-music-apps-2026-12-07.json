@@ -1,0 +1,134 @@
+{
+ "slug": "new-music-apps-2026-12-07",
+ "date": "2026-12-07",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "9 new music apps climbing the App Store this week",
+ "dek": "Nine music apps from the last eight weeks rose into the US App Store's paid Music chart this week, among them an app version of the LinnStrument controller and a touch remote for Ableton Live 12. The others are a click-wheel music player, a tuner, a headphone equalizer, a record-player app, a fold-to-strum instrument and two experimental sound apps.",
+ "where": "iPhone and iPad (Duo Vinyl and Hinge Harp made for the foldable iPhone), US App Store paid Music chart this week",
+ "means": "For musicians and people who like to tinker with sound, these are the new paid music apps people in the US bought this week, from $2.99 to $9.99.",
+ "todo": "Check what each app needs: Able2Control works with Ableton Live 12 on a computer, ipodME plays only music files you import yourself, and Pragmatic Audio PEQ's system-wide routing needs iOS 27 or later.",
+ "apps": [
+  "LinnStrument",
+  "Able2Control",
+  "ipodME | Offline Music Player",
+  "Astra Fields",
+  "SuperTuner -Universal Tuner",
+  "Sonic Vine",
+  "Pragmatic Audio PEQ",
+  "Duo Vinyl",
+  "Hinge Harp: Pocket Synth"
+ ],
+ "list": [
+  {
+   "name": "LinnStrument",
+   "what": "The LinnStrument 128 MIDI controller designed by Roger Linn and Geert Bevin as an app, running the instrument's own firmware on a grid of 16 by 8 pads.",
+   "price": "$9.99",
+   "maker": "Uwyn, LLC",
+   "url": "https://apps.apple.com/us/app/linnstrument/id6829040906"
+  },
+  {
+   "name": "Able2Control",
+   "what": "Turns an iPhone or iPad into a touch controller for Ableton Live 12, with clip and scene launching and a piano-roll editor.",
+   "price": "$9.99",
+   "maker": "John Watson",
+   "url": "https://apps.apple.com/us/app/able2control/id6838387275"
+  },
+  {
+   "name": "ipodME | Offline Music Player",
+   "what": "A music player with click-wheel controls for audio files and folders you import yourself, for listening offline.",
+   "price": "$3.99",
+   "maker": "Ecologicalm UAB",
+   "url": "https://apps.apple.com/us/app/ipodme-offline-music-player/id6841396712"
+  },
+  {
+   "name": "Astra Fields",
+   "what": "An experimental looper, tape echo and ambient delay with up to four playback heads, inspired by the SOMA Cosmos.",
+   "price": "$4.99",
+   "maker": "Josue Arias",
+   "url": "https://apps.apple.com/us/app/astra-fields/id6790067256"
+  },
+  {
+   "name": "SuperTuner -Universal Tuner",
+   "what": "A tuner with a library of instruments and alternative guitar tunings, Indian classical support and adjustable reference pitch.",
+   "price": "$3.99",
+   "maker": "PeaceDrone",
+   "url": "https://apps.apple.com/us/app/supertuner-universal-tuner/id6800458243"
+  },
+  {
+   "name": "Sonic Vine",
+   "what": "A sound generator that builds feedback environments for experimental music.",
+   "price": "$4.99",
+   "maker": "Josue Arias",
+   "url": "https://apps.apple.com/us/app/sonic-vine/id6799763543"
+  },
+  {
+   "name": "Pragmatic Audio PEQ",
+   "what": "A parametric equalizer with headphone profiles; on iOS 27 or later you pick it in Control Center to send music apps through it.",
+   "price": "$4.99",
+   "maker": "Koneckta Limited",
+   "url": "https://apps.apple.com/us/app/pragmatic-audio-peq/id6818329288"
+  },
+  {
+   "name": "Duo Vinyl",
+   "what": "A record player with no play button: slide the record out, put it on the platter and lower the tonearm; on the foldable iPhone the phone becomes the turntable.",
+   "price": "$2.99",
+   "maker": "Gianfranco Antenucci",
+   "url": "https://apps.apple.com/us/app/duo-vinyl/id6829475199"
+  },
+  {
+   "name": "Hinge Harp: Pocket Synth",
+   "what": "An instrument for the foldable iPhone: strum across the crease while holding chords that always fit the key.",
+   "price": "$4.99",
+   "maker": "High Line Labs LLC",
+   "url": "https://apps.apple.com/us/app/hinge-harp-pocket-synth/id6819312729"
+  }
+ ],
+ "thumb_words": "9 NEW MUSIC APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6011"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/linnstrument/id6829040906"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/able2control/id6838387275"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/ipodme-offline-music-player/id6841396712"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/astra-fields/id6790067256"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/supertuner-universal-tuner/id6800458243"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/sonic-vine/id6799763543"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pragmatic-audio-peq/id6818329288"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/duo-vinyl/id6829475199"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/hinge-harp-pocket-synth/id6819312729"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

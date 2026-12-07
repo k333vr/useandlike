@@ -1,0 +1,27 @@
+{
+ "slug": "archetitype-dictation-keyboard-iphone",
+ "date": "2026-12-06",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Productivity",
+ "tag": "New app",
+ "head": "ArchetiType: dictation keyboard for iPhone that transcribes on the phone",
+ "thumb_words": "ARCHETITYPE: DICTATE ON YOUR KEYBOARD",
+ "dek": "ArchetiType is a new 2.99 dollar keyboard for iPhone that turns speech into text on the phone itself and keeps your copied text and images in a toolbar. It came out on 30 November and was #80 among paid Productivity apps on the US App Store on 6 December.",
+ "details": "On iOS 26 or later you can dictate straight from the keyboard once the speech model and permissions are set up; you choose the language, punctuation and how numbers are written, and some languages need a download first. It also has typing and swipe input, your own word list, themes, and a hold-the-space-bar cursor. Selecting a sentence lets you check spelling and punctuation or ask for another writing style; on iPhones with Apple Intelligence you see the result before it replaces your text. An optional Mac companion syncs clips through your own iCloud, and basic typing works with Full Access turned off. The maker is Archetipi Digitali srl; the listing is in English, Italian and Chinese.",
+ "where": "iPhone and iPad, iOS 18 or later; dictation in the keyboard needs iOS 26; 2.99 dollars",
+ "means": "If you dictate messages or paste a lot between apps, this keyboard puts both in one place, and your speech isn't sent off the phone to be transcribed.",
+ "todo": "Read the App Store listing first: it has no ratings yet. After installing, add the keyboard in your iPhone's keyboard settings and decide whether to give it Full Access; basic typing works without it.",
+ "apps": [
+  "ArchetiType"
+ ],
+ "item": 242680,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/archetitype/id6839994545"
+  }
+ ]
+}

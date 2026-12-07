@@ -1,0 +1,27 @@
+{
+ "slug": "timeband-apple-watch-day-timeline-app",
+ "date": "2026-12-06",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "TimeBand puts your calendar day as a timeline on your Apple Watch face",
+ "thumb_words": "YOUR DAY AS A TIMELINE ON YOUR WATCH",
+ "dek": "TimeBand turns your Apple Calendar events and timed Reminders into a timeline you can read at a glance on your Apple Watch face. The 99-cent app came out on 4 December and was #9 among paid Utilities apps on the US App Store on 6 December.",
+ "details": "It has five styles (Swimlanes, Day-Bar, Free-First, Bar + Next 2 and Week Load) for Modular, Circular, Corner and Inline complications, plus Home Screen and Lock Screen widgets on iPhone. It reads Google and Outlook calendars too when they're added to the iPhone's Calendar app. It only reads your data: no account, no subscription, no servers and no third-party analytics. Pasika Labs makes it; it needs iOS 17 or later.",
+ "where": "App Store, iPhone with Apple Watch, $0.99 once",
+ "means": "If you check your watch to see how full the rest of your day is, this shows free and busy time as bars instead of one next event.",
+ "todo": "After installing, pick a style in the iPhone app or the watch's settings, then add the complication to a watch face.",
+ "apps": [
+  "TimeBand: Watch Day Timeline"
+ ],
+ "item": 242684,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/timeband-watch-day-timeline/id6842783991"
+  }
+ ]
+}

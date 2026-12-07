@@ -1,0 +1,86 @@
+{
+ "slug": "new-weather-apps-2026-12-07",
+ "date": "2026-12-07",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "5 new weather apps climbing the App Store this week",
+ "dek": "Five weather apps from the last six weeks rose into the US App Store's Weather charts this week: two snow trackers, a 24-hour weather ring, Montana's local weather network and a sky app for golden hour. Two are paid and three are free.",
+ "where": "iPhone (Krona Sunlight also Apple Watch), US App Store Weather charts (paid and free) this week",
+ "means": "These are the new weather apps people in the US picked up this week; three are free and the paid ones cost 99 cents and $4.99.",
+ "todo": "Snowcast shows snow that was actually reported by National Weather Service spotters and observers, while SNOW.fyi shows forecasts for ski resorts; Home Range Weather covers Montana.",
+ "apps": [
+  "Snowcast",
+  "Krona Sunlight: Weather Ring",
+  "Home Range Weather",
+  "SNOW.fyi: Ski & Snow Forecast",
+  "Chasing Daylight"
+ ],
+ "list": [
+  {
+   "name": "Snowcast",
+   "what": "A map of reported snow totals from National Weather Service spotters and observers, updated as new reports come in.",
+   "price": "$0.99",
+   "maker": "Emkay Ventures LLC",
+   "url": "https://apps.apple.com/us/app/snowcast/id6829315151"
+  },
+  {
+   "name": "Krona Sunlight: Weather Ring",
+   "what": "Shows the next 24 hours of weather as one ring, with rain, wind and UV pages, in the app, on Apple Watch and in widgets.",
+   "price": "$4.99",
+   "maker": "Krona Werke",
+   "url": "https://apps.apple.com/us/app/krona-sunlight-weather-ring/id6826720040"
+  },
+  {
+   "name": "Home Range Weather",
+   "what": "Montana's local weather network, with live coverage, local forecasts and alerts from its meteorologists.",
+   "price": "Free",
+   "maker": "Home Range Weather",
+   "url": "https://apps.apple.com/us/app/home-range-weather/id6816101758"
+  },
+  {
+   "name": "SNOW.fyi: Ski & Snow Forecast",
+   "what": "Ski resort forecasts with the next 14 days of snowfall, wind, rain and freezing level on one chart, plus the last 14 days of snow.",
+   "price": "Free",
+   "maker": "Catalium",
+   "url": "https://apps.apple.com/us/app/snow-fyi-ski-snow-forecast/id6798051023"
+  },
+  {
+   "name": "Chasing Daylight",
+   "what": "Sunrise, sunset, golden hour and twilight with a live sun arc, moon phase, cloud cover and visibility for your location.",
+   "price": "Free",
+   "maker": "Anthony James Turpin",
+   "url": "https://apps.apple.com/us/app/chasing-daylight/id6841202841"
+  }
+ ],
+ "thumb_words": "5 NEW WEATHER APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6001"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/snowcast/id6829315151"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/krona-sunlight-weather-ring/id6826720040"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/home-range-weather/id6816101758"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/snow-fyi-ski-snow-forecast/id6798051023"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/chasing-daylight/id6841202841"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

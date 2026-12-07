@@ -1,0 +1,36 @@
+{
+ "slug": "fake-apple-threat-notification-scam-iphone",
+ "date": "2026-12-05",
+ "rank": 1,
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Apple threat notification scam: how to spot a fake alert on iPhone",
+ "thumb_words": "FAKE APPLE THREAT ALERTS",
+ "dek": "Scammers are copying Apple's threat notifications, the rare warnings Apple sends about targeted spyware, in pop-ups, texts and emails that urge iPhone owners to act right away. A real one never asks you to tap a link, install an app or give your Apple Account password or code.",
+ "details": "Apple sends real threat notifications in three places: an alert on the Lock Screen and at the top of Settings, an email from threat-notifications@email.apple.com, and a banner on the Apple Account page at account.apple.com. Apple says they are meant for people targeted for who they are or what they do, so very few people get one. Warnings that arrive any other way, such as a website pop-up or a text, are likely fake.",
+ "where": "iPhone, iPad and Mac owners everywhere",
+ "means": "If a message says Apple found an attack on your iPhone and pushes you to tap or call, treat it as a scam until account.apple.com shows the same alert.",
+ "todo": "Don't tap anything in the message. In Safari or on another device, go to account.apple.com and sign in: if no threat notification shows there, delete the message and report it as spam. If a real one shows, turn on Lockdown Mode in Settings, Privacy & Security, and contact Access Now's Digital Security Helpline, as Apple suggests.",
+ "apps": [
+  "iPhone"
+ ],
+ "item": 237525,
+ "idea": "news",
+ "traction": 23,
+ "sources": [
+  {
+   "name": "Apple Support",
+   "url": "https://support.apple.com/en-us/102174"
+  },
+  {
+   "name": "Engadget",
+   "url": "https://engadget.com/2326970/what-apple-threat-notifications-look-like/"
+  },
+  {
+   "name": "Digit",
+   "url": "https://www.digit.in/news/mobile-phones/got-apple-threat-alert-on-your-iphone-here-is-how-to-spot-fake-one-and-avoid-getting-scammed.html"
+  }
+ ]
+}

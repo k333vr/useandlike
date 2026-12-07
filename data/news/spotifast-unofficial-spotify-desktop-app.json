@@ -1,0 +1,23 @@
+{
+ "slug": "spotifast-unofficial-spotify-desktop-app",
+ "date": "2026-12-05",
+ "topic": "Music",
+ "head": "Spotifast is an unofficial, lighter Spotify app for Windows, Mac and Linux",
+ "dek": "Spotifast is a free, open-source Spotify player with no browser engine inside, plus Winamp-style skins and visualizers; it isn't made by Spotify, playback needs Premium, and setup needs your own app in Spotify's developer dashboard.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Spotifast on GitHub",
+   "url": "https://github.com/crmne/spotifast"
+  }
+ ],
+ "item": 236846,
+ "idea": "news",
+ "traction": 18,
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "tag": "Quick",
+ "quick": true
+}

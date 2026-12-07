@@ -1,0 +1,31 @@
+{
+ "slug": "rootbar-mac-dock-windows-by-project",
+ "date": "2026-12-06",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Mac",
+ "tag": "New app",
+ "head": "Rootbar Mac window manager sorts open windows by project above the Dock",
+ "thumb_words": "ROOTBAR SORTS MAC WINDOWS BY PROJECT",
+ "dek": "Rootbar is a new Mac app that adds a slim bar above the Dock and files your open windows, such as terminals, editors and browser windows, under the project folder they belong to. It costs $29 once for up to three Macs, with a three-day free trial.",
+ "details": "You open it with Option-Space, move through it with the keyboard and see live previews; it can bring forward windows on other full-screen Spaces. Each project can get a name, a color and a cover picture, and a conference mode hides every project except the ones you pick. It never shows private browser windows, sends no data to a server and needs Accessibility permission. It runs on Apple silicon Macs with macOS 26 or later; its maker showed it on Hacker News on 6 December.",
+ "where": "Mac (Apple silicon, macOS 26 or later), $29 once, 3-day trial",
+ "means": "If Cmd-Tab keeps taking you to the right app but the wrong window, Rootbar groups windows by the job you're doing instead.",
+ "todo": "Try the three-day trial first; no account is needed, and refunds are by email within three days of buying.",
+ "apps": [
+  "Rootbar"
+ ],
+ "item": 241202,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Rootbar",
+   "url": "https://rootbar.app/"
+  },
+  {
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50784033"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "slug": "new-utilities-apps-2026-12-07",
+ "date": "2026-12-07",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "8 new utility apps for iPhone climbing the App Store this week",
+ "dek": "Eight utility apps out since November 1 rose into the US App Store's paid Utilities chart this week, from Apple Watch and Home Screen widgets to an eSIM tracker and a keyboard with no network access. There's also a motorcycle maintenance log, a full-width Safari extension for iPhone Duo, a local file sender and a catalog of your drives.",
+ "where": "iPhone (some also iPad or Apple Watch), US App Store paid Utilities chart this week",
+ "means": "These are small paid tools people in the US bought this week, most for under $5; Disk Finder is $9.99.",
+ "todo": "Check the listing first: TimeBand needs an Apple Watch, Roomy is for the iPhone Duo's front screen, and DRIP LOCAL only sends files between devices on the same network.",
+ "apps": [
+  "Streamlined - Widgets",
+  "TimeBand: Watch Day Timeline",
+  "Purrformance",
+  "SIMHubX",
+  "Roomy for Duo: Full Width",
+  "OG Keyboard",
+  "DRIP LOCAL",
+  "Disk Finder - Offline Catalog"
+ ],
+ "list": [
+  {
+   "name": "Streamlined - Widgets",
+   "what": "A set of customizable Home and Lock Screen widgets, from steps and headlines to an art gallery.",
+   "price": "$4.99",
+   "maker": "Franco Miguel Guevarra",
+   "url": "https://apps.apple.com/us/app/streamlined-widgets/id6475008632"
+  },
+  {
+   "name": "TimeBand: Watch Day Timeline",
+   "what": "Shows your Apple Calendar events and timed reminders as a timeline on your Apple Watch face, bought once.",
+   "price": "$0.99",
+   "maker": "Pasika Labs LLC",
+   "url": "https://apps.apple.com/us/app/timeband-watch-day-timeline/id6842783991"
+  },
+  {
+   "name": "Purrformance",
+   "what": "Tracks motorcycle maintenance by mileage, with service logs, costs and receipts and a separate history for each bike.",
+   "price": "$0.99",
+   "maker": "Daniel Brian Threatt",
+   "url": "https://apps.apple.com/us/app/purrformance/id6842055987"
+  },
+  {
+   "name": "SIMHubX",
+   "what": "Keeps your eSIMs, phone plans and online subscriptions in one list and reminds you before any of them expires.",
+   "price": "$1.99",
+   "maker": "SIMKIT LTD",
+   "url": "https://apps.apple.com/us/app/simhubx/id6840863423"
+  },
+  {
+   "name": "Roomy for Duo: Full Width",
+   "what": "A Safari extension that lets websites use the full width of the iPhone Duo's front screen, chosen site by site.",
+   "price": "$0.99",
+   "maker": "Julian Christopher Siebert",
+   "url": "https://apps.apple.com/us/app/roomy-for-duo-full-width/id6829190945"
+  },
+  {
+   "name": "OG Keyboard",
+   "what": "A classic-style keyboard that never asks for Full Access, so it has no network connection and works offline.",
+   "price": "$1.99",
+   "maker": "Christopher Freeman",
+   "url": "https://apps.apple.com/us/app/og-keyboard/id6838920786"
+  },
+  {
+   "name": "DRIP LOCAL",
+   "what": "Sends photos and files straight between your devices on the same network, encrypted, without uploading them anywhere.",
+   "price": "$1.99",
+   "maker": "Kez Khou",
+   "url": "https://apps.apple.com/us/app/drip-local/id6835241786"
+  },
+  {
+   "name": "Disk Finder - Offline Catalog",
+   "what": "Keeps a catalog of your drives on your iPhone, so a search shows which drive a file is on even when the drive is unplugged.",
+   "price": "$9.99",
+   "maker": "Lucas Stanus",
+   "url": "https://apps.apple.com/us/app/disk-finder-offline-catalog/id6834516751"
+  }
+ ],
+ "thumb_words": "8 NEW UTILITY APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6002"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/streamlined-widgets/id6475008632"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/timeband-watch-day-timeline/id6842783991"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/purrformance/id6842055987"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/simhubx/id6840863423"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/roomy-for-duo-full-width/id6829190945"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/og-keyboard/id6838920786"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/drip-local/id6835241786"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/disk-finder-offline-catalog/id6834516751"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

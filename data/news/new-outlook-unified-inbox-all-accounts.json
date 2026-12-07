@@ -1,0 +1,28 @@
+{
+ "slug": "new-outlook-unified-inbox-all-accounts",
+ "date": "2026-12-06",
+ "added": "2026-12-07",
+ "checked": "2026-12-07",
+ "topic": "Email",
+ "tag": "New feature",
+ "head": "New Outlook unified inbox is out: All accounts view on Windows",
+ "thumb_words": "NEW OUTLOOK GETS A UNIFIED INBOX",
+ "dek": "The new Outlook for Windows now has a unified inbox called All accounts, which shows mail from every account you've added in one place. Microsoft says it reached everyone in the last week of November, and it's switched on by default.",
+ "details": "All accounts sits below Favorites in the folder list and has its own Inbox, Drafts, Outbox, Archive, Sent Items, Deleted Items and Junk Email; each account keeps its own folders below it. Microsoft says the view shows mail from several accounts without merging the mailboxes. In Windows Latest's test, shared mailboxes weren't included, the message list didn't show which account an email arrived in, and drafts from all accounts were sorted out of date order. Work and school admins can control the feature.",
+ "where": "New Outlook for Windows, all users since late November",
+ "means": "If you read several email addresses in the new Outlook on Windows, you can now see them in one inbox instead of clicking through each account, but it won't tell you at a glance which address a message went to.",
+ "todo": "Look below Favorites in the folder list. If All accounts is missing, open Settings from the three-dot menu in the title bar, go to Mail, then Folder pane, tick \"See emails from all your accounts in one place\" and save. Untick the same box to hide it.",
+ "apps": [
+  "Outlook"
+ ],
+ "category": "Email",
+ "item": 240152,
+ "idea": "news",
+ "traction": 25,
+ "sources": [
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/06/new-outlook-finally-has-a-unified-inbox-as-microsoft-pushes-you-off-outlook-classic-but-i-tried-it-and-you-cant-easily-tell-which-account-an-email-came-from/"
+  }
+ ]
+}
