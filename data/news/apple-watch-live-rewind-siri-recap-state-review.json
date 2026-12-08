@@ -1,0 +1,28 @@
+{
+ "slug": "apple-watch-live-rewind-siri-recap-state-review",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Privacy",
+ "tag": "Privacy",
+ "head": "Apple Watch Live Rewind and Siri Recap: New Hampshire reviews consent",
+ "thumb_words": "STATES LOOK AT LISTENING WATCH",
+ "dek": "New Hampshire's Department of Justice is reviewing the Apple Watch's always-listening Live Rewind and Siri Recap features and is in contact with Apple about how they fit the state's law, 404 Media reported on 7 December. Illinois' Attorney General's office asked affected people to file a complaint on its website.",
+ "details": "Live Rewind keeps listening and, after a double press of a button, writes out the last 15 seconds of speech around you without naming who spoke. Siri Recap listens through the day, or at set times or places, and gives AI summaries of what you and others said. In 404 Media's tests the Watch picked up talks in a cafe the reporter wasn't part of and parts of a phone call in another room. Both features are in the latest iOS and watchOS betas for Apple Watch Series 12 and Ultra 4; Apple tells users to follow the law where they use them and gave no statement on the review.",
+ "where": "Apple Watch Series 12 and Ultra 4, in the current iOS and watchOS betas; no date for everyone yet",
+ "means": "If you're near someone wearing a new Apple Watch, it may be able to transcribe or sum up what you say. If you wear one, recording people without their consent can be against the law in some places.",
+ "todo": "If you test the beta, check the local rules on recording conversations before you turn these features on. In Illinois, the Attorney General's office takes complaints on its website.",
+ "apps": [
+  "Apple Watch",
+  "Siri"
+ ],
+ "item": 245460,
+ "idea": "news",
+ "traction": 29,
+ "sources": [
+  {
+   "name": "404 Media",
+   "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/"
+  }
+ ]
+}

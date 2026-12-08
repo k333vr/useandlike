@@ -1,0 +1,28 @@
+{
+ "slug": "windows-11-folder-in-use-shows-app",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Windows",
+ "tag": "New feature",
+ "head": "Windows 11 folder in use error will name the app blocking it",
+ "dek": "Microsoft is testing a File Explorer change that names the app holding a folder open when you try to delete, move or rename it. Until now the warning often just said another program was using it.",
+ "details": "Microsoft listed it in the release notes for Windows Insider build 26340.10147 as an experimental feature, and says it names the app whenever possible. There's no date yet for everyone else.",
+ "where": "Windows Insiders, experimental; no date for everyone",
+ "means": "If a folder won't delete, you'll know which app to close instead of guessing or restarting your PC.",
+ "todo": "Nothing to do yet unless you're a Windows Insider; the change comes to the rest of Windows 11 later.",
+ "thumb_words": "WINDOWS 11 NAMES THE BLOCKING APP",
+ "apps": [
+  "Windows 11",
+  "File Explorer"
+ ],
+ "item": 244660,
+ "idea": "news",
+ "traction": 29,
+ "sources": [
+  {
+   "name": "eTeknix",
+   "url": "https://www.eteknix.com/windows-11-will-show-which-app-is-blocking-file-changes/"
+  }
+ ]
+}

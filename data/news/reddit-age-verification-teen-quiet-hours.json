@@ -1,0 +1,27 @@
+{
+ "slug": "reddit-age-verification-teen-quiet-hours",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Social",
+ "tag": "Privacy",
+ "head": "Reddit age verification expands, and teens get quiet hours",
+ "thumb_words": "REDDIT EXPANDS AGE CHECKS",
+ "dek": "Reddit is using a model that guesses users' ages and will ask adults it wrongly takes for teens to verify their age. Teens in the US and EU get quiet hours from midnight to 6 AM, and parental controls are in the works.",
+ "details": "The model looks at account age and the email address first, and at posts, comments and subscriptions only if it needs to; Reddit says only a small share of users will be affected. Teen accounts can't see NSFW content, have safe search switched on and can't use chat, followers or public profiles. On iPhone, users can share an age range through Apple without Reddit getting their birth date; Reddit also uses Persona and plans to add k-ID next year. Reddit gave no date for parental controls or for its plan to become mostly logged-in only.",
+ "where": "Reddit, all users; quiet hours for teens in the US and EU",
+ "means": "If Reddit decides you might be under 18, you'll be asked to prove your age to get your full account back. Teens will get no notifications or recommendations overnight.",
+ "todo": "If you're an adult and Reddit asks for an age check, use the option it offers; on iPhone the Apple age range option doesn't share your birth date.",
+ "apps": [
+  "Reddit"
+ ],
+ "item": 245853,
+ "idea": "news",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls/"
+  }
+ ]
+}

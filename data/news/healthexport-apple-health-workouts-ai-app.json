@@ -1,0 +1,27 @@
+{
+ "slug": "healthexport-apple-health-workouts-ai-app",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "HealthExport: Apple Health workout export app for ChatGPT and Claude",
+ "thumb_words": "HEALTH DATA FOR YOUR AI CHATBOT",
+ "dek": "HealthExport is a $1.99 iPhone app that turns Apple Health workouts and daily numbers into a small file that ChatGPT, Claude, Gemini or another AI assistant can read. It was #91 among paid Health & Fitness apps on the US App Store on 7 December.",
+ "details": "It exports workouts, with splits, heart rate and GPS routes, plus weight, steps, sleep, resting heart rate, HRV and VO2 max; you choose the dates and fields, and routes can be saved as GPX files. The maker, Héroes del Silicio, says everything is processed on the iPhone with no account, servers or analytics. It's a one-time purchase, came out on 18 November and needs iOS 18 or later. The listing says it isn't a medical device and that AI answers can contain mistakes.",
+ "where": "iPhone, App Store, $1.99 one-time",
+ "means": "If you want an AI chatbot to look at your training, this gives it your Apple Health data in one file instead of screenshots.",
+ "todo": "Search HealthExport in the App Store. It has no ratings yet, and the file holds your health data, so think about which AI service you share it with.",
+ "apps": [
+  "HealthExport"
+ ],
+ "item": 248417,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/healthexport-workouts-for-ai/id6829181476"
+  }
+ ]
+}

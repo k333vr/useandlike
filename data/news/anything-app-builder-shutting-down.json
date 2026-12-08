@@ -1,0 +1,27 @@
+{
+ "slug": "anything-app-builder-shutting-down",
+ "date": "2026-12-06",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "AI",
+ "tag": "Shutdown",
+ "head": "Anything AI app builder shutting down: editor closes 11 December",
+ "thumb_words": "ANYTHING APP BUILDER SHUTS DOWN",
+ "dek": "Anything, the AI app builder that turns typed descriptions into apps, is shutting down: its editor closes on 11 December and apps it hosts go offline on 4 January. Users were told by email last weekend, TechCrunch reports.",
+ "details": "Projects can be exported or moved until 4 March 2027; after that code, databases and other files are deleted. Anything suggests moving apps to Replit, or downloading code, databases, assets and secrets as one ZIP file and moving your domain to another registrar. Its AI agent service Skydive closes on 4 January, refunds unused prepaid credits by then and allows agent export until 5 March. The company says it's taking a new direction and gave no reason.",
+ "where": "All Anything users; editor closes 11 December 2026, hosting ends 4 January 2027",
+ "means": "If you built an app or website with Anything, it goes offline on 4 January unless you move it.",
+ "todo": "Export your project as a ZIP or move it to Replit before 4 January, and move your domain if you bought one through Anything. Final deadline for exports: 4 March 2027.",
+ "apps": [
+  "Anything"
+ ],
+ "item": 243097,
+ "idea": "trend",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "ios-27-3-release-candidate-new-features",
+ "date": "2026-12-07",
+ "rank": 1,
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Apple",
+ "tag": "Update",
+ "head": "iOS 27.3 release candidate out: new Health app, Siri AI, Safari dark mode",
+ "thumb_words": "IOS 27.3 IS ALMOST HERE",
+ "dek": "Apple sent the iOS 27.3 release candidate to beta testers on 7 December, the build that becomes the public update if testing finds no new problems. It brings back the redesigned Health app with Health Age, gives Siri AI more actions and adds Adaptive Dark Mode and vertical tabs to Safari.",
+ "details": "The release candidate is build 24C65 for iPhone and iPad and follows beta 3 from 30 November. The Health app gets an Insights tab that groups health trends and a Longevity section with Health Age, a comparison based on Apple Watch measurements. Siri AI can answer questions about your Health data and use a whole Safari page as context; Apple is also testing daily limits on advanced Siri AI features, with more use through eligible iCloud+ plans. On iPhone Duo, face unlock works while folded and there's an option to lock when closed, though payments and passwords still need Touch ID or the passcode; Calendar moves search and new events to the bottom, and Apple TV adds video podcasts.",
+ "where": "iPhone and iPad, developer beta testers now; Apple hasn't given the public release date",
+ "means": "If you're waiting for the new Health app or the Siri AI changes, the public iOS 27.3 update is close: a release candidate is usually the last test build.",
+ "todo": "Nothing to do yet unless you're a beta tester. When the update arrives, it shows in Settings, General, Software Update; back up your iPhone first.",
+ "apps": [
+  "iOS",
+  "Health",
+  "Siri",
+  "Safari"
+ ],
+ "item": 246010,
+ "idea": "news",
+ "traction": 29,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/07/apple-releases-ios-27-3-rc-for-iphone/"
+  },
+  {
+   "name": "iClarified",
+   "url": "https://www.iclarified.com/104175/apple-releases-ios-273-and-ipados-273-release-candidates-download"
+  }
+ ]
+}

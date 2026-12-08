@@ -1,0 +1,31 @@
+{
+ "slug": "copilot-chat-history-sign-in-december-31",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "AI",
+ "tag": "Heads-up",
+ "head": "Copilot chat history: sign in by December 31 to keep your old chats",
+ "thumb_words": "COPILOT CHATS: SIGN IN BY DEC 31",
+ "dek": "Microsoft says Copilot users have to sign in to the updated Copilot app or copilot.com by 31 December 2026 to keep their eligible chats and other content. Content that hasn't moved by then can't be moved later.",
+ "details": "Chats, images and other content made in Copilot move to the updated app when you sign in. On the web, anyone who signed in at least once since 18 August has already been moved, MakeUseOf says. Several linked personal accounts are combined under your Microsoft account, and work and personal data stay separate. Group chat messages were not carried over after 18 August, when Microsoft also retired Podcasts and Deep Research. Work or school accounts see only small changes, such as a new icon and name.",
+ "where": "Personal Copilot accounts on web, Windows, Mac, iPhone and Android; deadline 31 December 2026",
+ "means": "If you used Copilot with a personal account and haven't signed in since the summer, your old chats could be left behind after 31 December.",
+ "todo": "Go to copilot.com or update the Copilot app on your phone, then sign in with the same account as before. If you used Continue with Google or Continue with Apple, use that same option. The move can take a few minutes, so your history may look empty at first.",
+ "apps": [
+  "Copilot"
+ ],
+ "item": 246171,
+ "idea": "news",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "Microsoft Support",
+   "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
+  },
+  {
+   "name": "MakeUseOf",
+   "url": "https://www.makeuseof.com/microsoft-might-permanently-delete-all-your-copilot-chats-if-you-dont-take-measures/"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "flux-3-1-image-mask-editing",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "FLUX 3.1 Image makes and edits pictures in about 3 seconds",
+ "dek": "Black Forest Labs' FLUX 3.1 Image adds mask editing that changes only the pixels you select, plus hex colour controls; a 1 MP image takes about 3 seconds. It's in Image Studio and the BFL API.",
+ "quick": true,
+ "apps": [
+  "FLUX"
+ ],
+ "item": 245641,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/flux-3-1-image-adds-3-second-generation-and-mask-editing/"
+  }
+ ]
+}

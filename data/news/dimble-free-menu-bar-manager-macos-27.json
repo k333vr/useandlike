@@ -1,0 +1,31 @@
+{
+ "slug": "dimble-free-menu-bar-manager-macos-27",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Mac",
+ "tag": "New app",
+ "head": "Dimble: free menu bar manager for macOS 27 that hides icons",
+ "thumb_words": "DIMBLE TIDIES YOUR MAC MENU BAR",
+ "dek": "Dimble is a new free, open-source Mac app that hides menu bar icons you don't need and brings them back when you move the pointer to the bar. It's for macOS 27 and launched on Product Hunt on 7 December.",
+ "details": "Each icon goes in one of three sections: Visible, Hidden or Always Hidden. Hidden icons can show in the bar, in a panel under it or in a single row, and a search shortcut, Option-Command-K, finds any icon. Live Activities such as sports scores or timers can stay on the bar while the rest hides. The maker, FIF7Y (Gabriel Faucon), says there's no account and no analytics; it was called Pelmet before and comes as a download from GitHub, not the Mac App Store.",
+ "where": "Mac with macOS 27 or later, free download from GitHub (version 1.0.0)",
+ "means": "If your Mac's menu bar is full of icons, or the notch hides some of them, Dimble can tuck them away for free.",
+ "todo": "Download it from the maker's site or GitHub page. Screen Recording permission is optional; the maker says it's only used for the reveal animations and to keep Live Activities on the bar.",
+ "apps": [
+  "Dimble"
+ ],
+ "item": 243701,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Dimble",
+   "url": "https://dimble.fif7y.com"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/dimble"
+  }
+ ]
+}

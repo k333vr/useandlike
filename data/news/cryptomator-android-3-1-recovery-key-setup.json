@@ -1,0 +1,32 @@
+{
+ "slug": "cryptomator-android-3-1-recovery-key-setup",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Privacy",
+ "tag": "Update",
+ "category": "Cloud Storage",
+ "head": "Cryptomator Android 3.1 adds easy setup for 37 cloud services",
+ "dek": "The free update to Cryptomator for Android brings a guided setup for 37 WebDAV and S3 services, such as Nextcloud, Amazon S3, Backblaze B2 and Cloudflare R2. It also shows a vault's recovery key, the only way back in if you forget the password.",
+ "details": "The app shows the recovery key when you create a vault; for an existing one, tap the arrow next to it, choose Show recovery key and enter the vault password. Version 3.1.0 also brings back an optional way to save edits to Office files opened from a vault, off by default; while a file is open, an unencrypted copy sits in a public media folder. The update is rolling out on Google Play and is on Cryptomator's website and F-Droid.",
+ "where": "Android, Google Play, F-Droid and Cryptomator's site, rolling out now",
+ "means": "If you encrypt your cloud files with Cryptomator, connecting a service like Nextcloud or Backblaze takes fewer steps, and you can save your recovery key for old vaults too.",
+ "todo": "Update the app, open Show recovery key for each vault and keep the key in a password manager or on paper. Leave the Microsoft apps option off unless you need it.",
+ "thumb_words": "CRYPTOMATOR 3.1: RECOVERY KEY",
+ "apps": [
+  "Cryptomator"
+ ],
+ "item": 245642,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Cryptomator",
+   "url": "https://cryptomator.org/blog/2026/12/07/android-3-1-0/"
+  },
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/cryptomator-android-3-1-0-simplifies-cloud-vault-setup/"
+  }
+ ]
+}

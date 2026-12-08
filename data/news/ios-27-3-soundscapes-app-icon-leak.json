@@ -1,0 +1,29 @@
+{
+ "slug": "ios-27-3-soundscapes-app-icon-leak",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Apple",
+ "tag": "Leak",
+ "head": "iOS 27.3 RC hides an icon for an unreleased Apple app called Soundscapes",
+ "thumb_words": "APPLE SOUNDSCAPES APP COMING?",
+ "dek": "The iOS 27.3 release candidate, out on 7 December, contains a hidden icon for an Apple app named Soundscapes that doesn't exist yet. Andreas Storm spotted it and shared it on X; Apple hasn't said anything about it.",
+ "details": "The release candidate has light and dark versions of the icon plus a matching symbol. Sam Matheson later found it in the Home app of iOS 27.3, where you set up audio in automations. 9to5Mac says it could belong to Apple's HomeView device or to a redesign of the Ambient Sounds feature, a device with no beta software to look through, and it's not clear a separate app is coming.",
+ "where": "Found in the iOS 27.3 release candidate; not confirmed by Apple",
+ "means": "If you use Apple's ambient sounds or Home automations, a sound feature called Soundscapes may be on the way, but nothing is announced.",
+ "todo": "Nothing to do yet. iOS 27.3 itself is expected soon; the app may not appear with it.",
+ "apps": [
+  "iPhone",
+  "Apple Home"
+ ],
+ "rumor": true,
+ "item": 246431,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/07/ios-27-3-adds-brand-new-app-icon-in-rc-for-unreleased-apple-app/"
+  }
+ ]
+}

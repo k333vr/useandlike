@@ -1,0 +1,29 @@
+{
+ "slug": "apple-watch-unlock-face-id-iphone-test",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Apple",
+ "tag": "In testing",
+ "rumor": true,
+ "head": "Apple Watch unlock iPhone without Face ID wait spotted in testing",
+ "dek": "Hidden code suggests Apple has tested letting Face ID iPhones unlock with a paired Apple Watch right away, as the Touch ID iPhone Duo already does. Apple hasn't confirmed it.",
+ "details": "Today a Face ID iPhone only falls back to the watch when it can't see your face, for example behind sunglasses or a hand. The X user pdfu found a disabled flag marked for iOS 27.0 and later, and 9to5Mac reported it. Nobody knows yet whether Apple plans to ship it or has dropped it.",
+ "where": "Not out; spotted in iOS code, disabled",
+ "means": "If it ships, your iPhone could open as soon as your watch is on your wrist and nearby, without waiting for Face ID first.",
+ "todo": "Nothing to do yet. Unlock with Apple Watch still works today when your face is covered.",
+ "thumb_words": "APPLE WATCH UNLOCK FOR ALL IPHONES?",
+ "apps": [
+  "Apple Watch",
+  "iPhone"
+ ],
+ "item": 247006,
+ "idea": "news",
+ "traction": 55,
+ "sources": [
+  {
+   "name": "Digital Trends",
+   "url": "https://www.digitaltrends.com/phones/a-handy-iphone-duo-feature-could-soon-come-to-other-iphones-heres-what-it-does/"
+  }
+ ]
+}

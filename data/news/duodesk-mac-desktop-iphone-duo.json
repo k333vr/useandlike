@@ -1,0 +1,27 @@
+{
+ "slug": "duodesk-mac-desktop-iphone-duo",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "Control your Mac from iPhone Duo: DuoDesk shows the live desktop",
+ "dek": "DuoDesk is a 99-cent app that shows your Mac's live desktop on the top half of a folded iPhone Duo, with a Mac keyboard, Touch Bar and trackpad on the bottom half. It was #61 in paid Productivity apps on the US App Store on 7 December.",
+ "details": "It needs the free DuoDesk companion app on a Mac running macOS 14 or later, and the iPhone needs iOS 18. It connects over Wi-Fi or cellular, with end-to-end encryption and an optional Face ID or Touch ID lock; the listing says connecting over the internet depends on matching iCloud accounts and a network that allows direct connections. It's a one-time purchase with no subscription. The maker is Tyrae Toler; version 1.1.0 came out on 7 December.",
+ "where": "iPhone Duo, App Store, $0.99, needs a Mac with macOS 14 or later",
+ "means": "If you have an iPhone Duo and a Mac, you can reach your real Mac from the phone instead of a pretend desktop.",
+ "todo": "Install the free Mac companion app first and sign in to the same iCloud account on both devices.",
+ "apps": [
+  "DuoDesk"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/duodesk-mac-on-iphone-duo/id6840546306"
+  }
+ ],
+ "item": 248403,
+ "thumb_words": "YOUR MAC ON THE IPHONE DUO",
+ "idea": "newcomer",
+ "traction": 52
+}

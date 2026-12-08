@@ -1,0 +1,31 @@
+{
+ "slug": "iphone-managed-financing-restricted-mode",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Money",
+ "tag": "Heads-up",
+ "head": "iPhone financing with Restricted Mode: lender can limit apps if you miss a payment",
+ "thumb_words": "MISS A PAYMENT, LOSE YOUR APPS",
+ "dek": "Apple's new Managed Financing lets participating resellers sell an iPhone on credit through an approved lender, starting in South Africa. If you miss a payment, the lender can switch on Restricted Mode, which dims most apps until you're paid up.",
+ "details": "It works with iPhone 15 or later on iOS 27.2 or later; the reseller enrolls the phone before you set it up, and it stays enrolled for the whole contract. In Restricted Mode only Phone, Messages, Settings, App Store, Apple Support, Clock, Health, Home, Magnifier, Passwords and Wallet stay open; other apps show \"App Not Allowed\". If you erase the phone during the contract, you need a one-time six-digit code from the lender to set it up again. Apple says more countries follow in the coming months; it hasn't named them or any lenders.",
+ "where": "South Africa first, at participating resellers; more countries in the coming months",
+ "means": "If you buy an iPhone on a payment plan through a reseller, a missed payment can lock most of your apps, not just bring a late fee.",
+ "todo": "Before you sign, ask the reseller whether the phone is enrolled in Managed Financing and read what happens after a missed payment. Get the lender's six-digit code before you ever erase the phone; your lender's details are in Settings, General.",
+ "apps": [
+  "iPhone"
+ ],
+ "item": 244977,
+ "idea": "news",
+ "traction": 21,
+ "sources": [
+  {
+   "name": "Apple Support",
+   "url": "https://support.apple.com/en-us/127036"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/"
+  }
+ ]
+}

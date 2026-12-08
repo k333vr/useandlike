@@ -1,0 +1,24 @@
+{
+ "slug": "whatsapp-location-request-android-beta",
+ "date": "2026-12-04",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "rumor": true,
+ "head": "WhatsApp tests asking for someone's location in a chat",
+ "dek": "Some Android beta testers (version 2.26.48.4) can send a location request from the Send location screen; the other person gets a bubble with a Share location button and can ignore it. No date for everyone yet.",
+ "quick": true,
+ "apps": [
+  "WhatsApp"
+ ],
+ "item": 247290,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "WABetaInfo",
+   "url": "https://wabetainfo.com/whatsapp-is-rolling-out-in-chat-location-requests-on-android/"
+  }
+ ]
+}

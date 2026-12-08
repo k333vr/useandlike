@@ -1,0 +1,30 @@
+{
+ "slug": "ai-music-unlabeled-spotify-apple-music",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Music",
+ "tag": "Heads-up",
+ "head": "AI music on Spotify and Apple Music still often has no AI label",
+ "thumb_words": "AI SONGS STILL UNLABELLED ON SPOTIFY",
+ "dek": "An investigation by The Guardian, based on leaked research from a record company, found AI-made tracks with millions of plays on Spotify, Apple Music, YouTube, Deezer and Tidal without proper AI labels, Digital Trends reports.",
+ "details": "Releases by AI artists such as Sienna Rose and Enlly Blue showed up as normal music on some services, and a song marked as AI on one service could be unmarked on another. Spotify says it labels AI personas, Apple asked its partners to check the tracks, and YouTube corrected the flagged songs and will stop paying subscription royalties on fully AI-made songs; Deezer says some techniques can hide AI traces from its detection. Tidal, which said over 43% of tracks uploaded in three months were AI-made, bans AI-generated music from 9 December.",
+ "where": "Spotify, Apple Music, YouTube, Deezer and Tidal",
+ "means": "If you want to know whether a song was made by a person, a missing AI label on a streaming app doesn't settle it.",
+ "todo": "Nothing to do. On Tidal, fully AI-made tracks are being removed from 9 December.",
+ "apps": [
+  "Spotify",
+  "Apple Music",
+  "YouTube Music",
+  "Tidal"
+ ],
+ "item": 246424,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Digital Trends",
+   "url": "https://www.digitaltrends.com/home-theater/ai-generated-music-missing-labels-spotify-apple-music/"
+  }
+ ]
+}

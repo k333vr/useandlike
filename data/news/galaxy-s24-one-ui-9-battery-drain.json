@@ -1,0 +1,24 @@
+{
+ "slug": "galaxy-s24-one-ui-9-battery-drain",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Android",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Some Galaxy S24 owners report battery drain after One UI 9",
+ "dek": "Owners of Galaxy S24 phones, including the S24 Ultra and S24 FE, report fast battery drain since updating to One UI 9, Android Headlines says; Samsung hasn't commented, and a fix is reportedly expected with One UI 9.5 in 2027.",
+ "apps": [
+  "One UI 9",
+  "Galaxy S24"
+ ],
+ "sources": [
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/one-ui-9-has-a-battery-drain-problem-on-galaxy-s24-heres-when-samsung-will-fix-it.html"
+  }
+ ],
+ "item": 245129,
+ "idea": "news",
+ "traction": 15
+}

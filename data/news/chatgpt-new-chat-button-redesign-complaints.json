@@ -1,0 +1,27 @@
+{
+ "slug": "chatgpt-new-chat-button-redesign-complaints",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "AI",
+ "tag": "Update",
+ "head": "ChatGPT new chat button gone in app redesign, OpenAI hints it may return",
+ "thumb_words": "CHATGPT'S NEW CHAT BUTTON MAY RETURN",
+ "dek": "ChatGPT's redesigned phone app moved the New chat button from the top corner into the three-dot menu, and users on Android and iPhone have been complaining about that and other changes. An OpenAI employee, Justin Bleuel, wrote on X that the button was removed to simplify the app and hinted it may come back.",
+ "details": "Other complaints: chats from Projects now show up in the normal chat history, Projects takes more taps unless you pin it to the bottom bar, some users can't change accent colours, Project icons lost their colours, and some say the app switches back to GPT-6.2 Instant after they pick another model. The option to go back to the old design that OpenAI first offered disappeared with an update last week. An OpenAI support representative said suggestions such as coloured Project icons would be passed on, with no timeline.",
+ "where": "ChatGPT app on Android and iPhone, new design rolling out since November",
+ "means": "If you can't find where to start a new chat in ChatGPT, it's in the three-dot menu now, and the old layout can't be switched back on for now.",
+ "todo": "Start a fresh chat from the three-dot menu or by double-tapping the Home tab. Pin Projects to the bottom bar if you use it often.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "item": 244299,
+ "idea": "news",
+ "traction": 37,
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/chatgpt-mobile-redesign-user-complaints-3743460/"
+  }
+ ]
+}

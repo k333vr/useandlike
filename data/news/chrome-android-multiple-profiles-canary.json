@@ -1,0 +1,24 @@
+{
+ "slug": "chrome-android-multiple-profiles-canary",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Google",
+ "rumor": true,
+ "head": "Chrome for Android is testing separate profiles, like on desktop",
+ "dek": "An experimental flag in Chrome Canary adds an \"Add Chrome profile\" button, with each profile in its own window, Android Authority reports. It's only in the test version for now, and Google hasn't said when it comes to the normal app.",
+ "apps": [
+  "Google Chrome"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/chrome-android-multi-profile-support-3743555/"
+  }
+ ],
+ "item": 245383,
+ "idea": "news",
+ "traction": 0
+}

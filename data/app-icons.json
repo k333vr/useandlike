@@ -542,6 +542,9 @@
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/fe/82/9bfe82d2-aeb0-1d00-d3db-7b7e83506664/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
+ "Anything": {
+  "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
+ },
  "AO3": {
   "note": "left as a letter: the closest App Store app, AO3 Fanfic Reader Unofficial by Games Planet LLC, may be another app. Pick one here if you know the right one"
  },
@@ -1255,6 +1258,17 @@
   "store_name": "Boost Mobile",
   "developer": "DISH Network LLC",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/fc/73/4efc73fc-4504-0f36-c77b-38d437e8d04f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
+ "Borders & Stories": {
+  "source": "appstore",
+  "file": "img/apps/borders-stories.webp",
+  "color": "#7a421f",
+  "v": "f50dab88",
+  "id": 6828390858,
+  "store_name": "Borders & Stories: Travel Map",
+  "developer": "STEPHEN HALPER",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/f7/6f/a5f76f35-9b48-b1f2-5bde-75916b4807ad/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "botanist by THIX": {
@@ -2356,6 +2370,9 @@
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/43/d5/5243d51e-a0a3-584a-d1aa-82aac1e50048/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
+ "Dimble": {
+  "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
+ },
  "DinePoll": {
   "source": "appstore",
   "file": "img/apps/dinepoll.webp",
@@ -2743,6 +2760,17 @@
   "store_name": "Duo Vinyl",
   "developer": "Gianfranco Antenucci",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/41/48/be4148c8-49c3-0589-f114-aa63d794722a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
+ "DuoDesk": {
+  "source": "appstore",
+  "file": "img/apps/duodesk.webp",
+  "color": "#ee422b",
+  "v": "a791e59e",
+  "id": 6840546306,
+  "store_name": "DuoDesk — Mac on iPhone Duo",
+  "developer": "Tyrae Toler",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/a9/c8/04a9c8be-65e5-e737-7cdb-0d38db66f44f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Duodometer": {
@@ -3361,6 +3389,17 @@
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/b8/d0/86b8d07b-c9d8-9001-e69b-464001fecc1e/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
+ "FLUX": {
+  "source": "appstore",
+  "file": "img/apps/flux.webp",
+  "color": "#425cd5",
+  "v": "af01fc9e",
+  "id": 6754045777,
+  "store_name": "FLUX: Word Finding",
+  "developer": "Austin Stout",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/77/02/0e77020e-e237-4c63-cb9c-914221cf1f74/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
  "Fluxer - Open Chat & Voice": {
   "source": "appstore",
   "file": "img/apps/fluxer-open-chat-voice.webp",
@@ -3806,6 +3845,15 @@
   "hash": "72895c5cf436",
   "note": "Samsung's logo (a device or system has no app of its own): pick another here if you like"
  },
+ "Galaxy A18": {
+  "source": "maker",
+  "file": "img/apps/galaxy-a18.webp",
+  "color": "#2136a4",
+  "v": "d64e120e",
+  "store_name": "Samsung",
+  "hash": "72895c5cf436",
+  "note": "Samsung's logo (a device or system has no app of its own): pick another here if you like"
+ },
  "Galaxy AI": {
   "source": "maker",
   "file": "img/apps/galaxy-ai.webp",
@@ -3842,6 +3890,15 @@
   "hash": "72895c5cf436",
   "note": "Samsung's logo (a device or system has no app of its own): pick another here if you like"
  },
+ "Galaxy S24": {
+  "source": "maker",
+  "file": "img/apps/galaxy-s24.webp",
+  "color": "#2136a4",
+  "v": "d64e120e",
+  "store_name": "Samsung",
+  "hash": "72895c5cf436",
+  "note": "Samsung's logo (a device or system has no app of its own): pick another here if you like"
+ },
  "Galaxy S26": {
   "source": "maker",
   "file": "img/apps/galaxy-s26.webp",
@@ -3854,6 +3911,15 @@
  "Galaxy S27": {
   "source": "maker",
   "file": "img/apps/galaxy-s27.webp",
+  "color": "#2136a4",
+  "v": "d64e120e",
+  "store_name": "Samsung",
+  "hash": "72895c5cf436",
+  "note": "Samsung's logo (a device or system has no app of its own): pick another here if you like"
+ },
+ "Galaxy S27 Ultra": {
+  "source": "maker",
+  "file": "img/apps/galaxy-s27-ultra.webp",
   "color": "#2136a4",
   "v": "d64e120e",
   "store_name": "Samsung",
@@ -3904,6 +3970,17 @@
   "store_name": "Samsung",
   "hash": "72895c5cf436",
   "note": "Samsung's logo (a device or system has no app of its own): pick another here if you like"
+ },
+ "Game Table": {
+  "source": "appstore",
+  "file": "img/apps/game-table.webp",
+  "color": "#31cbe8",
+  "v": "9fd9a933",
+  "id": 6816164563,
+  "store_name": "Game Table: Score Keeper",
+  "developer": "Allen Haws",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/44/d0/bc44d0f4-0f98-d253-f8fb-21de51490a22/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
  },
  "Gardener's Pocket Book": {
   "source": "appstore",
@@ -4696,6 +4773,20 @@
   "store_name": "Headway Therapy & Psychiatry",
   "developer": "Therapymatch, Inc.",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/df/fd/b9dffd29-894f-9fc8-054c-3cc66c7b7551/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
+ "Health": {
+  "note": "left as a letter: the closest App Store app, HealthView: Apple Health App by Kodeon, Inc., may be another app. Pick one here if you know the right one"
+ },
+ "HealthExport": {
+  "source": "appstore",
+  "file": "img/apps/healthexport.webp",
+  "color": "#ee352b",
+  "v": "85346573",
+  "id": 6759782354,
+  "store_name": "HealthExport",
+  "developer": "David Weinachter",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/17/92/b017921e-c9cd-8626-f60f-a702eb762a83/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Heliodial": {
@@ -5844,6 +5935,17 @@
   "store_name": "Lil Booth",
   "developer": "Jon Schlueter",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/a4/6a/faa46a4b-aa4e-4f28-fced-b0bbb0aa4919/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
+ "Lilliput: Tiny Weather": {
+  "source": "appstore",
+  "file": "img/apps/lilliput-tiny-weather.webp",
+  "color": "#c36256",
+  "v": "65610434",
+  "id": 6842534417,
+  "store_name": "Lilliput: Tiny Weather",
+  "developer": "Syed Ahmed",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/91/c5/fe91c564-4d4e-280e-42b7-269245bb7c38/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Lima Charlie: Off-Grid": {
@@ -7117,6 +7219,17 @@
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/9b/70/fc9b7050-73bf-9827-331b-9410b07e92a8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
+ "Nunco": {
+  "source": "appstore",
+  "file": "img/apps/nunco.webp",
+  "color": "#126087",
+  "v": "d083b3d9",
+  "id": 6826003312,
+  "store_name": "Nunco",
+  "developer": "Anthony Cadenas",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/d6/3b/45d63b6e-15b5-e639-5950-b3f6309bc342/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
  "nurb": {
   "source": "appstore",
   "file": "img/apps/nurb.webp",
@@ -7477,6 +7590,17 @@
  "papergarden": {
   "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
  },
+ "Paperkiss": {
+  "source": "appstore",
+  "file": "img/apps/paperkiss.webp",
+  "color": "#bb204d",
+  "v": "0982bcf8",
+  "id": 6835706373,
+  "store_name": "Paperkiss",
+  "developer": "Beer & Pixels",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/1b/c0/041bc089-170f-1c28-0178-80737eda03ce/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
  "Paperknife Plus": {
   "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
  },
@@ -7501,6 +7625,9 @@
   "developer": "FLOYD LENARD RAYMOND",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/03/45/f00345c5-bb9a-848f-363e-1eccd042068a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
+ },
+ "Parentily": {
+  "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
  },
  "Passing Gas": {
   "source": "appstore",
@@ -7601,6 +7728,9 @@
   "developer": "Ostreum",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/a5/c7/a3a5c743-efd1-dfda-32be-8ffbbc17baea/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
+ },
+ "PeaZip": {
+  "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
  },
  "Pelican Gauges": {
   "source": "appstore",
@@ -8581,6 +8711,17 @@
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/a5/44/e3a54437-f2f1-5761-6f16-4623756913c4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
+ "Rerack": {
+  "source": "appstore",
+  "file": "img/apps/rerack.webp",
+  "color": "#529ac7",
+  "v": "5ba365db",
+  "id": 6838941631,
+  "store_name": "Rerack: Lifting Log",
+  "developer": "Pharelo LLC",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/c3/5b/62c35b9a-bd42-fda8-b113-9f0d4bced534/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
  "Restock: Grocery Forecast": {
   "source": "appstore",
   "file": "img/apps/restock-grocery-forecast.webp",
@@ -9304,6 +9445,15 @@
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/74/b7/9274b719-12f8-84b8-bde8-0959e60beca7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
+ "Shein": {
+  "source": "thumbnails",
+  "file": "img/apps/shein.webp",
+  "color": "#5b6472",
+  "v": "fd2dfd6b",
+  "tngg": 4,
+  "store_name": "Shein",
+  "hash": "ef46563baa33"
+ },
  "ShiftBoard": {
   "source": "appstore",
   "file": "img/apps/shiftboard.webp",
@@ -9824,6 +9974,17 @@
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/6b/66/2f6b6636-57f8-1d88-a4fc-918e40022569/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
+ "StageMento": {
+  "source": "appstore",
+  "file": "img/apps/stagemento.webp",
+  "color": "#1a7388",
+  "v": "ddf2804a",
+  "id": 6832694805,
+  "store_name": "StageMento",
+  "developer": "Heather Cody",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/a3/04/e7a3045c-a7e0-1c8d-6292-d45aa24f3253/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
  "StandMonkey": {
   "source": "appstore",
   "file": "img/apps/standmonkey.webp",
@@ -9902,6 +10063,17 @@
   "store_name": "Stillkeep: Journal & Diary",
   "developer": "John Henry Roche",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/bb/81/ffbb81fd-ca6a-4a47-13ee-6313053de5ec/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
+ "Stitch Garden": {
+  "source": "appstore",
+  "file": "img/apps/stitch-garden.webp",
+  "color": "#bd945b",
+  "v": "a24a9339",
+  "id": 6816432339,
+  "store_name": "Stitch Garden: Cross Stitch",
+  "developer": "Taras Pavliuchyn",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/ad/54/45ad5461-f5df-041d-b0d5-aa37bcf60c66/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Strava": {
@@ -10224,6 +10396,17 @@
   "store_name": "Microsoft Teams",
   "developer": "Microsoft Corporation",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/d0/ed/ebd0ed22-43d7-a281-005f-5b762c1cdb82/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
+ "TeamViewer": {
+  "source": "appstore",
+  "file": "img/apps/teamviewer.webp",
+  "color": "#0c148d",
+  "v": "e4c0a4dc",
+  "id": 692035811,
+  "store_name": "TeamViewer Remote Control",
+  "developer": "TeamViewer Germany GmbH",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/1c/68/b91c68ee-7334-024a-7757-bf0bc49879d0/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Telegram": {
@@ -10550,6 +10733,17 @@
  "TranslateBuff": {
   "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
  },
+ "Tread: Shoe Mileage Tracker": {
+  "source": "appstore",
+  "file": "img/apps/tread-shoe-mileage-tracker.webp",
+  "color": "#19806f",
+  "v": "71803a6b",
+  "id": 6826335681,
+  "store_name": "Tread: Shoe Mileage Tracker",
+  "developer": "Rapid Silence LLC",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/38/fb/b138fbd2-3d39-88b0-b370-09ecc3e7319d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
  "TriGets": {
   "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
  },
@@ -10667,6 +10861,17 @@
   "store_name": "TV Jr. – Live TV on HomeView",
   "developer": "Ben Markowitz",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/53/cd/f153cd79-5cb1-03e6-38bf-22ea3593226b/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
+ "Twin": {
+  "source": "appstore",
+  "file": "img/apps/twin.webp",
+  "color": "#2c73dd",
+  "v": "03ed8482",
+  "id": 1456423142,
+  "store_name": "Twin Health",
+  "developer": "Twin Health, INC",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/9d/1e/809d1e60-fe1f-97cc-c642-a7dbf7d83ca4/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "TypeDraw": {
@@ -11553,6 +11758,17 @@
   "store_name": "Yolkle",
   "developer": "DOMINIC HENRY RINNA",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/d5/d4/11d5d4d8-b8df-8e10-c94b-5feccfc59aba/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
+ "YouAt": {
+  "source": "appstore",
+  "file": "img/apps/youat.webp",
+  "color": "#4093c5",
+  "v": "a2259c5e",
+  "id": 6840193471,
+  "store_name": "YouAt-Family Safety",
+  "developer": "jaye hembree",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/02/77/d40277d8-64d2-4b03-f7e4-cad817135c57/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Your Stressy": {

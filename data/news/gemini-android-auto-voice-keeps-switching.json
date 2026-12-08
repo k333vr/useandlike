@@ -1,0 +1,24 @@
+{
+ "slug": "gemini-android-auto-voice-keeps-switching",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Android",
+ "head": "Gemini on Android Auto keeps switching voices, drivers report",
+ "dek": "Some Android Auto drivers say Gemini doesn't keep the voice they picked and swaps between male and female voices while reading messages or during Maps navigation. Clearing the cache or reconnecting the phone hasn't helped, and Google hasn't commented yet.",
+ "apps": [
+  "Gemini",
+  "Android Auto"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/gemini-voice-switching-on-android-auto-3743621/"
+  }
+ ],
+ "item": 246253,
+ "idea": "news",
+ "traction": 0
+}

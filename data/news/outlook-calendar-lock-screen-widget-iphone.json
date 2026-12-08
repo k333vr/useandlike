@@ -1,0 +1,23 @@
+{
+ "slug": "outlook-calendar-lock-screen-widget-iphone",
+ "date": "2026-12-04",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Email",
+ "head": "Outlook calendar lock screen widget for iPhone and iPad planned for January",
+ "dek": "Microsoft's 365 roadmap lists an Outlook widget for the iPhone and iPad lock screen that shows your next meeting, its start time and place, with release planned for January 2027. Tapping it opens the meeting or the calendar.",
+ "apps": [
+  "Outlook"
+ ],
+ "sources": [
+  {
+   "name": "Microsoft 365 roadmap (via Merill)",
+   "url": "https://mc.merill.net/message/RM582705"
+  }
+ ],
+ "item": 247145,
+ "idea": "news",
+ "traction": 23
+}

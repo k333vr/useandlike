@@ -1,0 +1,27 @@
+{
+ "slug": "tread-shoe-mileage-tracker-app",
+ "date": "2026-12-06",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "Tread: running shoe mileage tracker app for iPhone and Apple Watch",
+ "thumb_words": "TREAD COUNTS MILES ON YOUR SHOES",
+ "dek": "Tread is a $1.99 iPhone and Apple Watch app that counts the miles on each pair of shoes you own, using runs, walks and hikes from Apple Health. It was #85 among paid Health & Fitness apps on the US App Store on 6 December.",
+ "details": "You set a retire-at distance for each pair, and the app forecasts when it will get there and warns you at 90%. Retired shoes go into a history with cost per mile, and workouts can be given to a pair automatically by workout type or split between pairs. It has Home and Lock Screen widgets and syncs between iPhone and Watch through iCloud. The maker, Rapid Silence LLC, sells it as a one-time purchase with no subscription; version 1.0 came out on 2 November.",
+ "where": "iPhone (iOS 27.1 or later) and Apple Watch, $1.99 one-time",
+ "means": "If you run or walk a lot, this tells you when a pair of shoes has done its miles, for a one-time $1.99.",
+ "todo": "Search Tread Shoe Mileage Tracker in the App Store. It needs access to your workouts in Apple Health.",
+ "apps": [
+  "Tread: Shoe Mileage Tracker"
+ ],
+ "item": 242693,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/tread-shoe-mileage-tracker/id6826335681"
+  }
+ ]
+}

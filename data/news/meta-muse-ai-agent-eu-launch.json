@@ -1,0 +1,27 @@
+{
+ "slug": "meta-muse-ai-agent-eu-launch",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "AI",
+ "tag": "Big news",
+ "head": "Meta Muse Europe release: the AI agent is out in the EU",
+ "dek": "Since 7 December anyone aged 18 or over in the EU can use Meta's Muse AI agent in its iPhone and Android app, on muse.ai and inside WhatsApp. It's free for most everyday use, with optional paid plans for heavier use.",
+ "details": "Muse turns a request into a plan and works through it across connected apps and websites: sending emails, booking travel, the weekly shop, filling in forms or chasing a refund. It keeps working after you close the app and asks before important steps such as sending an email or buying something. Meta says it can't see your passwords or payment methods, and that Muse chats aren't shared with its ad systems. Support for Meta's AI glasses is planned for the coming months.",
+ "where": "EU, adults 18+, iPhone, Android, web and WhatsApp, out now",
+ "means": "If you live in the EU, you can now hand Muse errands like bookings, forms and shopping, and you decide which apps it may connect to.",
+ "todo": "Download the Muse app or open muse.ai, then pick which connectors to allow in Settings. You can also choose there whether your Muse chats help train Meta's AI.",
+ "thumb_words": "META MUSE NOW IN THE EU",
+ "apps": [
+  "Muse"
+ ],
+ "item": 244975,
+ "idea": "news",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "Meta",
+   "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+  }
+ ]
+}

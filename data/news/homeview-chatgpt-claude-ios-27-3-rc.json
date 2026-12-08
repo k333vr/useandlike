@@ -1,0 +1,34 @@
+{
+ "slug": "homeview-chatgpt-claude-ios-27-3-rc",
+ "date": "2026-12-07",
+ "added": "2026-12-08",
+ "checked": "2026-12-08",
+ "topic": "Apple",
+ "tag": "Leak",
+ "rumor": true,
+ "head": "Apple HomeView may get ChatGPT and Claude apps with iOS 27.3",
+ "thumb_words": "CHATGPT ON APPLE HOMEVIEW?",
+ "dek": "Voice chatbot apps such as ChatGPT and Claude look set to work on Apple's HomeView once iOS 27.3 and HomeView Software 27.3 are out, according to code in the iOS 27.3 release candidate found by leaker pdfu. Apple hasn't announced it.",
+ "details": "pdfu first spotted the code in an iOS 27.3 beta in November; in the release candidate the switch for these \"conversational apps\" is turned on. HomeView already runs audio and video apps built for CarPlay, and chatbots that support CarPlay, such as Gemini, Perplexity and Copilot, are expected to show up too. You open the app yourself, as in CarPlay: there's no wake word, so it doesn't replace Siri. MacRumors says it confirmed the code and expects the 27.3 software as soon as the week of 14 December.",
+ "where": "HomeView owners with an iPhone on iOS 27.3; not out yet, no date from Apple",
+ "means": "If you have a HomeView, you may soon be able to talk to ChatGPT or Claude on it, not only Siri. You'd still open the app first; you can't call it by name.",
+ "todo": "Nothing to do yet. When iOS 27.3 arrives, update your iPhone, then update HomeView once HomeView Software 27.3 shows up.",
+ "apps": [
+  "HomeView",
+  "ChatGPT",
+  "Claude"
+ ],
+ "item": 246432,
+ "idea": "news",
+ "traction": 51,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/07/homeview-ai-apps/"
+  }
+ ]
+}
