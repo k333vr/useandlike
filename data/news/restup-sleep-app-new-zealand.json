@@ -1,0 +1,23 @@
+{
+ "slug": "restup-sleep-app-new-zealand",
+ "date": "2026-12-09",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Health",
+ "tag": "Quick",
+ "head": "RestUp sleep and readiness app launches in New Zealand on iPhone and Android",
+ "dek": "RestUp gives a daily readiness score and sleep details from an Apple Watch or Health Connect devices such as Fitbit, Garmin and Oura, with no account and calculations on the phone. It's free in New Zealand, with an optional RestUp Plus subscription and a seven-day trial.",
+ "quick": true,
+ "apps": [
+  "RestUp"
+ ],
+ "item": 254385,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "FutureFive",
+   "url": "https://futurefive.co.nz/story/restup-launches-cross-platform-sleep-app-in-new-zealand"
+  }
+ ]
+}

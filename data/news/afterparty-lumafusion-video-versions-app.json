@@ -1,0 +1,33 @@
+{
+ "slug": "afterparty-lumafusion-video-versions-app",
+ "date": "2026-12-08",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Video",
+ "tag": "New app",
+ "head": "AfterParty app from LumaFusion maker: one video, versions for TikTok and YouTube",
+ "thumb_words": "LUMAFUSION MAKER LAUNCHES AFTERPARTY",
+ "dek": "LumaTouch, the company behind the LumaFusion editor, launched AfterParty on 8 December: you bring in a finished video and it makes versions for YouTube, Shorts, TikTok, Instagram, Facebook, LinkedIn and Vimeo. It's on iPad and Mac, with a 7-day free trial and then a subscription.",
+ "details": "It can reframe scenes for vertical formats, trim a video to fit a length limit, add captions, music, thumbnails and end screens, and write titles, descriptions and YouTube chapters; you can change anything it does on its own. It works with edits from any editor, such as Final Cut Pro or Premiere Pro. The App Store lists 14.99 dollars a month or 119 dollars a year; LumaFusion Creator Pass members get a first year for 99.99 dollars as a launch offer for three months. The Mac version needs an M1 chip or newer.",
+ "where": "iPad and Mac (Apple chip) on the App Store, out now",
+ "means": "If you cut one video and then rework it by hand for Shorts, Reels and TikTok, this app tries to do those versions in one project, for a monthly or yearly price.",
+ "todo": "Try the 7-day trial on a finished video before paying, and cancel in your App Store subscriptions if you don't keep it.",
+ "apps": [
+  "AfterParty",
+  "LumaFusion"
+ ],
+ "category": "Video Editing",
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/afterparty-for-video-creators/id6739435620"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/08/lumafusion-makers-afterparty-turns-finished-videos-into-youtube-tiktok-instagram-versions/"
+  }
+ ],
+ "item": 254069,
+ "idea": "newcomer",
+ "traction": 18
+}

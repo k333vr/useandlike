@@ -1,0 +1,27 @@
+{
+ "slug": "lifterrep-apple-watch-weightlifting-app",
+ "date": "2026-12-08",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "LifterRep: Apple Watch weightlifting app logs sets from your wrist",
+ "thumb_words": "LOG YOUR LIFTS ON APPLE WATCH",
+ "dek": "LifterRep is a $1.99 weightlifting app for Apple Watch: you pick the weight and reps on your wrist, tap once to log the set, and a rest timer starts. It was #68 in paid Health & Fitness apps on the US App Store on 8 December.",
+ "details": "For barbell lifts the watch draws the bar with plates in your gym's colours, using only the plates you have. You build programs and your own exercises on the iPhone, which also shows weekly sets per muscle group, a calendar, history, an estimated one-rep max and progress charts. Workouts can be saved to Apple Health. The latest update adds a Workout tab for logging on the iPhone without a watch, plus iCloud sync; the developer says it collects no data and there's no account or ads.",
+ "where": "iPhone and Apple Watch (iOS 26 and watchOS 26 or later), $1.99 on the App Store; made by Universal Exports Technologies, out since 24 November",
+ "means": "If you keep your phone in the locker at the gym, LifterRep lets you log sets and time your rest from the watch, for a one-time price with no subscription listed.",
+ "todo": "Check the App Store listing first: it needs iOS 26 and watchOS 26. There's no built-in exercise list, so plan a few minutes to add your own exercises on the iPhone.",
+ "apps": [
+  "LifterRep"
+ ],
+ "item": 256484,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/lifterrep/id6817068798"
+  }
+ ]
+}

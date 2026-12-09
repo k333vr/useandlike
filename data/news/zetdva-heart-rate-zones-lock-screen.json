@@ -1,0 +1,27 @@
+{
+ "slug": "zetdva-heart-rate-zones-lock-screen",
+ "date": "2026-12-07",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Health",
+ "tag": "Quick",
+ "head": "Zetdva shows heart rate zones on the iPhone Lock Screen with a chest strap",
+ "dek": "The new iPhone app Zetdva pairs with a Bluetooth heart rate sensor and keeps your training zone on the Lock Screen and in the Dynamic Island, with a tone when you leave your target zone; Apple Watch isn't supported. It's free to download with a 14-day trial, then a one-time purchase, and needs iOS 26.",
+ "quick": true,
+ "apps": [
+  "Zetdva"
+ ],
+ "item": 250195,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/zetdva-heart-rate-zones/id6836383268"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/zetdva"
+  }
+ ]
+}

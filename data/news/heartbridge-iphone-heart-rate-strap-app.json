@@ -1,0 +1,23 @@
+{
+ "slug": "heartbridge-iphone-heart-rate-strap-app",
+ "date": "2026-12-08",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Health",
+ "tag": "Quick",
+ "head": "HeartBridge sends your Apple Watch heart rate to Zwift as a sensor",
+ "dek": "HeartBridge (1.99 dollars, iPhone, out since 30 November) shares heart rate from your Apple Watch or Apple Health over Bluetooth or Wi-Fi to training apps like Zwift, so you don't need a chest strap; it was #44 among paid Health & Fitness apps on the US App Store on 8 December.",
+ "quick": true,
+ "apps": [
+  "HeartBridge"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/heartbridge-hr-broadcast/id6840297438"
+  }
+ ],
+ "item": 256483,
+ "idea": "newcomer",
+ "traction": 0
+}

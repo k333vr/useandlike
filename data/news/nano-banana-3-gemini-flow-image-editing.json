@@ -1,0 +1,29 @@
+{
+ "slug": "nano-banana-3-gemini-flow-image-editing",
+ "date": "2026-12-08",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "AI",
+ "head": "Nano Banana 3 image model rolls out in Gemini, Search and Flow",
+ "dek": "Google's new Nano Banana 3 image model can change single parts of a picture, make transparent backgrounds and upscale to 4K or 8K, and it's rolling out to Gemini users aged 18 and over, with limits by plan. In the Gemini app you get up to four images per prompt, or 10 with AI Pro and Ultra.",
+ "apps": [
+  "Gemini",
+  "Google Flow"
+ ],
+ "sources": [
+  {
+   "name": "Google blog",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-gemini-nano-banana-3-3743990/"
+  }
+ ],
+ "item": 253366,
+ "items": [253370],
+ "idea": "news",
+ "traction": 0
+}

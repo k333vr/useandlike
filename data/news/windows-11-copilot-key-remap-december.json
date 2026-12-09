@@ -1,0 +1,29 @@
+{
+ "slug": "windows-11-copilot-key-remap-december",
+ "date": "2026-12-08",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Windows",
+ "head": "Windows 11 December update lets you remap the Copilot key",
+ "dek": "The December Patch Tuesday update for Windows 11 (KB5135566) adds a setting to make the Copilot key work as Right Ctrl or the Context Menu key, along with a new Search that shows results as a list with quick actions. Microsoft says the setting sits under Settings > Bluetooth & devices > Keyboard, and the new features may reach PCs in stages.",
+ "apps": [
+  "Windows 11",
+  "Copilot"
+ ],
+ "sources": [
+  {
+   "name": "MakeUseOf",
+   "url": "https://www.makeuseof.com/windows-11s-december-patch-tuesday-update-remap-copilot-key/"
+  },
+  {
+   "name": "Microsoft Support",
+   "url": "https://support.microsoft.com/en-us/accessibility/windows/copilot/understand-updates-to-the-copilot-key-on-windows-devices"
+  }
+ ],
+ "item": 254851,
+ "items": [254325],
+ "idea": "news",
+ "traction": 18
+}

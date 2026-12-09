@@ -21,6 +21,7 @@
   }
  ],
  "item": 208820,
+ "items": [254963],
  "idea": "request",
  "traction": 38,
  "details": "Surfshark says Dausos gives each connection its own tunnel and is built to stay secure against future quantum computers, and claims up to 30% faster connections; these are the company's claims. Dausos is still marked as a beta protocol, and Surfshark's help page says connection or speed problems may happen, with WireGuard or OpenVPN as the fallback. Surfshark says Cure53 audited the protocol. Version 7.0.0 also adds a way to join Surfshark's beta program in the app's settings.",

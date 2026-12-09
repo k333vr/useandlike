@@ -1,0 +1,31 @@
+{
+ "slug": "whatsapp-scam-alert-feature-how-to-turn-on",
+ "date": "2026-12-07",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "WhatsApp Scam Alert feature: how to turn on the new scam warning",
+ "thumb_words": "WHATSAPP ADDS SCAM ALERT",
+ "dek": "WhatsApp's new Scam Alert setting pauses a chat from someone you don't know when the message looks like a scam, and shows where the sender is messaging from and which groups you share. You switch it on yourself, and it's rolling out first in countries where English is widely spoken.",
+ "details": "After the pause you decide whether to block and report the sender or carry on chatting. If a safe chat gets flagged, you can mark it as trusted or send it to WhatsApp to improve the feature. The check runs on your phone, and WhatsApp says chats stay end-to-end encrypted, so it can't read them. More languages are planned for next year. In India, the markets regulator SEBI announced a tie-up with WhatsApp on 8 December to flag suspicious investment messages; WhatsApp says the alert can't tell whether an investment offer is real, only give you time to check.",
+ "where": "WhatsApp, rolling out now, starting with English-speaking countries; optional setting",
+ "means": "If strangers message you with offers, jobs or investment tips, WhatsApp can now stop the chat and show you warning signs before you reply.",
+ "todo": "Open WhatsApp, go to Settings, then Account, and turn on Scam Alert. You can also limit who adds you to groups, silence unknown callers and turn on two-step verification.",
+ "apps": [
+  "WhatsApp"
+ ],
+ "item": 249863,
+ "idea": "news",
+ "traction": 40,
+ "sources": [
+  {
+   "name": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"
+  },
+  {
+   "name": "The Star (Reuters)",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/08/india-markets-regulator-partners-with-whatsapp-on-scam-alerts"
+  }
+ ]
+}

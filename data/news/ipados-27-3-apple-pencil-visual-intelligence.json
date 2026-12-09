@@ -1,0 +1,24 @@
+{
+ "slug": "ipados-27-3-apple-pencil-visual-intelligence",
+ "date": "2026-12-07",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Apple",
+ "head": "iPadOS 27.3 lets Apple Pencil double tap start Visual Intelligence",
+ "dek": "In the iPadOS 27.3 release candidate, a double tap on Apple Pencil Pro or the second-generation Pencil lets you circle anything on screen to search it or ask Siri about it. The toggle is on by default under Settings > Apple Pencil > Double Tap, on iPads that support Apple Intelligence.",
+ "apps": [
+  "iPadOS",
+  "Apple Pencil"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/07/ipados-27-3-visual-intelligence/"
+  }
+ ],
+ "item": 248537,
+ "idea": "news",
+ "traction": 0
+}

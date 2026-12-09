@@ -1,0 +1,23 @@
+{
+ "slug": "fitbit-edge-update-auto-bedtime-mode",
+ "date": "2026-12-07",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Health",
+ "head": "Fitbit Edge update adds Auto-Bedtime Mode and workout controls",
+ "dek": "Google started rolling out a Fitbit Edge update on 7 December: Auto-Bedtime Mode dims the screen and silences notifications once you fall asleep, and you can swipe to control music or press the side button to pause a workout. It also adds open water swim tracking, a redesigned Alarms tile and themes that match the watch face.",
+ "apps": [
+  "Fitbit"
+ ],
+ "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/"
+  }
+ ],
+ "item": 246282,
+ "idea": "news",
+ "traction": 0
+}

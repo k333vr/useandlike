@@ -1,0 +1,23 @@
+{
+ "slug": "chatgpt-names-fix-gpt-6-2",
+ "date": "2026-12-07",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "ChatGPT fix rolling out after it stopped using people's names",
+ "dek": "After GPT-6.2 in late November, ChatGPT mostly stopped calling users by name, even with memory on; OpenAI's Justin Bleuel said on X on 7 December that the company had overcorrected and a fix is rolling out.",
+ "quick": true,
+ "apps": [
+  "ChatGPT"
+ ],
+ "item": 254330,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/openai-fixes-chatgpt-using-user-names.html"
+  }
+ ]
+}

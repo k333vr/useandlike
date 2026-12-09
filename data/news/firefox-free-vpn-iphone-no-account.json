@@ -1,0 +1,32 @@
+{
+ "slug": "firefox-free-vpn-iphone-no-account",
+ "date": "2026-12-08",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Privacy",
+ "tag": "New feature",
+ "head": "Firefox VPN on iPhone: free built-in VPN with 5GB a month, no account",
+ "thumb_words": "FIREFOX ADDS FREE VPN ON IPHONE",
+ "dek": "Firefox on iPhone now has a free built-in VPN that covers browsing in the app, with 5GB of data each month and no account needed. Mozilla started rolling it out gradually in supported countries on 8 December.",
+ "details": "The VPN routes Firefox browsing through a proxy, so sites see the proxy's IP address instead of yours; it doesn't protect other apps on the phone. Mozilla says an optional sign-in with a Mozilla account for more data is coming in the next few months. Because of limits in Apple's WebKit, some things are switched off while it's on: calls and screen sharing on websites may not work, some real-time features can be limited, pages may load a little slower and passkey sign-in across sites is blocked on affected sites. On computers and Android the built-in VPN needs a Mozilla account and gives 50GB a month.",
+ "where": "Firefox for iPhone, rolling out gradually in supported countries from 8 December 2026",
+ "means": "If you browse on public Wi-Fi in Firefox, you can hide your IP address from websites for free, up to 5GB a month, without signing up. It covers Firefox only, not your other apps.",
+ "todo": "Update Firefox from the App Store and look for the VPN option; it reaches phones gradually. Turn it off if a site's video call, screen sharing or passkey sign-in doesn't work.",
+ "apps": [
+  "Firefox"
+ ],
+ "category": "VPN & Privacy",
+ "item": 255225,
+ "idea": "news",
+ "traction": 41,
+ "sources": [
+  {
+   "name": "Mozilla (Firefox blog)",
+   "url": "https://www.firefox.com/en-US/blog/built-in-vpn/"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/"
+  }
+ ]
+}

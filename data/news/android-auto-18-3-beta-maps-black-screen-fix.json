@@ -1,0 +1,24 @@
+{
+ "slug": "android-auto-18-3-beta-maps-black-screen-fix",
+ "date": "2026-12-08",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Android Auto 18.3 beta may fix the Google Maps black screen",
+ "dek": "Google has rolled out a potential fix in the Android Auto 18.3 beta, with a recent Google Maps version, for a black or frozen map at startup, seen mostly in cars that resize the screen, like Ford SYNC 4; it may not fix every case.",
+ "quick": true,
+ "apps": [
+  "Android Auto",
+  "Google Maps"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/android-auto-maps-black-screen-fix-3744102/"
+  }
+ ],
+ "item": 254289,
+ "idea": "news",
+ "traction": 0
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "crosssync-android-windows-shared-clipboard",
+ "date": "2026-12-08",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Productivity",
+ "tag": "Quick",
+ "head": "CrossSync: free open-source app shares one clipboard between Android and Windows",
+ "dek": "CrossSync copies text, links and pictures between Android phones and a Windows PC over your home Wi-Fi, with no account or cloud, and can send files too. It's a download from GitHub, not the app stores; Windows warns because the program isn't signed, and Android needs accessibility access to notice copies.",
+ "quick": true,
+ "apps": [
+  "CrossSync"
+ ],
+ "item": 253364,
+ "idea": "news",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "MakeUseOf",
+   "url": "https://www.makeuseof.com/crosssync-android-windows-clipboard-sync/"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "pixel-6-pixel-6-pro-end-of-support",
+ "date": "2026-12-07",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Android",
+ "tag": "Heads-up",
+ "head": "Pixel 6 and Pixel 6 Pro end of support: no more updates from Google",
+ "thumb_words": "PIXEL 6 UPDATES END",
+ "dek": "Google has ended software support for the Pixel 6 and Pixel 6 Pro: its Pixel support page now lists both among the phones that no longer get Android version updates or security updates. Android 17 QPR1 in September was their last big Android update.",
+ "details": "The two phones came out in October 2021 with five years of security updates; Google later extended Android version updates to five years too. They got an October security patch and one more build in December that kept the October patch level, and were left out of Android 17 QPR2. The Pixel 6a is still supported until July 2027. GrapheneOS recommends that owners stop using it on these phones, as it can't fill all the missing patches without Google's support.",
+ "where": "Pixel 6 and Pixel 6 Pro, worldwide, from December 2026",
+ "means": "If you still use a Pixel 6 or Pixel 6 Pro, it keeps working, but new security holes won't be fixed by Google, so the phone gets less safe over time.",
+ "todo": "Install the last update in Settings if you haven't. Keep your apps updated from the Play Store, and plan a move to a phone that still gets updates, especially if you bank or pay on it.",
+ "apps": [
+  "Pixel",
+  "Android"
+ ],
+ "item": 249500,
+ "idea": "news",
+ "traction": 29,
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-pixel-6-pro-end-of-software-support-3743885/"
+  }
+ ]
+}

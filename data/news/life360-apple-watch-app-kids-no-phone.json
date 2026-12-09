@@ -1,0 +1,32 @@
+{
+ "slug": "life360-apple-watch-app-kids-no-phone",
+ "date": "2026-12-08",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "Life360 Apple Watch app lets kids without a phone share their location",
+ "thumb_words": "LIFE360 COMES TO APPLE WATCH",
+ "dek": "Life360 launched its Apple Watch app in the US on 8 December, so a child with a cellular Apple Watch but no smartphone shows up on the family's Life360 map. Kids can also see where the rest of their Circle is, send Quick Notes and use an SOS button.",
+ "details": "The watch needs its own cellular plan, and each watch user needs a separate phone number; a phone and a watch can't share one Life360 account. The SOS alert only goes to Circle members and doesn't call 911 or emergency services, whatever the membership. There's no Crash Detection on the watch, and location may update less often than on a phone. The app, Life360 for Watch, is free on the App Store and needs watchOS 26 or later.",
+ "where": "US only, App Store, GPS + Cellular Apple Watch with watchOS 26 or later",
+ "means": "If you want to keep track of a younger child without buying them a smartphone, a cellular Apple Watch with Life360 now puts them on the same map as the rest of the family.",
+ "todo": "Check that the watch is a GPS + Cellular model with an active plan and its own phone number. Life360 recommends adding its complication to the watch face for steadier location updates. Don't count on its SOS button to reach emergency services.",
+ "apps": [
+  "Life360",
+  "Apple Watch"
+ ],
+ "item": 252067,
+ "idea": "news",
+ "traction": 23,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/life360-for-watch/id6748967349"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/08/apple-watchs-latest-app-is-designed-for-kids-who-dont-have-an-iphone/"
+  }
+ ]
+}

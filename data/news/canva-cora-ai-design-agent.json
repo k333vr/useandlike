@@ -1,0 +1,32 @@
+{
+ "slug": "canva-cora-ai-design-agent",
+ "date": "2026-12-08",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Canva Cora: new AI design agent for free and paid users",
+ "thumb_words": "CANVA LAUNCHES CORA AI AGENT",
+ "dek": "Canva's new AI agent Cora builds and edits whole presentations, websites, social posts, documents and videos from one chat, and everything it makes stays editable. It started rolling out on 8 December to free and paid Canva users, and reaches more people over the coming weeks.",
+ "details": "Cora replaces more than a dozen separate AI agents and the earlier Canva AI, which Canva paused after its April update drove up usage and costs. Canva says Cora costs over 90% less to run. A model picker offers three levels, Standard, Premium and Ultra; Canva's announcement doesn't say which plans get which. Cora suggests human-made templates as you type (you can combine several, and Canva pays the creators of the ones picked), uses connected apps such as Slack, Gmail and Notion and your brand assets so you don't repeat your guidelines, and keeps working in its own cloud space after you close your laptop.",
+ "where": "Canva users worldwide, free plan included; rolling out gradually from 8 December",
+ "means": "If you make slides, posts or simple websites in Canva, you can describe the whole project in a chat and then fix any part by hand. If you'd rather not use AI, the AI opt-out controls Canva added in November still work.",
+ "todo": "Look for Cora in Canva once it reaches your account. Check Canva's AI terms if you don't want your data used to improve its AI.",
+ "apps": [
+  "Canva"
+ ],
+ "category": "Productivity & Design",
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+  }
+ ],
+ "item": 254071,
+ "idea": "news",
+ "traction": 21
+}

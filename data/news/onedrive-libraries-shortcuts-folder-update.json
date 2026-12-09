@@ -1,0 +1,23 @@
+{
+ "slug": "onedrive-libraries-shortcuts-folder-update",
+ "date": "2026-12-07",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Cloud",
+ "tag": "Quick",
+ "head": "OneDrive gets a Libraries view and one folder for all shortcuts",
+ "dek": "Microsoft's latest OneDrive update gathers your shortcuts in one marked folder on Windows, Mac, iPhone, iPad and the web, and adds a Libraries view on the web and iPhone and iPad; Android gets Libraries later.",
+ "quick": true,
+ "apps": [
+  "OneDrive"
+ ],
+ "sources": [
+  {
+   "name": "Thurrott",
+   "url": "https://www.thurrott.com/cloud/microsoft-consumer-services/onedrive/344610/microsoft-updates-onedrive-across-windows-mac-iphone-ipad-and-web"
+  }
+ ],
+ "item": 249155,
+ "idea": "news",
+ "traction": 0
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "ticking-egg-mechanical-timer-app",
+ "date": "2026-12-08",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "Ticking Egg: egg timer app with spinnable 3D mechanical timers",
+ "thumb_words": "TICKING EGG: A TIMER YOU TWIST",
+ "dek": "Ticking Egg is a $0.99 iPhone timer app where you twist a 3D egg timer, globe or teacup to set the time, with recorded mechanical ticking. It was #73 in paid Lifestyle apps on the US App Store on 8 December.",
+ "details": "Besides the egg timer it has an egg doneness calculator, several named timers at once, interval workouts, a stopwatch, repeating timers, Live Activities and Apple Watch support. More timer objects cost $0.99 each or $7.99 for all, with no subscription. Since an update in November its alarms use Apple's AlarmKit, so they ring in Silent mode on iOS 26.1 or later. It's made by Robert Schädlich and came out on 25 October.",
+ "where": "iPhone (iOS 18.6 or later) and Apple Watch, $0.99 on the App Store with optional in-app purchases",
+ "means": "If you use your phone as a kitchen timer, Ticking Egg turns it into a twist-to-set mechanical timer for a one-time price, with extra timer looks sold separately.",
+ "todo": "Look at the in-app purchases before buying more objects: the $7.99 pack unlocks all of them. On iOS 26.1 or later, allow alarms so the timer rings even in Silent mode.",
+ "apps": [
+  "Ticking Egg"
+ ],
+ "item": 256480,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/ticking-egg/id6791915420"
+  }
+ ]
+}

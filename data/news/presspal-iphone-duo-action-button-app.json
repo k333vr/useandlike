@@ -1,0 +1,27 @@
+{
+ "slug": "presspal-iphone-duo-action-button-app",
+ "date": "2026-12-08",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "PressPal turns iPhone Duo's Camera Control into an action button",
+ "thumb_words": "PRESSPAL: ACTION BUTTON FOR IPHONE DUO",
+ "dek": "PressPal is a new 99-cent app that lets iPhone Duo owners use the Camera Control button as an action button: one press opens the app, a second press runs the action you picked. It was #67 among paid Utilities apps on the US App Store on 8 December.",
+ "details": "Actions include the flashlight, Silent Mode, a Focus, a timer, a voice memo, a shortcut or opening any app. A light press and slide sets the flashlight's brightness, and there's a full-screen camera with volume-up as the shutter. The layouts fit both the Duo's outer and inner screens. Camera Control only sends presses to an app while its camera is running, so the camera indicator stays on while PressPal is open; an optional Camera Lock blurs the camera when it opens. It's made by Lucas Johnson and needs iOS 27.1 or later.",
+ "where": "iPhone Duo, iOS 27.1 or later; $0.99 on the App Store",
+ "means": "If you miss a quick button for the flashlight or Silent Mode on your iPhone Duo, this app gives Camera Control that job, with the camera light on while it runs.",
+ "todo": "Search PressPal in the App Store. It's new and has too few ratings to show yet.",
+ "apps": [
+  "PressPal"
+ ],
+ "item": 256473,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/presspal/id6832833086"
+  }
+ ]
+}

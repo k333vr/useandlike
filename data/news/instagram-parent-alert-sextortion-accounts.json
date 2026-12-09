@@ -1,0 +1,23 @@
+{
+ "slug": "instagram-parent-alert-sextortion-accounts",
+ "date": "2026-12-08",
+ "added": "2026-12-09",
+ "checked": "2026-12-09",
+ "topic": "Social",
+ "tag": "Quick",
+ "head": "Instagram will alert parents when a teen was contacted by a sextortion account",
+ "dek": "Parents who supervise a teen's Instagram account will get a notice when the teen followed or messaged an account linked to sextortion scams that Instagram removed, with a prompt to check in; Meta says the notice doesn't mean images were shared.",
+ "quick": true,
+ "apps": [
+  "Instagram"
+ ],
+ "sources": [
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2338848/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams/"
+  }
+ ],
+ "item": 251240,
+ "idea": "news",
+ "traction": 32
+}
