@@ -1,0 +1,31 @@
+{
+ "slug": "texthyper-read-it-later-app-open-source",
+ "date": "2026-12-09",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Productivity",
+ "tag": "New app",
+ "head": "Read it later app Texthyper saves articles and links them to your AI",
+ "thumb_words": "TEXTHYPER: A NEW READ-IT-LATER APP",
+ "dek": "Texthyper is a new open-source read-it-later app that saves articles from your browser or phone to read on a clean page, with highlights and notes. It's free for the first 1,000 accounts, and it can connect your saved library to Claude or ChatGPT.",
+ "details": "There are apps for iPhone and iPad (iOS 26 or later) and Android, plus extensions for Chrome, Safari, Firefox, Edge and Brave. It keeps the article text itself, so it stays readable if the original page goes away, and saved articles work offline. You can import from Pocket, Instapaper, Readwise Reader, Matter, Omnivore, Kindle and others, and export your library at any time. Paid plans come later; features free at launch stay free for the first 1,000 accounts. It's built by Marc Köhlbrugge and was featured on BetaList on 9 December.",
+ "where": "Web, iPhone, iPad and Android; free for the first 1,000 accounts",
+ "means": "If you used Pocket or another read-later app, you can bring your saved articles over and ask your AI assistant about what you've read.",
+ "todo": "Sign up early if you want a free account, install the browser extension, and import your old library from your previous app.",
+ "apps": [
+  "Texthyper"
+ ],
+ "item": 260658,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Texthyper",
+   "url": "https://texthyper.com/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/texthyper"
+  }
+ ]
+}

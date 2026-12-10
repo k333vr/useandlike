@@ -1,0 +1,23 @@
+{
+ "slug": "spotify-android-profile-crash-bug",
+ "date": "2026-12-09",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "tag": "Quick",
+ "topic": "Music",
+ "head": "Spotify on Android crashes when some users tap their profile picture",
+ "dek": "A bug in Spotify's Android app crashes it when some users tap their profile picture, blocking listening stats, Recents and Settings while playback still works; Spotify says it's aware but gave no date for a fix, and the desktop app still opens the menu.",
+ "apps": [
+  "Spotify"
+ ],
+ "item": 261495,
+ "idea": "news",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-android-profile-menu-crash-3744685/"
+  }
+ ],
+ "quick": true
+}

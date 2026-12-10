@@ -1,0 +1,31 @@
+{
+ "slug": "youtube-iphone-spatial-video-uploads",
+ "date": "2026-12-09",
+ "topic": "Video",
+ "tag": "New feature",
+ "head": "YouTube spatial video: upload 3D videos from iPhone and Vision Pro",
+ "dek": "YouTube's help page now says it accepts spatial videos recorded on an iPhone or Apple Vision Pro, in the MV-HEVC format as .mov or .mp4 files. Before, it only listed side-by-side 3D uploads.",
+ "details": "On a normal screen viewers see a 2D version, and supported XR headsets play the video in 3D. Google hasn't said which headsets those are, and early testers reported problems watching on Apple Vision Pro in the YouTube app and on Viture XR Pro glasses. Uploads go through YouTube.com in a browser; the YouTube app on Android XR doesn't upload.",
+ "where": "YouTube.com uploads, worldwide; 3D playback only on supported headsets",
+ "means": "If you film spatial videos on your iPhone, you can now post them on YouTube as they are; most viewers will still see them flat.",
+ "todo": "Upload the spatial video file through YouTube.com in a browser. If you want people to see it in 3D, test playback on a headset first, since it doesn't work reliably everywhere yet.",
+ "apps": [
+  "YouTube"
+ ],
+ "sources": [
+  {
+   "name": "YouTube Help",
+   "url": "https://support.google.com/youtube/answer/7278886"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/youtube-iphone-apple-vision-pro-spatial-video-support-3744535/"
+  }
+ ],
+ "item": 259643,
+ "idea": "news",
+ "traction": 23,
+ "thumb_words": "YOUTUBE TAKES IPHONE 3D VIDEOS",
+ "added": "2026-12-10",
+ "checked": "2026-12-10"
+}

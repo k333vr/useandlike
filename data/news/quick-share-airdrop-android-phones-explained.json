@@ -1,0 +1,74 @@
+{
+ "slug": "quick-share-airdrop-android-phones-explained",
+ "date": "2026-12-10",
+ "topic": "Android",
+ "tag": "Explainer",
+ "head": "Quick Share AirDrop: supported Android phones and how to send files",
+ "dek": "Quick Share on more than 70 Android phones and tablets from 12 brands can now send files to an iPhone's AirDrop and receive them, with no extra app, as long as the iPhone is set to Everyone for 10 minutes.",
+ "sections": [
+  {
+   "h": "What changed",
+   "p": [
+    "Google's Quick Share page now says compatible Android devices work with Apple's AirDrop, so photos and files can go straight between an Android phone and an iPhone. Nobody needs to install an app on either side.",
+    "The list of supported devices keeps growing. Borncity reported on 5 December that Google had recently added more Samsung, Xiaomi and OnePlus models, after WinFuture first spotted the change on 4 December."
+   ]
+  },
+  {
+   "h": "Which Android phones work",
+   "p": [
+    "Google's page lists more than 70 phones and tablets. Samsung has the most: the Galaxy S24, S25 and S26 series, the Z Fold6 to Fold8 and Z Flip6 to Flip8, the Galaxy Z TriFold, the Galaxy A56 and several Tab S10 and Tab S11 tablets.",
+    "Google's own phones run from the Pixel 8a through the Pixel 9, 10 and 11 families, including the Pro Fold models. The rest come from OnePlus (OnePlus 15), Xiaomi (Xiaomi 17T Pro, 18 Pro and 18 Pro Max), OPPO, vivo and its brand iQOO, HONOR, Motorola, Infinix, realme, Sony and Lenovo.",
+    "Google adds that features vary by region, carrier and device. A brand on the list doesn't mean every one of its phones works: the model and its software decide."
+   ]
+  },
+  {
+   "h": "How to send from Android to an iPhone",
+   "p": [
+    "The iPhone owner opens Control Center, long-presses the AirDrop icon and picks Everyone for 10 minutes. Both phones need Wi-Fi and Bluetooth on and have to be close together.",
+    "On the Android phone, open Quick Share, pick the photos or files and tap the iPhone in the list. The transfer starts once the iPhone owner accepts. On a Galaxy phone, first turn on Share with Apple devices in the Quick Share settings."
+   ]
+  },
+  {
+   "h": "How to receive from an iPhone",
+   "p": [
+    "On the Android phone, turn on Quick Share's receive mode. On a Galaxy, Samsung's support page says to go to Settings, Connected devices, Quick Share, switch on Share with Apple devices and set Who can share with you to Everyone (10 minutes only).",
+    "The iPhone owner then picks the files, taps Share, chooses AirDrop and selects the Android phone."
+   ]
+  },
+  {
+   "h": "When it doesn't work",
+   "p": [
+    "Samsung lists what blocks it: Who can share with you set to Your devices or Contacts, Share with Apple devices switched off, or the hotspot or Wi-Fi Direct running. Turning those off usually fixes it, and Samsung suggests restarting the phone once if Quick Share stops working after a software update.",
+    "Samsung says it works with an iPhone 8 or later, an iPad of the 5th generation or later and MacBooks from 2020 on, and that transfers to Apple devices can be slower than between two Galaxy phones.",
+    "For phones that can't connect directly, Quick Share can show a QR code instead. The other person scans it with their camera and downloads the files in a browser. Borncity says these transfers go through Google's servers with end-to-end encryption, stay available for 24 hours and are limited to 10 GB a day, 1,000 files at a time and 20 Apple recipients."
+   ]
+  }
+ ],
+ "where": "More than 70 Android phones and tablets from 12 brands; depends on model, region and software",
+ "means": "If your friends or family use iPhones, you may be able to send them photos and videos without WhatsApp, cloud links or a cable.",
+ "todo": "Check your model on Google's Quick Share page. Ask the iPhone owner to set AirDrop to Everyone for 10 minutes, keep Wi-Fi and Bluetooth on, and on a Galaxy turn on Share with Apple devices.",
+ "apps": [
+  "Quick Share",
+  "AirDrop"
+ ],
+ "sources": [
+  {
+   "name": "Android (Google)",
+   "url": "https://www.android.com/quick-share/with-iphone/"
+  },
+  {
+   "name": "Samsung Support",
+   "url": "https://www.samsung.com/pk/support/mobile-devices/the-transfer-to-apple-devices-fail-or-the-devices-are-not-detected-by-each-other/"
+  },
+  {
+   "name": "Borncity",
+   "url": "https://borncity.com/news/airdrop-auf-android-quick-share-unterstuetzt-jetzt-zwoelf-smartphone-marken/"
+  }
+ ],
+ "item": 262467,
+ "idea": "explainer",
+ "traction": 18,
+ "thumb_words": "ANDROID TO IPHONE AIRDROP: HOW",
+ "added": "2026-12-10",
+ "checked": "2026-12-10"
+}

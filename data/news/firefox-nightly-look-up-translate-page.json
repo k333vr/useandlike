@@ -1,0 +1,23 @@
+{
+ "slug": "firefox-nightly-look-up-translate-page",
+ "date": "2026-12-09",
+ "topic": "Browsers",
+ "head": "Firefox Nightly adds Look Up on Mac and Translate Page on right-click",
+ "dek": "Firefox Nightly 164 shows a Look Up option with the Mac dictionary when you right-click a word on macOS, and a Translate Page option on Windows and Mac; no date for the regular version yet.",
+ "apps": [
+  "Firefox"
+ ],
+ "sources": [
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/09/firefox-nightly-adds-dictionary-lookup-on-macos/"
+  }
+ ],
+ "item": 259647,
+ "idea": "news",
+ "traction": 0,
+ "tag": "Quick",
+ "quick": true,
+ "added": "2026-12-10",
+ "checked": "2026-12-10"
+}

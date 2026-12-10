@@ -1,0 +1,25 @@
+{
+ "slug": "face-search-database-social-photos-exposed",
+ "date": "2026-12-09",
+ "topic": "Privacy",
+ "head": "Open face-search database held photos from Instagram and Facebook",
+ "dek": "Cybernews researchers found an unprotected database of an unnamed face-search site with about 130 million records, including about 26 million from Instagram, 8 million from Facebook and 2 million from LinkedIn; it was closed on 26 October.",
+ "apps": [
+  "Instagram",
+  "Facebook",
+  "LinkedIn"
+ ],
+ "sources": [
+  {
+   "name": "Mobile ID World",
+   "url": "https://mobileidworld.com/photos-from-instagram-facebook-and-linkedin-turned-up-in-a-face-search-database-left-open-online/"
+  }
+ ],
+ "item": 261565,
+ "idea": "news",
+ "traction": 15,
+ "tag": "Quick",
+ "quick": true,
+ "added": "2026-12-10",
+ "checked": "2026-12-10"
+}

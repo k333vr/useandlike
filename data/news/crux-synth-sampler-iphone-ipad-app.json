@@ -1,0 +1,27 @@
+{
+ "slug": "crux-synth-sampler-iphone-ipad-app",
+ "date": "2026-12-09",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "CRUX synth and sampler app for iPhone and iPad, out now",
+ "thumb_words": "CRUX: NEW SYNTH APP FOR IPHONE",
+ "dek": "CRUX: Synth & Sampler is a new synthesiser for iPhone and iPad that works on its own or as an AUv3 instrument inside music apps, for $14.99. It came out on 8 December and was #22 among paid Music apps on the US App Store on 9 December.",
+ "details": "It has three sound slots, each able to run one of six engines including wavetable, FM and a sampler, plus two filters with 48 models and ten effects. A built-in recorder can sample a hardware input and map takes into a sampler program, and it reads WAV, AIFF, MP3, M4A and FLAC. It plays up to 16 voices, supports MPE and MIDI in and out, and needs iOS or iPadOS 17. It's made by developer Marek Dendes.",
+ "where": "App Store, iPhone and iPad, $14.99, iOS 17 or later",
+ "means": "If you make music on an iPhone or iPad, this is a new paid instrument you can play on its own or load into apps that host AUv3 plugins.",
+ "todo": "Check that your music app supports AUv3 if you want to use it as a plugin; otherwise it also runs as a standalone app.",
+ "apps": [
+  "CRUX"
+ ],
+ "item": 264845,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/crux-synth-sampler/id6799144050"
+  }
+ ]
+}

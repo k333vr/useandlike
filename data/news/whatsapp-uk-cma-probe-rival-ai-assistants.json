@@ -1,0 +1,23 @@
+{
+ "slug": "whatsapp-uk-cma-probe-rival-ai-assistants",
+ "date": "2026-12-09",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "tag": "Quick",
+ "topic": "Messaging",
+ "head": "UK watchdog investigates Meta over rival AI assistants on WhatsApp",
+ "dek": "The UK's Competition and Markets Authority opened an investigation on 9 December into whether Meta blocks other companies' AI assistants from WhatsApp while promoting Meta AI, and says it may order interim measures; nothing changes for WhatsApp users yet.",
+ "apps": [
+  "WhatsApp"
+ ],
+ "item": 261146,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "GOV.UK (CMA)",
+   "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+  }
+ ],
+ "quick": true
+}

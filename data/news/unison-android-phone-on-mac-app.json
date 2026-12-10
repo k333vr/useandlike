@@ -1,0 +1,31 @@
+{
+ "slug": "unison-android-phone-on-mac-app",
+ "date": "2026-12-09",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Android",
+ "tag": "New app",
+ "head": "Unison: use your Android phone on a Mac over Wi-Fi, free",
+ "thumb_words": "UNISON: ANDROID PHONE ON YOUR MAC",
+ "dek": "Unison is a free new app pair that links an Android phone to a Mac over your own Wi-Fi: files both ways, notifications, a shared clipboard, calls and screen mirroring you control with the Mac's mouse and keyboard.",
+ "details": "You pair the two by scanning a QR code; data is encrypted end to end and goes straight over Wi-Fi with no server or account. It can also ring the phone, control media, browse the phone's photos and open links on the other device, and file transfers pick up again if the Wi-Fi drops. It's open source (MIT licence) with no ads and optional tips. The Mac app isn't registered with Apple, so macOS blocks it at first launch until you allow it in System Settings, Privacy & Security.",
+ "where": "Mac app from the maker's site, Android app on Google Play; launched on Product Hunt on 9 December",
+ "means": "If you have an Android phone and a Mac, this lets you answer calls, copy text and move files between the two without a cable or an account.",
+ "todo": "Download the Mac app from the Unison site and the Android app from Google Play, then scan the QR code. Only click Open Anyway if you downloaded it from the maker's own page.",
+ "apps": [
+  "Unison"
+ ],
+ "item": 258402,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Unison",
+   "url": "https://venu005.github.io/unison"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/unison-3"
+  }
+ ]
+}

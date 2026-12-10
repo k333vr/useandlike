@@ -1,0 +1,27 @@
+{
+ "slug": "heatgrid-apple-watch-activity-heatmap",
+ "date": "2026-12-09",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "HeatGrid puts an Apple Watch activity heatmap on your watch face",
+ "thumb_words": "HEATGRID: ACTIVITY HEATMAP ON WATCH",
+ "dek": "HeatGrid is a 99-cent app that turns your Apple Health exercise, steps and stand hours into heatmaps and bars on your Apple Watch face, filling in the past 365 days right away. It was #53 among paid Health & Fitness apps on the US App Store on 9 December.",
+ "details": "There are five watch face styles, from a live 30-minute rhythm of today to an 18-week grid, and it fits every complication slot, Always-On Display and night mode. It's a one-time purchase with no subscription, account or servers; the data stays on your iPhone and watch. Pasika Labs makes it, and it came out on 4 December.",
+ "where": "iPhone and Apple Watch, $0.99 one-time, US App Store",
+ "means": "If Apple's rings don't show you how steady you've been over weeks, this shows a year of activity at a glance.",
+ "todo": "Search HeatGrid in the App Store, allow Apple Health access, then add its complication to your watch face.",
+ "apps": [
+  "HeatGrid"
+ ],
+ "item": 264836,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/heatgrid-activity-heatmap/id6842747128"
+  }
+ ]
+}

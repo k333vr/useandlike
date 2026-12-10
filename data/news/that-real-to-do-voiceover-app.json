@@ -1,0 +1,27 @@
+{
+ "slug": "that-real-to-do-voiceover-app",
+ "date": "2026-12-08",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Productivity",
+ "tag": "New app",
+ "head": "That Real To Do: a to-do list app built for VoiceOver",
+ "thumb_words": "TO-DO APP BUILT FOR VOICEOVER",
+ "dek": "That Real To Do is a new $9.99 to-do list app for iPhone, iPad and Mac, made for VoiceOver by a blind developer who wanted a replacement for Microsoft To Do. It was #51 among paid Productivity apps on the US App Store on 9 December.",
+ "details": "It has lists and folders, smart lists like My Day, Today, Scheduled and Important, due dates that can go into an iCloud, Google or Outlook calendar, priorities, color labels and steps. Every action sits in VoiceOver's Actions rotor, and iPad and Mac get full keyboard commands. Lists can be shared with family through iCloud and sync across Apple devices; it also works on one device without iCloud. One purchase covers all three devices, and the listing says it collects no data.",
+ "where": "App Store, iPhone, iPad and Mac, $9.99 one-time; out since 8 December",
+ "means": "If you use VoiceOver and other to-do apps leave buttons unlabeled, this one is built so every screen is read out.",
+ "todo": "Read the App Store listing to see whether its lists match how you work before paying.",
+ "apps": [
+  "That Real To Do"
+ ],
+ "item": 264822,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/that-real-to-do/id6840733278"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "chatgpt-violence-chats-ended-24-hour-suspension",
+ "date": "2026-12-09",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "AI",
+ "tag": "Safety",
+ "head": "ChatGPT account suspended for 24 hours: new rule for violent chats",
+ "thumb_words": "CHATGPT CAN NOW PAUSE ACCOUNTS",
+ "dek": "ChatGPT now warns people, then can end the chat, when a conversation keeps pointing to a risk of violence or harm to others. If that keeps happening after several ended chats, it can suspend a personal account for 24 hours.",
+ "details": "An ended chat disappears from your chat history and search, and it can't be reopened. During a suspension you're signed out and can't use ChatGPT, including linked Business, Enterprise or Edu workspaces; an email with crisis-support resources goes out when it starts, and another when access is back. A 24-hour suspension isn't a closure, but OpenAI says a separate review can still close an account that broke its usage policies. If a teen's account is linked to a parent through parental controls, the parent may get a safety notification, without access to the chats.",
+ "where": "Personal ChatGPT accounts worldwide, in Chat mode; rolling out gradually. Not in Business, Enterprise, Edu or Healthcare workspaces, Work mode, Codex or voice mode",
+ "means": "If you use ChatGPT for stories or games with violent themes, a chat can now be cut off and removed from your history, and repeated cases can lock you out for a day.",
+ "todo": "If your account is suspended, follow the appeal steps in OpenAI's suspension email. Parents with linked teen accounts can check their parental control settings. If someone may be in danger now, call local emergency services.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "item": 264191,
+ "idea": "news",
+ "traction": 48,
+ "sources": [
+  {
+   "name": "OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/20001424"
+  }
+ ]
+}

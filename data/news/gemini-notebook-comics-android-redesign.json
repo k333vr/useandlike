@@ -1,23 +1,38 @@
 {
  "slug": "gemini-notebook-comics-android-redesign",
  "date": "2026-12-08",
- "tag": "Quick",
- "quick": true,
  "added": "2026-12-09",
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "topic": "AI",
- "head": "Gemini Notebook can turn your notes into comics",
- "dek": "Gemini Notebook's Studio has a new Comic option that turns notes into a comic in the style, language and length you pick, and the Android app is getting a redesign with tabs for Sources, Chat and Studio, 9to5Google reports.",
+ "tag": "New feature",
+ "head": "Gemini Notebook comic maker: turn your notes into a comic",
+ "thumb_words": "GEMINI NOTEBOOK MAKES COMICS",
+ "dek": "Gemini Notebook can now turn the notes in a notebook into a comic that tells a story or explains an idea. Google added it on 8 December as a new Comic option in the Studio panel, on the web and in the Android and iPhone apps.",
+ "details": "The comics are drawn by Nano Banana 3, Google's new image model. You pick a visual style, a language, a format and a length, and can add a prompt; Revise lets you change a finished comic. Comics sit next to the Studio's other outputs: video, Mind Map, Slide Deck and Infographic. Google hasn't said which plans or countries get it or how many comics you can make. Separately, the Android app is getting a redesign with tabs for Sources, Chat and Studio.",
+ "where": "Web (notebook.google.com), Android and iPhone; out since 8 December",
+ "means": "If you study or keep notes in Gemini Notebook, you can turn a chapter or a set of notes into a comic to read or share. Google suggests reading on a phone in portrait mode, page by page.",
+ "todo": "Open a notebook, go to the Studio panel and choose Comic, then pick a style, language, format and length. Use Revise to change it. If the Android app still looks the old way, update it in the Play Store.",
  "apps": [
   "Gemini"
  ],
  "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/gemini-notebook-comics-nano-banana-3-3744259/"
+  },
   {
    "name": "9to5Google",
    "url": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/"
   }
  ],
  "item": 254072,
+ "items": [
+  253368
+ ],
  "idea": "news",
- "traction": 0
+ "traction": 65
 }

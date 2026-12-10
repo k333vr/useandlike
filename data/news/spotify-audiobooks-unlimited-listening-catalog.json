@@ -1,0 +1,31 @@
+{
+ "slug": "spotify-audiobooks-unlimited-listening-catalog",
+ "date": "2026-12-08",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Music",
+ "tag": "New feature",
+ "head": "Spotify audiobooks unlimited listening: 10,000 titles for Audiobooks+",
+ "thumb_words": "SPOTIFY: 10,000 AUDIOBOOKS UNLIMITED",
+ "dek": "Spotify's Audiobooks+ add-on now includes an Unlimited Listening Catalog of more than 10,000 audiobooks that don't use up your monthly listening hours. It's for Audiobooks+ subscribers in the US, UK, Canada, Australia and New Zealand, at no extra cost.",
+ "details": "Books in the catalog carry an infinity symbol; because some books exist in several audio versions, only the edition with the symbol counts as unlimited. Examples include Fourth Wing, A Court of Thorns and Roses, The Lord of the Rings and The Summer I Turned Pretty. Premium Individual plans and the managers of Family and Duo plans get 15 hours of audiobooks a month; Audiobooks+ costs $11.99 a month in the US and adds another 15 hours. Everything outside the catalog still counts toward your hours. USA Today first reported the catalog on 8 December.",
+ "where": "Spotify Audiobooks+ add-on, US, UK, Canada, Australia and New Zealand",
+ "means": "If you pay for Audiobooks+, books with the infinity symbol no longer eat into your 15 hours, so you can save those hours for other titles.",
+ "todo": "Look for the infinity symbol next to a title before you start it; only that version is unlimited. If you don't have Audiobooks+, nothing changes for you.",
+ "apps": [
+  "Spotify"
+ ],
+ "item": 260371,
+ "idea": "news",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-audiobooks-unlimited-listening-catalog-3744413/"
+  },
+  {
+   "name": "Android Central",
+   "url": "https://www.androidcentral.com/apps-software/spotify/spotify-drops-an-unlimited-audiobook-selection-for-users-so-forget-that-monthly-limit"
+  }
+ ]
+}

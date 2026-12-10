@@ -1,0 +1,31 @@
+{
+ "slug": "tuta-mail-custom-signatures-strict-spam",
+ "date": "2026-12-08",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Email",
+ "tag": "Update",
+ "head": "Tuta Mail signature update: custom signatures and stricter spam filter",
+ "thumb_words": "TUTA MAIL ADDS CUSTOM SIGNATURES",
+ "dek": "Tuta Mail, the encrypted email service, now lets you make your own signatures, with one default for new emails and another for replies. It also added an optional stricter spam filter and exports that keep your folders.",
+ "details": "Paid Tuta Mail and Tuta Business plans get unlimited signatures; the free plan gets one. You can switch signatures while writing, edit them as HTML and change text colour. The strict filter sends emails that fail authentication to spam, while your own spam rules still win. Folder-keeping exports work only in the desktop app; the phone apps now follow your system font size, and there's a new True Dark theme.",
+ "where": "All Tuta Mail users from 8 December; exports with folders on desktop only",
+ "means": "If you switched to Tuta for privacy, you no longer have to type your signature by hand, and you can cut down on spoofed emails.",
+ "todo": "Add a signature under Settings, Signatures. Turn on the stricter filter under Settings, Spam filtering, and check your spam folder for a few days after.",
+ "apps": [
+  "Tuta Mail"
+ ],
+ "item": 261341,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Tuta",
+   "url": "https://tuta.com/blog/tuta-mail-custom-signatures-and-accessibility-improvement"
+  },
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/tuta-mail-rolls-out-custom-signatures-stricter-spam-filtering-and-export-with-folders/"
+  }
+ ]
+}

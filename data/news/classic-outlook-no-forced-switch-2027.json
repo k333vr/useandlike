@@ -1,0 +1,31 @@
+{
+ "slug": "classic-outlook-no-forced-switch-2027",
+ "date": "2026-12-08",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Email",
+ "tag": "Update",
+ "head": "Classic Outlook won't switch to new Outlook automatically in 2027",
+ "thumb_words": "NO FORCED SWITCH TO NEW OUTLOOK",
+ "dek": "Microsoft now says it won't move anyone from classic Outlook to new Outlook for Windows on its own when the next migration stage starts in March 2027. Each organization's IT admins decide when, and users can still switch back.",
+ "details": "Microsoft's migration page, updated on 4 December, says it won't automatically migrate users or change an organization's settings in this opt-out stage; an earlier version said new Outlook would come on by default for users. Windows Latest spotted the change on 8 December. In a later cutover stage, switching back won't be possible, and admins get at least 12 months' notice first. Classic Outlook installed through perpetual or subscription licences stays supported until at least 2029.",
+ "where": "Outlook for Windows desktop, work and school accounts; from March 2027",
+ "means": "If you use classic Outlook at work, it won't change by itself in March 2027; your IT team decides if and when new Outlook becomes the default. The page covers the desktop apps, not the Windows Mail and Calendar apps.",
+ "todo": "Nothing to do now. If your company turns on new Outlook, you can still switch back to classic during the opt-out stage.",
+ "apps": [
+  "Outlook"
+ ],
+ "sources": [
+  {
+   "name": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365-apps/outlook/get-started/guide-product-availability"
+  },
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/08/outlook-classic-holdouts-win-microsoft-planned-to-switch-you-to-new-outlook-without-asking-in-2027-and-it-has-now-quietly-backed-down/"
+  }
+ ],
+ "item": 258947,
+ "idea": "news",
+ "traction": 23
+}

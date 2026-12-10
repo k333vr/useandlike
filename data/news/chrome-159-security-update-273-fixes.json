@@ -1,0 +1,31 @@
+{
+ "slug": "chrome-159-security-update-273-fixes",
+ "date": "2026-12-08",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Security",
+ "tag": "Update",
+ "head": "Chrome 159 security update: 273 fixes, 6 critical, update now",
+ "thumb_words": "CHROME 159: 273 SECURITY FIXES",
+ "dek": "Google released Chrome 159 on 8 December for Windows, Mac, Linux and Android, with 273 security fixes, six of them rated critical. It reaches computers over the coming days and weeks, and Android phones through Google Play.",
+ "details": "Of the fixes, 100 are rated high, 100 medium and 67 low. The critical ones are memory bugs in ANGLE, Dawn, WebAudio and ShapeDetection, parts that handle graphics, sound and image features. Google says there are no confirmed attacks using these bugs and keeps the details back until most people have updated. The release has no new features listed; the versions are 159.0.8154.58 or .59.",
+ "where": "Windows, Mac, Linux and Android, rolling out now",
+ "means": "If you use Chrome, an older version still has holes that Google has now fixed. Updating closes them.",
+ "todo": "On a computer, open the three-dot menu, go to Help, then About Google Chrome, let it update and relaunch. On Android, update Chrome in the Google Play Store.",
+ "apps": [
+  "Google Chrome"
+ ],
+ "item": 259091,
+ "idea": "news",
+ "traction": 32,
+ "sources": [
+  {
+   "name": "Chrome Unboxed",
+   "url": "https://chromeunboxed.com/chrome-159-stable-rolls-out-to-desktop-and-android-with-273-security-fixes/"
+  },
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/09/chrome-159-stable-273-security-fixes/"
+  }
+ ]
+}

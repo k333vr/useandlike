@@ -1,0 +1,23 @@
+{
+ "slug": "karakeep-0-36-offline-saving-wrapped",
+ "date": "2026-12-08",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Productivity",
+ "tag": "Quick",
+ "head": "Karakeep 0.36 adds offline saving on mobile and a 2026 Wrapped",
+ "dek": "The open-source bookmark app now keeps links and notes you save on your phone while its server can't be reached and syncs them later, and shows a yearly recap if you saved at least 20 bookmarks this year.",
+ "quick": true,
+ "apps": [
+  "Karakeep"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/karakeep-ships-v0-36-with-year-in-review-offline-saving-on-mobile-and-improved-performance/"
+  }
+ ],
+ "item": 250298,
+ "idea": "news",
+ "traction": 0
+}

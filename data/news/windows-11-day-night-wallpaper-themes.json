@@ -1,0 +1,28 @@
+{
+ "slug": "windows-11-day-night-wallpaper-themes",
+ "date": "2026-12-09",
+ "topic": "Windows",
+ "tag": "Rumor",
+ "rumor": true,
+ "head": "Windows 11 dynamic wallpaper may switch from day to night by itself",
+ "dek": "Three Windows themes that briefly showed up in the Microsoft Store suggest Windows 11 may get wallpapers that change from a daytime to a nighttime picture, possibly based on your local time. Microsoft hasn't confirmed it, and the themes were pulled soon after.",
+ "details": "The leaker WalkingCat spotted the themes, called Bluterra, GlassyScapes and Desert Wave; one listing described itself as a \"Time Of Day Theme\". When Windows Central applied them, both versions of the wallpaper showed side by side, each on half of the desktop. That may mean the themes went up before the feature was ready, or that they simply hold two pictures to pick by hand.",
+ "where": "Windows 11, not announced; themes were removed from the Microsoft Store",
+ "means": "If you like a desktop that follows the time of day, as on a Mac, Windows 11 may do it without an extra app later, but nothing has been announced.",
+ "todo": "Nothing to do yet. Microsoft hasn't given a date or confirmed the feature.",
+ "apps": [
+  "Windows 11"
+ ],
+ "sources": [
+  {
+   "name": "MakeUseOf",
+   "url": "https://www.makeuseof.com/windows-11-may-soon-switch-wallpapers-from-day-to-night-automatically/"
+  }
+ ],
+ "item": 263153,
+ "idea": "news",
+ "traction": 0,
+ "thumb_words": "WINDOWS 11 DAY-NIGHT WALLPAPERS?",
+ "added": "2026-12-10",
+ "checked": "2026-12-10"
+}

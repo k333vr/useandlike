@@ -1,0 +1,27 @@
+{
+ "slug": "rpn-112c-apple-watch-calculator-app",
+ "date": "2026-12-09",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "RPN 112C puts an HP-12C style calculator on Apple Watch",
+ "thumb_words": "HP-STYLE CALCULATORS ON APPLE WATCH",
+ "dek": "RPN 112C is a new 99-cent Apple Watch app with two calculators that use Reverse Polish Notation: a scientific one modeled on the HP-11C and a financial one modeled on the HP-12C. It was #91 among paid Utilities apps on the US App Store on 9 December.",
+ "details": "You swipe up for the 11C and down for the 12C, and each keeps its own stack, registers and program. The financial side handles loans, savings and leases, net present value, internal rate of return, bonds, depreciation and days between dates. The scientific side covers powers, roots, logarithms, trigonometry and statistics like means and linear regression. It's made by developer Jonas Hedberg.",
+ "where": "App Store, Apple Watch, $0.99; out since 9 December",
+ "means": "If you used an HP-12C for loan or interest sums, you can now do them on your wrist.",
+ "todo": "If you've never used RPN, try the listing's example first: 8, Enter, 3, minus gives 5.",
+ "apps": [
+  "RPN 112C"
+ ],
+ "item": 264825,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/rpn-112c/id6843291913"
+  }
+ ]
+}

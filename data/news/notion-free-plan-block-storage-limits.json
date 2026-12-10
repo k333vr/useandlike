@@ -1,0 +1,36 @@
+{
+ "slug": "notion-free-plan-block-storage-limits",
+ "date": "2026-12-07",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Productivity",
+ "tag": "Price change",
+ "head": "Notion free plan limits: 5,000 blocks and 512 MB for new workspaces",
+ "thumb_words": "NOTION FREE PLAN GETS LIMITS",
+ "dek": "Notion's free plan now has a block limit and a storage cap for new workspaces. A one-person free workspace created on or after 23 November 2026 gets 5,000 blocks and 512 MB of file storage; older one-person workspaces have no block limit.",
+ "details": "A block is any piece of a page, such as a heading, a paragraph, a table row or an image. The block limit counts everything since sign-up: deleting blocks or emptying the trash doesn't give them back, and content added through the API or connected tools counts too. Adding a second member to a free workspace lowers the limit to 1,000 blocks. Single files stay capped at 5 MB on the free plan, and paid workspaces have unlimited blocks.",
+ "where": "Notion free plan, workspaces created on or after 23 November 2026",
+ "means": "If you started a free Notion workspace recently, a busy notes setup can reach the limit. Your pages stay readable and editable, but new blocks stop after a three-day grace period, and new uploads pause once files reach 512 MB.",
+ "todo": "If you're near a limit, a paid plan lifts both right away. Deleting files frees storage after Notion's next daily check, but deleted blocks don't come back.",
+ "apps": [
+  "Notion"
+ ],
+ "category": "Productivity & Design",
+ "sources": [
+  {
+   "name": "Notion developer docs",
+   "url": "https://developers.notion.com/reference/workspace-block-limits"
+  },
+  {
+   "name": "Notion Help Center",
+   "url": "https://www.notion.com/help/understanding-block-usage"
+  },
+  {
+   "name": "Notion Help Center",
+   "url": "https://www.notion.com/help/file-storage-limits-in-notion"
+  }
+ ],
+ "item": 245457,
+ "idea": "news",
+ "traction": 18
+}

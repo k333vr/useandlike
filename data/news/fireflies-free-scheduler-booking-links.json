@@ -1,0 +1,27 @@
+{
+ "slug": "fireflies-free-scheduler-booking-links",
+ "date": "2026-12-09",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Business",
+ "tag": "New feature",
+ "head": "Fireflies Scheduler: free booking links with an AI assistant",
+ "thumb_words": "FIREFLIES ADDS A FREE SCHEDULER",
+ "dek": "Fireflies now has a scheduler: you get a personal booking link, guests pick a time and the calendar invite goes out right away. The free plan includes two booking links, two connected calendars and unlimited bookings.",
+ "details": "It works with Google Calendar and Outlook and adds Zoom or Teams links. You can ask the assistant Fred, in AskFred or Slack, to set working hours, block time, move meetings or change your availability. Paid plans add unlimited links, up to five calendars and team links; on Pro and up, guests can chat with or call Fred to find a time, which uses AI credits. You can set buffers, minimum notice, a booking window of 7 to 90 days and a daily meeting cap.",
+ "where": "Out now on Fireflies' website, free plan included",
+ "means": "If you trade emails to find a meeting time, a free booking link can do that part for you without a paid calendar tool.",
+ "todo": "Sign in to Fireflies and create your booking link from its Scheduler page, then connect Google Calendar or Outlook.",
+ "apps": [
+  "Fireflies"
+ ],
+ "item": 261644,
+ "idea": "news",
+ "traction": 23,
+ "sources": [
+  {
+   "name": "Fireflies",
+   "url": "https://fireflies.ai/scheduler"
+  }
+ ]
+}

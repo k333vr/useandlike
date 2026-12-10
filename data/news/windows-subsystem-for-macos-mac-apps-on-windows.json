@@ -1,0 +1,27 @@
+{
+ "slug": "windows-subsystem-for-macos-mac-apps-on-windows",
+ "date": "2026-12-09",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Windows",
+ "tag": "New app",
+ "head": "Run Mac apps on Windows 11: new open-source WSM project",
+ "thumb_words": "MAC APPS ON WINDOWS 11?",
+ "dek": "Windows Subsystem for macOS (WSM) is a new open-source project that runs single Mac apps on the Windows desktop by starting a hidden copy of macOS 26 Tahoe in the background. It's at version 0.2.6 and described as young and experimental.",
+ "details": "The developer, known as Leminos, shows Logic Pro, GarageBand, Xcode and Apple's iOS Simulator running. Setup downloads macOS from Apple's servers; you can open Mac installers from Windows Explorer, pin Mac apps to the taskbar and copy, paste or drag files between the two. It's a Windows app for x86-64 PCs and runs on Windows on Arm through Windows' own emulation. The Register's writer joked that it bends Apple's trademarks and software licences.",
+ "where": "Windows 11, free on GitHub; early version 0.2.6",
+ "means": "If you're on Windows and miss one Mac app, this is a way to try it, but it's an early, experimental project.",
+ "todo": "Only for tinkerers: try it on a spare PC, not your work machine, and expect bugs.",
+ "apps": [
+  "WSM"
+ ],
+ "item": 262922,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "The Register",
+   "url": "https://www.theregister.com/os-platforms/2026/12/09/windows-subsystem-for-macos-a-cheeky-new-way-to-run-mac-apps-on-windows/5315676"
+  }
+ ]
+}

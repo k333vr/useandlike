@@ -1,0 +1,28 @@
+{
+ "slug": "maybank-mae-android-9-support-ends",
+ "date": "2026-12-09",
+ "topic": "Money",
+ "tag": "Heads-up",
+ "head": "Maybank MAE app ends Android 9 support on 12 April 2027",
+ "dek": "Maybank's MAE app stops working on phones with Android 9 from 12 April 2027, and those phones can no longer approve transactions with Secure2u from then on.",
+ "details": "Before that, the daily combined transaction limit for Android 9 users steps down: from RM20,000 to RM15,000 between 11 January and 14 February, RM10,000 from 15 February to 4 April and RM5,000 from 5 to 11 April, counting both successful and failed attempts. Maybank recommends Android 14 or later. Maybank2u still works in the phone's browser.",
+ "where": "Malaysia, MAE app on Android 9 phones",
+ "means": "If you bank with Maybank on an older Android phone, your transfer limit shrinks from January and the app stops in April.",
+ "todo": "Check which Android version your phone runs. Update to Android 14 or later by 11 April 2027, or move MAE to a newer phone if yours can't update.",
+ "apps": [
+  "MAE",
+  "Maybank2u"
+ ],
+ "sources": [
+  {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/09/maybank-mae-app-to-end-support-for-android-9-devices-from-april-12-2027"
+  }
+ ],
+ "item": 258449,
+ "idea": "request",
+ "traction": 0,
+ "thumb_words": "MAYBANK MAE DROPS ANDROID 9",
+ "added": "2026-12-10",
+ "checked": "2026-12-10"
+}

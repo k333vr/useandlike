@@ -1,0 +1,35 @@
+{
+ "slug": "invenio-mac-offline-video-photo-search",
+ "date": "2026-12-09",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Invenio Mac app searches your videos and photos offline with AI",
+ "dek": "Invenio, which launched on Product Hunt on 9 December, finds moments in your Mac's videos and photos when you describe a scene, a spoken line, text on screen or a face, with the AI running on the Mac itself.",
+ "details": "It's free on the Mac App Store, with Pro at $6.99 a month or $49.99 a year and a $99.99 lifetime option. It needs an Apple Silicon Mac and macOS 15.6 or later, works with external SSDs and network drives, and results can be dragged into Premiere Pro, Final Cut Pro or DaVinci Resolve. The maker, developer Igor Yusupov, says nothing is uploaded and there is no account.",
+ "where": "Mac App Store, Apple Silicon Macs",
+ "means": "If you have years of footage on drives, you can type what you remember instead of scrubbing through clips, without sending your files to a cloud service.",
+ "todo": "Try the free version on a small folder first and check which features need Pro before you pay.",
+ "apps": [
+  "Invenio"
+ ],
+ "sources": [
+  {
+   "name": "Mac App Store",
+   "url": "https://apps.apple.com/us/app/ai-media-organizer-invenio/id6757915546"
+  },
+  {
+   "name": "Invenio",
+   "url": "https://getinvenio.com"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/invenio"
+  }
+ ],
+ "item": 258407,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "INVENIO: SEARCH VIDEOS OFFLINE",
+ "added": "2026-12-10",
+ "checked": "2026-12-10"
+}

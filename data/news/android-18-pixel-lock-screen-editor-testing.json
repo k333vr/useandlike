@@ -1,0 +1,24 @@
+{
+ "slug": "android-18-pixel-lock-screen-editor-testing",
+ "date": "2026-12-09",
+ "topic": "Android",
+ "rumor": true,
+ "head": "Pixel lock screen editor spotted in Android 18 Beta 1 code",
+ "dek": "Android Authority found an unfinished iPhone-style lock screen editor for Pixels in Android 18 Beta 1, with wallpaper, clock and shortcuts in one place; it can't save yet and Google hasn't announced it.",
+ "apps": [
+  "Android"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-pixel-lock-screen-editor-android-18-beta-1-apk-teardown-3744586/"
+  }
+ ],
+ "item": 260552,
+ "idea": "news",
+ "traction": 0,
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "tag": "Quick",
+ "quick": true
+}

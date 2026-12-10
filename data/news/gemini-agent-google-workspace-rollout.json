@@ -1,0 +1,37 @@
+{
+ "slug": "gemini-agent-google-workspace-rollout",
+ "date": "2026-12-09",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Gemini agent in Google Workspace rolls out, with team minis",
+ "dek": "Google's Gemini agent for work is rolling out worldwide from 9 December on the web, iPhone and Android, and it can carry out tasks across Gmail, Docs, Sheets, Chat and Drive. Google also opened a preview of minis, smaller agents a person or a team can set up without code.",
+ "details": "New self-service customers on Workspace Business Standard and Business Plus get it inside the Workspace apps and as a standalone agent; Business Starter gets only the standalone version. Existing Business and Enterprise customers get it over the coming weeks or earlier through the Gemini Beta program. Enterprise Starter, Education and personal Google One accounts aren't included at first. Admins can also switch on Anthropic's Claude Opus 5.5 and Claude Sonnet 5.5, and OpenAI models come in preview next week.",
+ "where": "Worldwide, phased from 9 December: web, iPhone and Android; Workspace Business plans first",
+ "means": "If your company uses Google Workspace, Gemini may soon offer to finish whole tasks for you, like turning an email thread into a budget sheet. It asks for your approval before it sends anything to other people as you.",
+ "todo": "Look for Gemini in Gmail's AI Inbox over the coming weeks. If your workplace wants it earlier, the Workspace admin can join the Gemini Beta program. A desktop app is coming later.",
+ "apps": [
+  "Gemini",
+  "Google Workspace",
+  "Gmail"
+ ],
+ "sources": [
+  {
+   "name": "Google Cloud blog",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+  },
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/google-brings-gemini-agent-and-minis-to-google-workspace/"
+  },
+  {
+   "name": "Thurrott",
+   "url": "https://www.thurrott.com/a-i/344691/googles-new-gemini-agent-is-rolling-out-to-workspace-customers"
+  }
+ ],
+ "item": 260369,
+ "idea": "news",
+ "traction": 70,
+ "thumb_words": "GEMINI AGENT COMES TO WORKSPACE",
+ "added": "2026-12-10",
+ "checked": "2026-12-10"
+}

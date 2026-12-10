@@ -1,0 +1,24 @@
+{
+ "slug": "android-18-beta-teams-intune-crashes",
+ "date": "2026-12-07",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Microsoft Teams crashes on Android 18 Beta 1 with Intune work profiles",
+ "dek": "Google's release notes say Teams' sign-up screen freezes on Pixel phones running Android 18 Beta 1, and users with Intune-managed work profiles report Outlook, Edge and OneDrive closing too; there's no fix yet.",
+ "quick": true,
+ "apps": [
+  "Microsoft Teams",
+  "Outlook"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/android-18-beta-1-microsoft-intune-app-crashes-3743607/"
+  }
+ ],
+ "item": 246252,
+ "idea": "news",
+ "traction": 0
+}

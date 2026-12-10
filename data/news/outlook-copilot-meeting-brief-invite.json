@@ -1,0 +1,23 @@
+{
+ "slug": "outlook-copilot-meeting-brief-invite",
+ "date": "2026-12-06",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Email",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Outlook's Copilot will brief you on a meeting from the invite",
+ "dek": "From January 2027, opening a meeting invitation in Outlook on iPhone, Android and Mac will show a Copilot card with a brief of three to four points from related emails, files and chats.",
+ "apps": [
+  "Microsoft Outlook"
+ ],
+ "item": 247146,
+ "idea": "news",
+ "traction": 23,
+ "sources": [
+  {
+   "name": "UC Today",
+   "url": "https://uctoday.com/in-brief/outlook-mobile-gets-a-copilot-meeting-brief-right-inside-the-invite"
+  }
+ ]
+}

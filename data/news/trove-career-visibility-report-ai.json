@@ -1,0 +1,23 @@
+{
+ "slug": "trove-career-visibility-report-ai",
+ "date": "2026-12-09",
+ "topic": "AI",
+ "head": "Trove's free report shows what AI assistants say about you",
+ "dek": "Trove's Career Visibility Report asks for your email and LinkedIn profile, has an AI with web search answer ten questions about you, and gives a score with a fix for each unanswered question.",
+ "apps": [
+  "Trove"
+ ],
+ "sources": [
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/career-visibility-report-by-trove"
+  }
+ ],
+ "item": 258391,
+ "idea": "newcomer",
+ "traction": 0,
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "tag": "Quick",
+ "quick": true
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "claude-explore-share-artifacts",
+ "date": "2026-12-09",
+ "rank": 1,
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Claude Explore: find, share and copy Claude artifacts made by others",
+ "dek": "Anthropic's new Explore page lists artifacts, the small tools such as dashboards, calculators and trackers that people build by describing them to Claude, so you can use one or make your own copy. It started on 9 December as a beta on the web and in the desktop app.",
+ "details": "Team and Enterprise companies get their own Explore page: it's on by default for Team, and an Enterprise owner has to turn it on. A public page at claude.ai/explore shows artifacts picked by Anthropic, starting with work from its staff and invited creators; anyone can browse it without signing in, but making your own copy needs a Claude account. Ultra subscribers can claim a username for a public profile, which can't be changed later. The public page and public profiles aren't available in the EU or UK.",
+ "where": "Claude on the web and desktop, beta from 9 December; public page not in the EU or UK",
+ "means": "If you use Claude at work, you can reuse a tool a coworker already built instead of making the same one again, and change your copy by asking Claude.",
+ "todo": "Open an artifact on Explore and choose \"Make your own\" for a private copy, then tell Claude what to change. Anthropic says it hasn't checked what every artifact does, so look at what one can access before you connect your accounts; to show your own work, turn on \"Show on Explore\" when you share it with your company.",
+ "apps": [
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "Anthropic",
+   "url": "https://claude.com/resources/articles/explore-artifacts"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/"
+  }
+ ],
+ "item": 262565,
+ "idea": "news",
+ "traction": 73,
+ "thumb_words": "CLAUDE OPENS AN ARTIFACT GALLERY",
+ "added": "2026-12-10",
+ "checked": "2026-12-10"
+}

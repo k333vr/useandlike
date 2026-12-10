@@ -1,0 +1,28 @@
+{
+ "slug": "spotify-music-video-downloads-code",
+ "date": "2026-12-09",
+ "topic": "Music",
+ "tag": "In testing",
+ "rumor": true,
+ "head": "Spotify music video downloads spotted in testing on Android",
+ "dek": "Spotify is working on letting you download music videos to watch offline, according to code Android Authority found in the Android app, version 9.2.10.1964. Spotify hasn't announced the feature, and it doesn't work yet.",
+ "details": "The unfinished screens show a \"Download video\" option in a song's three-dot menu and a \"Remove downloaded video\" option to delete it. Playlists would warn how much storage the videos need, and downloads would sit in a download manager in the Library tab. Song downloads are a Premium feature today; the code doesn't show which plan video downloads would need.",
+ "where": "Spotify for Android, in testing; not out yet",
+ "means": "If you watch music videos on Spotify, you may later be able to save them for a flight or a trip without using mobile data, but videos will take more storage than songs.",
+ "todo": "Nothing to do yet. The feature isn't confirmed and may change before it comes out, or not come at all.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-music-video-downloads-3744723/"
+  }
+ ],
+ "item": 262592,
+ "idea": "news",
+ "traction": 18,
+ "thumb_words": "SPOTIFY VIDEO DOWNLOADS COMING?",
+ "added": "2026-12-10",
+ "checked": "2026-12-10"
+}

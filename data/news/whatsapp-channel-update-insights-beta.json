@@ -1,0 +1,24 @@
+{
+ "slug": "whatsapp-channel-update-insights-beta",
+ "date": "2026-12-07",
+ "topic": "Messaging",
+ "head": "WhatsApp tests insights for single channel posts on Android",
+ "dek": "Some testers of WhatsApp beta for Android 2.26.48.6 can open Insights on one channel update to see its views, reactions, forwards and stars, WABetaInfo reports; WhatsApp hasn't given a release date.",
+ "apps": [
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "WABetaInfo",
+   "url": "https://wabetainfo.com/whatsapp-is-rolling-out-channel-update-insights-on-android/"
+  }
+ ],
+ "item": 247287,
+ "idea": "news",
+ "traction": 15,
+ "rumor": true,
+ "tag": "Quick",
+ "quick": true,
+ "added": "2026-12-10",
+ "checked": "2026-12-10"
+}

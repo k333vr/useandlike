@@ -1,0 +1,29 @@
+{
+ "slug": "apple-outage-app-store-music-december-8",
+ "date": "2026-12-08",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Apple",
+ "tag": "Heads-up",
+ "head": "Apple outage: App Store, Apple Music and Apple TV down for some users",
+ "thumb_words": "APPLE OUTAGE: APP STORE, MUSIC, TV",
+ "dek": "Apple's App Store, Apple Music, Apple TV, iTunes Store and Podcasts had intermittent problems for some users on the evening of 8 December. Apple says all of them are working again.",
+ "details": "Apple confirmed the problems on its System Status page at 7:37 p.m. Eastern time and said some users were affected. Developer services such as App Store Connect, TestFlight and in-app purchase checks were also listed. Some people reported trouble with Apple Pay too, but Apple didn't list it. By the morning of 9 December Apple's page showed the problems as resolved.",
+ "where": "Some users, evening of 8 December (US Eastern time); fixed by 9 December",
+ "means": "If a download, song or show failed on the evening of 8 December, it was Apple's side, not your device.",
+ "todo": "Nothing to do now. Next time an Apple app won't load, check apple.com/support/systemstatus before resetting anything.",
+ "apps": [
+  "App Store",
+  "Apple Music",
+  "Apple TV"
+ ],
+ "item": 257059,
+ "idea": "news",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/"
+  }
+ ]
+}
