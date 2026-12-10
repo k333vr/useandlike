@@ -2,8 +2,8 @@
  "slug": "face-search-database-social-photos-exposed",
  "date": "2026-12-09",
  "topic": "Privacy",
- "head": "Open face-search database held photos from Instagram and Facebook",
- "dek": "Cybernews researchers found an unprotected database of an unnamed face-search site with about 130 million records, including about 26 million from Instagram, 8 million from Facebook and 2 million from LinkedIn; it was closed on 26 October.",
+ "head": "Face search database left open with Instagram and Facebook photos",
+ "dek": "Cybernews researchers found an unprotected database from a face-search site with about 130 million records, about 115 million of them with face data. It held links to photos taken from Google Images, Instagram, Facebook, YouTube, LinkedIn and more.",
  "apps": [
   "Instagram",
   "Facebook",
@@ -16,10 +16,14 @@
   }
  ],
  "item": 261565,
- "idea": "news",
+ "idea": "request",
  "traction": 15,
- "tag": "Quick",
- "quick": true,
+ "tag": "Privacy",
  "added": "2026-12-10",
- "checked": "2026-12-10"
+ "checked": "2026-12-10",
+ "details": "By source: about 70.6 million records from Google Images, 25.86 million from Instagram, 8.14 million from Facebook, 5.16 million from YouTube and 2.29 million from LinkedIn. About 1.28 million records also had a full name and country, and about 1.14 million a city. The researchers found it on 19 September, reported it on 24 September, and saw it closed on 26 October. Nobody knows who runs the site; it had no contact details, terms or privacy policy.",
+ "where": "Worldwide, including people in the US and the EU; the database is closed now",
+ "means": "If you post public photos of your face, sites like this can collect them and match them to your name without asking. The researchers warn the data could be used for identity theft, impersonation and deepfakes.",
+ "todo": "Check which of your Instagram, Facebook and LinkedIn photos are public, and switch accounts or albums you don't need public to private.",
+ "thumb_words": "FACE SEARCH DATABASE LEFT OPEN"
 }

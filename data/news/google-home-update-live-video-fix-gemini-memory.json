@@ -2,8 +2,8 @@
  "slug": "google-home-update-live-video-fix-gemini-memory",
  "date": "2026-12-09",
  "topic": "Google",
- "head": "Google Home update cuts 'Live video unavailable' errors on Nest cams",
- "dek": "The latest Google Home update makes Nest camera live view more reliable on Android and iOS; US Home Premium subscribers can also ask Gemini to remember details like a pet's name, rolling out over the coming weeks.",
+ "head": "Nest camera 'Live video unavailable' errors cut in Google Home update",
+ "dek": "Google's latest Home app update brings fewer 'Live video unavailable' errors when you watch several Nest cameras at once on Android, and live video that works on Wi-Fi networks that block streaming ports. It's rolling out now.",
  "apps": [
   "Google Home"
  ],
@@ -14,10 +14,14 @@
   }
  ],
  "item": 262989,
- "idea": "news",
+ "idea": "request",
  "traction": 0,
  "added": "2026-12-10",
  "checked": "2026-12-10",
- "tag": "Quick",
- "quick": true
+ "tag": "Update",
+ "details": "Tapping a date in the camera calendar now jumps straight to that day's video, on Android and iOS. On iPhone, event playback fails less often, a doorbell screen no longer gets stuck loading, and compatible third-party cameras stop showing as offline. US Home Premium subscribers can ask Gemini to remember details, like 'Remember my dog's name is Fido', arriving over the coming weeks; Premium Advanced subscribers can then ask camera questions such as 'Is my car in the driveway?'. Gemini for Home also reaches Brazil, Colombia, India, Singapore, South Korea and Taiwan from 15 December.",
+ "where": "Google Home app on Android and iPhone, rolling out now; Gemini memory in the US over the coming weeks",
+ "means": "If your Nest camera's live view kept failing, especially with several cameras on one screen, this update should make it more reliable. Home Premium subscribers in the US get a Gemini that remembers things about your home.",
+ "todo": "Update the Google Home app from the Play Store or App Store. Premium subscribers in the US can try saying 'Remember ...' to Gemini once it arrives.",
+ "thumb_words": "GOOGLE HOME FIXES NEST LIVE VIEW"
 }

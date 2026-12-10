@@ -1,0 +1,35 @@
+{
+ "slug": "suno-human-authored-badge-liner-notes",
+ "date": "2026-12-07",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Suno AI music gets a human-authored badge and Liner Notes links",
+ "dek": "Suno says it will add a human-authored badge for songs with a minimum, checkable amount of human creativity, and Liner Notes, private links that show how much human work went into a song. CEO Mikey Shulman announced both on 7 December, due in the coming weeks.",
+ "details": "Songs made from a single low-effort prompt should carry a simple disclosure, Suno says. Creators decide whether to share their Liner Notes links with distributors, collaborators or other platforms. Suno hasn't said how it measures human input or where the line for the badge is, and platforms may not accept the badge or the links as proof that a song isn't fully AI-made. The plan follows YouTube's move to leave fully AI-generated songs out of subscription payouts, which Suno says it agrees with in spirit, and Tidal's plan, announced in November, to remove AI music.",
+ "where": "Suno users, worldwide; Liner Notes and the badge in the coming weeks, no exact date",
+ "means": "If you make songs with Suno and upload them to YouTube or other services, these tools may help you show the work you put in, but it's not yet clear whether any platform will count them for payouts.",
+ "todo": "Nothing to do yet. If you release Suno songs, keep your own lyrics, recordings and edits, so you have something to show once Liner Notes arrive.",
+ "apps": [
+  "Suno"
+ ],
+ "sources": [
+  {
+   "name": "Suno",
+   "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+  },
+  {
+   "name": "Digital Trends",
+   "url": "https://digitaltrends.com/home-theater/ai-music-platform-suno-will-let-creators-show-badges-to-flaunt-the-human-input"
+  }
+ ],
+ "item": 255614,
+ "idea": "request",
+ "traction": 15,
+ "thumb_words": "SUNO ADDS HUMAN-MADE BADGE"
+}

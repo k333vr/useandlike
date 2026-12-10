@@ -1,0 +1,31 @@
+{
+ "slug": "walmart-pay-by-bank-real-time",
+ "date": "2026-12-08",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Money",
+ "tag": "New feature",
+ "head": "Walmart Pay by Bank now moves money in real time for some banks",
+ "dek": "Walmart shoppers in the US can pay for orders in the Walmart app and on Walmart.com straight from their bank account, and the money now moves in real time when their bank is on Fiserv's NOW Network. Fiserv announced it on 8 December; Walmart says the option has been available since October.",
+ "details": "Walmart first offered paying by bank online in June 2024, through ACH transfers that usually take one to three days. Fiserv says more than 1,500 banks and credit unions are on its NOW Network, but it hasn't named them. Fiserv says shoppers get faster refunds and a clearer view of their money, and that Walmart gets a cost advantage when shoppers choose this option. Neither company has said how shoppers sign up or whether there are limits.",
+ "where": "US: Walmart app and Walmart.com, for shoppers whose bank is on Fiserv's NOW Network",
+ "means": "If your bank is one of the participating ones, a Walmart order paid from your bank account settles right away instead of after a few days, and refunds come back faster.",
+ "todo": "Look for Pay by Bank among the payment options at checkout in the Walmart app or on Walmart.com; if you're unsure whether your bank takes part, ask your bank before you rely on it.",
+ "apps": [
+  "Walmart"
+ ],
+ "sources": [
+  {
+   "name": "Fiserv (press release)",
+   "url": "https://finviz.com/news/431147/fiserv-launches-real-time-pay-by-bank-for-walmart-customers"
+  },
+  {
+   "name": "Payments Dive",
+   "url": "https://paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692"
+  }
+ ],
+ "item": 256185,
+ "idea": "request",
+ "traction": 38,
+ "thumb_words": "WALMART: PAY BY BANK IN REAL TIME"
+}

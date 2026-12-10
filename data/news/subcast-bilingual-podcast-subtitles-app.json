@@ -2,8 +2,8 @@
  "slug": "subcast-bilingual-podcast-subtitles-app",
  "date": "2026-12-09",
  "topic": "Education",
- "head": "SubCast adds Chinese and English subtitles to podcasts",
- "dek": "SubCast ($6.99 once, iPhone and iPad) follows English podcasts by RSS or OPML and shows Chinese and English subtitles and searchable transcripts, with offline listening; it was #95 in Education on the US App Store's paid chart on 9 December.",
+ "head": "SubCast podcast app shows Chinese and English subtitles on iPhone",
+ "dek": "SubCast: Bilingual Podcasts ($6.99 once, iPhone and iPad) plays English podcasts you follow by RSS or OPML import with Chinese and English subtitles, a one-language view and transcript lines you tap to jump to that spot. It came out on 7 December and was #95 among paid Education apps on the US App Store on 9 December.",
  "apps": [
   "SubCast"
  ],
@@ -14,10 +14,14 @@
   }
  ],
  "item": 264856,
- "idea": "newcomer",
+ "idea": "request",
  "traction": 0,
  "added": "2026-12-10",
  "checked": "2026-12-10",
- "tag": "Quick",
- "quick": true
+ "tag": "New app",
+ "details": "You can download episodes to listen offline, change the speed and use lock screen controls; subtitles in both languages depend on the episode. Version 1.0.9 on 9 December added an episode search and previews of subtitle styles. Optional cloud transcription and AI questions use your own API key. The listing says there are no ads or subscriptions.",
+ "where": "iPhone and iPad with iOS 15 or later, App Store; $6.99 once",
+ "means": "If you're a Chinese speaker learning English, or the other way round, you can follow your own podcasts with both languages on screen instead of using a course app's lessons.",
+ "todo": "Import the podcasts you already follow with an OPML file from your current app, and check that an episode has both subtitles before you count on it.",
+ "thumb_words": "PODCASTS WITH TWO-LANGUAGE SUBTITLES"
 }

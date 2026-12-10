@@ -3,7 +3,7 @@
  "date": "2026-12-09",
  "topic": "Social",
  "head": "Instagram TV app rolls out in seven more countries",
- "dek": "Instagram's app for Apple TV, Google TV and Fire TV is rolling out in Argentina, Brazil, India, Indonesia, Japan, Mexico and South Korea; it plays Reels in interest-based channels and takes up to five accounts per TV.",
+ "dek": "Instagram's app for Apple TV, Google TV and Amazon Fire TV is rolling out in Argentina, Brazil, India, Indonesia, Japan, Mexico and South Korea. It plays Reels on the big screen in channels sorted by interest.",
  "apps": [
   "Instagram"
  ],
@@ -11,13 +11,21 @@
   {
    "name": "MacRumors",
    "url": "https://www.macrumors.com/2026/12/09/instagram-app-for-apple-tv-more-countries/"
+  },
+  {
+   "name": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/"
   }
  ],
  "item": 259621,
- "idea": "news",
+ "idea": "request",
  "traction": 21,
  "added": "2026-12-10",
  "checked": "2026-12-10",
- "tag": "Quick",
- "quick": true
+ "tag": "Update",
+ "details": "The app launched in the US in October, MacRumors reports, and Meta announced India on 27 November. Up to five accounts can sign in on one TV, and a Friends tab shows posts from people you follow. You can cast a Reel from the Instagram phone app when phone and TV are on the same Wi-Fi. Meta calls the India version a test, and for Teen Accounts the time spent on the TV app counts toward their limits.",
+ "where": "Apple TV, Google TV and Fire TV in Argentina, Brazil, India, Indonesia, Japan, Mexico, South Korea and the US; rolling out",
+ "means": "If you live in one of these countries and have a supported TV device, you can watch Reels on the TV, and the family can each use their own account on it.",
+ "todo": "Look for Instagram in your TV device's app store and sign in, or open it from the Settings bookmark in the Instagram phone app. If it isn't there yet, it's still rolling out.",
+ "thumb_words": "INSTAGRAM TV APP IN 7 MORE COUNTRIES"
 }

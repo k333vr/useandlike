@@ -1,0 +1,27 @@
+{
+ "slug": "scout-safety-reporting-app",
+ "date": "2026-12-08",
+ "topic": "Safety",
+ "tag": "New app",
+ "head": "Scout app maps fires and crashes reported by people nearby",
+ "dek": "Scout – Safety Reporting is a free iPhone app from BottleSpace LLC that shows fires, crashes, downed wires and rescues near you, posted by people at the scene. It was #76 among free News apps on the US App Store on 8 December.",
+ "details": "To report, you take a photo and pick the type, and the app writes the report and finds the street. Minor calls show on a map and in a feed; major calls that affect people nearby send an alert to phones in the area. Version 1.1.0 lets you follow a call until it's cleared and adds a Community tab. It came out on 2 December, needs iOS 26, and says it's not an emergency service: call 911 first if anyone is in danger.",
+ "where": "iPhone, US App Store, free",
+ "means": "If you want to know why sirens are going by or whether a road is blocked, this app shows reports from neighbours on a live map. Reports come from users, not official services.",
+ "todo": "Search 'Scout Safety Reporting' on the App Store and choose which alerts you want. In an emergency, call 911 before you post anything.",
+ "apps": [
+  "Scout"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/scout-safety-reporting/id6823587582"
+  }
+ ],
+ "item": 256507,
+ "idea": "request",
+ "traction": 0,
+ "thumb_words": "SCOUT: LOCAL FIRES AND CRASHES MAP",
+ "added": "2026-12-10",
+ "checked": "2026-12-10"
+}

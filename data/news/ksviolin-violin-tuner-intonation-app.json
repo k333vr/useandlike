@@ -1,0 +1,27 @@
+{
+ "slug": "ksviolin-violin-tuner-intonation-app",
+ "date": "2026-12-08",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "ksViolin: a $1 violin tuner app that also trains your intonation",
+ "dek": "ksViolin is a violin tuner app for iPhone and iPad that also runs intonation drills for beginners, note by note, with big colours readable from a music stand. It costs $1 and was #73 among paid Music apps on the US App Store on 8 December.",
+ "details": "It tunes all four strings, says whether to go higher or lower and whether to use the peg or the fine tuner, and the reference pitch can be set from 430 to 450 Hz. The drills cover open strings, each finger on each string and the G, D and A major scales, with a drone of the key note. Version 1.1 on 20 November added a metronome from 30 to 240 beats a minute. It works offline, analyses sound on the device, and has no account, ads or in-app purchases listed; the maker is Christophe Calmejane.",
+ "where": "iPhone and iPad (iOS 18 or later), also Apple silicon Macs and Vision Pro; $1",
+ "means": "If you or your child are learning the violin, this is one paid app for tuning, intonation practice and a metronome instead of three.",
+ "todo": "Search ksViolin on the App Store; it needs iOS 18 or later and works without an internet connection.",
+ "apps": [
+  "ksViolin"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/ksviolin/id6826891860"
+  }
+ ],
+ "item": 256489,
+ "idea": "request",
+ "traction": 0,
+ "thumb_words": "$1 VIOLIN TUNER THAT COACHES YOU"
+}

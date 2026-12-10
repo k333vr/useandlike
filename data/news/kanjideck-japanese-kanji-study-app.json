@@ -3,15 +3,15 @@
  "date": "2026-12-09",
  "added": "2026-12-10",
  "checked": "2026-12-10",
- "tag": "Quick",
+ "tag": "New app",
  "topic": "Education",
- "head": "Kanjideck app brings all 2,136 Joyo kanji cards to iPhone",
- "dek": "Kanjideck Official ($19.99, by Rodrigo Mesquita, out 9 December) has study cards for all 2,136 Joyo kanji with spaced-repetition reviews, works offline and has no ads or subscription; it was #76 among paid Education apps on the US App Store that day.",
+ "head": "Kanjideck kanji study app for iPhone covers all 2,136 Joyo kanji",
+ "dek": "Kanjideck Official ($19.99, iPhone and iPad) has a study card for each of the 2,136 Joyo kanji, from JLPT N5 to N1, with example sentences, readings, colour-coded radicals and word origins, and schedules reviews with FSRS spaced repetition. It came out on 9 December and was #76 among paid Education apps on the US App Store that day.",
  "apps": [
   "Kanjideck"
  ],
  "item": 264854,
- "idea": "newcomer",
+ "idea": "request",
  "traction": 0,
  "sources": [
   {
@@ -19,5 +19,9 @@
    "url": "https://apps.apple.com/us/app/kanjideck-official/id6810836597"
   }
  ],
- "quick": true
+ "details": "Rodrigo Mesquita makes the app, and you can also order the printed Kanjideck cards in it with Apple Pay. Cards come in an order where no kanji shows up before its parts, and example sentences only use kanji you've already seen. You pick how many new cards a day, and there are streaks, statistics per JLPT level, a dictionary to search, audio for readings and a practice mode that doesn't change your reviews. It works offline, syncs across devices and has no ads, subscription or login.",
+ "where": "iPhone and iPad with iOS 26 or later, App Store; $19.99 once, no in-app purchases listed",
+ "means": "If you're learning Japanese and don't want another subscription, this is a one-time price for a full kanji course that works like Anki-style flashcards.",
+ "todo": "Check that your iPhone or iPad runs iOS 26 before you buy; set a small number of new cards a day at the start and let the reviews build up.",
+ "thumb_words": "ALL 2,136 KANJI IN ONE APP"
 }

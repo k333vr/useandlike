@@ -1,0 +1,27 @@
+{
+ "slug": "quickbooks-support-scam-hidden-user",
+ "date": "2026-12-08",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "QuickBooks support scam hides an attacker's user in your account",
+ "dek": "Security firm Huntress says a caller posing as QuickBooks support got a small business owner to open a remote session, then added a hidden Chrome extension that kept the attacker's own user out of sight in QuickBooks Online.",
+ "details": "The fake extension, 'QB Premium Help', hid the attacker's account on the Manage Users and Accountants pages. A fake 'subscription expired' app took a renewal payment by card, and a fake scan claimed company files were damaged. Because the extra user lives in QuickBooks Online itself, wiping the computer, resetting passwords or removing the extension doesn't remove it. Huntress dealt with the case on 17 November and published it on 8 December.",
+ "where": "QuickBooks Online users; reported by Huntress on 8 December",
+ "means": "If someone claiming to be QuickBooks support ever had remote access to your computer, a stranger may still be able to see and change your books.",
+ "todo": "From a different, trusted device, open Manage Users and Accountants in QuickBooks Online and remove anyone you don't know. Check vendor bank details, payees and payroll direct deposit for changes. Remove Chrome extensions you didn't install. Intuit support won't ask you to install remote access software with a PIN read over the phone.",
+ "apps": [
+  "QuickBooks"
+ ],
+ "sources": [
+  {
+   "name": "Huntress",
+   "url": "https://www.huntress.com/blog/quickbooks-tech-support-scam"
+  }
+ ],
+ "item": 264668,
+ "idea": "request",
+ "traction": 15,
+ "thumb_words": "QUICKBOOKS SCAM HIDES A USER",
+ "added": "2026-12-10",
+ "checked": "2026-12-10"
+}

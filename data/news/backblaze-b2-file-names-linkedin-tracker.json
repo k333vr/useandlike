@@ -1,0 +1,24 @@
+{
+ "slug": "backblaze-b2-file-names-linkedin-tracker",
+ "date": "2026-12-09",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Privacy",
+ "tag": "Quick",
+ "head": "Backblaze B2 web interface sent file names to LinkedIn",
+ "dek": "A researcher found that clicking a file in Backblaze's B2 Cloud Storage web interface sent its name and folder path to LinkedIn's tracker, even with optional cookies rejected; the LinkedIn tracker is gone in later tests, a HubSpot one remained, and the Computer Backup service wasn't affected.",
+ "apps": [
+  "Backblaze"
+ ],
+ "category": "Cloud Storage",
+ "sources": [
+  {
+   "name": "All About Cookies",
+   "url": "https://allaboutcookies.org/backblaze-files-sent-to-linkedin"
+  }
+ ],
+ "item": 262692,
+ "idea": "news",
+ "traction": 21,
+ "quick": true
+}

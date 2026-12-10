@@ -1,0 +1,36 @@
+{
+ "slug": "microsoft-authenticator-android-backup-google-one",
+ "date": "2026-12-07",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Security",
+ "tag": "Heads-up",
+ "head": "Microsoft Authenticator backup on Android moves to Google One in January",
+ "dek": "From January 2027, Microsoft Authenticator on Android stops backing up your codes to a personal Microsoft account; you turn on the backup in Google One instead. iPhone users keep backing up through iCloud.",
+ "details": "Microsoft's support page says you will need to enable \"Microsoft Authenticator\" in Google One backup, but gives no exact day in January. Netzwelt reports that the Google One backup needs a screen lock and a personal Google account, and that the app in an Android work profile is left out. Microsoft hasn't said what happens to backups already stored in a Microsoft account. Work or school account codes aren't backed up either way.",
+ "where": "Android, worldwide, from January 2027",
+ "means": "If you use Microsoft Authenticator on an Android phone and change or lose your phone after the switch, your codes come back only if the Google One backup is on.",
+ "todo": "Check that cloud backup is on in the app today and keep your current backup until Microsoft says more. Set a screen lock on your phone, decide which Google account to use, and keep recovery codes for important accounts somewhere other than the phone. Once the option shows up, turn on Microsoft Authenticator in Google One backup.",
+ "apps": [
+  "Microsoft Authenticator",
+  "Google One"
+ ],
+ "sources": [
+  {
+   "name": "Microsoft Support",
+   "url": "https://support.microsoft.com/account-billing/back-up-your-accounts-in-microsoft-authenticator-bb939936-7a8d-4e88-bc43-49bc1a700a40"
+  },
+  {
+   "name": "9to5Google",
+   "url": "https://www.9to5google.com/2026/11/03/microsoft-authenticator-google-one-backup-change/"
+  },
+  {
+   "name": "Netzwelt",
+   "url": "https://www.netzwelt.de/news/260295-microsoft-authenticator-app-android-nutzt-muss-januar-handgriff.html"
+  }
+ ],
+ "thumb_words": "AUTHENTICATOR BACKUP MOVES TO GOOGLE ONE",
+ "item": 255337,
+ "idea": "request",
+ "traction": 15
+}

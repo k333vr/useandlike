@@ -2,8 +2,8 @@
  "slug": "trove-career-visibility-report-ai",
  "date": "2026-12-09",
  "topic": "AI",
- "head": "Trove's free report shows what AI assistants say about you",
- "dek": "Trove's Career Visibility Report asks for your email and LinkedIn profile, has an AI with web search answer ten questions about you, and gives a score with a fix for each unanswered question.",
+ "head": "What AI knows about you: Trove's free report checks",
+ "dek": "Trove's free Career Visibility Report shows what an AI assistant with web search says about your work: it asks ten questions about you and scores how many it could answer. It launched on Product Hunt this week.",
  "apps": [
   "Trove"
  ],
@@ -14,10 +14,14 @@
   }
  ],
  "item": 258391,
- "idea": "newcomer",
+ "idea": "request",
  "traction": 0,
  "added": "2026-12-10",
  "checked": "2026-12-10",
- "tag": "Quick",
- "quick": true
+ "tag": "New app",
+ "details": "You give your email address and your LinkedIn profile. The report lists the sources the AI read and a suggested fix for each question it couldn't answer; a maker says reports re-run every month. The fixes point back to Trove, a professional network where collaborators confirm each other's work, though you can link other content. The makers say work under NDA isn't fully supported yet.",
+ "where": "Web, free; needs an email address and a LinkedIn profile",
+ "means": "If you're job hunting, more recruiters may ask an AI about you, and this shows what it finds and what's missing.",
+ "todo": "Try the report if you're fine sharing your email and LinkedIn with Trove; the gaps it names tell you what to add to your public profiles.",
+ "thumb_words": "WHAT DOES AI SAY ABOUT YOU?"
 }

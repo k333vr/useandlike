@@ -2,22 +2,30 @@
  "slug": "restup-sleep-app-new-zealand",
  "date": "2026-12-09",
  "added": "2026-12-09",
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "topic": "Health",
- "tag": "Quick",
- "head": "RestUp sleep and readiness app launches in New Zealand on iPhone and Android",
- "dek": "RestUp gives a daily readiness score and sleep details from an Apple Watch or Health Connect devices such as Fitbit, Garmin and Oura, with no account and calculations on the phone. It's free in New Zealand, with an optional RestUp Plus subscription and a seven-day trial.",
- "quick": true,
+ "tag": "New app",
+ "head": "RestUp sleep app launches in New Zealand for iPhone and Android",
+ "dek": "RestUp, a sleep and recovery app, launched in New Zealand on 9 December on the App Store and Google Play. Each morning it gives a readiness score from 0 to 100 and a short plain sentence on whether to push or take it easy.",
  "apps": [
   "RestUp"
  ],
  "item": 254385,
- "idea": "newcomer",
+ "idea": "request",
  "traction": 0,
  "sources": [
   {
    "name": "FutureFive",
    "url": "https://futurefive.co.nz/story/restup-launches-cross-platform-sleep-app-in-new-zealand"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/restup-sleep-recovery-tracker/id6792340272"
   }
- ]
+ ],
+ "details": "On iPhone it reads data from an Apple Watch; on Android it works with watches, bands and rings that sync with Health Connect, such as Samsung Galaxy, Google Pixel, Fitbit, Garmin and Oura. The app is free with the morning score, sleep summary, widgets and the Apple Watch app; RestUp Plus adds more with a seven-day free trial, and on iPhone it's also sold as a one-time purchase. No account is needed, and the maker says health data isn't sent to a RestUp server. It's made by Aman Priyadarshi, comes in eight languages, and the iPhone version is also listed on the US App Store.",
+ "where": "New Zealand on iPhone and Android; iPhone version also in the US App Store; free, optional RestUp Plus",
+ "means": "If you already wear a watch or ring to bed, RestUp turns that data into one score and a short summary each morning, without making an account.",
+ "todo": "Try the free version first and check the RestUp Plus price in your app store before the seven-day trial ends.",
+ "thumb_words": "RESTUP: SLEEP SCORE WITHOUT AN ACCOUNT"
 }

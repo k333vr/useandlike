@@ -3,15 +3,15 @@
  "date": "2026-12-09",
  "added": "2026-12-10",
  "checked": "2026-12-10",
- "tag": "Quick",
+ "tag": "New app",
  "topic": "Travel",
- "head": "My Award Programs keeps hotel and airline loyalty numbers in one app",
- "dek": "My Award Programs ($0.99, by James Adams) is a manual tracker for hotel loyalty and frequent flyer memberships, tiers, points and miles, stored on the device with no login; it was #46 among paid Travel apps on the US App Store on 9 December.",
+ "head": "My Award Programs: a loyalty program tracker app for points and miles",
+ "dek": "My Award Programs is a 99-cent iPhone app that keeps your hotel loyalty and frequent flyer memberships in one place: numbers, tiers, points, miles, stays and flights. It was #46 among paid Travel apps on the US App Store on 9 December.",
  "apps": [
   "My Award Programs"
  ],
  "item": 264842,
- "idea": "newcomer",
+ "idea": "request",
  "traction": 0,
  "sources": [
   {
@@ -19,5 +19,9 @@
    "url": "https://apps.apple.com/us/app/my-award-programs/id6828647147"
   }
  ],
- "quick": true
+ "details": "You type the balances in yourself: it doesn't connect to the airlines or hotels, book travel or redeem rewards, and needs no account or loyalty login. The home screen totals hotel points, airline miles and the year's nights and flights, and there are 37 badges. The maker, James Adams, says it collects no data; version 1.0 came out on 14 November. No in-app purchases are listed and Family Sharing covers up to six people.",
+ "where": "iPhone, iPad (iOS 17 or later) and Apple silicon Macs; 99 cents",
+ "means": "If your loyalty numbers live in a pile of airline and hotel apps, this keeps them on one screen, but you have to update the points by hand.",
+ "todo": "Search My Award Programs on the App Store; after each trip, update your points and miles from the airline's or hotel's own app.",
+ "thumb_words": "ALL YOUR POINTS AND MILES IN ONE APP"
 }

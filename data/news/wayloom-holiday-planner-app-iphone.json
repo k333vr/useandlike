@@ -1,0 +1,28 @@
+{
+ "slug": "wayloom-holiday-planner-app-iphone",
+ "date": "2026-12-09",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "Travel",
+ "tag": "New app",
+ "category": "Travel",
+ "head": "Wayloom holiday planner app turns booking emails into a trip plan",
+ "dek": "Wayloom ($0.99, iPhone) reads booking emails, PDF tickets, Wallet passes, calendar files and screenshots on the phone and sorts them into one plan per trip: flights, hotels, parking, car hire, restaurants, activities and transfers. It was #45 among paid Travel apps on the US App Store on 9 December.",
+ "details": "Ciaran Burkett made the app; it came out on 9 November, and version 1.1 on 24 November added travellers from Contacts with their nationality and a visa guide that says whether each person may need a visa or an online travel authorisation (a guide only, to check with official sources). It shows daily weather from Apple Weather, sets reminders and can sync trips to a separate Wayloom calendar. There's no account and no Wayloom server: data stays on the iPhone and in your iCloud. It reads common booking layouts in English, German, French, Spanish, Italian, Portuguese and Dutch.",
+ "where": "iPhone, iOS 17 or later, App Store; $0.99, no in-app purchases listed",
+ "means": "If your trip details are spread across emails, PDFs and Wallet, this puts them in one timeline without typing them in, and it doesn't need an account.",
+ "todo": "Before a trip, share a booking email or ticket to Wayloom and check what it sorted; always confirm visa rules with the official government site.",
+ "apps": [
+  "Wayloom"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/wayloom-holiday-planner/id6831969382"
+  }
+ ],
+ "item": 264841,
+ "idea": "request",
+ "traction": 0,
+ "thumb_words": "WAYLOOM: TRIP PLAN FROM YOUR EMAILS"
+}

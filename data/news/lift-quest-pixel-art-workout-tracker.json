@@ -3,15 +3,15 @@
  "date": "2026-12-09",
  "added": "2026-12-10",
  "checked": "2026-12-10",
- "tag": "Quick",
+ "tag": "New app",
  "topic": "Health",
- "head": "Lift Quest turns logged gym sets into a pixel-art game",
- "dek": "Lift Quest Workout Tracker ($0.99, by Jack Baker) gives you XP and new gear for every set you log, with 100+ exercises, routines and a rest timer; it was #75 among paid Health & Fitness apps on the US App Store on 9 December.",
+ "head": "Lift Quest: workout tracker app that plays like a pixel-art game",
+ "dek": "Lift Quest Workout Tracker, a $0.99 iPhone app by Jack Baker, turns every set you log at the gym into XP, levels and new items for your own pixel-art gym. It was #75 among paid Health & Fitness apps on the US App Store on 9 December.",
  "apps": [
   "Lift Quest"
  ],
  "item": 264838,
- "idea": "newcomer",
+ "idea": "request",
  "traction": 0,
  "sources": [
   {
@@ -19,5 +19,9 @@
    "url": "https://apps.apple.com/us/app/lift-quest-workout-tracker/id6824799454"
   }
  ],
- "quick": true
+ "details": "It has 100+ exercises (you can add your own), timed holds and cardio, kilos or pounds, a plate calculator, a rest timer and routines. You get quests, 42 badges, a weekly goal of three workouts and ranks from Rookie to Legend, plus 200+ items to place in your gym. It's a one-time purchase with no subscription, ads or account, and your data stays on your phone and works offline. It came out on 6 November and needs iOS 15 or later.",
+ "where": "iPhone and iPad, App Store, $0.99",
+ "means": "If logging workouts feels like filling in a spreadsheet, this app makes it a game. You pay once, and nothing goes to a server.",
+ "todo": "Search 'Lift Quest Workout Tracker' on the App Store. Save a backup file in the app now and then, since everything stays on your phone.",
+ "thumb_words": "LIFT QUEST: GYM LOG AS A GAME"
 }

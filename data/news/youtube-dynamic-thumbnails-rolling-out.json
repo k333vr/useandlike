@@ -3,15 +3,15 @@
  "date": "2026-12-09",
  "added": "2026-12-10",
  "checked": "2026-12-10",
- "tag": "Quick",
+ "tag": "New feature",
  "topic": "Video",
- "head": "YouTube rolls out thumbnails that change for new viewers and subscribers",
- "dek": "YouTube creators can now upload up to three thumbnails for one video in YouTube Studio, and YouTube shows each audience group the one that works for it, so new viewers and subscribers may see different covers.",
+ "head": "YouTube dynamic thumbnails roll out: different covers for new viewers",
+ "dek": "YouTube creators can now upload up to three thumbnails for one video in YouTube Studio, and YouTube shows each viewer group the one that works for it, so new viewers and longtime subscribers may see different covers. YouTube CEO Neal Mohan said on X that the feature is rolling out.",
  "apps": [
   "YouTube"
  ],
  "item": 262679,
- "idea": "news",
+ "idea": "request",
  "traction": 0,
  "sources": [
   {
@@ -19,5 +19,9 @@
    "url": "https://www.androidheadlines.com/2026/12/youtube-dynamic-thumbnails-rollout-creators.html"
   }
  ],
- "quick": true
+ "details": "YouTube first showed dynamic thumbnails at its Made on YouTube event in September. The older thumbnail test picked one winner for everyone; this one matches covers to groups, such as first-time viewers and loyal subscribers, by how they respond. YouTube hasn't said which channels get it first or in which countries. Two people may see different covers for the same video on their home feeds.",
+ "where": "YouTube Studio, rolling out to creators now; no list of countries or channel sizes",
+ "means": "If you make videos, you no longer need one cover that suits everyone: you can make a bolder one for new viewers and a plainer one for your regular audience. As a viewer, the cover you see may not be the one a friend sees.",
+ "todo": "Creators: look for the option to add more thumbnails when you upload in YouTube Studio; if it isn't there yet, it's still rolling out.",
+ "thumb_words": "YOUTUBE: 3 THUMBNAILS PER VIDEO"
 }

@@ -1,0 +1,23 @@
+{
+ "slug": "vphone-windows-ios-27-emulator",
+ "date": "2026-12-08",
+ "topic": "Apple",
+ "head": "Open-source vphone-windows runs iOS 27 on a Windows PC",
+ "dek": "vphone-windows, an early open-source project, emulates an iPhone with iOS 27 on Windows PCs with Intel or AMD chips, showing the Home Screen, Settings and Safari; the App Store, Apple ID sign-in and iMessage are unlikely to work, and its maker calls it slow and barely tested.",
+ "apps": [
+  "iOS"
+ ],
+ "sources": [
+  {
+   "name": "TechRadar",
+   "url": "https://www.techradar.com/pro/open-source-project-lets-you-run-ios-on-windows-without-any-apple-hardware"
+  }
+ ],
+ "item": 255111,
+ "idea": "request",
+ "traction": 0,
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "tag": "Quick",
+ "quick": true
+}

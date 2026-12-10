@@ -1,0 +1,30 @@
+{
+ "slug": "supernori-family-ai-agent-launch",
+ "date": "2026-12-08",
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Nori family AI app adds SuperNori, an agent that plans and books",
+ "dek": "Nori's family AI agent SuperNori launched on 8 December: it plans meals, sends shopping lists to apps like Instacart, places phone calls and turns photos of documents into calendar events and tasks. It costs $59.99 a year.",
+ "details": "Owners of the Nori Family Hub, a 15.6-inch smart screen, got it first and can also use it in the Nori app the same day; people with only the app get it next month. It can buy things after you approve, has its own cloud browser and email address, and can control smart home lights and thermostats. Nori's shared calendar, tasks and meal planning stay free; add-on packages with extras like AI phone calls and the AI browser cost $6.79 a month. Nori, a San Francisco startup, uses AI models from OpenAI and Google.",
+ "where": "Nori Family Hub owners now (also in the app); iPhone, Android and web app users next month; $59.99 a year",
+ "means": "If your family already runs its calendar and groceries in Nori, an agent can now take on some of the errands, but most of it costs extra.",
+ "todo": "The free plan's calendar, tasks and meal planning are enough to try Nori; decide on the $59.99 yearly plan once SuperNori reaches the app for everyone next month.",
+ "apps": [
+  "Nori"
+ ],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+  }
+ ],
+ "item": 255923,
+ "items": [
+  264271
+ ],
+ "idea": "request",
+ "traction": 0,
+ "thumb_words": "NORI'S AI AGENT RUNS FAMILY ERRANDS"
+}

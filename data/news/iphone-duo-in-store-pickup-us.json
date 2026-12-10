@@ -4,20 +4,24 @@
  "added": "2026-12-10",
  "checked": "2026-12-10",
  "topic": "Apple",
- "tag": "Quick",
- "quick": true,
- "head": "iPhone Duo now in stock for pickup at most US Apple Stores",
- "dek": "On 9 December, 266 of 269 tracked US Apple Stores listed at least one iPhone Duo model for pickup, mostly in Star White; online orders show delivery around 22 December. Prices start at $1,999.",
+ "tag": "Update",
+ "head": "iPhone Duo pickup in store now possible at most US Apple Stores",
+ "dek": "On the morning of 9 December, 266 of 269 US Apple Stores tracked by PickupChecker listed at least one iPhone Duo model for pickup. Online orders were showing delivery around 22 December.",
  "apps": [
   "iPhone Duo"
  ],
  "item": 261464,
- "idea": "news",
+ "idea": "request",
  "traction": 0,
  "sources": [
   {
    "name": "9to5Mac",
    "url": "https://9to5mac.com/2026/12/09/iphone-duo-now-available-for-pickup-at-nearly-every-us-apple-store/"
   }
- ]
+ ],
+ "details": "Star White is the easier color to find: the 256GB and 512GB models were listed at 241 and 245 stores, against 32 and 45 stores for Night Sky. The iPhone Duo starts at $1,999 for 256GB in the US. Apple announced it on 9 September and sales began on 23 October. Stock changes during the day, so the numbers are a snapshot.",
+ "where": "US Apple Stores, from 9 December",
+ "means": "If you want an iPhone Duo before the holidays, picking it up in a store may be quicker than waiting for a delivery, especially in Star White.",
+ "todo": "Check pickup at the Apple Stores near you before you go, and pick another color or storage size if your first choice isn't there.",
+ "thumb_words": "IPHONE DUO NOW IN STORES"
 }

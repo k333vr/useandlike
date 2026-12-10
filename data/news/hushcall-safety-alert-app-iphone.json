@@ -1,0 +1,27 @@
+{
+ "slug": "hushcall-safety-alert-app-iphone",
+ "date": "2026-12-08",
+ "topic": "Safety",
+ "head": "HushCall safety app calls trusted contacts with live audio and location",
+ "dek": "HushCall (free on iPhone, by Atkins Media) starts an alert after a five-second countdown, then calls and texts the contacts you picked with a live map link and streams your microphone into the call; it doesn't contact 911 or other emergency services.",
+ "apps": [
+  "HushCall"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/hushcall-silence-is-survival/id6773940537"
+  },
+  {
+   "name": "ACCESS Newswire (via Hawaii Telegraph)",
+   "url": "https://www.hawaiitelegraph.com/news/279490769/new-ios-safety-app-hushcalltm-connects-users-to-trusted-contacts-with-one-tap-live-audio-and-location-tracking"
+  }
+ ],
+ "item": 252788,
+ "idea": "request",
+ "traction": 0,
+ "added": "2026-12-10",
+ "checked": "2026-12-10",
+ "tag": "Quick",
+ "quick": true
+}

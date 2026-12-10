@@ -117,7 +117,7 @@
   "id": 6838387275,
   "store_name": "Able2Control",
   "developer": "john Watson",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/0f/91/160f9101-6250-15a3-436c-c01517e3508a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/95/5c/63955c31-1d73-593a-ed82-279d3ab99ec2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Acorns": {
@@ -272,9 +272,8 @@
   "id": 440676901,
   "store_name": "Agoda: Cheap Flights & Hotels",
   "developer": "Agoda.com",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/17/38/c7173854-7deb-d41f-d556-151ed3c6181d/AppIcon-0-0-1x_U007epad-0-1-0-0-0-GLES2_U002c0-85-220.png/512x512bb.jpg",
-  "note": "picked automatically: check it",
-  "tngg_skip": 14
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/73/5a/0c735a85-2049-1065-8f5d-4e54308dd016/AppIcon-0-0-1x_U007epad-0-1-0-0-0-GLES2_U002c0-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
  },
  "Aguacero": {
   "source": "appstore",
@@ -974,6 +973,17 @@
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/2b/0b/2a2b0b73-ca05-44d0-845c-36a763af9a92/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
+ "Backblaze": {
+  "source": "appstore",
+  "file": "img/apps/backblaze.webp",
+  "color": "#e6333c",
+  "v": "3dbb9a85",
+  "id": 628638330,
+  "store_name": "Backblaze",
+  "developer": "Backblaze",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/93/f9/ab93f9af-003a-b72b-a43d-874196e4cc5a/AppIcon-0-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
  "Backglow": {
   "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
  },
@@ -1148,7 +1158,7 @@
   "id": 6502916028,
   "store_name": "Bible Loop",
   "developer": "Life.Church",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/18/c2/3218c2c7-f16c-ac2d-e3be-1135a3f2392c/loop-icon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/9b/ad/7d9bad00-598a-105e-bc50-9ab8b534f388/loop-icon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Biblio Times": {
@@ -1159,7 +1169,7 @@
   "id": 6820293984,
   "store_name": "Biblio Times: RSS Newspaper",
   "developer": "groov creator limited",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/2b/7f/002b7f8e-2903-72c3-1e4c-95ffcf41c2f5/Times-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/c9/6d/1ac96dee-861e-5594-b64b-4b9852b4117d/Times-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Billable Timer: Time Tracker": {
@@ -1286,7 +1296,7 @@
   "id": 367003839,
   "store_name": "Booking.com: Hotels & Travel",
   "developer": "Booking.com",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/95/fe/6e95fed8-088a-f3b0-1261-683f30b080d3/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/30/00/1c30000f-c9f4-66d8-241f-64f34a2c8c5c/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Boost Mobile": {
@@ -1533,7 +1543,7 @@
   "id": 6835532175,
   "store_name": "Capture. Focus. Reset.",
   "developer": "Peaceful Sea Productions",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/64/56/7d645664-aca9-df6e-f5bf-0e3057fb8359/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/90/51/05905142-f9c4-6c70-2ec1-e4d2fcaf5295/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Card Vault: Keepsake Cards": {
@@ -1613,7 +1623,7 @@
   "id": 6826450577,
   "store_name": "ChangeLens Earth",
   "developer": "MARSHALL TYLER FRITH",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/ff/b4/9bffb4ef-1cb7-6f85-53e5-bf63f9b38ad2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/07/6b/d1076b2d-dd67-7a5d-d00f-550afcd0bc7a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Channel Launcher": {
@@ -1660,7 +1670,7 @@
   "id": 6448311069,
   "store_name": "ChatGPT",
   "developer": "OpenAI OpCo, LLC",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/e5/17/d1e517d9-869a-532a-a907-c8e70b0c19fd/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/4d/88/d74d884b-081c-4959-2e9b-8326b767f03b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
  },
  "Cheiron": {
   "source": "appstore",
@@ -2149,7 +2159,7 @@
   "id": 6808613358,
   "store_name": "Cue: Your Personal AI Agent",
   "developer": "BUTTERFLY EFFECT PTE. LTD.",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/f1/e7/0ff1e71e-434e-70f0-8119-ae080c0883e0/IconManusAgents-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/3c/4a/db3c4a75-2058-c78a-3f81-1ed8472f9a0b/IconManusAgents-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Cuff": {
@@ -2513,7 +2523,7 @@
   "id": 1548832265,
   "store_name": "DistroKid",
   "developer": "DistroKid Holdings, LLC",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/f8/c7/0ef8c7fa-f290-87b7-d97c-02385b17f68a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/d3/ac/8ad3ac1a-eb2d-926f-fd1e-356f0b329bb3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Ditto": {
@@ -3167,7 +3177,7 @@
   "id": 6822738484,
   "store_name": "Face Witness",
   "developer": "Denis Michkarev",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/84/7c/af847c06-9300-6c1d-f88a-3fd4c77d77f6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/cd/bd/46cdbd14-2857-221d-27ed-3300416aea4a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Facebook": {
@@ -3318,7 +3328,7 @@
   "id": 6832405958,
   "store_name": "Fingertip Instruments",
   "developer": "竞元 黎",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/83/ac/1c83ac70-6f37-8fe5-2197-086324e7d081/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/65/70/d06570b1-bc13-ae93-9f46-2a6efddf1950/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Fireflies": {
@@ -4481,7 +4491,7 @@
   "id": 462638897,
   "store_name": "Google Health (Fitbit)",
   "developer": "Google",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/68/5f/f3685f27-c1e5-8c38-2ee4-18ca8761adb1/google_health_ios-0-0-1x_U007ephone-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/3f/e0/903fe067-133c-afa7-8bbf-347887d838fe/google_health_ios-0-0-1x_U007ephone-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Google Home": {
@@ -4555,7 +4565,8 @@
   "store_name": "Google Play Books & Audiobooks",
   "developer": "Google",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/05/ed/bc05ed98-9134-d3d0-12b6-d4a75fd25ddb/PlayBooksApp-0-0-1x_U007epad-0-0-0-1-0-0-0-0-0-85-220.png/512x512bb.jpg",
-  "note": "picked automatically: check it"
+  "note": "picked automatically: check it",
+  "tngg_skip": 98
  },
  "Google Search": {
   "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
@@ -4679,7 +4690,7 @@
   "id": 319881193,
   "store_name": "Grindr - Gay Dating & Chat",
   "developer": "Grindr LLC",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/29/2f/ac292f0d-478e-d0dc-6de5-b949b7730fd9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/74/64/ca7464f7-c593-6abb-6974-0ee4285c976e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Grok": {
@@ -4699,7 +4710,7 @@
   "id": 6840731194,
   "store_name": "Groundlore: Plants & Gardening",
   "developer": "Girish Kumar Krishnan",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/78/30/f67830d3-9dfe-8688-095f-f5dc81c3d36b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/8e/cb/b98ecb1d-bbdf-fe01-95ad-96a4f097b2d0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "GTA 6": {
@@ -5102,7 +5113,7 @@
   "id": 6825160013,
   "store_name": "HiWall: DIY Wallpaper Maker",
   "developer": "Bich Ngoc Tran",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/c7/2f/8fc72f60-5ebb-de74-775b-7756f12c0fa5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/1f/1a/951f1a8f-6413-bda2-cd6e-1fe3f1c8dbe1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "HMD": {
@@ -5231,6 +5242,9 @@
   "developer": "Mary Andreolli",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/30/b9/f730b989-0c84-795a-fe67-ca103f8fd110/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
+ },
+ "HushCall": {
+  "note": "left as a letter: the closest App Store app, HushCall™: Silent Rescue App by Atkins Media, LLC, may be another app. Pick one here if you know the right one"
  },
  "HyTime": {
   "source": "appstore",
@@ -5511,7 +5525,7 @@
   "id": 6841396712,
   "store_name": "ipodME | Offline Music Player",
   "developer": "Ecologicalm UAB",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/99/be/7399bed0-f8dc-8ddd-8488-c02908971be0/ipodME-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/87/b8/d287b8ee-b86c-2cd7-db33-3183bc53a658/ipodME-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "ipodME | Offline Music Player": {
@@ -5522,7 +5536,7 @@
   "id": 6841396712,
   "store_name": "ipodME | Offline Music Player",
   "developer": "Ecologicalm UAB",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/99/be/7399bed0-f8dc-8ddd-8488-c02908971be0/ipodME-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/87/b8/d287b8ee-b86c-2cd7-db33-3183bc53a658/ipodME-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "IronFox": {
@@ -5937,6 +5951,17 @@
   "store_name": "Krona Sunlight: Weather Ring",
   "developer": "Krona Werke",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/f2/25/04f2251e-fc20-89a5-81f8-a132441d7d41/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
+ "ksViolin": {
+  "source": "appstore",
+  "file": "img/apps/ksviolin.webp",
+  "color": "#353d64",
+  "v": "4c8e2230",
+  "id": 6826891860,
+  "store_name": "ksViolin",
+  "developer": "Christophe Calmejane",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/51/27/3b51277a-d831-01d9-1445-b713933df46e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "LAB Cam Pro": {
@@ -6707,7 +6732,7 @@
   "id": 6831978428,
   "store_name": "MeroMusic",
   "developer": "MERIC KARACA",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/aa/9e/26aa9ed9-0986-6747-16bf-4e8acc99db44/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/c7/68/e5c76884-3d00-0a4c-1d01-b079c80417f3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Meshy": {
@@ -6727,7 +6752,7 @@
   "id": 6761040759,
   "store_name": "Meshy AI: 3D Print Model Maker",
   "developer": "Meshy LLC",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/33/15/f13315da-1b51-f39c-93e8-afff7bac2885/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/9f/3c/ae9f3c0b-da2a-5096-6412-0ca45fbaa5fe/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "MeshyNet": {
@@ -6829,6 +6854,15 @@
   "store_name": "Microsoft Copilot",
   "developer": "Microsoft Corporation",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/ac/7e/aeac7ea8-dbb1-0017-41c6-41e301c59fe0/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
+ },
+ "Microsoft Authenticator": {
+  "source": "thumbnails",
+  "file": "img/apps/microsoft-authenticator.webp",
+  "color": "#0A68B7",
+  "v": "88efde17",
+  "tngg": 169,
+  "store_name": "Microsoft Authenticator",
+  "hash": "d807b3dc49eb"
  },
  "Microsoft Copilot": {
   "source": "thumbnails",
@@ -6942,7 +6976,7 @@
   "id": 512571708,
   "store_name": "Miles & More",
   "developer": "Miles & More GmbH",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/2b/97/992b9723-2aa8-0f34-ff9d-09700f612156/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/89/79/9689795c-addf-c01c-4a04-4063e6ea8f72/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Miles: Running Pet": {
@@ -7219,6 +7253,17 @@
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/f3/57/c5f357fa-8301-fc1e-83f3-e5cc2b28d566/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
+ "My Disney Experience": {
+  "source": "appstore",
+  "file": "img/apps/my-disney-experience.webp",
+  "color": "#2b8dc2",
+  "v": "e1918e26",
+  "id": 547436543,
+  "store_name": "My Disney Experience",
+  "developer": "Disney",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/6c/3e/276c3ec0-a2d9-0843-7d39-c6958df811fb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
  "MyFlow: Endless Music": {
   "source": "appstore",
   "file": "img/apps/myflow-endless-music.webp",
@@ -7415,6 +7460,17 @@
   "tngg": 108,
   "store_name": "NordVPN",
   "hash": "37180d18033b"
+ },
+ "Nori": {
+  "source": "appstore",
+  "file": "img/apps/nori.webp",
+  "color": "#ee972b",
+  "v": "35805c71",
+  "id": 6753757891,
+  "store_name": "Nori - Family AI",
+  "developer": "Domus Next Inc.",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/a1/12/e8a1128c-14e0-578d-8902-10766c18401b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
  },
  "Northwoods Trail Tracker": {
   "source": "appstore",
@@ -7754,7 +7810,7 @@
   "id": 6835879593,
   "store_name": "Open the Word: Bible Study",
   "developer": "DONIVAN MICHAEL CARTER",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/d4/5a/a4d45a53-98d7-b7f6-d7f3-5fc5ade826b6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/f9/6c/acf96cc5-051e-f277-e953-fa3334ee861d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Opera": {
@@ -8791,6 +8847,9 @@
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/29/51/6e295192-aedb-2563-24e9-7c5d6cac84a2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
+ "QuickBooks": {
+  "note": "left as a letter: the closest App Store app, QuickBooks Workforce by Intuit Inc., may be another app. Pick one here if you know the right one"
+ },
  "Qwen": {
   "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
  },
@@ -8802,7 +8861,7 @@
   "id": 6833652881,
   "store_name": "RaceCut: Song to Video",
   "developer": "3rd Era",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/69/48/ee6948db-bfda-3c93-9e8d-ff12c6f6fad1/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/ee/32/62ee3201-047c-4964-2893-918dd27c688c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Radarvar": {
@@ -9119,19 +9178,11 @@
   "id": 932493382,
   "store_name": "Revolut: send, spend, and save",
   "developer": "Revolut Ltd",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/4a/8b/f34a8b33-934e-54da-0632-b5dc51fdb231/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/dc/b5/30dcb54e-9a38-09f2-4f8b-bef82a04e1a3/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "reVRide Bike Sounds": {
-  "source": "appstore",
-  "file": "img/apps/revride-bike-sounds.webp",
-  "color": "#133b86",
-  "v": "60706c70",
-  "id": 6830442111,
-  "store_name": "reVRide Bike Sounds",
-  "developer": "Frank Karas",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/d2/39/a4d239f9-67c9-cc14-a911-77339cf9d2be/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/512x512bb.jpg",
-  "note": "picked automatically: check it"
+  "note": "no App Store match: pick one in the Studio's Icons tab, or keep the letter"
  },
  "Ring": {
   "source": "appstore",
@@ -9363,7 +9414,7 @@
   "id": 6749600204,
   "store_name": "Rythm Health",
   "developer": "Rythm Health, Inc.",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/06/bd/e406bde5-579a-95d8-30e1-a458743e1900/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/aa/10/73aa108c-ac05-d855-8a52-9996941c8306/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Safari": {
@@ -9619,6 +9670,17 @@
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/bd/2d/63bd2d03-68bd-59b0-c552-2178bf283c47/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
+ "Scout": {
+  "source": "appstore",
+  "file": "img/apps/scout.webp",
+  "color": "#49cbbc",
+  "v": "b858d463",
+  "id": 467816643,
+  "store_name": "Scout: Family Location 360",
+  "developer": "Telenav, Inc.",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/4b/fd/ec4bfdcd-51a7-0890-92c2-30dbefca8e76/AppIcon-0-1x_U007emarketing-0-7-0-85-220-0.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
  "Scout - Pro Film Camera": {
   "source": "appstore",
   "file": "img/apps/scout-pro-film-camera.webp",
@@ -9674,7 +9736,7 @@
   "id": 1663047912,
   "store_name": "Screens 5: VNC Remote Desktop",
   "developer": "Edovia Inc.",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/60/3e/91603e3f-e961-82be-3322-6119984bc163/AppIcon-iOS-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/2b/95/032b95ac-84f0-efae-8cbe-972db4a30aef/AppIcon-iOS-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "SeaStatus": {
@@ -10404,7 +10466,7 @@
   "id": 1537177988,
   "store_name": "Starlink",
   "developer": "SpaceX",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/0f/3b/cb0f3b9c-c057-bd3e-2a26-3b0f8ad4ee0c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/7a/ec/b17aec89-7439-781d-bf22-faeb26d0b3cf/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "SteelTune": {
@@ -10470,7 +10532,7 @@
   "id": 6816432339,
   "store_name": "Stitch Garden: Cross Stitch",
   "developer": "Taras Pavliuchyn",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/9e/b5/d79eb5e8-6465-6da9-f1c0-1ba58b28f827/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/7d/d0/317dd06f-5412-1a48-60b7-c1bc741cde5d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Strava": {
@@ -10577,6 +10639,15 @@
   "developer": "Preset Filters, Inc.",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/38/9d/16389d92-9ede-a2f0-7028-faeb2370e75c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
+ },
+ "Suno": {
+  "source": "thumbnails",
+  "file": "img/apps/suno.webp",
+  "color": "#ee4a2b",
+  "v": "02348f1c",
+  "tngg": 145,
+  "store_name": "Suno",
+  "hash": "a3b028374081"
  },
  "Super 909 Drums": {
   "source": "appstore",
@@ -11012,7 +11083,7 @@
   "id": 6818741282,
   "store_name": "TidyMap - Neighborhood Guide",
   "developer": "Tsung Yueh Tsai",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/fa/56/b1fa56bc-c20b-7b69-e7c0-b3bc90d9d5f1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/b7/d9/10b7d919-d2ce-87db-9442-39f3a198e5aa/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "TidyMap - Neighborhood Guide": {
@@ -11023,7 +11094,7 @@
   "id": 6818741282,
   "store_name": "TidyMap - Neighborhood Guide",
   "developer": "Tsung Yueh Tsai",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/fa/56/b1fa56bc-c20b-7b69-e7c0-b3bc90d9d5f1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/b7/d9/10b7d919-d2ce-87db-9442-39f3a198e5aa/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "TikTok": {
@@ -11099,7 +11170,7 @@
   "id": 6813841355,
   "store_name": "Toastie: grilled cheese game",
   "developer": "Tomasz Szykulski",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/2e/9f/092e9f2a-263c-bd1b-2d82-265bbe2957e7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/0c/31/ff0c3148-2b89-6856-7a89-b9049f868736/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "TONAUT": {
@@ -11249,7 +11320,7 @@
   "id": 6758414678,
   "store_name": "Trove - Rip Sports & TCG Packs",
   "developer": "Trove Inc.​",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/bb/a5/8fbba509-bc0b-f047-2f04-78d872d98d5a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/7d/0e/7e7d0eb8-eb15-af96-b05a-9e61b1afc198/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "TruePrompter": {
@@ -11429,6 +11500,17 @@
   "store_name": "United Airlines",
   "developer": "United Airlines",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/5f/65/585f659e-075c-1971-c1a3-8e0ebbedb5fc/AppIcon-0-0-1x_U007epad-0-10-0-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
+ "Universal Ruler": {
+  "source": "appstore",
+  "file": "img/apps/universal-ruler.webp",
+  "color": "#aa9a6f",
+  "v": "74c47cb4",
+  "id": 6822944259,
+  "store_name": "Universal Ruler — Off-Grid Kit",
+  "developer": "Geoform LLC",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/f2/6f/90f26f93-1416-9d27-db44-1079c7edb562/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "Unscripted": {
@@ -11851,6 +11933,17 @@
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/e5/b1/a4e5b130-8da2-bb94-44c3-88d8f0c33248/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
+ "Wayloom": {
+  "source": "appstore",
+  "file": "img/apps/wayloom.webp",
+  "color": "#2b97ee",
+  "v": "f25b1487",
+  "id": 6831969382,
+  "store_name": "Wayloom: Holiday Planner",
+  "developer": "Ciaran Burkett",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/d9/9d/8fd99d1b-b815-7340-74f9-2b7c88ab38fe/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "note": "picked automatically: check it"
+ },
  "Waymo": {
   "source": "appstore",
   "file": "img/apps/waymo.webp",
@@ -12134,7 +12227,7 @@
   "id": 6761374913,
   "store_name": "WorkBuddy - AI Work Agent",
   "developer": "Tencent Technology (Shanghai) Company Limited",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/0f/b8/c20fb8c9-9279-1479-4d10-6a3aa7445966/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/c5/5b/6ac55b69-6758-2255-99c4-5979cc46253c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "WorkBuddy - AI Work Agent": {
@@ -12145,7 +12238,7 @@
   "id": 6761374913,
   "store_name": "WorkBuddy - AI Work Agent",
   "developer": "Tencent Technology (Shanghai) Company Limited",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/0f/b8/c20fb8c9-9279-1479-4d10-6a3aa7445966/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/c5/5b/6ac55b69-6758-2255-99c4-5979cc46253c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
   "note": "picked automatically: check it"
  },
  "World Tides": {
