@@ -1,0 +1,24 @@
+{
+ "slug": "spotify-device-suggestions-live-updates-code",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Music",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "Spotify may suggest nearby speakers in Android notifications",
+ "dek": "Code in Spotify 9.2.10 for Android, spotted by Android Authority, points to a \"Suggested device\" notification with a Connect button that moves playback, using Android 16's Live Updates. Spotify hasn't announced it, and it may not ship.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-live-updates-device-suggestions-3744901/"
+  }
+ ],
+ "item": 266457,
+ "idea": "news",
+ "traction": 0
+}

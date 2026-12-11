@@ -1,0 +1,25 @@
+{
+ "slug": "android-auto-gemini-waveform-test",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Android Auto tests a waveform instead of your words when you talk to Gemini",
+ "dek": "Some Android Auto screens now show a waveform while you speak to Gemini instead of a live preview of your words, spotted by 9to5Google this week; Google hasn't said who gets it, and it doesn't look like a wide rollout yet.",
+ "apps": [
+  "Android Auto",
+  "Gemini"
+ ],
+ "rumor": true,
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/10/android-auto-gemini-redesign-test/"
+  }
+ ],
+ "item": 270188,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

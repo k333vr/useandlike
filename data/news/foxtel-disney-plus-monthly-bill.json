@@ -1,0 +1,24 @@
+{
+ "slug": "foxtel-disney-plus-monthly-bill",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Streaming",
+ "tag": "Quick",
+ "head": "Foxtel iQ customers can add Disney+ to their Foxtel bill",
+ "dek": "In Australia, Foxtel iQ customers can now sign up for Disney+ Standard or Standard with Ads from the set-top box and pay on their monthly Foxtel bill; current Disney+ subscribers can move an eligible plan over.",
+ "apps": [
+  "Foxtel",
+  "Disney+"
+ ],
+ "sources": [
+  {
+   "name": "B&T",
+   "url": "https://www.bandt.com.au/foxtel-adds-disney-subscriptions-to-its-monthly-billing/"
+  }
+ ],
+ "item": 265118,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

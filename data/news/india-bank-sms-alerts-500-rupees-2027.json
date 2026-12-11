@@ -1,0 +1,27 @@
+{
+ "slug": "india-bank-sms-alerts-500-rupees-2027",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Money",
+ "tag": "Quick",
+ "head": "Indian banks may skip SMS alerts for payments up to Rs 500 from 2027",
+ "dek": "From 1 January 2027, RBI rules require instant SMS alerts only for electronic transactions above Rs 500; for smaller ones the bank decides and can't charge for them, and email alerts are required for all transactions if you've given the bank your email.",
+ "apps": [
+  "Banking"
+ ],
+ "sources": [
+  {
+   "name": "Reserve Bank of India",
+   "url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13545"
+  },
+  {
+   "name": "Fyno",
+   "url": "https://www.fyno.io/blog/rbi-transaction-alert-rules-2027/"
+  }
+ ],
+ "item": 272844,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

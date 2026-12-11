@@ -1,0 +1,28 @@
+{
+ "slug": "floaty-safari-video-fullscreen-extension",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "Floaty Safari extension: fullscreen YouTube video and dark mode on iPhone",
+ "thumb_words": "FLOATY: ONE-TAP FULLSCREEN VIDEO",
+ "dek": "Floaty Web Tools is a new $1.99 Safari extension that puts a small floating bubble on web pages to send video fullscreen, change playback speed, turn on dark mode and jump to the top or bottom. It was #32 among paid Utilities apps on the US App Store on 10 December.",
+ "details": "Fullscreen picks the highest quality the site offers, and dark mode can be set per site. On foldable iPhones it uses the empty side of the folded screen. Video with copy protection, such as Netflix, only gets tap-to-fullscreen. Nami Studio makes it; it's a one-time purchase, and the maker says everything runs on the device and no browsing data is collected.",
+ "where": "iPhone and iPad (iOS 17 or later), $1.99, US App Store",
+ "means": "If videos in Safari on your iPhone won't fill the screen the way you want, this adds a button for it without a new browser.",
+ "todo": "Search Floaty Web Tools in the App Store, then turn the extension on in Safari's extension settings. It has no ratings yet.",
+ "apps": [
+  "Floaty Web Tools",
+  "Safari"
+ ],
+ "item": 273155,
+ "idea": "newcomer",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/floaty-web-tools/id6836256795"
+  }
+ ]
+}

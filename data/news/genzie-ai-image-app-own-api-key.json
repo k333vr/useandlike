@@ -1,0 +1,23 @@
+{
+ "slug": "genzie-ai-image-app-own-api-key",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Genzie makes AI images on iPhone with the model you pick",
+ "dek": "Genzie ($0.99, by Manuel Ribeiro) creates and edits AI pictures in a chat using models through OpenRouter with your own API key, OpenAI's image API or a model on your own computer; it was #45 among paid Graphics & Design apps on the US App Store on 10 December.",
+ "apps": [
+  "Genzie"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/genzie-ai-image-generation/id6841079648"
+  }
+ ],
+ "item": 273163,
+ "idea": "newcomer",
+ "traction": 0,
+ "quick": true
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "spotify-default-save-playlist-code",
+ "date": "2026-12-10",
+ "topic": "Music",
+ "head": "Spotify may let you pick which playlist the plus button saves to",
+ "dek": "A \"Save locations\" setting in Spotify's Android app (version 9.2.10.1964) would let you choose a playlist for saved songs, episodes and audiobooks instead of Liked Songs, Android Authority found in unfinished code; Spotify hasn't announced it.",
+ "apps": [
+  "Spotify"
+ ],
+ "rumor": true,
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-default-save-playlist-3744904/"
+  }
+ ],
+ "item": 266458,
+ "idea": "news",
+ "traction": 0,
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "tag": "Quick",
+ "quick": true
+}

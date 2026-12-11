@@ -1,0 +1,27 @@
+{
+ "slug": "ergpulse-airpods-heart-rate-concept2-rower",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "ErgPulse shows AirPods Pro 3 heart rate on a Concept2 rower",
+ "thumb_words": "AIRPODS HEART RATE ON YOUR ROWER",
+ "dek": "ErgPulse is a $1.49 iPhone app that sends the heart rate your AirPods Pro 3 measure to a Concept2 PM5 monitor, so it shows on the rowing machine's screen without a chest strap. It was #44 among paid Health and Fitness apps on the US App Store on 10 December.",
+ "details": "You set heart rate zones from your max heart rate or your own numbers, and the phone vibrates when you leave or return to a target zone. Each row is logged with its length and lowest, highest and average heart rate; saving to Apple Health is optional and off by default. Heart rate also shows on the Lock Screen and in the Dynamic Island, and music keeps playing through the AirPods. It's made by Charles Edward Allen, came out on 8 November, needs no account or internet, and isn't connected to Apple or Concept2.",
+ "where": "iPhone (iOS 26 or later), $1.49; needs AirPods Pro 3 and a Concept2 PM5 monitor",
+ "means": "If you row on a Concept2 and already wear AirPods Pro 3, you can see your heart rate on the monitor without buying a strap.",
+ "todo": "Turn on heart rate for your AirPods Pro 3 first, then open ErgPulse and pair it with the PM5.",
+ "apps": [
+  "ErgPulse"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/ergpulse/id6832126374"
+  }
+ ],
+ "item": 273167,
+ "idea": "newcomer",
+ "traction": 0
+}

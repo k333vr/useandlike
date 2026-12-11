@@ -1,0 +1,34 @@
+{
+ "slug": "homeview-27-3-update-soundscapes-ai-apps",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Apple",
+ "tag": "Update",
+ "head": "HomeView 27.3 update: Soundscapes app, AI apps and Siri for locks",
+ "thumb_words": "HOMEVIEW 27.3: AI APPS ARRIVE",
+ "dek": "Apple's HomeView software update 27.3 is out with a new Soundscapes app for background sounds and Siri control of smart locks and garage door openers. It also adds support for the ChatGPT, Claude and Gemini apps, which need an iPhone on iOS 27.3.",
+ "details": "Soundscapes plays sounds such as forest, fireplace, ocean, rain and stream. A Siri button on the Home Screen starts a request with one tap, one request can control several accessories and scenes, and apps can now be removed from the Home Screen. Siri's AI content limits follow the ages of child accounts in Family Sharing. iOS 27.3 was still in beta on 10 December and is expected for everyone next week, according to 9to5Mac.",
+ "where": "Apple HomeView, out now; AI apps once your iPhone has iOS 27.3",
+ "means": "If you have a HomeView, you get a sounds app and Siri control of locks now; the chatbot apps wait for iOS 27.3 on your iPhone.",
+ "todo": "Update in the Settings app on the HomeView or in the Home app on your iPhone.",
+ "apps": [
+  "HomeView",
+  "ChatGPT",
+  "Claude",
+  "Gemini"
+ ],
+ "item": 270820,
+ "idea": "news",
+ "traction": 47,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/10/apple-releases-27-3-homeview-software/"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "gemini-new-chat-button-bottom-corner",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Gemini app moves its new chat button to the bottom corner",
+ "dek": "Gemini's side panel on Android and iPhone now has a blue Chat button in the bottom-right corner and settings in the bottom-left, and the account switcher is gone; the change has started rolling out widely, and the web app adds a Search Google tool.",
+ "apps": [
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/gemini-side-panel-redesign-chat-button-3744892/"
+  }
+ ],
+ "item": 266459,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

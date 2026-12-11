@@ -1,0 +1,31 @@
+{
+ "slug": "elevenai-mac-meeting-notes-dictation-app",
+ "date": "2026-12-09",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "ElevenLabs launches ElevenAI Mac app for meeting notes and dictation",
+ "dek": "ElevenLabs has opened early access to ElevenAI, a desktop app that writes up your meetings and lets you dictate into any text box in more than 90 languages. It's free during early access, with fair use, on Macs with Apple chips.",
+ "details": "For meetings it works with Zoom, Google Meet, Teams and in-person talks without joining the call as a bot, labels who's speaking and gives a transcript, summary, action items and a draft follow-up afterwards. Dictation runs on a keyboard shortcut you pick, with word-for-word or cleaned-up text and a dictionary for names and terms. ElevenLabs says it doesn't train its models on ElevenAI content and notes can stay on your computer, except for features like sharing; the app can play a recording notice, but you still have to tell people they're being recorded. A Windows version is listed as coming soon, with no date.",
+ "where": "Mac with Apple silicon and macOS 12 or later; early access in waves, work emails first",
+ "means": "If you sit in a lot of calls or type long messages, this is a free way to try AI notes and voice typing for now; the price after early access isn't public.",
+ "todo": "Request access on ElevenLabs' ElevenAI page, ideally with a work email; tell the people in your meetings before you record them.",
+ "thumb_words": "ELEVENLABS' NEW AI NOTE-TAKER",
+ "apps": [
+  "ElevenLabs"
+ ],
+ "sources": [
+  {
+   "name": "ElevenLabs",
+   "url": "https://elevenlabs.io/elevenai"
+  },
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/elevenlabs-launches-elevenai-for-meeting-notes-and-dictation/"
+  }
+ ],
+ "item": 269807,
+ "idea": "news",
+ "traction": 15
+}

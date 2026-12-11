@@ -1,0 +1,27 @@
+{
+ "slug": "earlet-apple-watch-voice-notes-app",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "Earlet Apple Watch app: voice notes, reminders and meeting summaries",
+ "thumb_words": "EARLET: SAY IT TO YOUR WATCH",
+ "dek": "Earlet is a 99-cent iPhone and Apple Watch app that records through the day and turns what you say into notes, to-dos and reminders; you can also say \"Hey Earlet\" to the Watch. It was #5 in Lifestyle among paid apps on the US App Store on 10 December.",
+ "details": "Version 3.0, out on 10 December, added the \"Hey Earlet\" voice commands, a map of the people you talked with and a subtitled \"Replay this day\" video. It also writes meeting summaries with quotes linked to the audio, and reminders can be set by time or place. Transcription on the device is free; summaries and chats use your own account with an AI provider, billed by that provider. The developer says audio and text stay on your iPhone and in iCloud; the app was called FanEar until recently and is rated 18+.",
+ "where": "App Store, iPhone with iOS 17 or later; Apple Watch recommended; 99 cents with optional in-app purchases",
+ "means": "If you forget things people tell you during the day, Earlet can catch them from your wrist without you stopping to type a note.",
+ "todo": "Check the price of your AI provider before turning on summaries, and keep in mind that an all-day recorder also picks up the people around you.",
+ "apps": [
+  "Earlet"
+ ],
+ "item": 273164,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/earlet-all-day-watch-agent/id6822574853"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "principal-bank-outage-suspicious-activity",
+ "date": "2026-12-08",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Money",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Principal Bank website and app still offline after suspicious activity",
+ "dek": "Principal Financial Group's website, online portals and call centers were still disrupted on 8 December, leaving many retirement savers without online or phone access to their accounts. The company says it found no impact on customer data and has given no firm date for a fix.",
+ "apps": [
+  "Principal"
+ ],
+ "sources": [
+  {
+   "name": "American Banker",
+   "url": "https://www.americanbanker.com/news/principal-bank-still-offline-days-after-suspicious-activity"
+  }
+ ],
+ "item": 267370,
+ "idea": "trend",
+ "traction": 0
+}

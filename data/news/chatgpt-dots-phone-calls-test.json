@@ -1,0 +1,32 @@
+{
+ "slug": "chatgpt-dots-phone-calls-test",
+ "date": "2026-12-09",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "AI",
+ "tag": "In testing",
+ "rumor": true,
+ "head": "ChatGPT Dots phone calls: OpenAI tests calls made for you",
+ "thumb_words": "CHATGPT DOTS MAY CALL FOR YOU",
+ "dek": "OpenAI is testing a ChatGPT Dots feature that places phone calls on your behalf, with a small group of users, OpenAI engineer Samir Ahmed said on X on 9 December. It isn't available to everyone, and OpenAI hasn't given a release date.",
+ "details": "A Dot will say it's an AI assistant when it places a call. OpenAI hasn't said which plans or countries will get it, or whether calls go out from your own phone number. Dots came to ChatGPT Plus the week before, and since 8 December each Dot can have its own dotmail.com email address. Meta's Muse assistant already calls some US businesses for its users.",
+ "where": "Small test group only; no plans, countries or date announced",
+ "means": "If you put off calls like booking an appointment, ChatGPT may one day make them for you, but for now only a few testers have it.",
+ "todo": "Nothing to do yet. If it reaches your account, check what the Dot will say and which number it calls from before you let it call anyone.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "item": 265351,
+ "idea": "news",
+ "traction": 77,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/chatgpt-calls-on-your-behal-3744968/"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "sunflower-mail-gmail-app-iphone",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Email",
+ "tag": "New app",
+ "head": "Sunflower Mail: new Gmail app for iPhone and iPad with an AI helper",
+ "thumb_words": "NEW GMAIL APP FOR IPHONE",
+ "dek": "Sunflower Mail is a new email app for Gmail and Google Workspace accounts on iPhone and iPad that puts the few messages needing you up front. Its public beta started on 10 December, free for up to two accounts.",
+ "details": "A built-in assistant called Sunny answers questions about your inbox, sums up long threads and drafts replies. A Signal view pulls out things like flights, meetings and deliveries from recent mail. It also has snoozing, scheduled sending and one-tap unsubscribe. Sunflower Pro costs $9.99 a month and adds unlimited inboxes, custom alerts, the full Signal layer and a more capable Sunny; the app is made by Form Collective and needs iOS 26.",
+ "where": "App Store, iPhone and iPad (iOS 26 or later); free for two accounts, Pro $9.99 a month",
+ "means": "If your Gmail inbox feels like a second job, this is another way to read it that shows the urgent mail first, with the AI parts optional.",
+ "todo": "Try the free version with one account first; the listing says you choose what the app can access.",
+ "apps": [
+  "Sunflower Mail",
+  "Gmail"
+ ],
+ "item": 269395,
+ "idea": "news",
+ "traction": 18,
+ "category": "Email",
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/sunflower-mail/id6738125610"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox/"
+  }
+ ]
+}

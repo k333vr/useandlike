@@ -1,0 +1,25 @@
+{
+ "slug": "facebook-microsoft-365-yahoo-outage-december-10",
+ "date": "2026-12-10",
+ "topic": "Social",
+ "head": "Facebook, Microsoft 365 and Yahoo had problems on December 10",
+ "dek": "DownDetector showed spikes in problem reports for Facebook, Microsoft 365, Yahoo and other services on the morning of December 10 (US time), with some Facebook users saying profiles wouldn't load, 9to5Mac reported; no cause was given.",
+ "apps": [
+  "Facebook",
+  "Microsoft 365",
+  "Yahoo Mail"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/10/issues-with-facebook-microsoft-365-yahoo-and-more/"
+  }
+ ],
+ "item": 268957,
+ "idea": "news",
+ "traction": 0,
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "tag": "Quick",
+ "quick": true
+}

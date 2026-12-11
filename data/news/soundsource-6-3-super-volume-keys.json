@@ -1,0 +1,23 @@
+{
+ "slug": "soundsource-6-3-super-volume-keys",
+ "date": "2026-12-09",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "SoundSource 6.3 for Mac drops a special permission for volume keys",
+ "dek": "Rogue Amoeba's SoundSource 6.3 makes Super Volume Keys work without special macOS access and turns it on for everyone, and moves AirPlay to a separate helper app with a narrower permission, after changes in the macOS 27.3 beta.",
+ "apps": [
+  "SoundSource"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/soundsource-6-3-removes-super-volume-keys-permission-need/"
+  }
+ ],
+ "item": 268075,
+ "idea": "newcomer",
+ "traction": 0,
+ "quick": true
+}

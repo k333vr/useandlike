@@ -1,0 +1,23 @@
+{
+ "slug": "helium-browser-widevine-netflix-drm",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Streaming",
+ "tag": "Quick",
+ "head": "Helium browser can now play Netflix, Spotify and Prime Video",
+ "dek": "Helium 0.23.1 adds opt-in Widevine support on all platforms: when a streaming site needs it, the browser offers to download the component and asks for permission, and you can block it per site or turn it off.",
+ "apps": [
+  "Helium"
+ ],
+ "sources": [
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/10/helium-browser-adds-opt-in-widevine-drm-support-so-netflix-spotify-and-prime-video-can-now-work/"
+  }
+ ],
+ "item": 270580,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

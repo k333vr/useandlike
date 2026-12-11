@@ -1,0 +1,24 @@
+{
+ "slug": "sukupay-whatsapp-remittances-colombia",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Money",
+ "tag": "Quick",
+ "head": "SukuPay lets you send money by typing a sentence in WhatsApp",
+ "dek": "Miami-based SukuPay launched an AI agent that sets up money transfers from a message in WhatsApp, Messenger, Telegram or AI assistants such as ChatGPT and Claude, without a separate app; for now it only sends from the US to Colombia, and the announcement gives no fees.",
+ "apps": [
+  "SukuPay",
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "SukuPay (press release)",
+   "url": "http://www.californiatelegraph.com/news/279495619/sukupay-launches-agentic-remittances-send-money-home-with-one-sentence-no-app-required"
+  }
+ ],
+ "item": 269413,
+ "idea": "newcomer",
+ "traction": 0,
+ "quick": true
+}

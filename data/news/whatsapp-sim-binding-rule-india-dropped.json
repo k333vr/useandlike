@@ -1,0 +1,29 @@
+{
+ "slug": "whatsapp-sim-binding-rule-india-dropped",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Messaging",
+ "tag": "Big news",
+ "head": "WhatsApp SIM binding rule in India dropped: apps keep working without SIM",
+ "thumb_words": "INDIA DROPS WHATSAPP SIM RULE",
+ "dek": "India's telecoms ministry has dropped its plan to make WhatsApp, Telegram, Signal and other messaging apps stop working when the registered SIM card isn't in the phone. It told the companies in a letter dated 10 December, Reuters reports.",
+ "details": "The rule was proposed in November 2025 to fight online fraud, and platforms had until the end of 2026 to comply. Instead, companies now have to take step-by-step measures, such as linking accounts to SIM cards automatically where that's technically possible and warning users who chat with an account that isn't linked to a SIM. People who already use these apps by 31 December can keep using them while the companies work on it. Meta had called the rule impractical; WhatsApp has more than 500 million users in India.",
+ "where": "India, WhatsApp, Telegram, Signal and other messaging apps",
+ "means": "If you use WhatsApp in India with the SIM in another phone, while travelling abroad, or on more than one handset, your account isn't set to stop working on 1 January.",
+ "todo": "Nothing to do now. Watch for in-app notes about linking your account to your SIM, and expect warnings when you chat with accounts that aren't linked to one.",
+ "apps": [
+  "WhatsApp",
+  "Telegram",
+  "Signal"
+ ],
+ "sources": [
+  {
+   "name": "The Star (Reuters)",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/india-drops-plan-mandating-whatsapp-other-apps-to-link-sim-card-or-app-will-stop-working"
+  }
+ ],
+ "item": 269412,
+ "idea": "news",
+ "traction": 40
+}

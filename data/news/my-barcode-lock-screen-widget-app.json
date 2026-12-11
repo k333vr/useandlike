@@ -1,0 +1,27 @@
+{
+ "slug": "my-barcode-lock-screen-widget-app",
+ "date": "2026-12-10",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "My Barcode app puts your gym and loyalty card barcode on the Lock Screen",
+ "dek": "My Barcode ($1, iPhone, by Arc Interactive) shows the barcode of a card you already have, like a gym, library or loyalty card, on your Lock Screen or Home Screen, so you don't have to open the gym's app at the door. It was #95 in Utilities on the US App Store's paid chart on December 10.",
+ "details": "You add a card by scanning it with the camera, importing a screenshot or typing the number; it reads common formats including QR, EAN-13, UPC-A and PDF417. A Lock Screen widget, a Control Center control or the Action button (iPhone 15 Pro and later) shows the code full size for 15 minutes. There's no account, no ads and no subscription, and the codes stay on the phone. It can't save codes that change each time, like some tickets and payment apps, and some places still want their own card or app.",
+ "where": "iPhone (iOS 18 or later), $1 once; out since December 6",
+ "means": "If you dig through apps for a membership barcode every time you reach the gym or the library, this keeps it one tap away, even offline.",
+ "todo": "Check that your gym or shop accepts a scanned barcode on a screen, then add the card to My Barcode and place the Lock Screen widget.",
+ "thumb_words": "YOUR GYM BARCODE ON THE LOCK SCREEN",
+ "apps": [
+  "My Barcode: Lock Screen Widget"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/my-barcode-lock-screen-widget/id6843732819"
+  }
+ ],
+ "item": 273158,
+ "idea": "newcomer",
+ "traction": 15,
+ "added": "2026-12-11",
+ "checked": "2026-12-11"
+}

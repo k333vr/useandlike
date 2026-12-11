@@ -1,0 +1,24 @@
+{
+ "slug": "godaddy-domain-search-gemini-app",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "GoDaddy app in Gemini suggests domain names and checks availability",
+ "dek": "In the Gemini app or at gemini.google.com in the US, you can type @GoDaddy, describe your idea and get available domain names, then register one on GoDaddy.com through the link it gives.",
+ "apps": [
+  "GoDaddy",
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "GoDaddy (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/godaddy-partners-with-google-gemini-to-add-domain-search-to-chats-302963296.html"
+  }
+ ],
+ "item": 270070,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

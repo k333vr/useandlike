@@ -1,0 +1,32 @@
+{
+ "slug": "claude-duet-waitlist-150-countries",
+ "date": "2026-12-10",
+ "rank": 1,
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "AI",
+ "tag": "Update",
+ "head": "Claude Duet waitlist ends: Anthropic's AI agent opens in 150+ countries",
+ "thumb_words": "CLAUDE DUET: NO MORE WAITLIST",
+ "dek": "Anthropic has dropped the waitlist for Claude Duet, its AI agent that watches your email, calendar and chats and starts tasks on its own, for Pro, Max, Ultra and Team subscribers in more than 150 countries. The app is out of research preview on iPhone, Android, Mac and the web.",
+ "details": "Duet runs on its own cloud computer and browser, so it keeps working when your phone or Mac is off, and it now asks for approval about a third less often. It still asks before payments and deletions, and you can watch its browser live and take over, for example to sign in; a new Tasks tab lists ongoing, saved and finished tasks. It sends a morning briefing, flags urgent requests, and shares usage limits with Claude and Claude Code, so heavy tasks use more of that budget. People in the European Economic Area, the UK and Switzerland can't use it yet; Anthropic says they come next but gave no date.",
+ "where": "Pro, Max, Ultra and Team plans, 150+ countries (not the EEA, UK or Switzerland yet); iPhone, Android, Mac, web",
+ "means": "If you pay for Claude, you can now let Duet sort email and calendar work without joining a waitlist, but long tasks count against the same limits as your chats.",
+ "todo": "Set standing rules for routine actions you're fine with, keep approvals on for anything that sends money or deletes, and check the Tasks tab to see what it did.",
+ "apps": [
+  "Claude"
+ ],
+ "item": 270819,
+ "idea": "news",
+ "traction": 73,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+  }
+ ]
+}

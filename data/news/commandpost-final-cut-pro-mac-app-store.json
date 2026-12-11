@@ -1,0 +1,28 @@
+{
+ "slug": "commandpost-final-cut-pro-mac-app-store",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Video",
+ "tag": "New app",
+ "head": "CommandPost for Final Cut Pro now on the Mac App Store",
+ "thumb_words": "COMMANDPOST HITS THE MAC APP STORE",
+ "dek": "CommandPost, a tool that adds hundreds of actions to Apple's Final Cut Pro, is now on the Mac App Store for $79.99, with companion apps for iPhone, iPad and Vision Pro that trigger actions from a touch screen. It was #52 among paid Photo and Video apps on the US App Store on 10 December.",
+ "details": "Version 3 is a rewrite by LateNite Films that came out on the store on 24 November. It works with many control surfaces, has a system-wide search for actions, and can export Final Cut Pro's timeline index or browser contents to a CSV file with one keystroke. Version 3.1 added quick actions such as Multicam Match Frame, a timeline minimap, a clipboard history and project tabs. The listing says control-surface makers Tangent, Monogram and Loupedeck use version 2 for their Final Cut Pro support.",
+ "where": "Mac (macOS 15.6 or later, Apple M1 or later), iPhone, iPad, Vision Pro and Apple Watch; $79.99, no in-app purchases",
+ "means": "If you edit in Final Cut Pro, you can get CommandPost from the App Store and use your iPhone or iPad as a button panel.",
+ "todo": "Check that your Mac has an M1 chip or later and macOS 15.6 before you buy.",
+ "apps": [
+  "CommandPost",
+  "Final Cut Pro"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/commandpost/id6749635291"
+  }
+ ],
+ "item": 273159,
+ "idea": "newcomer",
+ "traction": 0
+}

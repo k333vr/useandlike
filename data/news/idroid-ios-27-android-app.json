@@ -1,0 +1,23 @@
+{
+ "slug": "idroid-ios-27-android-app",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "iDroid project runs iOS 27 inside an app on some Android phones",
+ "dek": "An open-source project on GitHub called iDroid boots iOS 27.2.1 inside an Android app on phones with a 64-bit Arm chip, 8GB of RAM and 50GB free; App Store apps don't run, one tester said gestures, camera and Wi-Fi failed, and Apple's licence only allows iOS on Apple devices.",
+ "apps": [
+  "iOS"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/10/ios-27-runs-on-android-open-source/"
+  }
+ ],
+ "item": 268088,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

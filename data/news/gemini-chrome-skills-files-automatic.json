@@ -1,0 +1,28 @@
+{
+ "slug": "gemini-chrome-skills-files-automatic",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Gemini in Chrome skills: build them by chat, add files, run them automatically",
+ "thumb_words": "CHROME SKILLS NOW RUN BY THEMSELVES",
+ "dek": "Google is rolling out three changes to skills in Gemini in Chrome on desktop: you can describe a skill in a chat and Gemini builds it, attach your own reference files to a skill, and let Gemini use a saved skill by itself when it fits the page.",
+ "details": "Reference files can be things like a style guide or your own template, so you don't have to paste long instructions each time. Skills can also be imported or downloaded in the open SKILL.md format, and each one is scanned by VirusTotal for prompt injection and harmful links before it's saved. Automatic use can be turned on or off per skill, and Gemini asks before sensitive steps such as sending an email or adding a calendar event. You can still start a skill yourself by typing \"/\" or clicking \"+\".",
+ "where": "Chrome on desktop, rolling out in all regions and languages where Gemini in Chrome works",
+ "means": "If you ask Gemini in Chrome to do the same task again and again, you can save it once with your own files and let Chrome pick it up when it's needed.",
+ "todo": "Open Gemini in Chrome and ask it to help you create a skill, or go to the three-dot menu, then Extensions and skills, then Manage skills.",
+ "apps": [
+  "Chrome",
+  "Gemini"
+ ],
+ "item": 270523,
+ "idea": "news",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "Google blog",
+   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+  }
+ ]
+}

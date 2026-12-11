@@ -2,24 +2,31 @@
  "slug": "t-mobile-yearly-upgrade-paid-add-on-leak",
  "date": "2026-12-09",
  "added": "2026-12-10",
- "checked": "2026-12-10",
+ "checked": "2026-12-11",
+ "updated": "2026-12-11",
  "topic": "Money",
- "tag": "Leak",
- "rumor": true,
- "head": "T-Mobile Yearly Upgrade may return as a $15 or $25 add-on",
- "thumb_words": "T-MOBILE YEARLY UPGRADE: $15 ADD-ON?",
- "dek": "T-Mobile may bring back Yearly Upgrade on 10 December as a paid add-on for T-Mix plans, at 15 or 25 dollars a month per line, according to internal documents seen by The Mobile Report. T-Mobile hasn't confirmed it.",
- "details": "Yearly Upgrade Plus would cover phones under $1,500 for $15 a month with 15GB of extra hotspot data; Yearly Upgrade Premium would cover phones over $1,500 for $25 a month with 25GB of hotspot data and Scam Shield Premium. Both would include free same-day delivery where offered and no device connection charge. At launch, existing customers could add it within 14 days of buying a phone; later it would have to be bought with the phone. Dropping it within 90 days would bring back the waived shipping and connection fees.",
- "where": "US, T-Mobile T-Mix plans; reportedly from 10 December",
- "means": "If you're on a T-Mix plan and want a new phone every year, you may be able to pay monthly for that again instead of waiting longer.",
- "todo": "Nothing to do yet. If it launches and you bought a phone in the last 14 days, check whether the add-on is worth it before the window closes.",
+ "tag": "Update",
+ "head": "T-Mobile Early Upgrade add-on: new phone after six months from $15",
+ "thumb_words": "T-MOBILE EARLY UPGRADE: $15 A MONTH",
+ "dek": "T-Mobile is adding two paid add-ons for T-Mix plans from 11 December, Early Upgrade Plus at 15 dollars a month and Early Upgrade Premium at 25 dollars a month per line, that let you upgrade to a new phone as soon as six months after getting one. Internal documents seen by The Mobile Report had pointed to the plan the day before.",
+ "details": "Plus covers phones up to $1,500 and adds 15GB of hotspot data; Premium covers phones over $1,500, adds 25GB of hotspot data and includes Scam Shield Premium. Both come with same-day delivery and no device connection charge. On a family account you choose which lines get it, and the fee is charged per line. T-Mobile shared the details with CNET; the full terms, such as how long the add-on runs, weren't published yet.",
+ "where": "US, T-Mobile T-Mix plans, from 11 December 2026",
+ "means": "If you're on a T-Mix plan and want a new phone every six months to a year, you can now pay a monthly fee for that instead of waiting until the old phone is paid off.",
+ "todo": "Before you add it, read the full terms in the T-Mobile app or store, and add up the monthly fee per line over the time you'd keep it.",
  "apps": [
   "T-Mobile"
  ],
  "item": 261492,
+ "items": [
+  268087
+ ],
  "idea": "news",
  "traction": 0,
  "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/10/t-mobile-lets-you-upgrade-to-a-new-iphone-early-with-some-catches/"
+  },
   {
    "name": "Android Authority",
    "url": "https://www.androidauthority.com/t-mobile-yearly-upgrade-add-on-3744649/"

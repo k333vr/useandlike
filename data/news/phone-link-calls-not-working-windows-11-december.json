@@ -1,0 +1,32 @@
+{
+ "slug": "phone-link-calls-not-working-windows-11-december",
+ "date": "2026-12-10",
+ "topic": "Windows",
+ "tag": "Heads-up",
+ "head": "Phone Link calls not working after Windows 11 December update",
+ "dek": "Microsoft confirmed that its December 8 security update for Windows 11 (KB5135566) can stop Bluetooth hands-free calling, so you may not be able to make or take phone calls through your PC. The phone still pairs and connects; only the calling part fails.",
+ "details": "In Phone Link, the Calls tab may say \"We couldn't connect to your mobile device\" or the dial pad may be missing, with Android phones and iPhones alike. Messages and notifications in Phone Link should keep working. Other apps that use Bluetooth hands-free calling can be affected too, and the PC's hands-free speaker and microphone may not show up. Microsoft lists Windows 11 versions 26H2, 25H2 and 24H2 as affected.",
+ "where": "Windows 11 PCs with the December 2026 security update (KB5135566); fix planned in a later update",
+ "means": "If you take phone calls on your PC through Phone Link or another Bluetooth calling app, calls may not connect until Microsoft ships a fix. Texts and notifications still come through.",
+ "todo": "Take calls on your phone for now. Keep Phone Link updated: Microsoft says a Phone Link update to bring calling back should come soon, and a Windows fix will follow in a later update. Work PCs: your IT team can ask Microsoft for a temporary fix.",
+ "thumb_words": "WINDOWS UPDATE BREAKS PC CALLS",
+ "apps": [
+  "Phone Link",
+  "Windows 11"
+ ],
+ "sources": [
+  {
+   "name": "Microsoft Windows release health",
+   "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
+  },
+  {
+   "name": "Microsoft Support (KB5135566)",
+   "url": "https://support.microsoft.com/en-us/help/5135566"
+  }
+ ],
+ "item": 270547,
+ "idea": "news",
+ "traction": 32,
+ "added": "2026-12-11",
+ "checked": "2026-12-11"
+}

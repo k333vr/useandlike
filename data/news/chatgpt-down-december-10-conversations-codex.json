@@ -1,0 +1,32 @@
+{
+ "slug": "chatgpt-down-december-10-conversations-codex",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "AI",
+ "tag": "Heads-up",
+ "head": "ChatGPT down on 10 December: chats not loading on the web, now fixed",
+ "thumb_words": "CHATGPT WEB OUTAGE FIXED",
+ "dek": "ChatGPT on the web couldn't load conversations for about an hour on 10 December, and Projects, GPTs, file downloads and Codex Web also failed for some users. OpenAI found the cause, deployed a fix and marked the incident resolved the same morning.",
+ "details": "OpenAI's status page first listed errors loading ChatGPT conversations on the web, then added Projects, GPTs, Pages, Sites, the Admin Console, file downloads, ChatGPT Work and Codex Web. About an hour after the first update, OpenAI said error rates were back to normal. The status page doesn't mention the phone or desktop apps.",
+ "where": "ChatGPT on the web and Codex Web, 10 December, resolved",
+ "means": "If your chats or Projects looked empty on 10 December, that was the outage; OpenAI's status page didn't report any lost conversations.",
+ "todo": "Reload ChatGPT in your browser. If something still doesn't load, check status.openai.com before changing settings or logging out.",
+ "apps": [
+  "ChatGPT",
+  "Codex"
+ ],
+ "item": 272034,
+ "idea": "news",
+ "traction": 61,
+ "sources": [
+  {
+   "name": "OpenAI status",
+   "url": "https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN"
+  },
+  {
+   "name": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/"
+  }
+ ]
+}

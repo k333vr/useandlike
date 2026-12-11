@@ -1,0 +1,24 @@
+{
+ "slug": "whatsapp-scheduled-status-updates-beta",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "WhatsApp is testing scheduled status updates on Android",
+ "dek": "WABetaInfo found a feature in WhatsApp's Android beta 2.26.49.3 that lets you pick a date and time, from 20 minutes up to 27 days ahead, for a status to post. It's still in development and not even beta testers can use it yet.",
+ "apps": [
+  "WhatsApp"
+ ],
+ "item": 267044,
+ "idea": "news",
+ "traction": 26,
+ "sources": [
+  {
+   "name": "GSMArena",
+   "url": "https://www.gsmarena.com/whatsapp_scheduled_status_update_feature_development-news-75844.php"
+  }
+ ]
+}

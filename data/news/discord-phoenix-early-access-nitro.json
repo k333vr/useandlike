@@ -1,0 +1,23 @@
+{
+ "slug": "discord-phoenix-early-access-nitro",
+ "date": "2026-12-10",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Social",
+ "tag": "Quick",
+ "head": "Discord's rebuilt Phoenix app opens to Nitro users on Mac and iPhone",
+ "dek": "Discord started early access to Project Phoenix, its app rewritten in Rust for faster performance and lower memory use; Nitro subscribers get it over the next few days and can switch it on under Settings > Phoenix.",
+ "apps": [
+  "Discord"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/10/discord-rebuilt-app/"
+  }
+ ],
+ "item": 271801,
+ "idea": "news",
+ "traction": 18,
+ "quick": true
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "visionary-desktop-mac-apps-iphone-ipad",
+ "date": "2026-12-09",
+ "added": "2026-12-11",
+ "checked": "2026-12-11",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "Visionary Desktop app lets you use Mac apps on iPad, iPhone and Vision Pro",
+ "dek": "Visionary Desktop ($9.99) shows single Mac windows or your whole Mac desktop on an iPhone, iPad or Apple Vision Pro, nearby or from far away. It came out on 9 December and was #23 among paid Productivity apps on the US App Store on 10 December.",
+ "details": "Mark Falco makes the app. It passes your Mac's keyboard, pointer, clipboard, audio, video, camera and microphone across, works with touch and Apple Pencil, and has Tailscale built in for remote access. One purchase unlocks everything and it can control more than one Mac. The Mac needs the free Visionary Companion app and macOS 14.2 or later.",
+ "where": "iPhone and iPad with iOS 27 or later, Vision Pro with visionOS 26 or later; $9.99 once",
+ "means": "If you sometimes need a Mac-only app while you're on your iPad or phone, this is a one-time price instead of a remote desktop subscription.",
+ "todo": "Check your devices meet the requirements, then install the free Visionary Companion on your Mac before you set up the iPhone or iPad app.",
+ "thumb_words": "YOUR MAC, ON YOUR IPAD",
+ "apps": [
+  "Visionary Desktop"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/visionary-desktop/id6763961428"
+  }
+ ],
+ "item": 273151,
+ "idea": "newcomer",
+ "traction": 0
+}
