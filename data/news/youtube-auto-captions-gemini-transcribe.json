@@ -1,0 +1,23 @@
+{
+ "slug": "youtube-auto-captions-gemini-transcribe",
+ "date": "2026-12-10",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Video",
+ "tag": "Quick",
+ "quick": true,
+ "head": "YouTube's automatic captions now run on Gemini Transcribe",
+ "dek": "Since December 10, automatic captions on YouTube videos and Shorts come from Google's Gemini Transcribe models, meant to cope better with noise, accents and music. New uploads get them right away, older videos as they're reprocessed; captions uploaded by creators don't change.",
+ "apps": [
+  "YouTube"
+ ],
+ "sources": [
+  {
+   "name": "Cord Cutters News",
+   "url": "https://cordcuttersnews.com/youtube-improves-captions-by-using-a-new-ai/"
+  }
+ ],
+ "item": 273516,
+ "idea": "news",
+ "traction": 0
+}

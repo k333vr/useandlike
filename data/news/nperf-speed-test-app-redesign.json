@@ -1,0 +1,23 @@
+{
+  "slug": "nperf-speed-test-app-redesign",
+  "date": "2026-12-09",
+  "added": "2026-12-12",
+  "checked": "2026-12-12",
+  "topic": "Apps",
+  "tag": "Quick",
+  "quick": true,
+  "head": "nPerf speed test app gets a redesign with connection tips",
+  "dek": "Version 3.0 of the free nPerf internet speed test app, out on December 9, brings a new look with light and dark themes, a gauge that adapts to your speed, a star rating with tips to improve your connection, and one history for speed, browsing and streaming tests.",
+  "apps": [
+    "nPerf"
+  ],
+  "sources": [
+    {
+      "name": "App Store",
+      "url": "https://apps.apple.com/us/app/nperf-internet-speed-test/id916797048"
+    }
+  ],
+  "item": 264298,
+  "idea": "news",
+  "traction": 0
+}

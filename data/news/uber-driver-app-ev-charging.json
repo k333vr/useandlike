@@ -1,0 +1,23 @@
+{
+ "slug": "uber-driver-app-ev-charging",
+ "date": "2026-12-10",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Travel",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Uber Driver app adds EV charging: find, start and pay in one app",
+ "dek": "Charge with Uber lets drivers find chargers, compare prices, start a session and pay inside the Uber Driver app, first in San Francisco, Los Angeles and San Diego with Electrify America, and in France. Uber says drivers can save over 40% at Electrify America stations, depending on place and time.",
+ "apps": [
+  "Uber Driver"
+ ],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/"
+  }
+ ],
+ "item": 268230,
+ "idea": "news",
+ "traction": 0
+}

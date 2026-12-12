@@ -1,0 +1,23 @@
+{
+ "slug": "chatgpt-health-quest-lab-results",
+ "date": "2026-12-10",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "ChatGPT Health can now connect Quest Diagnostics lab results",
+ "dek": "US users of ChatGPT Free, Go, Plus and Pro can link a MyQuest account in ChatGPT's Health section to bring in their Quest lab results, and find a nearby Quest site to book a blood draw. It's rolling out now.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "RTTNews",
+   "url": "https://www.rttnews.com/3722480/quest-diagnostics-dgx-collaborates-with-openai-on-chatgpt-health-integration.aspx"
+  }
+ ],
+ "item": 274274,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

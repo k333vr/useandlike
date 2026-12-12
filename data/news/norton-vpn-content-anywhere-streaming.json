@@ -1,0 +1,32 @@
+{
+ "slug": "norton-vpn-content-anywhere-streaming",
+ "date": "2026-12-10",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Security",
+ "tag": "New feature",
+ "head": "Norton VPN Content Anywhere: streaming sites switch country on their own",
+ "thumb_words": "NORTON VPN PICKS THE COUNTRY FOR YOU",
+ "dek": "Norton VPN's new Content Anywhere feature sends supported region-locked websites through the country they need, while the rest of your browsing stays on the location you picked. It's included in every Norton VPN plan at no extra cost, on Android, iPhone, Windows and Mac.",
+ "details": "It's switched on by default on Android and iPhone; on Windows and Mac you turn it on in the VPN settings. Norton hasn't named the supported sites, says it will add more over time and lets you suggest sites in the app. Norton says the routing is decided on your device and traffic stays encrypted. Norton 360 gets the feature in the coming weeks.",
+ "where": "Norton VPN on Android, iPhone, Windows and Mac, out now; Norton 360 in the coming weeks",
+ "means": "If you use Norton VPN to watch shows from another country, you may no longer need to change servers each time you open a different site.",
+ "todo": "Update Norton VPN. On a Windows PC or Mac, turn on Content Anywhere in the VPN settings; on a phone it's already on.",
+ "apps": [
+  "Norton VPN"
+ ],
+ "category": "VPN & Privacy",
+ "item": 268691,
+ "idea": "news",
+ "traction": 29,
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/norton-vpn-content-anywhere-launch-3744846/"
+  },
+  {
+   "name": "FutureFive",
+   "url": "https://futurefive.co.nz/story/norton-adds-content-anywhere-to-vpn-for-easier-access"
+  }
+ ]
+}

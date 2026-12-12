@@ -1,0 +1,27 @@
+{
+ "slug": "tapko-keyboardist-guitar-backing-app",
+ "date": "2026-12-10",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "Tapko Keyboardist app adds organ and strings to your guitar on iPhone",
+ "thumb_words": "APP PLAYS ORGAN ALONG WITH YOUR GUITAR",
+ "dek": "Tapko Keyboardist listens to your guitar chords and plays an organ or a string section along with you, with no MIDI pickup or chord chart, for 4.99 dollars on iPhone and iPad. It came out on 10 December and was #92 among paid Music apps on the US App Store on 11 December.",
+ "details": "It finds the key from your chords, or you set it yourself, and drops clashing notes quickly on fast changes. Hold keeps the backing ringing through a solo, and Guitar Dynamics plays it softer when you play softly. There are 18 presets, a tonewheel organ with a rotary speaker and four string sounds; it also runs as an Audio Unit plugin in a host app and can be played from a MIDI keyboard. It's from David Lars Guva, who also made Tapko Octaver, and needs iOS 17 or later.",
+ "where": "iPhone and iPad (iOS 17 or later), App Store, $4.99",
+ "means": "If you play guitar alone, this app adds a keyboard player behind you that follows your chords as you go.",
+ "todo": "Try a preset such as Blues Bar or Sunday Hymn first, and use Hold when you want the backing to keep going under a solo.",
+ "apps": [
+  "Tapko Keyboardist"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/tapko-keyboardist/id6773393064"
+  }
+ ],
+ "item": 279620,
+ "idea": "newcomer",
+ "traction": 0,
+ "added": "2026-12-12",
+ "checked": "2026-12-12"
+}

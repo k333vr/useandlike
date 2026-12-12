@@ -1,0 +1,27 @@
+{
+  "slug": "simtap-esim-card-reader-iphone-app",
+  "date": "2026-12-11",
+  "added": "2026-12-12",
+  "checked": "2026-12-12",
+  "topic": "Apple",
+  "tag": "New app",
+  "head": "SIMTap app manages eSIM cards and SIM calls from your iPhone",
+  "thumb_words": "SIMTAP: YOUR SIM CARD ON WI-FI",
+  "dek": "SIMTap ($2.99, by SIMKIT Ltd) lets an iPhone, iPad or Mac manage removable eSIM cards through a card reader, and make Wi-Fi calls and send texts with the SIM in that reader. It was #86 among paid Utilities apps on the US App Store on December 11.",
+  "details": "It works with USB smart card readers and compatible Bluetooth eSIM cards: you can see a card's profiles, turn them on or off, rename or delete them, and add a new one by scanning a QR code. Wi-Fi Calling works only if the SIM's carrier supports it. A reader plugged into a Mac or home server can be used from the iPhone over the home network, and away from home through an optional built-in Tailscale connection. There's no account, and messages and call history stay on the device.",
+  "where": "App Store, iPhone and iPad (iOS 17 or later) and Mac, $2.99 once; out since December 5",
+  "means": "If you keep a second SIM, like a home-country number while traveling, SIMTap can take its calls and texts on your iPhone over Wi-Fi without swapping cards, as long as you own a card reader.",
+  "todo": "Check that you have a supported card reader or Bluetooth eSIM card and that the SIM's carrier offers Wi-Fi Calling before you buy. The app has no ratings yet.",
+  "apps": [
+    "SIMTap"
+  ],
+  "item": 279595,
+  "idea": "newcomer",
+  "traction": 0,
+  "sources": [
+    {
+      "name": "App Store",
+      "url": "https://apps.apple.com/us/app/simtap/id6838823314"
+    }
+  ]
+}

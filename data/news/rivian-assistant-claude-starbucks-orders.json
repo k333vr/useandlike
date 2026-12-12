@@ -1,0 +1,24 @@
+{
+ "slug": "rivian-assistant-claude-starbucks-orders",
+ "date": "2026-12-09",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "tag": "Quick",
+ "quick": true,
+ "topic": "AI",
+ "head": "Rivian plans Claude, OpenAI voice and Starbucks orders in its cars",
+ "dek": "Rivian said on 9 December that its in-car assistant will get Anthropic's Claude for bigger tasks and Starbucks orders timed to arrive when you do along your route, with OpenAI's GPT-Live voice expected in 2027. It gave no launch date for Claude or Starbucks.",
+ "apps": [
+  "Rivian",
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "RivianTrackr",
+   "url": "https://riviantrackr.com/news/rivian-assistant-claude-starbucks/"
+  }
+ ],
+ "item": 262554,
+ "idea": "news",
+ "traction": 50
+}

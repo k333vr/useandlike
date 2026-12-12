@@ -1,0 +1,25 @@
+{
+ "slug": "kaspersky-fake-ai-apps-tripled-2026",
+ "date": "2026-12-11",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Security",
+ "tag": "Quick",
+ "head": "Kaspersky: threats disguised as AI tools tripled in 2026",
+ "dek": "Malware and unwanted programs posing as AI tools such as ChatGPT, Gemini and Claude rose threefold this year, Kaspersky's yearly security report says; it counted about 522,000 malicious files a day.",
+ "apps": [
+  "ChatGPT",
+  "Gemini",
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "The Citizen",
+   "url": "https://www.citizen.co.za/lifestyle/technology/ai-themed-cyber-threats-triple-hackers-exploit-chatgpt-gemini-other-ai-tools/"
+  }
+ ],
+ "item": 273985,
+ "idea": "news",
+ "traction": 51,
+ "quick": true
+}

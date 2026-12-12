@@ -1,0 +1,32 @@
+{
+ "slug": "walletlink-chrome-extension-bank-transfer-scam",
+ "date": "2026-12-10",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Malicious Chrome extension WalletLink changes your bank transfers",
+ "thumb_words": "CHROME EXTENSION REWRITES BANK TRANSFERS",
+ "dek": "A malicious Chrome extension called WalletLink can swap the account number of an online bank transfer, and sometimes the amount, while your screen still shows the details you typed. Security firm Cleafy found it aimed at 14 banking services in Italy and Germany.",
+ "details": "The extension doesn't come from the Chrome Web Store: Windows malware installs it so it looks as if your IT department added it, and it also works in Microsoft Edge. It arrives through fake invoice emails with a script posing as a PDF, or through fake 'verify you're human' pages that tell you to paste a command into the Windows Run box. It can also steal logins and one-time codes, show fake waiting or lock screens, and block the download of the payment receipt. Its name starts with 'Cloud' followed by random letters; Cleafy hasn't published how many people were hit.",
+ "where": "Chrome and Edge on Windows; 14 banking services in Italy and Germany so far",
+ "means": "If you bank in your browser on a Windows PC, the screen alone can't be trusted to show where your money goes: the confirmation from your bank's app or text message is the place to check.",
+ "todo": "Never paste a command into the Run box, PowerShell or Terminal because a web page asks you to. Open your browser's extensions page and look for anything you didn't add, especially a name starting with 'Cloud'. When your bank asks you to approve a transfer on your phone, compare the payee, account number and amount; if anything differs, decline and call the number on your bank card. If you find the extension, removing it isn't enough: the researchers advise wiping the PC and changing your banking passwords from a clean device.",
+ "apps": [
+  "Chrome",
+  "Microsoft Edge"
+ ],
+ "sources": [
+  {
+   "name": "Malwarebytes",
+   "url": "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers"
+  },
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+  }
+ ],
+ "item": 270877,
+ "idea": "news",
+ "traction": 32,
+ "added": "2026-12-12",
+ "checked": "2026-12-12"
+}

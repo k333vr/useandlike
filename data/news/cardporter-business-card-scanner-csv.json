@@ -1,0 +1,27 @@
+{
+ "slug": "cardporter-business-card-scanner-csv",
+ "date": "2026-12-10",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Business",
+ "tag": "New app",
+ "head": "CardPorter: business card scanner app for iPhone exports a CSV",
+ "thumb_words": "CARDPORTER: CARD STACK TO SPREADSHEET",
+ "dek": "CardPorter is a new iPhone app that reads a stack of business cards one after another and turns them into a CSV file you can load into a CRM. It came out on 10 December for 4.99 dollars and was #55 among paid Business apps on the US App Store on 11 December.",
+ "details": "You hold the phone or put it on a stand, frame a card, and swap in the next one when it flashes or clicks. Cards from each event stay in their own stack, and you can check unsure reads next to the picture, fix details and add single cards to Apple Contacts. The listing says card reading happens on the iPhone and no account is needed. It's made by Rich Washburn and also runs on iPad.",
+ "where": "iPhone and iPad, App Store, 4.99 dollars, out since 10 December 2026",
+ "means": "If you come home from an event with a pile of business cards, this app saves you typing them in one by one.",
+ "todo": "Look up CardPorter on the App Store and read the listing before you buy; there are no ratings yet.",
+ "apps": [
+  "CardPorter"
+ ],
+ "item": 279636,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/cardporter-card-scanner/id6843763668"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "imazing-3-7-android-whatsapp-export",
+ "date": "2026-12-09",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Android",
+ "tag": "Update",
+ "head": "iMazing for Android: WhatsApp backup and texts to PC or Mac",
+ "dek": "iMazing 3.7 now connects Android phones to a Mac or Windows PC over USB, so you can browse and export WhatsApp chats, texts, photos, contacts and call history. It's a free update for iMazing 3 license holders and part of iMazing subscriptions.",
+ "details": "WhatsApp and WhatsApp Business chats, with photos, videos, voice messages and documents, are read from the phone's end-to-end encrypted backup; a guided setup creates that backup with a 64-digit key. Backups protected by a password or passkey aren't supported, and a lost key can't be recovered. Texts include SMS, MMS and RCS, group chats and dual-SIM phones, and can be exported to PDF; call history needs Android 12 or later. Manage Apps saves installed apps to your iMazing library to reinstall later, and full device backup and music management are planned for early 2027.",
+ "where": "Android phones with iMazing 3.7 on Mac or Windows, out now",
+ "means": "If you're moving off an Android phone or want a copy of your WhatsApp chats and texts on your computer, iMazing can now export them, not only from iPhones.",
+ "todo": "Update iMazing to 3.7, connect the phone by USB and follow the connection screens; write down the 64-digit WhatsApp key somewhere safe, because it can't be recovered.",
+ "thumb_words": "IMAZING NOW WORKS WITH ANDROID",
+ "apps": [
+  "iMazing",
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "iMazing",
+   "url": "https://imazing.com/blog/imazing-3-7-brings-android-devices-support-to-imazing"
+  },
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/imazing-3-7-extends-device-management-beyond-apple-devices-bringing-full-android-support/"
+  }
+ ],
+ "item": 278052,
+ "idea": "newcomer",
+ "traction": 0
+}

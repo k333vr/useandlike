@@ -1,0 +1,37 @@
+{
+ "slug": "chatgpt-gpt-6-3-astra-video-audio",
+ "date": "2026-12-11",
+ "rank": 1,
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "AI",
+ "tag": "Big news",
+ "head": "GPT-6.3 Astra in ChatGPT: understands video and audio directly",
+ "thumb_words": "CHATGPT GPT-6.3 ASTRA HEARS AND SEES",
+ "dek": "GPT-6.3 Astra, OpenAI's new model in ChatGPT and Codex, takes in sound and video directly instead of turning them into transcripts and still frames first. It's rolling out from 11 December to Plus, Pro, Business, Edu and Enterprise users, and Plus, Pro and Business get three times the usage they had with GPT-6.2 Astra.",
+ "details": "Because the model hears audio itself, it can pick up tone and background sounds, and it can look again at a few seconds of a long video in more detail. OpenAI says it runs about 25 percent faster than GPT-6.2 Astra, which came out less than a month earlier. A new persistent mode in Codex and the API lets it work on one task for hours, in OpenAI's tests up to 24 hours; the sources don't say which plans get it. Free users aren't mentioned, and the audio and video features are rolling out step by step.",
+ "where": "ChatGPT and Codex, Plus, Pro, Business, Edu and Enterprise plans, rolling out from 11 December 2026",
+ "means": "If you pay for ChatGPT, you'll be able to give it a video or a recording and ask about what happens or what's said in it, with more room before you hit the limit.",
+ "todo": "If you're on a paid plan, look for GPT-6.3 Astra in ChatGPT over the coming days. If you can't use video and audio with it yet, those parts are still rolling out.",
+ "apps": [
+  "ChatGPT",
+  "Codex"
+ ],
+ "item": 277852,
+ "idea": "news",
+ "traction": 76,
+ "sources": [
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+  },
+  {
+   "name": "Digital Trends",
+   "url": "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/gpt-6-3-astra-3745840/"
+  }
+ ]
+}

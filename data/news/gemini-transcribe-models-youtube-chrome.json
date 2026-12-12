@@ -1,0 +1,25 @@
+{
+ "slug": "gemini-transcribe-models-youtube-chrome",
+ "date": "2026-12-10",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Gemini Transcribe models come to the Gemini app, YouTube and Chrome",
+ "dek": "Google's new speech-to-text models, Gemini Transcribe Live 1 for live speech and Gemini Transcribe 1 for recordings, are rolling out in the Gemini app, YouTube captions (Shorts included) and Chrome's voice input and Live Caption. They cover 88 and 93 languages.",
+ "apps": [
+  "Gemini",
+  "YouTube",
+  "Chrome"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377/"
+  }
+ ],
+ "item": 271138,
+ "idea": "news",
+ "traction": 45,
+ "quick": true
+}

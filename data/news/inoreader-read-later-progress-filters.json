@@ -1,0 +1,23 @@
+{
+ "slug": "inoreader-read-later-progress-filters",
+ "date": "2026-12-11",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Apps",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Inoreader's Read later list gets progress bars and new filters",
+ "dek": "Inoreader's redesigned Read later view adds reading progress, reading-time estimates, filters for finished and unfinished articles and multi-select archiving, on all plans. Progress syncs across signed-in web browsers.",
+ "apps": [
+  "Inoreader"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/inoreader-redesigns-read-later-with-filters-and-progress/"
+  }
+ ],
+ "item": 277571,
+ "idea": "newcomer",
+ "traction": 0
+}

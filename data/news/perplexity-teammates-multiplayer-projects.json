@@ -1,0 +1,23 @@
+{
+ "slug": "perplexity-teammates-multiplayer-projects",
+ "date": "2026-12-09",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Perplexity Teammates can now share one Project with your colleagues",
+ "dek": "Several people and several Teammates agents can now work in one Perplexity Project with the same files, or you can add a Teammate to a Slack channel. It's on the web for Max subscribers now, for Enterprise Pro and Max teams once an admin turns it on; the apps come later.",
+ "apps": [
+  "Perplexity"
+ ],
+ "sources": [
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/perplexity-launches-multiplayer-teammates-for-projects/"
+  }
+ ],
+ "item": 263695,
+ "idea": "news",
+ "traction": 21
+}

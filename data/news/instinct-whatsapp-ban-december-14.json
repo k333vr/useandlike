@@ -1,0 +1,32 @@
+{
+  "slug": "instinct-whatsapp-ban-december-14",
+  "date": "2026-12-10",
+  "added": "2026-12-12",
+  "checked": "2026-12-12",
+  "topic": "AI",
+  "tag": "Heads-up",
+  "head": "Instinct AI WhatsApp ban starts December 14 in the US and most countries",
+  "thumb_words": "META CUTS INSTINCT AI FROM WHATSAPP",
+  "dek": "Meta will block the Instinct AI assistant from WhatsApp from December 14, its founder Noah Shinn said on X. It stays on WhatsApp only in Europe, Brazil and Turkey.",
+  "details": "Instinct is a personal AI assistant that does tasks through chat apps, such as booking flights, scheduling meetings and shopping; its founder says it has millions of active users. Meta told Engadget that general purpose AI assistants aren't allowed on the WhatsApp Business API. Meta's own agent, Muse, stays on WhatsApp. Earlier this year the European Commission ordered Meta to allow outside AI chatbots on WhatsApp, and the UK's competition watchdog is investigating whether blocking rival agents breaks competition law.",
+  "where": "WhatsApp everywhere except Europe, Brazil and Turkey, from December 14",
+  "means": "If you talk to Instinct in WhatsApp, those chats stop working on December 14 unless you're in Europe, Brazil or Turkey; the assistant itself keeps working elsewhere.",
+  "todo": "Move to another Instinct channel before December 14: its Android app, the iOS app in early access, Telegram or iMessage, or Google Messages over RCS in the US. Shinn says your memory, connected accounts and running tasks move with you.",
+  "apps": [
+    "Instinct",
+    "WhatsApp"
+  ],
+  "item": 273276,
+  "idea": "news",
+  "traction": 34,
+  "sources": [
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+    },
+    {
+      "name": "Sakshi Post",
+      "url": "https://www.sakshipost.com/news/technology/meta-block-instinct-ai-whatsapp-december-14-heres-why-users-may-lose-access-484006"
+    }
+  ]
+}

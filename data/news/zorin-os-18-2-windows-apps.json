@@ -1,0 +1,23 @@
+{
+  "slug": "zorin-os-18-2-windows-apps",
+  "date": "2026-12-09",
+  "added": "2026-12-12",
+  "checked": "2026-12-12",
+  "topic": "Windows",
+  "tag": "Quick",
+  "quick": true,
+  "head": "Zorin OS 18.2 is out for PCs leaving Windows 10",
+  "dek": "Zorin OS 18.2, a Linux system for computers that can't move to Windows 11, came out on December 9; it now recognizes over 430 Windows installers and suggests alternatives, ships Wine 11 to run Windows programs, and gets updates until June 2029.",
+  "apps": [
+    "Zorin OS"
+  ],
+  "sources": [
+    {
+      "name": "AlternativeTo",
+      "url": "https://alternativeto.net/news/2026/12/zorin-os-18-2-arrives-with-stronger-windows-compatibility-as-windows-10-deadline-nears/"
+    }
+  ],
+  "item": 276858,
+  "idea": "news",
+  "traction": 0
+}

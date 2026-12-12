@@ -1,0 +1,23 @@
+{
+ "slug": "tuta-drive-open-beta",
+ "date": "2026-12-11",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Cloud",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Tuta Drive encrypted cloud storage opens in beta for paying users",
+ "dek": "Tuta Drive is in open beta for Legend and Unlimited subscribers, first in the web app, with desktop and phone apps expected within days. File contents and names are encrypted, and share links can have a password and an expiry date.",
+ "apps": [
+  "Tuta"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/tuta-drive-launches-in-open-beta-with-advanced-encryption-for-secure-cloud-storage/"
+  }
+ ],
+ "item": 274329,
+ "idea": "newcomer",
+ "traction": 0
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "labcorp-lab-results-chatgpt-health",
+ "date": "2026-12-09",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Labcorp lab results can now be linked to ChatGPT Health",
+ "dek": "MyLabcorp account holders can connect their test results to Health in ChatGPT, ask about them and book Labcorp tests through Labcorp OnDemand; the connection can be removed at any time. OpenAI says connected medical records aren't used to train its models or target ads.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877087/"
+  }
+ ],
+ "item": 277382,
+ "idea": "news",
+ "traction": 0
+}

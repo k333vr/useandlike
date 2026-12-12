@@ -1,0 +1,24 @@
+{
+ "slug": "whatsapp-delete-screenshots-storage-android-beta",
+ "date": "2026-12-09",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "head": "WhatsApp is working on a tool to find and delete chat screenshots",
+ "dek": "Code in WhatsApp beta 2.26.49.1 for Android, spotted by WABetaInfo, shows a storage tool that finds screenshots shared in your chats with an on-device AI model, so you can sort them by size or date and delete them in bulk. It isn't available to testers yet, and WhatsApp hasn't announced it.",
+ "apps": [
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "WABetaInfo",
+   "url": "https://wabetainfo.com/whatsapp-is-testing-a-feature-to-delete-screenshots-on-android/"
+  }
+ ],
+ "item": 262112,
+ "idea": "news",
+ "traction": 21,
+ "quick": true,
+ "rumor": true,
+ "added": "2026-12-12",
+ "checked": "2026-12-12"
+}

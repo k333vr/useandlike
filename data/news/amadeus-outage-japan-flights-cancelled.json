@@ -1,0 +1,24 @@
+{
+ "slug": "amadeus-outage-japan-flights-cancelled",
+ "date": "2026-12-09",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Travel",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Amadeus system outage cancels over 100 flights in Japan",
+ "dek": "An outage at airline software firm Amadeus on December 9 hit JAL, ANA, Solaseed Air, StarFlyer and Airdo; JAL alone was believed to have cancelled more than 100 flights, affecting about 15,000 passengers. Amadeus blamed an infrastructure configuration change.",
+ "apps": [
+  "Japan Airlines",
+  "ANA"
+ ],
+ "sources": [
+  {
+   "name": "ITPro",
+   "url": "https://www.itpro.com/cyber-resilience/hundreds-of-flights-cancelled-across-japan-as-amadeus-outage-hits-airlines"
+  }
+ ],
+ "item": 258811,
+ "idea": "trend",
+ "traction": 0
+}

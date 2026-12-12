@@ -1,0 +1,32 @@
+{
+ "slug": "samsung-gen-video-photos-to-clips-leak",
+ "date": "2026-12-11",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Samsung",
+ "tag": "Quick",
+ "head": "Samsung Gen Video may turn Galaxy photos into short clips",
+ "dek": "A hidden Gen Video tool in an internal One UI 9.5 build animates a photo into a 5 to 10 second clip with presets like Photobooth or Retro Game, SamMobile found; Samsung hasn't confirmed it, and reports say it may need a paid Galaxy AI plan.",
+ "apps": [
+  "Galaxy AI",
+  "Samsung Gallery"
+ ],
+ "rumor": true,
+ "sources": [
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/samsung-galaxy-ai-gen-video-one-ui-9-5.html"
+  },
+  {
+   "name": "Android Police",
+   "url": "https://www.androidpolice.com/samsung-may-want-you-to-pay-for-galaxy-s27-coolest-ai-features/"
+  }
+ ],
+ "item": 276368,
+ "items": [
+  276752
+ ],
+ "idea": "news",
+ "traction": 18,
+ "quick": true
+}

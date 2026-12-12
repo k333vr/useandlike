@@ -1,0 +1,23 @@
+{
+ "slug": "youtube-music-lyrics-split-view-android",
+ "date": "2026-12-11",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Music",
+ "tag": "Quick",
+ "quick": true,
+ "head": "YouTube Music on Android shows lyrics beside the cover in a split view",
+ "dek": "A server-side change is rolling out to YouTube Music 9.49 on Android: Lyrics and Related now open in a split view with the playback controls still showing, and a handle expands them to full screen. It isn't on iPhone yet.",
+ "apps": [
+  "YouTube Music"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/"
+  }
+ ],
+ "item": 277467,
+ "idea": "news",
+ "traction": 0
+}
