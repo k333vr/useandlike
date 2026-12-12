@@ -1,0 +1,31 @@
+{
+ "slug": "little-snitch-7-ai-research-assistant",
+ "date": "2026-12-10",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Privacy",
+ "tag": "Update",
+ "head": "Little Snitch 7 for Mac adds an AI assistant that explains connections",
+ "dek": "Little Snitch 7, the Mac app that asks before other apps connect to the internet, now explains an unknown connection right in its alert: what the process is, why it wants that server and what could break if you block it. Objective Development from Vienna released it on 10 December.",
+ "details": "The maker says only connection details are sent to its own servers for the explanation, processed anonymously, never personal data. Version 7 also brings a new Control Center in the menu bar, a live connection log, traffic charts covering up to 12 months and support for larger blocklists. It costs $59 once, with no subscription; owners of versions 5 and 6 pay $39 to upgrade, and licenses bought from 1 April 2026 get it free. Without a license it runs in 3-hour demo sessions that can be restarted, and there's a 30-day trial.",
+ "where": "Mac, out now; $59 one-time, $39 upgrade",
+ "means": "If you've ever clicked Allow or Deny on a connection you didn't understand, the app can now tell you what it is before you decide.",
+ "todo": "Download it from Objective Development's website to try it free; if you bought a license on or after 1 April 2026, the upgrade costs nothing.",
+ "apps": [
+  "Little Snitch"
+ ],
+ "sources": [
+  {
+   "name": "Objective Development",
+   "url": "https://obdev.at/products/littlesnitch/index.html"
+  },
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/little-snitch-7-introduces-an-ai-powered-research-assistant-to-explain-network-connections/"
+  }
+ ],
+ "item": 269825,
+ "thumb_words": "LITTLE SNITCH 7 EXPLAINS CONNECTIONS",
+ "idea": "request",
+ "traction": 0
+}

@@ -4,9 +4,13 @@
  "added": "2026-12-12",
  "checked": "2026-12-12",
  "topic": "Money",
- "tag": "Quick",
- "head": "Amex Offers now inside ChatGPT for US card members",
- "dek": "Eligible US American Express card members can connect the Amex app in ChatGPT, ask for offers that fit what they need and enroll in them there; the offer still counts only when you pay with an eligible Amex card at the shop.",
+ "tag": "New feature",
+ "head": "Amex Offers in ChatGPT: find and add card offers by asking",
+ "dek": "Eligible US American Express card members can connect the Amex plugin in ChatGPT, ask for offers that fit what they're buying and enroll in them right there, American Express said on 11 December.",
+ "details": "ChatGPT can also suggest offers while you shop, based on what you're browsing. An offer still only pays out when you buy from the participating shop with an eligible Amex card, under that offer's terms. Amex says US card members made 464 million Amex Offers enrollments in 2025. Which ChatGPT plans support the plugin and what makes a member eligible wasn't said.",
+ "where": "US, eligible American Express card members, in ChatGPT",
+ "means": "If you carry an Amex card in the US, you can ask ChatGPT, for example before a trip, which offers fit and add them without opening the Amex app.",
+ "todo": "In ChatGPT, connect the Amex plugin, browse the offers, read each offer's terms and enroll; then pay with the same Amex card at that shop.",
  "apps": [
   "ChatGPT",
   "American Express"
@@ -18,7 +22,7 @@
   }
  ],
  "item": 276932,
- "idea": "news",
+ "idea": "request",
  "traction": 0,
- "quick": true
+ "thumb_words": "AMEX OFFERS NOW IN CHATGPT"
 }

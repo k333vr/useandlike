@@ -1,0 +1,32 @@
+{
+ "slug": "chatgpt-zocdoc-doctor-appointments",
+ "date": "2026-12-09",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "ChatGPT Zocdoc: find a doctor appointment inside ChatGPT",
+ "dek": "ChatGPT can now search Zocdoc for doctors with open times, filtered by specialty, visit type and insurance plan, and send you to Zocdoc to book. It is rolling out in stages to Free, Go, Plus and Pro users in the US.",
+ "details": "OpenAI added it on 9 December together with lab appointment search at Labcorp and Quest Diagnostics. Zocdoc says its network has over 200,000 providers and 10,000 insurance plans, and practices already on Zocdoc show up in ChatGPT without extra setup. Booking itself is finished on Zocdoc or the lab's website. OpenAI says ChatGPT's health features aren't meant for diagnosis or treatment.",
+ "where": "US, ChatGPT Free, Go, Plus and Pro, rolling out in stages",
+ "means": "If you're in the US and already ask ChatGPT health questions, you can go from the question to an open appointment that takes your insurance without calling around.",
+ "todo": "Ask ChatGPT for a doctor near you, for example a primary care doctor this week, then finish the booking on Zocdoc. If health data in chats worries you, check ChatGPT's data controls.",
+ "apps": [
+  "ChatGPT",
+  "Zocdoc"
+ ],
+ "sources": [
+  {
+   "name": "Digital Trends",
+   "url": "https://digitaltrends.com/computing/chatgpt-health-wants-to-read-your-lab-results-now-and-it-can-do-more-than-explain-them"
+  },
+  {
+   "name": "HIT Consultant",
+   "url": "https://hitconsultant.net/2026/12/10/zocdoc-powers-real-time-appointment-booking-patients-chatgpt/"
+  }
+ ],
+ "item": 263697,
+ "thumb_words": "CHATGPT FINDS YOU A DOCTOR",
+ "idea": "request",
+ "traction": 51
+}

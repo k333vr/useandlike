@@ -3,11 +3,10 @@
  "date": "2026-12-11",
  "added": "2026-12-12",
  "checked": "2026-12-12",
- "tag": "Quick",
- "quick": true,
+ "tag": "Offer",
  "topic": "Streaming",
- "head": "A Charlie Brown Christmas is free on Apple TV on 12 and 13 December",
- "dek": "Apple lets anyone watch A Charlie Brown Christmas without an Apple TV subscription this weekend, in the Apple TV app or at tv.apple.com; you may need to sign in with an Apple Account.",
+ "head": "A Charlie Brown Christmas free on Apple TV this weekend, 12-13 December",
+ "dek": "Apple lets anyone watch A Charlie Brown Christmas without an Apple TV subscription on 12 and 13 December, in the Apple TV app or at tv.apple.com; you may need to sign in with an Apple Account.",
  "apps": [
   "Apple TV"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 273380,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "thumb_words": "CHARLIE BROWN CHRISTMAS FREE ON APPLE TV",
+ "details": "It's the third free Peanuts weekend this autumn, after It's the Great Pumpkin, Charlie Brown in October and A Charlie Brown Thanksgiving in November. Outside these weekends the special needs Apple TV, which costs $14.99 a month or comes in Apple One. Apple TV also has Snoopy in Space, The Snoopy Show, Camp Snoopy and Snoopy Presents: 12 Days of Snoopy. The source doesn't give start and end times or name any countries.",
+ "where": "Apple TV app and tv.apple.com, Saturday 12 and Sunday 13 December 2026",
+ "means": "If you want to watch the Christmas special with family this weekend, you don't need to pay for Apple TV.",
+ "todo": "Open the Apple TV app or tv.apple.com, sign in with your Apple Account if asked, search for A Charlie Brown Christmas and press play before Sunday ends."
 }

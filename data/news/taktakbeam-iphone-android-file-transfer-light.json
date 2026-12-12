@@ -1,0 +1,35 @@
+{
+ "slug": "taktakbeam-iphone-android-file-transfer-light",
+ "date": "2026-12-10",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "Send photos from iPhone to Android without internet: TakTakBeam",
+ "thumb_words": "IPHONE TO ANDROID WITH LIGHT",
+ "dek": "TakTakBeam is a free app that sends photos, videos, files and contact cards from one phone's screen to another phone's camera, between iPhone and Android in either direction. It needs no Wi-Fi, Bluetooth, cable, account or phone number.",
+ "details": "The sending phone shows an animated pixel code and the receiving phone taps Receive and holds its camera about 15 to 25 cm away. One transfer can be up to 512 MB; photos take a moment and long videos longer. The maker's site says the app has no network access, no server, no ads and no subscription, and it flags received files that are disguised programs. It came out on the App Store on 24 November and launched on Product Hunt this week; a Mac can send but not receive.",
+ "where": "Free on the App Store (iPhone and iPad, iOS 15 or later) and Google Play",
+ "means": "If you often need to pass photos between an iPhone and an Android phone with no signal or without sharing your number, this does it by pointing one phone at the other.",
+ "todo": "Install TakTakBeam on both phones, tap Receive on one and hold it a hand apart from the other's screen, out of direct sunlight.",
+ "apps": [
+  "TakTakBeam"
+ ],
+ "item": 267272,
+ "idea": "request",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "TakTakBeam",
+   "url": "https://taktakbeam.com"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/app/taktakbeam-scan-share/id6838325583"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/taktakbeam"
+  }
+ ]
+}

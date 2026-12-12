@@ -4,22 +4,31 @@
  "added": "2026-12-12",
  "checked": "2026-12-12",
  "topic": "Security",
- "tag": "Quick",
- "head": "Kaspersky: threats disguised as AI tools tripled in 2026",
- "dek": "Malware and unwanted programs posing as AI tools such as ChatGPT, Gemini and Claude rose threefold this year, Kaspersky's yearly security report says; it counted about 522,000 malicious files a day.",
+ "tag": "Safety",
+ "head": "Fake ChatGPT and AI apps: Kaspersky says attacks tripled in 2026",
+ "dek": "Attacks using malware and unwanted programs dressed up as AI tools such as ChatGPT, Gemini, Claude and Grok were three times as many as in 2025, Kaspersky said in its numbers of the year on 8 December. It blocked about 522,000 malicious files a day.",
+ "details": "The figures cover November 2025 to October 2026. The fakes copied names including ChatGPT, Claude, DeepSeek, Gemini, Grok, Cursor and Manus. The 522,000 daily files were 4.4% more than a year before; exploit detections rose 15% and backdoors 14%. Kaspersky says 22.4% of its users met web threats and 29.5% threats on their device.",
+ "where": "Worldwide, Kaspersky's figures for November 2025 to October 2026",
+ "means": "If you download an AI app or program from an ad, a link or a site you don't know, it may be a fake that installs something else.",
+ "todo": "Get AI apps only from the official app stores or the company's own website, don't click links from unknown senders or odd ads, turn on two-factor sign-in, install updates when they come, and ignore any message asking you to switch off your security software.",
  "apps": [
   "ChatGPT",
   "Gemini",
-  "Claude"
+  "Claude",
+  "Grok"
  ],
  "sources": [
+  {
+   "name": "Kaspersky",
+   "url": "https://www.kaspersky.com/about/press-releases/kaspersky-numbers-of-the-year-2026-522000-malicious-files-blocked-daily-and-a-threefold-increase-in-attacks-by-fake-ai-tools"
+  },
   {
    "name": "The Citizen",
    "url": "https://www.citizen.co.za/lifestyle/technology/ai-themed-cyber-threats-triple-hackers-exploit-chatgpt-gemini-other-ai-tools/"
   }
  ],
  "item": 273985,
- "idea": "news",
+ "idea": "request",
  "traction": 51,
- "quick": true
+ "thumb_words": "FAKE AI APPS TRIPLED IN 2026"
 }

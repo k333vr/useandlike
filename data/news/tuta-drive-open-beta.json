@@ -4,20 +4,29 @@
  "added": "2026-12-12",
  "checked": "2026-12-12",
  "topic": "Cloud",
- "tag": "Quick",
- "quick": true,
- "head": "Tuta Drive encrypted cloud storage opens in beta for paying users",
- "dek": "Tuta Drive is in open beta for Legend and Unlimited subscribers, first in the web app, with desktop and phone apps expected within days. File contents and names are encrypted, and share links can have a password and an expiry date.",
+ "tag": "New feature",
+ "head": "Tuta Drive beta: encrypted cloud storage opens to paying users",
+ "dek": "Tuta Drive, the encrypted cloud storage from the makers of Tuta Mail, is now in open beta for everyone on the Legend and Unlimited plans, starting in the web app. File contents, names and types are encrypted, and Tuta says it can't see your files.",
  "apps": [
   "Tuta"
  ],
  "sources": [
+  {
+   "name": "Tuta",
+   "url": "https://tuta.com/blog/tuta-drive-launches-open-beta"
+  },
   {
    "name": "AlternativeTo",
    "url": "https://alternativeto.net/news/2026/12/tuta-drive-launches-in-open-beta-with-advanced-encryption-for-secure-cloud-storage/"
   }
  ],
  "item": 274329,
- "idea": "newcomer",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "thumb_words": "TUTA DRIVE OPENS ITS BETA",
+ "details": "Tuta says it uses a mix of standard and quantum-resistant encryption, developed with the University of Wuppertal. Share links can have a password and an expiry date and can be revoked; to share several files in one link you zip them first. You can save mail attachments to Drive and send Drive files by email. Android and iPhone apps are expected in the coming days; Tuta's post doesn't give storage amounts or prices.",
+ "where": "Tuta Legend and Unlimited plans, web app now; Android and iPhone apps expected in the coming days",
+ "means": "If you already pay for Tuta Legend or Unlimited, you now have an encrypted place for your files next to your email, with nothing extra to buy.",
+ "todo": "On the web, click the Tuta Drive icon at the top right and choose Start using Tuta Drive. On another plan, you'd need to switch to Legend or Unlimited under Settings, then Plan. It's still a beta, so keep a second copy of important files.",
+ "category": "Cloud Storage"
 }

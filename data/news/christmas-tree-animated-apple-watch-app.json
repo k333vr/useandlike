@@ -1,23 +1,27 @@
 {
-  "slug": "christmas-tree-animated-apple-watch-app",
-  "date": "2026-12-11",
-  "added": "2026-12-12",
-  "checked": "2026-12-12",
-  "topic": "Apps",
-  "tag": "Quick",
-  "quick": true,
-  "head": "Christmas Tree Animated: a 99-cent Apple Watch tree that sings",
-  "dek": "Christmas Tree Animated, by Cristian Loloiu, puts a twinkling tree with the time, weather and daily stats on the Apple Watch and plays a carol when tapped, with iPhone widgets including a Christmas countdown; it was #30 among paid Entertainment apps on the US App Store on December 11.",
-  "apps": [
-    "Christmas Tree Animated"
-  ],
-  "sources": [
-    {
-      "name": "App Store",
-      "url": "https://apps.apple.com/us/app/christmas-tree-animated/id6845394855"
-    }
-  ],
-  "item": 279622,
-  "idea": "newcomer",
-  "traction": 0
+ "slug": "christmas-tree-animated-apple-watch-app",
+ "date": "2026-12-11",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "Christmas tree Apple Watch app: Christmas Tree Animated sings a carol",
+ "dek": "Christmas Tree Animated is a 99-cent Apple Watch app that shows a twinkling silver tree with the time, date, weather and your daily stats, and plays a carol when you tap it. It was #30 among paid Entertainment apps on the US App Store on 11 December.",
+ "apps": [
+  "Christmas Tree Animated"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/christmas-tree-animated/id6845394855"
+  }
+ ],
+ "item": 279622,
+ "idea": "request",
+ "traction": 0,
+ "thumb_words": "A SINGING CHRISTMAS TREE WATCH APP",
+ "details": "It comes with iPhone widgets, a tree clock for the Home Screen and a countdown to Christmas for the Lock Screen, which work without an Apple Watch. On the iPhone you pick from 10 clock fonts and 30 color themes and can turn off the music, lights, snow or weather. It can also add a matching animated photo watch face, which has no sound. The maker, Cristian Loloiu, says the steps and heart rate it reads from Apple Health stay on your devices. It needs iOS 17, and watchOS 10 for the watch app.",
+ "where": "iPhone and Apple Watch, App Store, $0.99, out since 10 December 2026",
+ "means": "If you want a Christmas look on your wrist or a countdown on your iPhone's Lock Screen, this costs 99 cents on the App Store.",
+ "todo": "The tree shows while the app is open. To keep it on screen longer, the maker suggests watch Settings, General, Return to Clock, After 1 hour."
 }

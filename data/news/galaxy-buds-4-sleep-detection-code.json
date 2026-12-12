@@ -1,24 +1,28 @@
 {
-  "slug": "galaxy-buds-4-sleep-detection-code",
-  "date": "2026-12-11",
-  "added": "2026-12-12",
-  "checked": "2026-12-12",
-  "topic": "Samsung",
-  "tag": "Quick",
-  "quick": true,
-  "head": "Galaxy Buds 4 may pause music when you fall asleep",
-  "dek": "Code in the Galaxy Buds Manager app points to a sleep detection setting for the Galaxy Buds 4 and Buds 4 Pro, taken from the Galaxy Buds On, Android Authority reports; Samsung hasn't announced it, and it would need One UI 9 or later.",
-  "apps": [
-    "Galaxy Buds"
-  ],
-  "sources": [
-    {
-      "name": "Android Authority",
-      "url": "https://www.androidauthority.com/galaxy-buds-4-prepped-for-sleep-detection-3745678/"
-    }
-  ],
-  "item": 276905,
-  "idea": "news",
-  "traction": 0,
-  "rumor": true
+ "slug": "galaxy-buds-4-sleep-detection-code",
+ "date": "2026-12-11",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Samsung",
+ "tag": "In testing",
+ "head": "Galaxy Buds 4 sleep detection may pause music when you fall asleep",
+ "dek": "Code in Samsung's Galaxy Buds Manager app, spotted by SammyGuru and reported by Android Authority, points to a sleep detection setting for the Galaxy Buds 4 and Buds 4 Pro that pauses media when you nod off. Samsung hasn't announced it.",
+ "apps": [
+  "Galaxy Buds"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/galaxy-buds-4-prepped-for-sleep-detection-3745678/"
+  }
+ ],
+ "item": 276905,
+ "idea": "request",
+ "traction": 0,
+ "rumor": true,
+ "details": "The setting comes from the new Galaxy Buds On, which launched with it. Those buds have no sleep sensors: the phone looks at how you use it to judge when you've fallen asleep, and the Buds 4 would likely work the same way. It needs One UI 9 or later. It isn't known if or when it reaches the Buds 4, or whether a Galaxy Ring would help.",
+ "where": "Galaxy Buds 4 and Buds 4 Pro, found in code; not confirmed, would need One UI 9",
+ "means": "If you fall asleep to podcasts or music, your Buds 4 may one day stop playback by themselves, but it's only in the app's code for now.",
+ "todo": "Nothing to do yet; keep the Galaxy Buds Manager app updated.",
+ "thumb_words": "GALAXY BUDS 4 SLEEP DETECTION?"
 }

@@ -1,0 +1,25 @@
+{
+ "slug": "brazil-streaming-tax-netflix-senate",
+ "date": "2026-12-09",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Streaming",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Brazil's Senate passes a streaming tax on Netflix, Prime Video and HBO Max",
+ "dek": "The bill passed on 9 December taxes video streaming services up to 3% of their revenue in Brazil (YouTube-style platforms up to 0.8%) and asks for at least 10% Brazilian content; it now goes to President Lula. Nothing has been said about subscription prices.",
+ "apps": [
+  "Netflix",
+  "Prime Video",
+  "HBO Max"
+ ],
+ "sources": [
+  {
+   "name": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com.br/brasil/senado-aprova-regulamentacao-do-streaming-com-taxacao-de-netflix-prime-video-e-hbo-max/"
+  }
+ ],
+ "item": 266311,
+ "idea": "news",
+ "traction": 26
+}

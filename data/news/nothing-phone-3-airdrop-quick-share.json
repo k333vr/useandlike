@@ -1,0 +1,37 @@
+{
+ "slug": "nothing-phone-3-airdrop-quick-share",
+ "date": "2026-12-09",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Android",
+ "tag": "Update",
+ "head": "Nothing Phone 3 AirDrop: Quick Share now sends files to iPhone",
+ "thumb_words": "NOTHING PHONE (3) GETS AIRDROP",
+ "dek": "Nothing Phone (3) can now share photos, videos and files with iPhones, iPads and Macs over AirDrop through Quick Share, in both directions. Nothing started rolling out the update on 9 December.",
+ "details": "Nothing says the Phone (3) is its first phone with the feature and the first on the Snapdragon 8s Gen 4 chip to get it, made with Google and Qualcomm. Pixel, Samsung and Motorola phones already had it. Other Nothing phones don't get it for now. To send to an Apple device, its AirDrop has to be set to Everyone for 10 Minutes.",
+ "where": "Nothing Phone (3), rolling out from 9 December 2026",
+ "means": "If you have a Nothing Phone (3), you can swap photos with friends on iPhone without a third-party app.",
+ "todo": "Install the latest update in Settings, System, System update, then update Quick Share, Google Play services and the Play Store and restart. To receive, open Quick Share and tap Receive; if the Apple device doesn't show up, use Quick Share's QR code option.",
+ "apps": [
+  "Nothing Phone (3)",
+  "Quick Share",
+  "AirDrop"
+ ],
+ "item": 268720,
+ "idea": "request",
+ "traction": 43,
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/09/nothing-phone-3-airdrop-quick-share-update"
+  },
+  {
+   "name": "T3",
+   "url": "https://www.t3.com/tech/android-phones/nothing-phone-3-finally-gets-a-promised-feature-update-that-brings-it-in-line-with-other-android-devices-and-iphone"
+  },
+  {
+   "name": "Beebom",
+   "url": "https://gadgets.beebom.com/news/nothing-phone-3-airdrop-quick-share-support-how-to-get"
+  }
+ ]
+}

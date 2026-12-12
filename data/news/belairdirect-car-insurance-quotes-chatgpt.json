@@ -4,9 +4,9 @@
  "added": "2026-12-12",
  "checked": "2026-12-12",
  "topic": "Money",
- "tag": "Quick",
- "head": "belairdirect gives Ontario drivers car insurance quotes in ChatGPT",
- "dek": "Drivers in Ontario can pick belairdirect in ChatGPT and answer questions to get a car insurance quote for one car and one driver; buying still happens on belairdirect's website or by phone, and other provinces are planned.",
+ "tag": "New feature",
+ "head": "belairdirect car insurance quotes now in ChatGPT for Ontario drivers",
+ "dek": "Drivers in Ontario can now get a belairdirect car insurance quote inside ChatGPT by picking the insurer and answering its questions one at a time; the company announced it on 11 December.",
  "apps": [
   "ChatGPT",
   "belairdirect"
@@ -18,7 +18,11 @@
   }
  ],
  "item": 276050,
- "idea": "news",
+ "idea": "request",
  "traction": 0,
- "quick": true
+ "details": "It works for one car with one driver only. The chat connects to belairdirect's own online quote tool, and you check your answers before you see a price. To buy the policy you still go to belairdirect's website or call. belairdirect, part of Intact Financial, plans other provinces and home insurance quotes next.",
+ "where": "Ontario, Canada; in ChatGPT, one car and one driver",
+ "means": "If you're shopping for car insurance in Ontario, you can get a belairdirect price without leaving ChatGPT, but you still need to compare and buy elsewhere.",
+ "todo": "In ChatGPT, choose belairdirect and answer the questions; read your details before the price shows, and buy on belairdirect's website or by phone.",
+ "thumb_words": "CAR INSURANCE QUOTES IN CHATGPT"
 }

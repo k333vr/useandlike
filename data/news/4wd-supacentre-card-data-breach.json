@@ -1,0 +1,23 @@
+{
+ "slug": "4wd-supacentre-card-data-breach",
+ "date": "2026-12-09",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Security",
+ "tag": "Quick",
+ "quick": true,
+ "head": "4WD Supacentre breach: card details from its website may be stolen",
+ "dek": "Australian camping retailer 4WD Supacentre says payment card details, names, addresses, email addresses and phone numbers entered on its website from 30 November to 9 December may have been taken, and it has taken its online store down. If you paid there in that time, watch your card statement.",
+ "apps": [
+  "4WD Supacentre"
+ ],
+ "sources": [
+  {
+   "name": "EFTM",
+   "url": "https://eftm.com/2026/12/more-cyber-attacks-credit-card-details-stolen-from-4wd-supa-centre-online-284736"
+  }
+ ],
+ "item": 265871,
+ "idea": "request",
+ "traction": 0
+}

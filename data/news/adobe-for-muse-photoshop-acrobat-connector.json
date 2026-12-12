@@ -1,0 +1,43 @@
+{
+ "slug": "adobe-for-muse-photoshop-acrobat-connector",
+ "date": "2026-12-10",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Adobe in Meta Muse: edit photos and PDFs with Photoshop tools by chat",
+ "thumb_words": "MUSE GETS PHOTOSHOP AND ACROBAT",
+ "dek": "Meta's Muse AI agent can now use tools from Photoshop, Lightroom, Adobe Express and Acrobat in the US, so you can ask it to fix a batch of photos or turn documents into PDFs. Muse also now connects to Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk.",
+ "details": "Adobe's examples: brighten and colour-balance a set of product photos and share them as an Instagram carousel once you approve, customise a promo design and open it in Express, or make a searchable or compressed PDF from invoices and estimates. Other markets are to follow. The same day Adobe added hands-on image editing to its Claude connector, on free and paid Claude plans, and a combined Adobe connector for Microsoft Copilot's business customers. Meta says Muse doesn't publish, send or spend anything without your approval.",
+ "where": "Muse in the US from 10 December 2026; Claude on web and desktop; Copilot for business customers",
+ "means": "If you use Muse for a small shop or side business, it can now do simple photo and PDF jobs that used to need opening Adobe's apps yourself.",
+ "todo": "Ask Muse in a chat to use Adobe and it will ask you to connect, or turn on the Adobe connector in Muse's Settings.",
+ "apps": [
+  "Meta Muse",
+  "Photoshop",
+  "Acrobat",
+  "Lightroom",
+  "Adobe Express",
+  "Claude"
+ ],
+ "item": 274697,
+ "items": [
+  269405
+ ],
+ "idea": "request",
+ "traction": 46,
+ "sources": [
+  {
+   "name": "Adobe",
+   "url": "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/10/adobe-just-gave-metas-muse-a-useful-new-set-of-skills/"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+  }
+ ]
+}

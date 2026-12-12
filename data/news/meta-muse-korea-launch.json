@@ -1,0 +1,23 @@
+{
+ "slug": "meta-muse-korea-launch",
+ "date": "2026-12-10",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Meta's Muse AI agent launches in South Korea",
+ "dek": "Meta's Muse AI agent, which plans tasks and carries them out in its own browser, launched in South Korea on 10 December with partners such as 11Street, Musinsa, Yogiyo and Gmarket. It's free up to a usage allowance, then 29,000 or 149,000 won a month; it can't make phone calls in Korean yet.",
+ "apps": [
+  "Meta Muse"
+ ],
+ "sources": [
+  {
+   "name": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20261210/metas-muse-enters-korea-as-ai-agent-race-heats-up"
+  }
+ ],
+ "item": 272549,
+ "idea": "request",
+ "traction": 0
+}

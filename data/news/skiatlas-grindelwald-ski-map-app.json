@@ -1,23 +1,27 @@
 {
-  "slug": "skiatlas-grindelwald-ski-map-app",
-  "date": "2026-12-11",
-  "added": "2026-12-12",
-  "checked": "2026-12-12",
-  "topic": "Travel",
-  "tag": "Quick",
-  "quick": true,
-  "head": "Skiatlas Grindelwald: offline ski app for the Jungfrau region",
-  "dek": "Skiatlas - Grindelwald ($2.99, iPhone, by Hippenschmitt) lists 118 slopes and 25 mountain restaurants in the Jungfrau ski region and works without signal; it was #50 among paid Travel apps on the US App Store on December 11.",
-  "apps": [
-    "Skiatlas - Grindelwald"
-  ],
-  "sources": [
-    {
-      "name": "App Store",
-      "url": "https://apps.apple.com/us/app/skiatlas-grindelwald/id6845188784"
-    }
-  ],
-  "item": 279612,
-  "idea": "newcomer",
-  "traction": 0
+ "slug": "skiatlas-grindelwald-ski-map-app",
+ "date": "2026-12-11",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "Skiatlas Grindelwald: offline ski map app for Jungfrau slopes",
+ "dek": "Skiatlas - Grindelwald is a $2.99 iPhone and iPad app that lists 118 slopes and 25 mountain restaurants in the Jungfrau ski region and keeps working without signal. It came out on 9 December and was #50 among paid Travel apps on the US App Store on 11 December.",
+ "apps": [
+  "Skiatlas - Grindelwald"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/skiatlas-grindelwald/id6845188784"
+  }
+ ],
+ "item": 279612,
+ "idea": "request",
+ "traction": 0,
+ "thumb_words": "OFFLINE SKI MAP FOR GRINDELWALD",
+ "details": "It covers 211 km of slopes in three areas: Kleine Scheidegg-Männlichen, Grindelwald-First and Mürren-Schilthorn, with filters by difficulty and area. GPS shows the nearest slopes, restaurants and activities with distance and direction, and the location stays on the phone. There's no sign-up and no ads. It's an independent app by Hippenschmitt, not the official app of the Jungfrau Railways or the Schilthorn cableway.",
+ "where": "App Store, iPhone and iPad, $2.99; English, German, French and Dutch",
+ "means": "If you're skiing around Grindelwald, Wengen or Mürren this winter, you get the slope and hut list on your phone even where there's no signal.",
+ "todo": "Download it before you go up the mountain, and check lift opening times and avalanche conditions locally, as the app itself advises."
 }

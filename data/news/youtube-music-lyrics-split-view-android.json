@@ -4,10 +4,9 @@
  "added": "2026-12-12",
  "checked": "2026-12-12",
  "topic": "Music",
- "tag": "Quick",
- "quick": true,
- "head": "YouTube Music on Android shows lyrics beside the cover in a split view",
- "dek": "A server-side change is rolling out to YouTube Music 9.49 on Android: Lyrics and Related now open in a split view with the playback controls still showing, and a handle expands them to full screen. It isn't on iPhone yet.",
+ "tag": "New feature",
+ "head": "YouTube Music lyrics now open in a split view on Android",
+ "dek": "On Android, YouTube Music's lyrics and Related tab now open beside a smaller cover with the play controls still on screen, so you don't lose them while reading along. The change is reaching version 9.49 through a server update.",
  "apps": [
   "YouTube Music"
  ],
@@ -18,6 +17,11 @@
   }
  ],
  "item": 277467,
- "idea": "news",
- "traction": 0
+ "idea": "request",
+ "traction": 0,
+ "details": "The album cover shrinks into a square, and the panel sits next to the controls. Related shows the full 'You might also like' row, and scrolling down brings recommended playlists, other performances and similar artists. A grab handle opens lyrics or Related full screen, and the Share button stays at the bottom. The Up Next queue already got this split view in April; the new look isn't on iPhone yet.",
+ "where": "Android, YouTube Music 9.49, rolling out; not on iPhone yet",
+ "means": "If you read lyrics while a song plays, you can now pause or skip without closing them.",
+ "todo": "Update YouTube Music from the Play Store; the change arrives from Google's side, so it may take a few days to show.",
+ "thumb_words": "YOUTUBE MUSIC LYRICS: SPLIT VIEW"
 }

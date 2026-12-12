@@ -1,0 +1,33 @@
+{
+ "slug": "microsoft-365-windows-10-rolled-back-2608",
+ "date": "2026-12-09",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Windows",
+ "tag": "Heads-up",
+ "head": "Microsoft 365 on Windows 10: Office apps rolled back to version 2608",
+ "dek": "Word, Excel and the other Microsoft 365 apps on Windows 10 PCs are being moved back to version 2608, the last one with new features for Windows 10. Microsoft's notice says the rollback started in early December and should be done by late January 2027.",
+ "details": "The rollback comes as a normal scheduled update and also reaches Windows Server 2019 and 2022; it only affects PCs already on a version newer than 2608. Version 2608 keeps getting security updates until 10 October 2028. Microsoft says the apps may keep working on Windows 10, but an unsupported system can cause performance and reliability problems. Windows 10 support itself ended on 14 October 2025.",
+ "where": "Windows 10 PCs with Microsoft 365 Apps, early December 2026 to late January 2027",
+ "means": "If you use Word or Excel on a Windows 10 PC, you won't get new Office features or Copilot changes any more, only security fixes until October 2028.",
+ "todo": "Nothing to do for the rollback itself: let Office update as usual. If your PC can run Windows 11, Microsoft's advice is to move to it.",
+ "apps": [
+  "Microsoft 365",
+  "Microsoft Word",
+  "Microsoft Excel"
+ ],
+ "sources": [
+  {
+   "name": "Microsoft 365 message center (MC1585908)",
+   "url": "https://mc.merill.net/message/MC1585908"
+  },
+  {
+   "name": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365-apps/end-of-support/windows-10-support"
+  }
+ ],
+ "item": 269931,
+ "thumb_words": "WINDOWS 10: OFFICE ROLLED BACK",
+ "idea": "request",
+ "traction": 15
+}

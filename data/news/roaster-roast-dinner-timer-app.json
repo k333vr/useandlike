@@ -4,9 +4,9 @@
  "added": "2026-12-12",
  "checked": "2026-12-12",
  "topic": "Food",
- "tag": "Quick",
- "head": "Roaster app times every step of a roast dinner",
- "dek": "Roaster, a new £0.99 iPhone app from a developer in East Lothian, Scotland, plans a roast from the meat's weight and when you want to eat, then rings at each step, even with the phone locked. It was #78 on the UK App Store's paid chart on 11 December.",
+ "tag": "New app",
+ "head": "Roaster: a roast dinner timer app that plans every step",
+ "dek": "Roaster, a new £0.99 iPhone app from Brian Burns in East Lothian, Scotland, works out a whole roast dinner schedule from the meat's weight and when you want to eat, then rings a bell at each step, even with the phone locked. It was No. 1 among paid Food & Drink apps on the UK App Store on 12 December.",
  "apps": [
   "Roaster"
  ],
@@ -17,7 +17,11 @@
   }
  ],
  "item": 279648,
- "idea": "newcomer",
+ "idea": "request",
  "traction": 0,
- "quick": true
+ "details": "You pick the meat (chicken, turkey, lamb, beef, pork, gammon or a veggie main), its weight in kilos or pounds, and the sides: vegetables, roast potatoes, Yorkshire puddings, pigs in blankets and gravy. It has settings for fan, conventional and gas ovens, doneness for lamb and beef, and a '3 things to do now' view when several jobs are due. Version 1.1 lets you tick off steps and adds reminders to turn the potatoes and baste the chicken. The listing says there are no ads, no subscription and no data collected, and that timings are only a guide; it needs iOS 17.",
+ "where": "App Store, iPhone, £0.99 one-time",
+ "means": "If you're cooking a Sunday roast or Christmas dinner, the app tells you what goes in the oven when, so everything is ready at the time you set.",
+ "todo": "Search for Roaster: Roast Dinner Timer in the App Store; check the meat is cooked through with the temperature guide, as the app reminds you.",
+ "thumb_words": "ROASTER TIMES YOUR ROAST DINNER"
 }

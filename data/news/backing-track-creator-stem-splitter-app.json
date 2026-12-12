@@ -1,0 +1,27 @@
+{
+ "slug": "backing-track-creator-stem-splitter-app",
+ "date": "2026-12-11",
+ "added": "2026-12-12",
+ "checked": "2026-12-12",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "Backing Track Creator app splits songs into stems on iPhone",
+ "dek": "Backing Track Creator, a 4.99-dollar app from UnsignedFM, splits a song on your iPhone or iPad into vocals, drums, bass and other instruments, so you can mute or turn down a part and play along. It was #93 among paid Music apps on the US App Store on 11 December.",
+ "details": "Each part gets its own mute, solo and volume control, and a count-in metronome finds the song's tempo. It imports MP3, FLAC, OGG and WAV files from your music library or the Files app, not from streaming services. The splitting runs on the device, offline and without an account; a song takes about 2 minutes and the engine is a one-time download of about 136 MB. It needs an A12 chip or newer and iOS 17; the maker suggests iPhone 15 or newer.",
+ "where": "App Store, iPhone and iPad, 4.99 dollars once",
+ "means": "If you play an instrument or sing, you can make your own backing track from songs you already own, without a subscription.",
+ "todo": "Search for Backing Track Creator in the App Store; have the song as a file on your phone first, since streaming songs can't be imported.",
+ "apps": [
+  "Backing Track Creator"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/backing-track-creator/id6827735460"
+  }
+ ],
+ "item": 279621,
+ "thumb_words": "SPLIT ANY SONG INTO STEMS",
+ "idea": "request",
+ "traction": 0
+}
