@@ -1,0 +1,27 @@
+{
+ "slug": "gemini-live-redesign-type-while-talking",
+ "date": "2026-12-12",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "AI",
+ "tag": "Update",
+ "head": "Gemini Live redesign: type while you talk in the Gemini app",
+ "thumb_words": "GEMINI LIVE: NOW TYPE AND TALK",
+ "dek": "Gemini Live now lets you type a question while a voice chat keeps running, so you no longer have to switch modes by hand. The new look is rolling out widely in the Gemini app on Android and iPhone, 9to5Google reported on 12 December.",
+ "details": "Tap Ask Gemini in the middle of the screen to type while Live stays on; the sound wave moves behind the larger prompt box. The controls sit in a pill like the normal prompt box: a plus menu, camera sharing, a mute button for the microphone and a button to end Live. You can still cut in with a new spoken question while Gemini reads out an answer. On Android, Live started from the Gemini overlay still shows the older floating pill for now.",
+ "where": "Android and iPhone, in the Gemini app; rolling out widely since 12 December",
+ "means": "If you use Gemini Live, you can mix voice and typing in one chat, for example to type a name or an address Gemini mishears.",
+ "todo": "Start Live from the Gemini app's home screen and look for Ask Gemini in the middle. Not there yet? Update the Gemini app; the rollout is still reaching phones.",
+ "apps": [
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/"
+  }
+ ],
+ "item": 282687,
+ "idea": "news",
+ "traction": 43
+}

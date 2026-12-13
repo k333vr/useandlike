@@ -1,0 +1,27 @@
+{
+ "slug": "slideshot-slide-capture-app-iphone",
+ "date": "2026-12-12",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Productivity",
+ "tag": "New app",
+ "head": "SlideShot app saves the slides from talks you attend with your iPhone",
+ "thumb_words": "SLIDESHOT SAVES EVERY TALK'S SLIDES",
+ "dek": "SlideShot, a $5.99 iPhone app by Hao Wang, spots a slide on a projector or monitor, waits until it's steady, snaps it and skips slides you already have. It was #68 among paid Productivity apps on the US App Store on 12 December.",
+ "details": "It straightens slides shot from the side, zooms in with the telephoto lens where there is one, and can import slide photos you already took. It reads the slides on your iPhone to label each talk with its title, speakers, conference and date, using Apple Intelligence where available. You can add notes and tags, search slide text, and share a talk as images or a PDF. Version 1.3 added optional iCloud sync and a Mac app included with the purchase; it needs iOS 26.",
+ "where": "App Store, iPhone and iPad (Mac app included), $5.99",
+ "means": "If you sit through lectures or conference talks, you can keep a clean copy of the slides without asking the speaker for the deck.",
+ "todo": "Search for SlideShot: Talk Capture in the App Store. Ask before recording slides where a talk doesn't allow photos.",
+ "apps": [
+  "SlideShot"
+ ],
+ "item": 284211,
+ "idea": "newcomer",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/slideshot-talk-capture/id6838167258"
+  }
+ ]
+}

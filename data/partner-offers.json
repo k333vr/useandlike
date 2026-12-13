@@ -1,6 +1,6 @@
 {
  "_about": "Written by scripts/partner-offers.py from the Studio's deal tracker (the brands' offer lists on our partner network, Yazing). Don't edit by hand: the next daily run rewrites it. Hand-checked deals live in data/deals.json.",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "offers": [
   {
    "slug": "tripo",
@@ -8,7 +8,7 @@
    "group": "AI Tools",
    "text": "Up to 60% off Pro and MAX Plans",
    "code": null,
-   "seen": "2026-12-11"
+   "seen": "2026-12-12"
   },
   {
    "slug": "meshy",
@@ -49,7 +49,7 @@
    "group": "Business & Legal",
    "text": "Free Trial",
    "code": null,
-   "seen": "2026-12-11",
+   "seen": "2026-12-12",
    "where": "US only"
   },
   {
@@ -58,7 +58,7 @@
    "group": "Business & Legal",
    "text": "All-in-One Plan Free for 6 Months",
    "code": null,
-   "seen": "2026-12-11",
+   "seen": "2026-12-12",
    "where": "US only"
   },
   {
@@ -67,7 +67,7 @@
    "group": "Business & Legal",
    "text": "Start Your 30-day Free Trial",
    "code": null,
-   "seen": "2026-12-11",
+   "seen": "2026-12-12",
    "where": "US only"
   },
   {
@@ -148,7 +148,7 @@
    "slug": "weightwatchers",
    "brand": "WeightWatchers",
    "group": "Health & Fitness",
-   "text": "Save 50% on a 12-Month Plan",
+   "text": "Save 50% with Select Plan Purchase",
    "code": null,
    "seen": "2026-12-12",
    "where": "US only"
@@ -381,15 +381,15 @@
    "group": "Online Stores & Funnels",
    "text": "Start Shipping with Up to 91% off",
    "code": null,
-   "seen": "2026-12-12"
+   "seen": "2026-12-13"
   },
   {
    "slug": "teepublic",
    "brand": "TeePublic",
    "group": "Online Stores & Funnels",
-   "text": "Up to 40% off Orders",
+   "text": "Up to 40% off Sitewide",
    "code": null,
-   "seen": "2026-12-12",
+   "seen": "2026-12-13",
    "where": "US only"
   },
   {
@@ -398,7 +398,7 @@
    "group": "Online Stores & Funnels",
    "text": "Save 25% on Fabric with the Wholesale Fabric Program",
    "code": null,
-   "seen": "2026-12-12",
+   "seen": "2026-12-13",
    "where": "US only"
   },
   {
@@ -407,7 +407,7 @@
    "group": "Online Stores & Funnels",
    "text": "20% off Your First Order",
    "code": null,
-   "seen": "2026-12-12"
+   "seen": "2026-12-13"
   },
   {
    "slug": "alibaba",
@@ -423,7 +423,7 @@
    "group": "Online Stores & Funnels",
    "text": "Free Shipping on So Me Orders $300+",
    "code": null,
-   "seen": "2026-12-12",
+   "seen": "2026-12-13",
    "where": "US only"
   },
   {
@@ -432,7 +432,7 @@
    "group": "Other",
    "text": "Save 30% on Ancestry Memberships",
    "code": null,
-   "seen": "2026-12-12",
+   "seen": "2026-12-13",
    "where": "US only"
   },
   {
@@ -441,7 +441,7 @@
    "group": "Other",
    "text": "Shop the Largest Online Newspaper Archive Plus Get a 7 Day Free Trial",
    "code": null,
-   "seen": "2026-12-12"
+   "seen": "2026-12-13"
   },
   {
    "slug": "rover",
@@ -449,7 +449,7 @@
    "group": "Other",
    "text": "Get $10 off Your First Booking",
    "code": null,
-   "seen": "2026-12-12",
+   "seen": "2026-12-13",
    "where": "US only"
   },
   {
@@ -458,7 +458,7 @@
    "group": "Phone Plans & Internet",
    "text": "78% off the Student Saver Plan",
    "code": null,
-   "seen": "2026-12-12",
+   "seen": "2026-12-13",
    "where": "US only"
   },
   {
@@ -485,7 +485,7 @@
    "group": "Phone Plans & Internet",
    "text": "25% off During a Member's Birthday Month",
    "code": null,
-   "seen": "2026-12-12"
+   "seen": "2026-12-13"
   },
   {
    "slug": "phonecom",
@@ -520,7 +520,7 @@
    "group": "Phone Plans & Internet",
    "text": "Switch and Save $100 on any Smartphone",
    "code": "100SMART",
-   "seen": "2026-12-12",
+   "seen": "2026-12-13",
    "where": "US only"
   },
   {
@@ -529,7 +529,7 @@
    "group": "Phone Plans & Internet",
    "text": "Save $250 on iPhone 17e When You Bring Your Number",
    "code": null,
-   "seen": "2026-12-12",
+   "seen": "2026-12-13",
    "where": "US only"
   },
   {
@@ -538,7 +538,7 @@
    "group": "Phone Plans & Internet",
    "text": "Free Shipping on Every Order",
    "code": null,
-   "seen": "2026-12-12",
+   "seen": "2026-12-13",
    "where": "US only"
   },
   {

@@ -1,0 +1,27 @@
+{
+ "slug": "openai-device-reveal-delayed-2027",
+ "date": "2026-12-11",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "AI",
+ "tag": "Update",
+ "head": "OpenAI device release date: first look moves to 2027",
+ "dek": "OpenAI told Fortune it won't show its first consumer hardware device in 2026 as planned; the reveal is now expected in 2027. Sales were already not expected before 2027, and OpenAI didn't explain the delay.",
+ "details": "The device is being made with former Apple designer Jony Ive, whose firm io OpenAI bought in May 2025. Bloomberg has reported it as a screenless home speaker shaped like a hockey puck, built around OpenAI's Dots assistant; OpenAI hasn't confirmed what it looks like. On a press call on 11 December, Sam Altman asked reporters not to write about leaks of the device. Fortune's sources say it may reach ChatGPT Pro users first.",
+ "where": "No date or price yet; reveal expected in 2027",
+ "means": "If you were waiting for an OpenAI gadget this year, there's nothing to see or buy until 2027.",
+ "todo": "Nothing to do yet.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "Fortune",
+   "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+  }
+ ],
+ "item": 280320,
+ "idea": "news",
+ "traction": 29,
+ "thumb_words": "OPENAI DEVICE PUSHED TO 2027"
+}

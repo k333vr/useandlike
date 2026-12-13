@@ -1,0 +1,23 @@
+{
+ "slug": "windows-11-kb5143579-emergency-update",
+ "date": "2026-12-11",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Security",
+ "tag": "Quick",
+ "head": "Windows 11 KB5143579 emergency update fixes an exploited IIS flaw",
+ "dek": "Microsoft's out-of-band update KB5143579 (KB5143578 on 26H1) fixes an IIS web server flaw attackers are already using; it installs by itself, and most home PCs don't run IIS. You can also get it now under Settings, Windows Update, Check for updates.",
+ "apps": [
+  "Windows 11"
+ ],
+ "sources": [
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/11/windows-11-kb5143579-emergency-update-released-and-you-shouldnt-miss-this-one-as-microsoft-warns-attackers-are-already-exploiting-the-critical-iis-flaw-it-fixes/"
+  }
+ ],
+ "item": 276102,
+ "idea": "news",
+ "traction": 3,
+ "quick": true
+}

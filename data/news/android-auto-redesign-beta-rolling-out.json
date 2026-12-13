@@ -1,0 +1,28 @@
+{
+ "slug": "android-auto-redesign-beta-rolling-out",
+ "date": "2026-12-11",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Android",
+ "tag": "Update",
+ "head": "Android Auto new UI rolling out in beta: light mode and Quick Settings",
+ "thumb_words": "ANDROID AUTO REDESIGN NOW IN BETA",
+ "dek": "Google has confirmed that the Android Auto redesign is rolling out, for now only to people in the Android Auto beta. It brings edge-to-edge Google Maps, a light mode, Quick Settings and a new status bar.",
+ "details": "You need Android Auto 18.3 or newer from the beta, Google Maps 26.41 or newer for the edge-to-edge map, and Google app 17.82. The car needs a touchscreen: Google says rotary controls and other non-touch setups aren't supported yet. Quick Settings include Do Not Disturb, battery saver and the dark and light mode switch; the status bar shows dual-SIM and the battery percentage, and talking to Gemini shows a waveform. Widgets aren't part of this rollout, light mode doesn't switch at sunrise and sunset yet, and there's no date for the stable version.",
+ "where": "Android Auto beta (open to everyone in the Play Store), cars with a touchscreen",
+ "means": "If you want the new look now, you can join the Android Auto beta; everyone else waits for the stable update, which has no date.",
+ "todo": "Join the Android Auto beta through the Play Store, update Android Auto, Google Maps and the Google app, then connect your phone to the car. Google asks testers for feedback on light mode, how the screen fits and readability.",
+ "apps": [
+  "Android Auto",
+  "Google Maps"
+ ],
+ "item": 277468,
+ "idea": "news",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/"
+  }
+ ]
+}

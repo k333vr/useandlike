@@ -1,0 +1,27 @@
+{
+ "slug": "play-store-biometric-purchase-verification-default",
+ "date": "2026-12-11",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Android",
+ "tag": "Heads-up",
+ "head": "Play Store biometric verification becomes the default for purchases",
+ "dek": "Google Play will confirm purchases with your phone's fingerprint or face unlock by default instead of your Google password, rolling out over the coming weeks. It doesn't apply if you already picked another verification method or your phone has no biometrics set up.",
+ "details": "Google described the change in the release notes for Play Store version 54.3, dated 30 November, and emailed users in early December. Its support page already lists biometrics as the default where they're available. Any fingerprint or face registered on the phone can approve purchases on your account, including a child's fingerprint added to unlock the phone. Google hasn't given a date for when the rollout ends.",
+ "where": "Android phones with fingerprint or face unlock set up, rolling out over the coming weeks",
+ "means": "If someone else's fingerprint or face can unlock your phone, they'll also be able to approve Play Store purchases on your account once the change reaches you.",
+ "todo": "To keep using your password, open the Play Store, tap your profile picture, go to Payments & subscriptions, then Purchase verification, and pick the password option.",
+ "apps": [
+  "Google Play"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-play-store-biometric-purchase-verification-3745519/"
+  }
+ ],
+ "item": 275367,
+ "idea": "news",
+ "traction": 23,
+ "thumb_words": "PLAY STORE: FINGERPRINT NOW DEFAULT"
+}

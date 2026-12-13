@@ -1,0 +1,33 @@
+{
+ "slug": "weaver-ai-email-assistant-beta",
+ "date": "2026-12-12",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Weaver AI email assistant sorts Gmail and Outlook into to-dos",
+ "dek": "Weaver, a new AI assistant for email and calendar, groups related emails into the matters you're dealing with, turns requests into to-dos and drafts replies for you to check. It launched on Product Hunt on 12 December and is free during its beta.",
+ "details": "It works with Gmail, Google Workspace, Outlook.com and Microsoft 365, plus Google and Outlook calendars, with several accounts per provider. It can also follow plain-language rules, such as a weekly summary of what's waiting on you. Weaver says it never sends an email or changes an event until you approve it. It runs on the web; an iPhone app is listed as coming soon. The maker is Learning Machine, Inc.",
+ "where": "Web, free during beta; iPhone app coming",
+ "means": "If your inbox is full of threads you keep losing track of, Weaver tries to pull the next steps out for you, but it needs to read your email to do it.",
+ "todo": "Sign up on Weaver's website with your Google or Microsoft account. Read its privacy policy first and use the \"Ask first\" setting for anything sensitive.",
+ "apps": [
+  "Weaver",
+  "Gmail",
+  "Outlook"
+ ],
+ "sources": [
+  {
+   "name": "Weaver",
+   "url": "https://weaver.app/"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/weaver-5"
+  }
+ ],
+ "item": 281049,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "WEAVER TURNS EMAIL INTO TO-DOS"
+}

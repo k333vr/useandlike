@@ -1,0 +1,25 @@
+{
+ "slug": "meta-muse-whatsapp-send-messages-code",
+ "date": "2026-12-10",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "AI",
+ "tag": "Quick",
+ "rumor": true,
+ "head": "Meta's Muse may send WhatsApp messages and make groups for you",
+ "dek": "Code in WhatsApp for Android 2.26.48.74, found by a tipster on X, shows Meta's Muse agent may list your unread chats, send messages, create polls, groups and events, and bulk-delete a chat's media. Meta hasn't announced it and it isn't in beta yet.",
+ "apps": [
+  "WhatsApp",
+  "Meta Muse"
+ ],
+ "sources": [
+  {
+   "name": "GSMArena",
+   "url": "https://www.gsmarena.com/metas_muse_ai_agent_will_soon_be_able_to_send_whatsapp_messages_for_you-news-75852.php"
+  }
+ ],
+ "item": 273717,
+ "idea": "news",
+ "traction": 23,
+ "quick": true
+}

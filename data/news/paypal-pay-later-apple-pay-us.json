@@ -1,0 +1,41 @@
+{
+ "slug": "paypal-pay-later-apple-pay-us",
+ "date": "2026-12-09",
+ "rank": 1,
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Money",
+ "tag": "New feature",
+ "head": "PayPal Pay Later in Apple Pay: Pay in 4 and monthly plans in the US",
+ "dek": "You can now pick PayPal Pay Later when you pay with Apple Pay in the US, splitting a purchase into four payments or monthly installments. It started rolling out on 9 December and reaches all eligible US customers over the coming weeks.",
+ "details": "Pay in 4 covers purchases from $10 to $2,000: the first payment is due when you buy, the rest every two weeks, with autopay required. Pay Monthly is a loan that needs credit approval, over 3, 6, 12 or 24 months at a fixed APR from 0% to 35.99%, and isn't offered in Alaska, Connecticut, Hawaii or Washington. PayPal charges no sign-up, application, late or NSF fees, though your bank may charge for a returned payment. Affirm, Klarna and Synchrony already offer pay-later options in Apple Pay.",
+ "where": "US, rolling out from 9 December; online and in apps on iPhone and iPad, in stores with iPhone",
+ "means": "If you shop with Apple Pay, you can spread a payment with PayPal without opening the PayPal app. Monthly plans can carry interest of up to 35.99% APR, so check the rate before you accept.",
+ "todo": "Online or in an app: at Apple Pay checkout choose \"Other Cards & Pay Later Options\", log in to PayPal and pick a plan. In a store: open Wallet, tap +, choose Pay Later Options, then PayPal, and enter the amount; once approved you get a single-use card to use within 24 hours.",
+ "apps": [
+  "PayPal",
+  "Apple Pay"
+ ],
+ "sources": [
+  {
+   "name": "The Paypers",
+   "url": "https://thepaypers.com/payments/news/paypal-brings-pay-later-instalments-to-apple-pay-in-the-us"
+  },
+  {
+   "name": "PYMNTS",
+   "url": "https://pymnts.com/bnpl/2026/paypal-brings-pay-later-to-apple-pay"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/12/paypal-pay-later-via-apple-pay/"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/"
+  }
+ ],
+ "item": 279706,
+ "thumb_words": "PAYPAL PAY LATER IN APPLE PAY",
+ "idea": "news",
+ "traction": 32
+}

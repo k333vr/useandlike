@@ -1,0 +1,27 @@
+{
+ "slug": "flight-display-planes-overhead-app",
+ "date": "2026-12-11",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "The Flight Display app shows the planes flying above you",
+ "thumb_words": "WHICH PLANE IS ABOVE YOU?",
+ "dek": "The Flight Display lists the aircraft flying near you, with flight number, airline, altitude and speed, in a retro airport-board look or as planes on an illustrated sky. It was #93 on the UK App Store's overall paid chart on 11 December.",
+ "details": "It costs £1.99 once, with no subscription, and came out on 21 November for iPhone and iPad. Where the data is there, it also shows the departure and destination airports, plus heading and distance, and you can change how far around you it looks. It runs full screen in landscape and needs an internet connection and your location. It's made by Edwin Roukema.",
+ "where": "iPhone and iPad, App Store, £1.99",
+ "means": "If you often look up and wonder where a plane is going, this answers it on your phone or an iPad on the windowsill.",
+ "todo": "Allow location access when it asks; coverage depends on what flight data is available where you are.",
+ "apps": [
+  "The Flight Display"
+ ],
+ "item": 279650,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/gb/app/the-flight-display/id6835487863"
+  }
+ ]
+}

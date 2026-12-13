@@ -1,0 +1,24 @@
+{
+ "slug": "galaxy-ai-credit-packs-may-expire",
+ "date": "2026-12-10",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Android",
+ "tag": "Quick",
+ "rumor": true,
+ "head": "Galaxy AI credit packs may expire, One UI 9.5 beta code shows",
+ "dek": "SammyGuru found lines in the One UI 9.5 beta that show when credits in Galaxy AI credit packs expire; how long they'd last and the prices aren't in the code, and Samsung hasn't confirmed any of it.",
+ "quick": true,
+ "apps": [
+  "Galaxy AI"
+ ],
+ "sources": [
+  {
+   "name": "SammyGuru",
+   "url": "https://sammyguru.com/galaxy-ai-credits-expire/"
+  }
+ ],
+ "item": 281641,
+ "idea": "news",
+ "traction": 15
+}

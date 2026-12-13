@@ -1,0 +1,27 @@
+{
+ "slug": "sole-stats-running-shoe-mileage-app",
+ "date": "2026-12-11",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "Running shoe mileage tracker app Sole Stats says when to replace them",
+ "dek": "Sole Stats is a $1.99 iPhone app that counts the miles on each pair of running shoes and warns you when a pair is close to its limit. It came out on 15 November and was #81 among paid Health & Fitness apps on the US App Store on 11 December.",
+ "details": "It pulls your runs from Apple Health, so runs from an Apple Watch or another watch that saves to Health come in by themselves; you only pick the shoe. You set a mileage limit per pair and get a warning at 80% by default. One run can be split across two pairs, and you can log runs by hand. There are summaries by month or year, no account, ads or tracking, and export to Excel or CSV. It's made by Spenser Bullock and needs iOS 17.",
+ "where": "iPhone and iPad, App Store, $1.99",
+ "means": "If you run in more than one pair of shoes, this keeps the miles for each pair without writing them down.",
+ "todo": "Look it up on the App Store; it costs $1.99. Allow it to read your workouts from Apple Health so runs come in by themselves.",
+ "apps": [
+  "Sole Stats"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/sole-stats/id6819311576"
+  }
+ ],
+ "item": 279610,
+ "thumb_words": "KNOW WHEN YOUR RUNNING SHOES ARE DONE",
+ "idea": "newcomer",
+ "traction": 0
+}

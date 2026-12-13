@@ -1,0 +1,23 @@
+{
+ "slug": "proton-vpn-laliga-blocklists",
+ "date": "2026-12-11",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Security",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Proton VPN says it hasn't blocked any site on LaLiga's piracy lists",
+ "dek": "Proton says it has never blocked the sites LaLiga sends it under a Spanish court order and is disputing the lists, one of which had 217,080 entries and came 14 minutes before a match. LaLiga disputes Proton's figures and says a new court ruling requires Proton to comply.",
+ "apps": [
+  "Proton VPN"
+ ],
+ "item": 275113,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "TorrentFreak",
+   "url": "https://torrentfreak.com/proton-vpn-says-it-has-never-blocked-a-site-on-laligas-piracy-blocklists/"
+  }
+ ]
+}

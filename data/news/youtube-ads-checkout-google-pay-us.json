@@ -1,0 +1,32 @@
+{
+ "slug": "youtube-ads-checkout-google-pay-us",
+ "date": "2026-12-10",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Shopping",
+ "tag": "New feature",
+ "head": "YouTube ads now let you buy products with Google Pay in the US",
+ "dek": "Shoppable YouTube ads in the US now have a checkout inside the app, so you can pay with Google Pay without going to the shop's website. Google started the general rollout on phones and TVs in the week of 10 December.",
+ "details": "On a TV, eligible ads show product cards with a price and a \"Review and buy\" button; the review screen lists the payment method, shipping address, delivery cost and estimated tax. On a phone you can pick a variant and a shipping option and see an itemized total before paying, and the confirmation shows an estimated delivery date, a tracking button and the retailer's support contact. Google runs the checkout, but the retailer stays the seller. The same system already handles checkout in the Gemini app, AI Mode and product listings on Search.",
+ "where": "US, YouTube on phones and TVs, rolling out from the week of 10 December",
+ "means": "If you watch YouTube in the US, some ads can now take your money in a few taps with the card saved in Google Pay. Returns and support still go through the shop that sold it.",
+ "todo": "Check the itemized total, shipping address and delivery cost on the review screen before you confirm, and keep the order confirmation for tracking and support.",
+ "apps": [
+  "YouTube",
+  "Google Pay"
+ ],
+ "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/youtube-ads-direct-checkout-us-3745494/"
+  }
+ ],
+ "item": 274844,
+ "thumb_words": "BUY STRAIGHT FROM YOUTUBE ADS",
+ "idea": "news",
+ "traction": 18
+}

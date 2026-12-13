@@ -1,0 +1,37 @@
+{
+ "slug": "microsoft-365-sign-in-script-error-december-12",
+ "date": "2026-12-12",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Email",
+ "tag": "Heads-up",
+ "head": "Microsoft 365 sign-in script error hit desktop apps on December 12",
+ "thumb_words": "MICROSOFT 365 SIGN-IN LOOP",
+ "dek": "On Saturday, 12 December, some people using Word, Excel, PowerPoint and Outlook on their computers kept getting asked to sign in, but a script error stopped the sign-in window from loading. Signing in through a web browser kept working, and Microsoft later reported the problem as fixed.",
+ "details": "Microsoft said it was investigating sign-in errors with Microsoft 365 desktop clients and tracked the problem as incident OP1589375 in the Microsoft 365 admin center. Some users also saw an \"Unlicensed Product\" banner although their plan was active. According to the email site SMTPedia, Microsoft posted its first update at 15:14 UTC, saw recovery at 17:26 UTC and declared the impact resolved at 18:12 UTC. Microsoft hasn't said what caused it or how many people were hit.",
+ "where": "Microsoft 365 desktop apps (Word, Excel, PowerPoint, Outlook), 12 December; web apps not affected",
+ "means": "If Office kept asking you to sign in on Saturday or said your copy was unlicensed, the problem was on Microsoft's side, and your subscription wasn't cancelled.",
+ "todo": "If the sign-in prompts still come back, close and reopen the Office apps. Until then you can use the web versions in your browser. Ignore emails that ask you to \"sign in again\" after the outage; open Office yourself instead.",
+ "apps": [
+  "Microsoft 365",
+  "Outlook",
+  "Microsoft Word"
+ ],
+ "item": 282337,
+ "idea": "news",
+ "traction": 26,
+ "sources": [
+  {
+   "name": "The News International",
+   "url": "https://www.thenews.com.pk/latest/1427413-microsoft-365-users-hit-by-login-trouble-as-microsoft-probes-glitch"
+  },
+  {
+   "name": "SMTPedia",
+   "url": "https://smtpedia.com/microsoft-365-desktop-sign-in-outage-outlook-december-12-2026/"
+  },
+  {
+   "name": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4681911-microsoft-365-outage-hits-desktop-clients"
+  }
+ ]
+}

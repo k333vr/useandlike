@@ -1,0 +1,27 @@
+{
+ "slug": "regula-sleep-hrv-apple-watch-app",
+ "date": "2026-12-12",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "Regula Apple Watch HRV and sleep app scores your recovery and sleep",
+ "thumb_words": "YOUR WATCH'S SLEEP DATA, EXPLAINED",
+ "dek": "Regula reads the sleep and heart data your Apple Watch already records and turns it into a sleep regularity score, a recovery index from overnight HRV and an alertness curve for the day. It was #86 in Health & Fitness on the US App Store's paid chart on 12 December.",
+ "details": "It costs $2.99 once and came out on 5 December for iPhone, iPad and Apple Watch. It also estimates a \"Physiological Age\" from cardio fitness, resting heart rate, steps and sleep, and runs 14-day experiments such as a fixed wake time. Everything is computed on the device with no account or ads, and it reads Apple Health without writing to it. Version 1.2 from 12 December added bedtime suggestions, mood tracking, nap detection in beta and a beta that records sleep talking, snoring and coughing.",
+ "where": "iPhone, iPad and Apple Watch, App Store, $2.99",
+ "means": "If you wear your Apple Watch to bed, this shows patterns in that data that the Health app doesn't spell out. The maker says it's a wellness app, not a medical device.",
+ "todo": "Wear the watch at night: most numbers need it, and some appear only after seven nights of sleep data.",
+ "apps": [
+  "Regula: Sleep & HRV for Watch"
+ ],
+ "item": 284221,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/regula-sleep-hrv-for-watch/id6842764002"
+  }
+ ]
+}

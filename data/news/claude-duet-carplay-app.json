@@ -1,0 +1,31 @@
+{
+ "slug": "claude-duet-carplay-app",
+ "date": "2026-12-12",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Claude CarPlay app: Claude Duet now works in CarPlay too",
+ "thumb_words": "CLAUDE DUET COMES TO CARPLAY",
+ "dek": "Claude Duet, Anthropic's AI agent that checks your email and calendar and keeps working on tasks in the cloud after you close the app, now works with Apple CarPlay. It sits next to the regular Claude app, which added CarPlay support in September.",
+ "details": "Anthropic dropped the Duet waitlist this week for Pro, Max, Ultra and Team subscribers in more than 150 countries. 9to5Mac says CarPlay support means Duet should also show up on Apple's HomeView, but that isn't confirmed. It's not yet clear what Duet can do on the car's screen. The Claude Duet app itself is free to download from Anthropic PBC.",
+ "where": "iPhone with CarPlay; Claude Pro, Max, Ultra and Team subscribers",
+ "means": "If you pay for Claude and drive with CarPlay, you now have two Claude apps on the car screen: the chat app and the Duet agent.",
+ "todo": "Update Claude Duet on your iPhone and look for it on your CarPlay screen; you can change the order of CarPlay apps in your iPhone's CarPlay settings.",
+ "apps": [
+  "Claude"
+ ],
+ "item": 282206,
+ "idea": "news",
+ "traction": 50,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000"
+  }
+ ]
+}

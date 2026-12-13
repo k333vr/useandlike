@@ -1,0 +1,23 @@
+{
+ "slug": "hdcp-hdmi-keys-monitor-firmware-ai-agent",
+ "date": "2026-12-12",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Security",
+ "tag": "Quick",
+ "quick": true,
+ "head": "AI agent breaks HDMI copy protection with keys from monitor firmware",
+ "dek": "A researcher's AI agent pulled HDCP 2.x keys out of monitor firmware and used them to record 4K Netflix video over HDMI, Tom's Hardware reports. Revoking those keys could cut off owners of up to 303 monitor models.",
+ "apps": [
+  "Netflix"
+ ],
+ "sources": [
+  {
+   "name": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+  }
+ ],
+ "item": 281936,
+ "idea": "news",
+ "traction": 0
+}

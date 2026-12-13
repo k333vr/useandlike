@@ -1,0 +1,35 @@
+{
+ "slug": "windows-11-task-manager-wrong-cpu-speed",
+ "date": "2026-12-11",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Windows",
+ "tag": "Heads-up",
+ "head": "Task Manager showing wrong CPU speed on Windows 11: Microsoft confirms bug",
+ "thumb_words": "TASK MANAGER SHOWS WRONG CPU SPEED",
+ "dek": "Microsoft confirms that since the November preview update KB5132057, Task Manager on some Windows 11 PCs shows the CPU speed stuck at its base frequency or a fixed low value. The PC itself isn't any slower.",
+ "details": "Microsoft added the known issue on 11 December and says it affects only how Task Manager reads and reports the speed, not real performance. Windows 11 versions 24H2, 25H2, 26H1 and 26H2 are affected, including the December update KB5135566. Windows Latest also saw it after the emergency update KB5143579 of 10 December, on Intel, AMD and Qualcomm PCs. Microsoft is working on a fix for a future update and gave no date.",
+ "where": "Windows 11 24H2, 25H2, 26H1 and 26H2, after the November 2026 preview update or later",
+ "means": "If Task Manager suddenly shows your processor at a low speed, it's a display bug: your PC isn't being throttled.",
+ "todo": "Nothing to fix on your side. To see the real speed, Microsoft says other monitoring tools still report it correctly (Windows Latest used HWiNFO and CPU-Z). Keep Windows Update on to get the fix when it comes.",
+ "apps": [
+  "Windows 11"
+ ],
+ "item": 278264,
+ "idea": "news",
+ "traction": 37,
+ "sources": [
+  {
+   "name": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
+  },
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/12/its-not-just-you-if-your-windows-11-pc-looks-underclocked-after-the-december-2026-update-its-a-task-manager-cpu-speed-bug-that-even-this-weeks-emergency-update-didnt-fix/"
+  },
+  {
+   "name": "XDA",
+   "url": "https://www.xda-developers.com/microsoft-confirms-a-windows-11-bug-where-task-manager-lies-about-your-cpu-speed/"
+  }
+ ]
+}

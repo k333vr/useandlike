@@ -1,0 +1,31 @@
+{
+ "slug": "google-search-live-visual-answers",
+ "date": "2026-12-10",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Google",
+ "tag": "New feature",
+ "head": "Google Search Live now shows answers on screen while you talk",
+ "thumb_words": "GOOGLE SEARCH LIVE NOW SHOWS ANSWERS",
+ "dek": "Google Search Live, the voice and camera mode in the Google app, now puts steps, comparisons, lists of local stores and links on your screen while the voice conversation keeps going. It runs on Google's new Gemini 4 Live model.",
+ "details": "Google announced it on 10 December and says it's available globally in the Google app on Android and iPhone. Visual answers work in all places and languages where AI Mode is supported. Google's examples include building a gingerbread house, finding a shop to mend a suede jacket and packing for a trip.",
+ "where": "Google app on Android and iPhone, everywhere AI Mode works",
+ "means": "If you ask Google things out loud, you no longer have to remember every step it says: the key points and links stay on screen.",
+ "todo": "Open the Google app, tap the Live icon, turn on video and ask your question.",
+ "apps": [
+  "Google"
+ ],
+ "item": 276872,
+ "idea": "news",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+  },
+  {
+   "name": "iPhone in Canada",
+   "url": "https://www.iphoneincanada.ca/2026/12/11/google-search-live-visual-responses-gemini-4-live/"
+  }
+ ]
+}
