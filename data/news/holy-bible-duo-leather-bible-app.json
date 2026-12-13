@@ -4,9 +4,13 @@
  "added": "2026-12-13",
  "checked": "2026-12-13",
  "topic": "Apple",
- "tag": "Quick",
- "head": "Holy Bible Duo: an offline Bible app styled like a leather book",
- "dek": "Holy Bible Duo, out on 11 December for $1.99 with no in-app purchases, shows the Bible as a leather-bound book with page-turn sounds and a two-page spread on an unfolded iPhone Duo; it was #35 among paid Reference apps on the US App Store on 12 December.",
+ "tag": "New app",
+ "head": "Holy Bible Duo: an offline Bible app that looks like a leather book",
+ "dek": "Holy Bible Duo is a $1.99 offline Bible app for iPhone with five Bible texts in English, Portuguese, Farsi and Syriac, shown as a leather-bound book with turning pages. It came out on 11 December and was #35 among paid Reference apps on the US App Store on 12 December.",
+ "details": "The texts are the Berean Standard Bible, the 1769 King James Version, the Portuguese Figueiredo Bible, the Persian Old Version and the Syriac Peshitta New Testament. The book has a leather cover with an elastic strap you snap open, pages that curl as you turn them with sounds and haptics, plus search, bookmarks, three text sizes and your place saved in each Bible. Press and hold a word for a card with its pronunciation and a short definition, offline too; on a folding iPhone, unfolding opens a two-page spread. There's no account, no ads, no tracking and no in-app purchases, and it's made by Kevin Joseph Coelho.",
+ "where": "iPhone, App Store, $1.99 one-time",
+ "means": "If you read the Bible on your phone without a signal, or in Portuguese, Farsi or Syriac, all five texts are on the phone after one payment.",
+ "todo": "Look up Holy Bible Duo on the App Store; it needs iOS 15 or later.",
  "apps": [
   "Holy Bible Duo"
  ],
@@ -17,7 +21,7 @@
   }
  ],
  "item": 284235,
- "idea": "newcomer",
- "traction": 0,
- "quick": true
+ "thumb_words": "A BIBLE APP STYLED LIKE LEATHER",
+ "idea": "request",
+ "traction": 0
 }

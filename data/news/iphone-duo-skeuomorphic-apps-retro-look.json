@@ -1,0 +1,88 @@
+{
+ "slug": "iphone-duo-skeuomorphic-apps-retro-look",
+ "date": "2026-12-11",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "iPhone Duo apps list: 5 retro-style apps that use the fold",
+ "dek": "MacStories picked five iPhone Duo apps that look like real objects: a pocket notebook, a leather planner, a cassette Walkman, a radio and a record player. Folding or opening the Duo changes what each one shows.",
+ "details": "John Voorhees wrote the list for MacStories on 11 December. Three of the apps cost $4.99 with nothing more to buy; Fenlin is free and Stations is free with a one-time Pro upgrade. Stations and Ripple Player need an Apple Music subscription for most music. All five run on iPhone and iPad.",
+ "where": "iPhone Duo (also other iPhones and iPad), App Store",
+ "means": "If you have an iPhone Duo, these apps use both halves of the screen like a notebook or a music player you open and close.",
+ "todo": "Search the App Store for the names below; Fenlin and Stations can be tried for free.",
+ "apps": [
+  "TypeDraw",
+  "Fenlin: Planner & Calendar",
+  "Deck-Man: Cassette Player",
+  "Stations: Retro Radio Player",
+  "Ripple Player"
+ ],
+ "list": [
+  {
+   "name": "TypeDraw",
+   "what": "A pocket notebook with a two-page spread, an elastic band you snap shut and typing, drawing and handwriting fonts.",
+   "price": "$4.99, extra notebooks $1.99 each",
+   "maker": "Trautmann & Dorre GbR Shaped Agency",
+   "url": "https://apps.apple.com/us/app/typedraw/id6822194774"
+  },
+  {
+   "name": "Fenlin: Planner & Calendar",
+   "what": "Shows your Calendar events and Reminders as pages of a leather-bound paper planner, with a two-page spread on the Duo.",
+   "price": "Free",
+   "maker": "Loom Labs Pty Ltd",
+   "url": "https://apps.apple.com/us/app/fenlin-planner-calendar/id6823951987"
+  },
+  {
+   "name": "Deck-Man: Cassette Player",
+   "what": "A Walkman-style music player for Apple Music and your own files; opening the Duo pauses the tape and shows your albums.",
+   "price": "$4.99",
+   "maker": "Squircle Apps LLP",
+   "url": "https://apps.apple.com/us/app/deck-man-cassette-player/id6817070335"
+  },
+  {
+   "name": "Stations: Retro Radio Player",
+   "what": "Plays Apple Music stations on an old-style radio with a dial and preset keys; folding the Duo tunes in.",
+   "price": "Free, Stations Pro one-time purchase",
+   "maker": "Rudrank Riyam",
+   "url": "https://apps.apple.com/us/app/stations-retro-radio-player/id6458877273"
+  },
+  {
+   "name": "Ripple Player",
+   "what": "Shows your Apple Music albums as records on a turntable floating on water, with ripples that move to the music through the microphone.",
+   "price": "$4.99",
+   "maker": "Recital Records LTD",
+   "url": "https://apps.apple.com/us/app/ripple-player/id6828347986"
+  }
+ ],
+ "thumb_words": "5 RETRO APPS FOR IPHONE DUO",
+ "sources": [
+  {
+   "name": "MacStories",
+   "url": "https://www.macstories.net/reviews/my-favorite-skeuomorphic-iphone-duo-apps/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/typedraw/id6822194774"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/fenlin-planner-calendar/id6823951987"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/deck-man-cassette-player/id6817070335"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/stations-retro-radio-player/id6458877273"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/ripple-player/id6828347986"
+  }
+ ],
+ "item": 277567,
+ "idea": "request",
+ "traction": 56
+}

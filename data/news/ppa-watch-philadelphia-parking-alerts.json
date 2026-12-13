@@ -1,0 +1,27 @@
+{
+ "slug": "ppa-watch-philadelphia-parking-alerts",
+ "date": "2026-12-12",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "Philadelphia parking app PPA Watch warns drivers about ticket officers",
+ "dek": "PPA Watch is a free new iPhone app where Philadelphia drivers report parking enforcement nearby and get an alert when someone reports activity near their parked car. Out since 7 December, it climbed into the top 100 free Navigation apps on the US App Store.",
+ "details": "It also shows street cleaning times and parking rules from city data. A 12 December update added a ticket heat map built on 1.79 million PPA tickets, an estimated chance of a ticket on a block in the next hour, rewards for reporting and Home and Lock Screen widgets. Reporting, the live map and parked-car warnings are free; PPA Watch Plus adds sign scanning, meter reminders and more for 4.99 dollars a month after a 7-day trial, and the listing gives two different yearly prices. It's made by Xavier Ferren, isn't connected to the Philadelphia Parking Authority or the city, and says reports can be wrong, so read the posted signs.",
+ "where": "iPhone and iPad, US App Store, free with an optional subscription; for Philadelphia",
+ "means": "If you park on the street in Philadelphia, other drivers' reports can warn you before an officer reaches your car.",
+ "todo": "Drop a pin where you park to get alerts, and still check the posted signs: the app's reports come from other drivers.",
+ "thumb_words": "PHILLY APP WARNS OF PARKING TICKETS",
+ "apps": [
+  "PPA Watch"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/ppa-watch/id6842505450"
+  }
+ ],
+ "item": 279629,
+ "idea": "request",
+ "traction": 0
+}

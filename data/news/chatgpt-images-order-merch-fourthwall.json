@@ -1,0 +1,27 @@
+{
+ "slug": "chatgpt-images-order-merch-fourthwall",
+ "date": "2026-12-10",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "ChatGPT lets US users order mugs and gifts with their AI images",
+ "dek": "Images made in ChatGPT can now be put on products such as a mug or a tote and ordered in the chat; Fourthwall prints, ships and handles checkout. It's rolling out in the US only, for newly made images, and prices aren't listed.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "OpenAI",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "name": "Gadget Review",
+   "url": "https://www.gadgetreview.com/chatgpt-now-lets-you-turn-ai-art-into-physical-merchandise"
+  }
+ ],
+ "item": 278942,
+ "idea": "news",
+ "traction": 21
+}

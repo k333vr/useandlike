@@ -4,20 +4,32 @@
  "added": "2026-12-13",
  "checked": "2026-12-13",
  "topic": "Security",
- "tag": "Quick",
- "quick": true,
- "head": "AI agent breaks HDMI copy protection with keys from monitor firmware",
- "dek": "A researcher's AI agent pulled HDCP 2.x keys out of monitor firmware and used them to record 4K Netflix video over HDMI, Tom's Hardware reports. Revoking those keys could cut off owners of up to 303 monitor models.",
+ "tag": "Heads-up",
+ "head": "HDCP keys found in monitor firmware: 303 models could be cut off",
+ "dek": "A researcher's AI-assisted search pulled 12 HDCP 2.x keys out of public monitor firmware, keys used in 303 monitor models from 31 brands, and used one to record 4K Netflix over HDMI. If those keys are ever blocked, owners of those monitors could lose protected video.",
+ "details": "Xusheng Li of Binary Ninja checked 814 firmware files and published part one on 10 December; Samsung has 71 of the models and LG 68. Copying the video needed a $1,700 FPGA board and about a day of work, and the post leaves out the full key IDs. DCP, which runs HDCP, was told on 10 October and said it can't answer questions; Pixio confirmed its key and is working on a fix, and LG confirmed the problem. HDCP's blocklist has never been used so far, the researcher says.",
+ "where": "HDMI monitors from 31 brands, including Samsung and LG; nothing blocked yet",
+ "means": "If a leaked key in your monitor gets blocked one day, it could stop playing Netflix and other protected video, and stop working with Macs, the researcher writes.",
+ "todo": "Nothing to do yet. Watch for firmware updates from your monitor's maker.",
  "apps": [
   "Netflix"
  ],
+ "thumb_words": "MONITOR KEYS LEAKED: 303 MODELS",
  "sources": [
+  {
+   "name": "Binary Ninja",
+   "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+  },
   {
    "name": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+  },
+  {
+   "name": "Korben",
+   "url": "https://korben.info/en/hdcp-2x-leak-not-enough-to-record-netflix.html"
   }
  ],
  "item": 281936,
- "idea": "news",
+ "idea": "request",
  "traction": 0
 }

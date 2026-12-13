@@ -1,0 +1,38 @@
+{
+ "slug": "free-game-claimer-extension-steam-epic",
+ "date": "2026-12-12",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Games",
+ "tag": "New app",
+ "head": "Free Game Claimer extension grabs free games on Steam, Epic and GOG",
+ "dek": "Free Game Claimer is a Chrome and Firefox extension that checks game stores on a schedule and adds their free giveaways to your accounts by itself. It works with Epic Games Store, Steam, GOG, IndieGala and Prime Gaming.",
+ "details": "It uses the store logins already in your browser and says it never asks for or stores passwords, with no tracking or analytics. You pick how often it checks: when the browser starts, every hour, every 6 or 12 hours or once a day, or press a button. When a game is free it opens the store page in a background tab and claims it; Steam games can be filtered by review score, and Prime Gaming needs an Amazon Prime membership. The developer, spin311, first built it for personal use; the Chrome Web Store listing showed about 20,000 users on 13 December.",
+ "where": "Chrome and Firefox on computers; free to add",
+ "means": "If you keep missing the weekly free games on Epic or Steam, the extension can collect them while your browser is open.",
+ "todo": "Add Free Game Claimer from the Chrome Web Store, sign in to the stores you use in that browser and pick how often it checks. Turn on \"only list games\" if you'd rather see the giveaways and claim them yourself.",
+ "apps": [
+  "Free Game Claimer",
+  "Steam",
+  "Epic Games Store",
+  "GOG"
+ ],
+ "thumb_words": "FREE GAMES, CLAIMED FOR YOU",
+ "sources": [
+  {
+   "name": "Chrome Web Store",
+   "url": "https://chromewebstore.google.com/detail/free-game-claimer-for-ste/mndghaafpgiinfecbbbcppppiblmjepk?hl=en"
+  },
+  {
+   "name": "Dexerto",
+   "url": "https://www.dexerto.com/gaming/free-browser-extension-automatically-claims-free-games-on-steam-epic-games-store-3436195/"
+  },
+  {
+   "name": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials"
+  }
+ ],
+ "item": 282339,
+ "idea": "request",
+ "traction": 26
+}

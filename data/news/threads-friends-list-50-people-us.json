@@ -1,0 +1,35 @@
+{
+ "slug": "threads-friends-list-50-people-us",
+ "date": "2026-12-10",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Social",
+ "tag": "New feature",
+ "head": "Threads Friends list: share posts with up to 50 people, now in the US",
+ "dek": "Threads Friends lets you show a post only to a list of up to 50 people you choose, much like Instagram's Close Friends. After a test in Ireland, Italy and Japan that began on 29 October, Social Media Today reports that US users can now use it.",
+ "details": "You pick the people from your followers; anyone who unfollows you drops off the list on their own. People on the list see a Threads Friends label on those posts, and when one of them likes or replies, the others on the list can see who it was. Someone you add can also read your older Friends posts, while someone you remove loses access to all of them; Threads doesn't send a notification either way. Social Media Today says Friends posts also get a feed of their own next to the main one.",
+ "where": "US users now, after a test in Ireland, Italy and Japan; Meta hasn't given dates for other countries",
+ "means": "If you post on Threads, you can now share some posts with a small circle instead of everyone who follows you.",
+ "todo": "Look for the Threads Friends option when you write a post, and check who's on your list before you share anything private.",
+ "apps": [
+  "Threads"
+ ],
+ "sources": [
+  {
+   "name": "Social Media Today",
+   "url": "https://socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031"
+  },
+  {
+   "name": "TutKit",
+   "url": "https://www.tutkit.com/en/news/937-threads-friends-list-test"
+  },
+  {
+   "name": "OnlineMarketing.de",
+   "url": "https://onlinemarketing.de/social-media-marketing/threads-posts-mit-bis-zu-50-friends-teilen"
+  }
+ ],
+ "thumb_words": "THREADS FRIENDS: POSTS FOR 50 PEOPLE",
+ "item": 278629,
+ "idea": "request",
+ "traction": 42
+}

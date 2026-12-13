@@ -1,0 +1,31 @@
+{
+ "slug": "iphone-duo-shift-left-edge-case-setting",
+ "date": "2026-12-11",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Apple",
+ "tag": "Heads-up",
+ "head": "iPhone Duo Shift Left Edge setting: what it does for your case",
+ "dek": "The iPhone Duo has a Shift Left Edge setting that moves what's on the outer screen away from its left edge, so a case that overlaps that edge doesn't hide anything. 9to5Google reported on 11 December that Dbrand is remaking its Duo case around the setting.",
+ "details": "You find it in Settings under Display & Brightness; after you tap Enable, the phone restarts its screen briefly and a narrow black border shows on the left of the outer display. Apple's own iPhone Duo Case brings up a prompt that points to the setting when you put it on; with other cases you turn it on yourself. According to 9to5Google, the setting gives about 1.4 mm of room, which Dbrand uses for an extra lip on the hinge side, after its first Duo case's hinge cracked for some owners. 9to5Google says it's not yet clear whether the new design fixes that.",
+ "where": "iPhone Duo, in Settings now; Dbrand's remade case, no date given",
+ "means": "If your iPhone Duo case covers part of the outer screen's left edge, icons and text there can sit under the case until you turn this on.",
+ "todo": "Open Settings, tap Display & Brightness, turn on Shift Left Edge and tap Enable. If a case maker says its case needs the setting, turn it on before you rely on the edge of the screen.",
+ "thumb_words": "IPHONE DUO'S HIDDEN CASE SETTING",
+ "apps": [
+  "iPhone Duo"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/how-to/iphone-duo-setting-makes-room-for-case/"
+  },
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/"
+  }
+ ],
+ "item": 277856,
+ "idea": "request",
+ "traction": 56
+}

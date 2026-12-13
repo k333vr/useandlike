@@ -4,10 +4,13 @@
  "added": "2026-12-13",
  "checked": "2026-12-13",
  "topic": "Business",
- "tag": "Quick",
- "head": "Moonriot: quotes clients sign on their phone, then invoices in one tap",
- "dek": "Moonriot, from Pretoria, lets small businesses send quotes by email or WhatsApp that clients sign on their phone, then turns them into invoices with the deposit taken off; plans start at R129 a month after a 30-day free trial.",
- "quick": true,
+ "tag": "New app",
+ "head": "Moonriot invoice app: quotes clients sign by phone become invoices",
+ "dek": "Moonriot, a South African service for small businesses, sends quotes by email or WhatsApp that clients can sign and pay a deposit on from their phone. Once a client says yes, the quote turns into an invoice in one tap, with the deposit already taken off.",
+ "details": "Quotes and invoices cost R79 a month or R790 a year, and a payroll plan for SARS (PAYE, UIF, SDL and ETI) is R99 a month for one person plus R19 for each extra person; prices include VAT, and everything is free for 30 days. Quotes can carry job photos, chosen Google reviews and a PDF, and unpaid invoices get reminders. Invoices can go to QuickBooks or Xero. Moonriot is based in Pretoria, stores its data in the EU and works on a phone or a computer.",
+ "where": "South Africa, on the web from a phone or computer; 30 days free",
+ "means": "If you run a small business in South Africa and chase clients for quote approvals and deposits, this puts the sign, pay and invoice steps in one place.",
+ "todo": "Try it during the 30 free days with one real quote before you pay, and note you can cancel in Settings.",
  "apps": [
   "Moonriot"
  ],
@@ -17,10 +20,15 @@
    "url": "https://moonriot.co/quotes"
   },
   {
+   "name": "Moonriot plans",
+   "url": "https://moonriot.co/"
+  },
+  {
    "name": "BetaList",
    "url": "https://betalist.com/startups/moonriot"
   }
  ],
+ "thumb_words": "MOONRIOT: SIGNED QUOTE TO INVOICE",
  "item": 284231,
  "idea": "newcomer",
  "traction": 0

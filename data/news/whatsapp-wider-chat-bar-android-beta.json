@@ -1,0 +1,24 @@
+{
+ "slug": "whatsapp-wider-chat-bar-android-beta",
+ "date": "2026-12-12",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "WhatsApp tests a wider chat bar on Android",
+ "dek": "Some Android beta testers (version 2.26.49.5) get a wider text field with the voice message button inside it, and the field spans the whole bar while typing, WABetaInfo reports; WhatsApp hasn't said when everyone gets it.",
+ "apps": [
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "WABetaInfo",
+   "url": "https://wabetainfo.com/whatsapp-is-rolling-out-a-redesigned-chat-bar-on-android/"
+  }
+ ],
+ "item": 281176,
+ "idea": "request",
+ "traction": 0
+}

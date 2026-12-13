@@ -4,10 +4,14 @@
  "added": "2026-12-13",
  "checked": "2026-12-13",
  "topic": "Music",
- "tag": "Quick",
- "head": "Spotify won't let Wrapped Audio Twins contact each other",
- "dek": "Change.org petitions ask Spotify to let Wrapped 2026 users connect with their Audio Twin, one with over 1,500 signatures by 9 December; Spotify says it keeps twins anonymous and has no plans to let them connect.",
- "quick": true,
+ "tag": "Heads-up",
+ "head": "Spotify Audio Twin: why you can't contact your Wrapped twin",
+ "dek": "Spotify says it won't let Wrapped 2026 listeners contact their Audio Twin, to keep both people anonymous, even after Change.org petitions asked for it; one had over 1,500 verified signatures by 9 December.",
+ "details": "Audio Twin, part of Wrapped since 2 December, pairs you with a real listener in another country through two shared artists and shows their city, country, age, star sign and when they joined Spotify; you must be 18 or older. Spotify told Axios it has no plans to let twins connect, and its in-app messages only work between people who have already interacted in the app, so the song your twin's card recommends is all you get. Fan-made finder sites ask you to upload a screenshot of your card and wait for a match; Engadget notes they can't check matches against Spotify's data, matches are often one-sided, and one shows posts on a public wall unless you opt out.",
+ "where": "Spotify Wrapped 2026, free and Premium, 18 and over",
+ "means": "If you hoped to message your Audio Twin, Spotify won't connect you, and outside finder sites only work if your twin signed up there too.",
+ "todo": "Play the song your twin's card recommends. If you try a finder site, keep your card off public pages, since it shows your twin's city, age and star sign.",
+ "thumb_words": "SPOTIFY SAYS NO TO AUDIO TWIN CHATS",
  "apps": [
   "Spotify"
  ],
@@ -18,6 +22,6 @@
   }
  ],
  "item": 281895,
- "idea": "news",
+ "idea": "request",
  "traction": 0
 }

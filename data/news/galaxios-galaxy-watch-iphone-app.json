@@ -1,0 +1,36 @@
+{
+ "slug": "galaxios-galaxy-watch-iphone-app",
+ "date": "2026-12-11",
+ "added": "2026-12-13",
+ "checked": "2026-12-13",
+ "topic": "Android",
+ "tag": "New app",
+ "head": "Connect a Galaxy Watch to iPhone: unofficial Galaxios app for Watch 7",
+ "dek": "Galaxios is a free, open-source project that pairs a Samsung Galaxy Watch with an iPhone, so the watch shows iPhone notifications and takes calls. It isn't from Samsung or Apple and isn't in any app store: both apps go on from a computer.",
+ "details": "The developer, SherifRahim, has tested it only on the Galaxy Watch 7; other watches on Wear OS 4 or newer may work but haven't been checked. With the optional iPhone app, steps, heart rate and sleep go to Apple Health, and the watch gets GPS workouts, weather, calendar and reminders. Replying to messages, ECG, blood pressure, blood oxygen and sleep stages don't work. The watch must be set up once with an Android phone, the iPhone app needs iOS 17 or newer, and with a free Apple ID it has to be renewed every 7 days.",
+ "where": "Free on GitHub; tested on the Galaxy Watch 7 with iPhones on iOS 17 or newer",
+ "means": "If you own a Galaxy Watch and switched to an iPhone, you may get notifications, calls and health syncing back, with some work and some limits.",
+ "todo": "Read the project's setup guide on GitHub first, and keep in mind you need an Android phone for the first setup and a computer to install both apps.",
+ "apps": [
+  "Galaxios",
+  "Galaxy Watch"
+ ],
+ "sources": [
+  {
+   "name": "Galaxios on GitHub",
+   "url": "https://github.com/sherifrahim/galaxios"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/galaxy-watch-iphone-support-3745594/"
+  },
+  {
+   "name": "DigitBin",
+   "url": "https://www.digitbin.com/galaxios-galaxy-watch-iphone/"
+  }
+ ],
+ "thumb_words": "GALAXY WATCH NOW WORKS WITH IPHONE",
+ "item": 278024,
+ "idea": "request",
+ "traction": 23
+}
