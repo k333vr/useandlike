@@ -56,7 +56,9 @@ NO_AUTO = {"box", "changed", "rover", "knack", "reverb", "lot", "empower", "para
 NO_AUTO_FIRST = {"keeper", "xfinity"}
 # Like bv.NOT_ABOUT for the site's tools: other products with a link-only brand's name.
 LINK_NOT_ABOUT = {"Alibaba": re.compile(r"\bqwen|alibaba cloud|aliyun", re.I),
-                  "Recruit CRM": re.compile(r"\bassignment|\binterview|\bjobs?\b|\bcareers?\b|\bcsa\b", re.I)}  # working there
+                  "Recruit CRM": re.compile(r"\bassignment|\binterview|\bjobs?\b|\bcareers?\b|\bcsa\b", re.I),  # working there
+                  # Monarch Money (budget app): not game characters like "Shadow Monarch" (13 Dec)
+                  "Monarch Money": re.compile(r"^(?!.*\b(monarch money|monarch app|budget\w*|financ\w*|expens\w*|net worth|money)\b)", re.I)}
 # Links that only go on some videos about their tool (Kevin, 14 Oct, Skool: "only add it if it really makes sense to make a
 # community from the video"): the title has to match. Settings videos are for people who already use it.
 LINK_ONLY_IF = {
