@@ -1,0 +1,33 @@
+{
+ "slug": "tv-licence-netflix-only-viewers-convicted",
+ "date": "2026-12-11",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Streaming",
+ "tag": "Heads-up",
+ "head": "TV licence prosecutions: Netflix-only viewers still convicted in UK",
+ "dek": "People in England and Wales who told courts they only watch Netflix or YouTube are still being convicted for having no TV licence, a Press Association review of cases found. In each case the defendant had pleaded guilty and then sent the magistrate a note about their viewing.",
+ "details": "The cases run through a fast-track court process on written evidence only, with fines and costs that can come close to £1,000. In several, the evidence was a doorstep answer to a TV Licensing officer: watching a soap, putting the news on, or a child watching on BBC iPlayer. TV Licensing says it only prosecutes where there's enough evidence of live TV without a licence, and that anyone can plead not guilty and challenge that evidence in court. A licence costs £180 a year.",
+ "where": "UK; the cases are from courts in England and Wales",
+ "means": "If you only stream on demand you don't need a licence, but live TV on any channel or app, or BBC iPlayer, even once, does need one.",
+ "todo": "Check what everyone in your home watches: no live TV on any app and no BBC iPlayer without a licence. If you're prosecuted and disagree with the evidence, you can plead not guilty and let the court decide.",
+ "apps": [
+  "Netflix",
+  "YouTube",
+  "BBC iPlayer"
+ ],
+ "sources": [
+  {
+   "name": "GOV.UK",
+   "url": "https://www.gov.uk/tv-licence"
+  },
+  {
+   "name": "Derby Telegraph (Press Association)",
+   "url": "https://www.derbytelegraph.co.uk/news/uk-world-news/people-already-fined-no-tv-11275902"
+  }
+ ],
+ "item": 275547,
+ "thumb_words": "NETFLIX ONLY, STILL CONVICTED",
+ "idea": "news",
+ "traction": 34
+}

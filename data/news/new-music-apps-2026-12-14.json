@@ -1,0 +1,122 @@
+{
+ "slug": "new-music-apps-2026-12-14",
+ "date": "2026-12-14",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "8 new music apps climbing the App Store this week",
+ "dek": "Eight music apps from the last seven weeks rose into the US App Store's Music charts this week, led by IvyPod, a click-wheel player for your Apple Music library. The rest are synths, a violin tuner, a club app from a record label, a guitar companion and a backing-track maker.",
+ "where": "iPhone and iPad, US App Store Music charts (paid; Experts Only Club in free) this week",
+ "means": "If you play or just listen, these are the new music apps people in the US picked this week; prices run from free to $19.99, and the two dearest are synths, CRUX and Swan Glide.",
+ "todo": "IvyPod plays your Apple Music collection, and Backing Track Creator works on song files you already have on your phone, so check you have the music before you buy.",
+ "apps": [
+  "IvyPod",
+  "CRUX: Synth & Sampler",
+  "Synthplicity",
+  "Swan Glide",
+  "Experts Only Club",
+  "ksViolin",
+  "Tapko Keyboardist",
+  "Backing Track Creator"
+ ],
+ "list": [
+  {
+   "name": "IvyPod",
+   "what": "Plays your Apple Music collection through a click wheel like the old music players, with Shazam song recognition, mini games and clock tools.",
+   "price": "$2.99",
+   "maker": "Jeremy Siegel",
+   "url": "https://apps.apple.com/us/app/ivypod/id6823045499"
+  },
+  {
+   "name": "CRUX: Synth & Sampler",
+   "what": "A synth with six sound engines, including wavetable, FM and a sampler, that runs on its own or as an AUv3 instrument.",
+   "price": "$14.99",
+   "maker": "Marek Dendes",
+   "url": "https://apps.apple.com/us/app/crux-synth-sampler/id6799144050"
+  },
+  {
+   "name": "Synthplicity",
+   "what": "An instrument and synthesizer with colorful playing fields where you place the notes where they feel right to you.",
+   "price": "$1.99",
+   "maker": "JAMES WESLEY KARL RODERICK",
+   "url": "https://apps.apple.com/us/app/synthplicity/id6845843010"
+  },
+  {
+   "name": "Swan Glide",
+   "what": "A chord synth: tap a root and one of 28 chord types, and every voice glides smoothly into the next chord.",
+   "price": "$19.99",
+   "maker": "Gavin OReilly",
+   "url": "https://apps.apple.com/us/app/swan-glide/id6832297064"
+  },
+  {
+   "name": "Experts Only Club",
+   "what": "The Experts Only club app with exclusive sets, chat rooms, merch codes and badges for events you attend.",
+   "price": "Free",
+   "maker": "Experts Only Productions Inc.",
+   "url": "https://apps.apple.com/us/app/experts-only-club/id6827354150"
+  },
+  {
+   "name": "ksViolin",
+   "what": "A tuner and intonation trainer for beginner violinists, with big colors and arrows you can read from the music stand.",
+   "price": "$1.00",
+   "maker": "Christophe Calmejane",
+   "url": "https://apps.apple.com/us/app/ksviolin/id6826891860"
+  },
+  {
+   "name": "Tapko Keyboardist",
+   "what": "Listens to the chords on your guitar track and plays along with a tonewheel organ or a string section, no MIDI pickup needed.",
+   "price": "$4.99",
+   "maker": "David Lars Guva",
+   "url": "https://apps.apple.com/us/app/tapko-keyboardist/id6773393064"
+  },
+  {
+   "name": "Backing Track Creator",
+   "what": "Splits a song file into vocals, drums, bass and other parts on your iPhone, so you can mute one and play along offline.",
+   "price": "$4.99",
+   "maker": "UnsignedFM, LLC",
+   "url": "https://apps.apple.com/us/app/backing-track-creator/id6827735460"
+  }
+ ],
+ "thumb_words": "8 NEW MUSIC APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6011"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/ivypod/id6823045499"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/crux-synth-sampler/id6799144050"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/synthplicity/id6845843010"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/swan-glide/id6832297064"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/experts-only-club/id6827354150"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/ksviolin/id6826891860"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/tapko-keyboardist/id6773393064"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/backing-track-creator/id6827735460"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

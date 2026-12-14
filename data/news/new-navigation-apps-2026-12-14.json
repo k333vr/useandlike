@@ -1,0 +1,110 @@
+{
+ "slug": "new-navigation-apps-2026-12-14",
+ "date": "2026-12-14",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "7 new navigation apps climbing the App Store this week",
+ "dek": "Seven navigation apps from the last eight weeks rose into the US App Store's Navigation charts this week, led by YouAt, a family locator that deletes routine location history after 24 hours. The others map historic places, tell you when to leave, show sunrise behind real mountains, and cover buses in Madison and parking in Philadelphia.",
+ "where": "iPhone (Sightline Compass made for iPhone Duo), US App Store Navigation charts (paid; Routeline and PPA Watch in free) this week",
+ "means": "These are the new map and location apps people in the US picked up this week, from free to $5.99; two are local, for Madison, Wisconsin and Philadelphia.",
+ "todo": "Routeline only covers buses in Madison, Wisconsin, and PPA Watch only Philadelphia, so skip them if you don't live there; YouAt works across iPhone and Android in one family circle.",
+ "apps": [
+  "YouAt-Family Safety",
+  "Historic Places USA",
+  "Leevo: When to Leave",
+  "Sun Terrain: Sunrise Tracker",
+  "Sightline Compass",
+  "Routeline: Live Bus Map",
+  "PPA Watch"
+ ],
+ "list": [
+  {
+   "name": "YouAt-Family Safety",
+   "what": "A family locator that wakes up for arrivals, departures and drives, and deletes routine location history after 24 hours.",
+   "price": "$4.99, in-app purchases",
+   "maker": "jaye hembree",
+   "url": "https://apps.apple.com/us/app/youat-family-safety/id6840193471"
+  },
+  {
+   "name": "Historic Places USA",
+   "what": "Maps 95,014 places on the National Register of Historic Places near you, built into the app with no account.",
+   "price": "$0.49",
+   "maker": "MARSHALL TYLER FRITH",
+   "url": "https://apps.apple.com/us/app/historic-places-usa/id6842944942"
+  },
+  {
+   "name": "Leevo: When to Leave",
+   "what": "Tells you when you have to leave and keeps updating that time with live traffic as you move.",
+   "price": "$3.99",
+   "maker": "Universley",
+   "url": "https://apps.apple.com/us/app/leevo-when-to-leave/id6822503902"
+  },
+  {
+   "name": "Sun Terrain: Sunrise Tracker",
+   "what": "Shows when the sun really rises over and sets behind the mountains around a place, not just flat-horizon times.",
+   "price": "$5.99",
+   "maker": "ObjectGraph LLC",
+   "url": "https://apps.apple.com/us/app/sun-terrain-sunrise-tracker/id6838397948"
+  },
+  {
+   "name": "Sightline Compass",
+   "what": "A compass, camera viewfinder and altimeter designed around the fold of the iPhone Duo, also usable on other iPhones.",
+   "price": "$0.99",
+   "maker": "JACOB ROBERT MARSHALL",
+   "url": "https://apps.apple.com/us/app/sightline-compass/id6822940764"
+  },
+  {
+   "name": "Routeline: Live Bus Map",
+   "what": "A live bus map for Madison, Wisconsin, with every route and stop on an offline map.",
+   "price": "Free",
+   "maker": "Kosuke Satake",
+   "url": "https://apps.apple.com/us/app/routeline-live-bus-map/id6843561721"
+  },
+  {
+   "name": "PPA Watch",
+   "what": "Shows drivers' reports of parking enforcement in Philadelphia and the city's street cleaning times and parking rules.",
+   "price": "Free, in-app purchases",
+   "maker": "Xavier Ferren",
+   "url": "https://apps.apple.com/us/app/ppa-watch/id6842505450"
+  }
+ ],
+ "thumb_words": "7 NEW NAVIGATION APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6010"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/youat-family-safety/id6840193471"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/historic-places-usa/id6842944942"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/leevo-when-to-leave/id6822503902"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/sun-terrain-sunrise-tracker/id6838397948"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/sightline-compass/id6822940764"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/routeline-live-bus-map/id6843561721"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/ppa-watch/id6842505450"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

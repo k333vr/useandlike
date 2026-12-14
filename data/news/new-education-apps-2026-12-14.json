@@ -1,0 +1,86 @@
+{
+ "slug": "new-education-apps-2026-12-14",
+ "date": "2026-12-14",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "5 new education apps climbing the App Store this week",
+ "dek": "Five education apps from the last six weeks rose into the US App Store's paid Education chart this week: Kanjideck for Japanese kanji, Grace Trail for memorizing Bible verses, TrashScam for spotting scams, SubCast for podcasts in Chinese and English, and Memhrey for learning Tigrigna.",
+ "where": "iPhone and iPad, US App Store paid Education chart this week",
+ "means": "These are the new paid learning apps people in the US bought this week; three cost $14.99 or more, and Grace Trail is 99 cents.",
+ "todo": "TrashScam costs $14.99: it checks messages, links and screenshots you give it for warning signs and teaches common scams, so read the listing to see what it covers.",
+ "apps": [
+  "Kanjideck Official",
+  "Grace Trail",
+  "TrashScam",
+  "SubCast: Bilingual Podcasts",
+  "Memhrey - Learn Tigrigna"
+ ],
+ "list": [
+  {
+   "name": "Kanjideck Official",
+   "what": "Cards for all 2,136 Jōyō kanji, JLPT N5 to N1, with readings, colored radicals and reviews scheduled for you.",
+   "price": "$19.99",
+   "maker": "Rodrigo Mesquita",
+   "url": "https://apps.apple.com/us/app/kanjideck-official/id6810836597"
+  },
+  {
+   "name": "Grace Trail",
+   "what": "Memorize the Bible verse by verse in short lessons on a path, with flash cards and games.",
+   "price": "$0.99",
+   "maker": "mark jent",
+   "url": "https://apps.apple.com/us/app/grace-trail/id6846175901"
+  },
+  {
+   "name": "TrashScam",
+   "what": "Checks suspicious messages, links and screenshots for scam warning signs and teaches common scams through stories and quizzes.",
+   "price": "$14.99",
+   "maker": "Tool Lumin Labs LLC",
+   "url": "https://apps.apple.com/us/app/trashscam/id6823441720"
+  },
+  {
+   "name": "SubCast: Bilingual Podcasts",
+   "what": "A podcast player with Chinese and English subtitles and searchable transcripts; buy once, no ads.",
+   "price": "$6.99",
+   "maker": "向阳 乔",
+   "url": "https://apps.apple.com/us/app/subcast-bilingual-podcasts/id6836273198"
+  },
+  {
+   "name": "Memhrey - Learn Tigrigna",
+   "what": "Learn to read, write and understand Tigrigna in four levels, starting with the 32 sets of the Ge'ez script.",
+   "price": "$14.99",
+   "maker": "Ghebrehiwet Ghebremedhin",
+   "url": "https://apps.apple.com/us/app/memhrey-learn-tigrigna/id6822137388"
+  }
+ ],
+ "thumb_words": "5 NEW EDUCATION APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6017"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/kanjideck-official/id6810836597"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/grace-trail/id6846175901"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/trashscam/id6823441720"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/subcast-bilingual-podcasts/id6836273198"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/memhrey-learn-tigrigna/id6822137388"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

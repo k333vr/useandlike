@@ -1,0 +1,24 @@
+{
+ "slug": "youtube-tv-britbox-add-on",
+ "date": "2026-12-13",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Streaming",
+ "tag": "Quick",
+ "quick": true,
+ "head": "BritBox is now an add-on on YouTube TV and Primetime Channels",
+ "dek": "You can add BritBox through YouTube Primetime Channels in the US and Canada, and through YouTube TV in the US, for $10.99 a month or $109.99 a year.",
+ "apps": [
+  "YouTube TV",
+  "BritBox"
+ ],
+ "sources": [
+  {
+   "name": "Cord Cutters News",
+   "url": "https://cordcuttersnews.com/youtube-tv-adds-a-britbox-add-on/"
+  }
+ ],
+ "item": 286271,
+ "idea": "news",
+ "traction": 0
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "hol-fitness-journal-private-workout-log",
+ "date": "2026-12-11",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "Hol Fitness Journal: workout tracker app with no account, no subscription",
+ "dek": "Hol Fitness Journal logs your workouts and meals on your iPhone without an account, ads or a subscription. It was #73 in Health & Fitness on the US App Store's paid chart on 13 December.",
+ "details": "It costs $5.99 once, with no in-app purchases, and came out on 11 December from AsavaTech LLC. You can build weekly programs, log sets, reps or cardio pace, and pick from 136 built-in exercises, each with steps and a form tip; progress charts and personal records show how you're doing. For food, you scan a barcode or search by name, and calories, protein, carbs and fat count against a Cut, Maintenance or Bulk goal. Data stays on the phone, with a backup file you can export, and it can read and save Apple Health data if you allow it.",
+ "where": "iPhone and iPad, App Store, $5.99 one-time",
+ "means": "If you want a gym and food log without signing up or paying every month, this one asks for one payment and keeps your data on your phone.",
+ "todo": "Export a backup file now and then, since there's no account to restore from on a new phone. Food search and barcode scans need a connection; logging workouts works offline.",
+ "apps": [
+  "Hol Fitness Journal"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/hol-fitness-journal/id6805213542"
+  }
+ ],
+ "item": 287808,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "GYM LOG WITH NO ACCOUNT"
+}

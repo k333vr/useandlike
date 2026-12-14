@@ -1,0 +1,40 @@
+{
+ "slug": "windows-11-bluetooth-calls-fix-kb5143899",
+ "date": "2026-12-11",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Windows",
+ "tag": "Update",
+ "head": "Windows 11 Bluetooth calls not working: fix update KB5143899 is out",
+ "dek": "Microsoft's out-of-band update KB5143899 from December 11 brings back Bluetooth hands-free calling, which the December 8 security update (KB5135566) had broken in Phone Link and other calling apps. It installs through Windows Update by itself.",
+ "details": "The fix covers Windows 11 versions 26H2 and 25H2 and the Enterprise and Education editions of 24H2; version 26H1 gets its own fix, KB5143901. Between the two, Microsoft also sent KB5143579, an emergency fix for an IIS web server flaw that attackers are already using; most home PCs don't run IIS. Microsoft is still looking into a separate problem: some PCs that had the October preview update fail to install the December update with error 0x800f081f, sometimes at 99 percent. Windows 11 24H2 Home and Pro no longer get updates.",
+ "where": "Windows 11 26H2, 25H2, 26H1 and 24H2 Enterprise and Education, out now through Windows Update",
+ "means": "If calls through Phone Link or another Bluetooth calling app stopped working on your PC this month, this update should bring them back. Bluetooth speakers and headphones were never affected.",
+ "todo": "Open Settings, Windows Update and select Check for updates, then restart when it asks. If the December update keeps failing with error 0x800f081f, Microsoft hasn't shared a fix yet.",
+ "thumb_words": "WINDOWS 11 BLUETOOTH CALLS FIXED",
+ "apps": [
+  "Windows 11",
+  "Phone Link"
+ ],
+ "sources": [
+  {
+   "name": "Microsoft Windows release health",
+   "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
+  },
+  {
+   "name": "Microsoft Support (KB5143899)",
+   "url": "https://support.microsoft.com/help/5143899"
+  },
+  {
+   "name": "Microsoft Support (KB5143901)",
+   "url": "https://support.microsoft.com/en-us/help/5143901"
+  },
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/11/windows-11-kb5143579-emergency-update-released-and-you-shouldnt-miss-this-one-as-microsoft-warns-attackers-are-already-exploiting-the-critical-iis-flaw-it-fixes/"
+  }
+ ],
+ "item": 286445,
+ "idea": "news",
+ "traction": 21
+}

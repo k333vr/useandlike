@@ -1,0 +1,30 @@
+{
+ "slug": "fake-apps-google-play-roblox-paypal",
+ "date": "2026-12-13",
+ "rank": 1,
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Fake apps on Google Play copied Roblox, PayPal and Netflix",
+ "dek": "Security company McAfee found 1,900 fake Android apps on Google Play posing as Roblox, PayPal, Netflix and other brands, and almost one in five was aimed at children. They were installed on about 500,000 devices, and Google says it has suspended all of the apps McAfee flagged.",
+ "details": "Once opened, the apps showed full-screen game ads that led to pages asking for card details for a \"free\" trial, followed by monthly charges. Some posed as games such as Minecraft, Brawl Stars, Clash of Clans and GTA VI, which isn't out yet. Others claimed to be Zelle, Apple Pay, PayPal or Binance, although Zelle has no app of its own and Apple Pay doesn't exist for Android. In the UK more than 10,500 devices had one, mostly fake streaming and sports apps.",
+ "where": "Android phones worldwide, Google Play; the flagged apps have been suspended",
+ "means": "If a child downloads a game on your phone, a lookalike can ask for your card while pretending to be part of the real app. A payment request before the game even starts is a warning sign.",
+ "todo": "Check the app's page before you install, and report a suspicious app from its page in the Play Store. Open banking and payment apps through your bank's website, which links to the right listing. Treat any Android app showing Apple Pay, Siri or iMessage as fake. If you typed card details into one, tell your bank.",
+ "apps": [
+  "Google Play",
+  "Roblox",
+  "PayPal"
+ ],
+ "sources": [
+  {
+   "name": "The Guardian (via AOL)",
+   "url": "https://www.aol.co.uk/articles/download-care-fake-mobile-apps-070001000.html"
+  }
+ ],
+ "thumb_words": "1,900 FAKE APPS ON GOOGLE PLAY",
+ "item": 285054,
+ "idea": "news",
+ "traction": 23
+}

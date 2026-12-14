@@ -1,0 +1,35 @@
+{
+ "slug": "imagey-browser-image-resizer-compressor",
+ "date": "2026-12-13",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Photos",
+ "tag": "New app",
+ "head": "imagey: image resizer and compressor online that runs in your browser",
+ "dek": "imagey is a new website with 106 tools to resize, compress, crop, split, combine and convert images, and it says your pictures stay on your device while you edit. It was listed on BetaList on 13 December.",
+ "details": "Its converter handles JPG, PNG, WebP, AVIF, GIF, BMP, TIFF and JPEG XL, and it can also turn images into PDF, add text, remove a background by colour and edit EXIF data. The free plan covers only 3 tasks in total, with up to 3 images per batch. Pro costs $49.90 a year for unlimited single-image tasks and 100 batch tasks a month; Plus costs $249.90 a year. The pricing page says no plan includes AI features, and the site comes in 20 languages.",
+ "where": "Web, any browser; free trial of 3 tasks, Pro $49.90 a year",
+ "means": "If you often shrink photos for email or forms, imagey does it in the browser without an install, but the free plan runs out after 3 tasks.",
+ "todo": "Try your 3 free tasks on the jobs you do most before paying; paid plans can't be downgraded, only cancelled at the end of the period.",
+ "apps": [
+  "imagey"
+ ],
+ "sources": [
+  {
+   "name": "imagey",
+   "url": "https://imagey.net/"
+  },
+  {
+   "name": "imagey pricing",
+   "url": "https://imagey.net/pricing"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/imagey"
+  }
+ ],
+ "item": 286073,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "106 IMAGE TOOLS IN THE BROWSER"
+}

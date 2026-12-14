@@ -1,0 +1,110 @@
+{
+ "slug": "new-graphics-and-design-apps-2026-12-14",
+ "date": "2026-12-14",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "7 new graphics and design apps climbing the App Store this week",
+ "dek": "Seven graphics and design apps from the last three weeks rose into the US App Store's Graphics & Design charts this week, led by Knoodle, a sketchbook that never runs out of page. The others print tattoo designs at real size, animate text, imitate a letterpress, paint with light, make AI images and turn photos into sand art.",
+ "where": "iPhone and iPad, US App Store Graphics & Design charts (paid; SandFrame in free) this week",
+ "means": "If you draw or make cards and prints, these are the new creative apps people in the US bought this week, from free to $5.99.",
+ "todo": "Genzie needs your own key from an AI image service such as OpenRouter, while Glyph2Gif says it uses no AI at all, so pick by how you want to make images.",
+ "apps": [
+  "Knoodle: Endless Sketchbook",
+  "Tiler: Tile & Print",
+  "Glyph2Gif",
+  "Paperkiss",
+  "Afterglow: Light Painting",
+  "Genzie - AI Image Generation",
+  "SandFrame Photo Studio"
+ ],
+ "list": [
+  {
+   "name": "Knoodle: Endless Sketchbook",
+   "what": "An endless canvas with only a pen, an eraser and a paint bucket, for Apple Pencil or a finger.",
+   "price": "$5.99",
+   "maker": "Raphael Terrier",
+   "url": "https://apps.apple.com/us/app/knoodle-endless-sketchbook/id6844594997"
+  },
+  {
+   "name": "Tiler: Tile & Print",
+   "what": "Prints a tattoo design at its real size on your own printer, splitting big pieces across sheets that line up.",
+   "price": "$3.99",
+   "maker": "CHARALAMPOS AVRAMIDIS",
+   "url": "https://apps.apple.com/us/app/tiler-tile-print/id6843270374"
+  },
+  {
+   "name": "Glyph2Gif",
+   "what": "Makes still images and animated GIFs from text, with your own fonts and backgrounds, no AI and no ads.",
+   "price": "$3.99",
+   "maker": "William Wilcosky",
+   "url": "https://apps.apple.com/us/app/glyph2gif/id6841672835"
+  },
+  {
+   "name": "Paperkiss",
+   "what": "A pocket letterpress: set type and stamps, roll on ink and print on textured paper for cards and invitations.",
+   "price": "$4.99",
+   "maker": "Beer & Pixels",
+   "url": "https://apps.apple.com/us/app/paperkiss/id6835706373"
+  },
+  {
+   "name": "Afterglow: Light Painting",
+   "what": "Turns touch into glowing trails and particles, with 30 light effects to draw with one or more fingers.",
+   "price": "$2.99",
+   "maker": "Nigel Green",
+   "url": "https://apps.apple.com/us/app/afterglow-light-painting/id6842478814"
+  },
+  {
+   "name": "Genzie - AI Image Generation",
+   "what": "Makes and edits AI images in a chat, using the model and provider you choose with your own API key.",
+   "price": "$0.99",
+   "maker": "Manuel Ribeiro",
+   "url": "https://apps.apple.com/us/app/genzie-ai-image-generation/id6841079648"
+  },
+  {
+   "name": "SandFrame Photo Studio",
+   "what": "Turns photos into colored sand art, with grain size and density you can adjust.",
+   "price": "Free",
+   "maker": "Zachary Emery Eastwood",
+   "url": "https://apps.apple.com/us/app/sandframe-photo-studio/id6838191437"
+  }
+ ],
+ "thumb_words": "7 NEW GRAPHICS AND DESIGN APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6027"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/knoodle-endless-sketchbook/id6844594997"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/tiler-tile-print/id6843270374"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/glyph2gif/id6841672835"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/paperkiss/id6835706373"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/afterglow-light-painting/id6842478814"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/genzie-ai-image-generation/id6841079648"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/sandframe-photo-studio/id6838191437"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

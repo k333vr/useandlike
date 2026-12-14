@@ -1,0 +1,28 @@
+{
+ "slug": "claude-merge-chat-and-code-test",
+ "date": "2026-12-12",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "AI",
+ "tag": "In testing",
+ "rumor": true,
+ "head": "Claude Chat and Code may merge into one screen, test shows",
+ "dek": "Claude's Mac app shows a beta option called \"Merge Chat and Code\", spotted by TestingCatalog, that puts chats and Claude Code sessions in one box with a mode menu. Anthropic hasn't announced it, and the option looks like an early test.",
+ "details": "The menu lists Chat, Local, Cloud and SSH, next to a picker for a project or folder and a model picker. The option sits under a \"New look\" section marked Beta, with a way back to the old look. Today the desktop app keeps chats and Claude Code apart. Anthropic hasn't said when it could come, which plans would get it or how it would count toward usage limits.",
+ "where": "Spotted in Claude's Mac app as a beta option; not announced",
+ "means": "If you use Claude for both chatting and coding, you may later start both from the same box instead of switching tabs.",
+ "todo": "Nothing to do yet. If the new look turns up and you don't like it, the menu has a way back to the old one.",
+ "apps": [
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/"
+  }
+ ],
+ "thumb_words": "CLAUDE MAY MERGE CHAT AND CODE",
+ "item": 284381,
+ "idea": "news",
+ "traction": 0
+}

@@ -1,0 +1,146 @@
+{
+ "slug": "new-productivity-apps-2026-12-14",
+ "date": "2026-12-14",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "10 new productivity apps climbing the App Store this week",
+ "dek": "Ten productivity apps from the last three weeks rose into the US App Store's Productivity charts this week, led by Visionary Desktop, which shows your Mac's apps on iPhone, iPad and Apple Vision Pro. The others range from a second keyboard and two to-do lists to calendar alarms, a slide catcher for talks and a game maker.",
+ "where": "iPhone and iPad (Visionary Desktop also Apple Vision Pro; DuoDesk made for iPhone Duo; That Real To Do also Mac), US App Store Productivity charts (paid; Aura in free) this week",
+ "means": "These are the new productivity apps people in the US bought this week; most cost $1.99 to $9.99, and Taaktil and Aura are free to download with in-app purchases.",
+ "todo": "Visionary Desktop and DuoDesk both show your own Mac, so they need a Mac to connect to; That Real To Do was built for VoiceOver by a blind developer.",
+ "apps": [
+  "Visionary Desktop",
+  "FLKB",
+  "Elegant To Do List",
+  "That Real To Do",
+  "Disturbing the Peace: Alarms",
+  "DuoDesk — Mac on iPhone Duo",
+  "KidArmor",
+  "SlideShot: Talk Capture",
+  "Deep Work Timer: Taaktil",
+  "Aura: Build, Play, Share Games"
+ ],
+ "list": [
+  {
+   "name": "Visionary Desktop",
+   "what": "Shows single Mac windows or your whole desktop on iPhone, iPad and Apple Vision Pro, nearby or remotely through built-in Tailscale.",
+   "price": "$9.99",
+   "maker": "Mark Falco",
+   "url": "https://apps.apple.com/us/app/visionary-desktop/id6763961428"
+  },
+  {
+   "name": "FLKB",
+   "what": "A second keyboard next to Apple's, with keys that bend along your thumb, one-handed, split or custom layouts; English only.",
+   "price": "$1.99",
+   "maker": "Shota Hori",
+   "url": "https://apps.apple.com/us/app/flkb/id6809374544"
+  },
+  {
+   "name": "Elegant To Do List",
+   "what": "One short checklist a day with a morning habits template, your big goals and a gratitude note, end-to-end encrypted.",
+   "price": "$5.00",
+   "maker": "Ashe Magalhaes",
+   "url": "https://apps.apple.com/us/app/elegant-to-do-list/id6841139641"
+  },
+  {
+   "name": "That Real To Do",
+   "what": "A to-do app built for VoiceOver by a blind developer, with lists, folders, smart lists and calendar dates, on iPhone, iPad and Mac.",
+   "price": "$9.99",
+   "maker": "Brian Fischler",
+   "url": "https://apps.apple.com/us/app/that-real-to-do/id6840733278"
+  },
+  {
+   "name": "Disturbing the Peace: Alarms",
+   "what": "Gives every calendar event a full-screen alarm a few minutes before it starts, even on Silent, with a Join button for video calls.",
+   "price": "$1.99",
+   "maker": "Complex State Machines, LLC",
+   "url": "https://apps.apple.com/us/app/disturbing-the-peace-alarms/id6846206155"
+  },
+  {
+   "name": "DuoDesk — Mac on iPhone Duo",
+   "what": "Turns an iPhone Duo folded like a laptop into a remote screen for your Mac, with a keyboard, Touch Bar and trackpad below.",
+   "price": "$0.99",
+   "maker": "Tyrae Toler",
+   "url": "https://apps.apple.com/us/app/duodesk-mac-on-iphone-duo/id6840546306"
+  },
+  {
+   "name": "KidArmor",
+   "what": "Helps parents keep a dated record of a child's school issues, such as bullying, IEP and 504 concerns, kept on the phone.",
+   "price": "$1.99",
+   "maker": "Coastline Code LLC",
+   "url": "https://apps.apple.com/us/app/kidarmor/id6840180711"
+  },
+  {
+   "name": "SlideShot: Talk Capture",
+   "what": "Points your iPhone at a projector screen and captures each new slide of a talk, straightened and sorted by talk.",
+   "price": "$5.99",
+   "maker": "Hao Wang",
+   "url": "https://apps.apple.com/us/app/slideshot-talk-capture/id6838167258"
+  },
+  {
+   "name": "Deep Work Timer: Taaktil",
+   "what": "A dial timer for focus, intervals and routines on iPhone, iPad, Mac and Apple Watch; Pro is yearly, monthly or a one-time buy.",
+   "price": "Free, in-app purchases",
+   "maker": "Clement Jo Mathew",
+   "url": "https://apps.apple.com/us/app/deep-work-timer-taaktil/id6832067683"
+  },
+  {
+   "name": "Aura: Build, Play, Share Games",
+   "what": "Describe a game and Aura builds it on your phone so you can play, change and share it, no coding needed.",
+   "price": "Free, in-app purchases",
+   "maker": "Ramen VR",
+   "url": "https://apps.apple.com/us/app/aura-build-play-share-games/id6834563216"
+  }
+ ],
+ "thumb_words": "10 NEW PRODUCTIVITY APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6007"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/visionary-desktop/id6763961428"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/flkb/id6809374544"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/elegant-to-do-list/id6841139641"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/that-real-to-do/id6840733278"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/disturbing-the-peace-alarms/id6846206155"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/duodesk-mac-on-iphone-duo/id6840546306"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/kidarmor/id6840180711"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/slideshot-talk-capture/id6838167258"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/deep-work-timer-taaktil/id6832067683"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/aura-build-play-share-games/id6834563216"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

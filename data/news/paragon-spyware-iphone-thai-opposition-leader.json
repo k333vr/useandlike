@@ -1,0 +1,23 @@
+{
+ "slug": "paragon-spyware-iphone-thai-opposition-leader",
+ "date": "2026-12-10",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Security",
+ "tag": "Quick",
+ "head": "Citizen Lab: Paragon spyware stayed on an iPhone through iOS updates",
+ "dek": "Citizen Lab says Thai opposition leader Natthaphong Ruengpanyawut's iPhone was infected with Paragon spyware at least five times between February and June, with parts built to survive restarts and iOS updates. It was a targeted attack; the lab names no customer.",
+ "quick": true,
+ "apps": [
+  "iPhone"
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+  }
+ ],
+ "item": 274950,
+ "idea": "news",
+ "traction": 0
+}

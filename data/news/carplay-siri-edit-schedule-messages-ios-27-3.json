@@ -1,0 +1,24 @@
+{
+ "slug": "carplay-siri-edit-schedule-messages-ios-27-3",
+ "date": "2026-12-10",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "CarPlay in iOS 27.3: Siri can schedule, edit and unsend messages",
+ "dek": "With iOS 27.3, which 9to5Mac says is almost here, Siri can schedule an iMessage for later, edit one you already sent or unsend it, which also works by voice in CarPlay.",
+ "quick": true,
+ "apps": [
+  "CarPlay",
+  "Siri"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/10/carplay-gets-better-in-ios-27-3-with-convenient-new-upgrade/"
+  }
+ ],
+ "item": 287053,
+ "idea": "news",
+ "traction": 15
+}

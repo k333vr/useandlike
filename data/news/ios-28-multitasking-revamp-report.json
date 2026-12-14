@@ -1,0 +1,28 @@
+{
+ "slug": "ios-28-multitasking-revamp-report",
+ "date": "2026-12-13",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "iOS 28 may rework iPhone multitasking, report says",
+ "dek": "Bloomberg's Mark Gurman says Apple is rethinking multitasking and app switching for iOS 28, aimed at the iPhone Duo and larger-screen iPhones; there are no details yet and Apple hasn't confirmed it.",
+ "quick": true,
+ "rumor": true,
+ "apps": [
+  "iOS"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/"
+  }
+ ],
+ "item": 285787,
+ "idea": "news",
+ "traction": 21
+}

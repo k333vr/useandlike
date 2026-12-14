@@ -1,0 +1,134 @@
+{
+ "slug": "new-travel-apps-2026-12-14",
+ "date": "2026-12-14",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "9 new travel apps climbing the App Store this week",
+ "dek": "Nine travel apps from the last eight weeks rose into the US App Store's paid Travel chart this week, led by Borders & Stories, a map of everywhere you've been. The rest are trip journals and planners, a loyalty points tracker, city guides for Asia, Tokyo and the Swiss Alps, and a live map of what's moving in the sky.",
+ "where": "iPhone and iPad, US App Store paid Travel chart this week",
+ "means": "These are the new paid travel apps people in the US bought this week, from 29 cents to $9.99, and most of them keep trip details or a map of places you've been.",
+ "todo": "Tokyo Toilet Finder and Skiatlas keep their content in the app for use without a signal; My Award Programs is a manual tracker, so you type in your points yourself.",
+ "apps": [
+  "Borders & Stories: Travel Map",
+  "Known Ground",
+  "Wayloom: Holiday Planner",
+  "My Award Programs",
+  "WOM Map",
+  "Skiatlas - Grindelwald",
+  "Tokyo Toilet Finder",
+  "Voyami",
+  "Pilot Live Map"
+ ],
+ "list": [
+  {
+   "name": "Borders & Stories: Travel Map",
+   "what": "A travel map that brings your countries, flights, budgets, GPX routes, photo albums and journals together.",
+   "price": "$3.99",
+   "maker": "STEPHEN HALPER",
+   "url": "https://apps.apple.com/us/app/borders-stories-travel-map/id6828390858"
+  },
+  {
+   "name": "Known Ground",
+   "what": "A private travel journal and photo map that keeps notes, photos and routes with the places they belong to.",
+   "price": "$9.99",
+   "maker": "Oliver Kawwass",
+   "url": "https://apps.apple.com/us/app/known-ground/id6764661165"
+  },
+  {
+   "name": "Wayloom: Holiday Planner",
+   "what": "Reads booking emails, PDF tickets, Wallet passes and screenshots and sorts them into flights, hotels, car hire and more.",
+   "price": "$0.99",
+   "maker": "Ciaran Burkett",
+   "url": "https://apps.apple.com/us/app/wayloom-holiday-planner/id6831969382"
+  },
+  {
+   "name": "My Award Programs",
+   "what": "A manual tracker for hotel loyalty memberships and frequent flyer programs, with points, tiers and stays.",
+   "price": "$0.99",
+   "maker": "James Adams",
+   "url": "https://apps.apple.com/us/app/my-award-programs/id6828647147"
+  },
+  {
+   "name": "WOM Map",
+   "what": "A city guide for LGBTQ+ travellers across Asia, with venues and weekly events in eight cities in four languages.",
+   "price": "$0.99",
+   "maker": "登高一呼有限公司",
+   "url": "https://apps.apple.com/us/app/wom-map/id6845482024"
+  },
+  {
+   "name": "Skiatlas - Grindelwald",
+   "what": "A guide to the Jungfrau ski region's 211 km of slopes in three areas, with its content stored in the app.",
+   "price": "$2.99",
+   "maker": "Hippenschmitt",
+   "url": "https://apps.apple.com/us/app/skiatlas-grindelwald/id6845188784"
+  },
+  {
+   "name": "Tokyo Toilet Finder",
+   "what": "Shows the nearest of 3,598 public toilets in Tokyo, with the list and filters working without a signal.",
+   "price": "$0.99",
+   "maker": "MERIH MEHMET ERCIYAS",
+   "url": "https://apps.apple.com/us/app/tokyo-toilet-finder/id6824697916"
+  },
+  {
+   "name": "Voyami",
+   "what": "Keeps holiday plans, travel documents, packing and destination information in one place, with large text.",
+   "price": "$4.99",
+   "maker": "Jamie Roxburgh",
+   "url": "https://apps.apple.com/us/app/voyami/id6825079065"
+  },
+  {
+   "name": "Pilot Live Map",
+   "what": "A live map of the sky, the sea, the rails and the ground that also works in flight mode, with GPS route following.",
+   "price": "$0.29",
+   "maker": "Joseph Schubert",
+   "url": "https://apps.apple.com/us/app/pilot-live-map/id6811035364"
+  }
+ ],
+ "thumb_words": "9 NEW TRAVEL APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6003"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/borders-stories-travel-map/id6828390858"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/known-ground/id6764661165"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/wayloom-holiday-planner/id6831969382"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/my-award-programs/id6828647147"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/wom-map/id6845482024"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/skiatlas-grindelwald/id6845188784"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/tokyo-toilet-finder/id6824697916"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/voyami/id6825079065"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pilot-live-map/id6811035364"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

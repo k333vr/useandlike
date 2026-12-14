@@ -1,0 +1,146 @@
+{
+ "slug": "new-utilities-apps-2026-12-14",
+ "date": "2026-12-14",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "10 new utilities apps climbing the App Store this week",
+ "dek": "Ten utility apps from the last four weeks rose into the US App Store's paid Utilities chart this week, led by Flickey, a movable keyboard for iPhone Duo. There are classic calculators, a Safari video tool, an off-grid field kit, two score keepers, an eSIM manager and a barcode for your Lock Screen.",
+ "where": "iPhone (Flickey and PressPal made for iPhone Duo), US App Store paid Utilities chart this week",
+ "means": "These are the small paid tools people in the US bought this week, from 99 cents to $9.99; several solve one job, such as keeping score or showing a gym barcode.",
+ "todo": "Flickey and PressPal are for the foldable iPhone Duo, and SIMTap needs a card reader or a compatible eSIM card, so check your hardware before you buy.",
+ "apps": [
+  "Flickey",
+  "RPN 1xC",
+  "Floaty Web Tools",
+  "Universal Ruler — Off-Grid Kit",
+  "Game Table: Score Keeper",
+  "Super Calc 2000",
+  "PressPal",
+  "Domino Score Pro",
+  "SIMTap",
+  "My Barcode: Lock Screen Widget"
+ ],
+ "list": [
+  {
+   "name": "Flickey",
+   "what": "A compact keyboard for the unfolded iPhone Duo that you flick left or right to leave more room on screen.",
+   "price": "$0.99",
+   "maker": "Gunish Sharma",
+   "url": "https://apps.apple.com/us/app/flickey/id6836665970"
+  },
+  {
+   "name": "RPN 1xC",
+   "what": "Three classic pocket calculators in one: the 12C financial, the 15C scientific and the 16C for programmers, key for key.",
+   "price": "$9.99",
+   "maker": "Jonas Hedberg",
+   "url": "https://apps.apple.com/us/app/rpn-1xc/id6843621122"
+  },
+  {
+   "name": "Floaty Web Tools",
+   "what": "A Safari extension with a floating bubble for full-screen video, playback speed, dark mode and page width.",
+   "price": "$1.99",
+   "maker": "Nami Studio",
+   "url": "https://apps.apple.com/us/app/floaty-web-tools/id6836256795"
+  },
+  {
+   "name": "Universal Ruler — Off-Grid Kit",
+   "what": "A field kit of rulers and instruments that mostly works with no signal: a compass, your position and an arrow back to your camp or car.",
+   "price": "$5.99",
+   "maker": "Geoform LLC",
+   "url": "https://apps.apple.com/us/app/universal-ruler-off-grid-kit/id6822944259"
+  },
+  {
+   "name": "Game Table: Score Keeper",
+   "what": "Keeps score for card, board and dice games, with saved player groups for each game night.",
+   "price": "$2.99",
+   "maker": "Allen Haws",
+   "url": "https://apps.apple.com/us/app/game-table-score-keeper/id6816164563"
+  },
+  {
+   "name": "Super Calc 2000",
+   "what": "A retro-futuristic calculator that makes sci-fi bleeps and bloops when you press its buttons.",
+   "price": "$3.99",
+   "maker": "Tempo Labs",
+   "url": "https://apps.apple.com/us/app/super-calc-2000/id6838455606"
+  },
+  {
+   "name": "PressPal",
+   "what": "Brings an Action Button back to iPhone Duo through Camera Control: press it to run an action you pick, such as the flashlight.",
+   "price": "$0.99",
+   "maker": "Lucas Johnson",
+   "url": "https://apps.apple.com/us/app/presspal/id6832833086"
+  },
+  {
+   "name": "Domino Score Pro",
+   "what": "A two-team domino scorekeeper with preset targets from 100 to 500 points.",
+   "price": "$0.99",
+   "maker": "DENNIS E MARTINEZ",
+   "url": "https://apps.apple.com/us/app/domino-score-pro/id6843490649"
+  },
+  {
+   "name": "SIMTap",
+   "what": "Manages eSIM profiles on removable SIM and eSIM cards through a card reader, with Wi-Fi Calling and SMS for that SIM.",
+   "price": "$2.99",
+   "maker": "SIMKIT LTD",
+   "url": "https://apps.apple.com/us/app/simtap/id6838823314"
+  },
+  {
+   "name": "My Barcode: Lock Screen Widget",
+   "what": "Puts the barcode you scan every day, such as a gym card, on your Lock Screen and Home Screen.",
+   "price": "$1.00",
+   "maker": "Arc Interactive Inc.",
+   "url": "https://apps.apple.com/us/app/my-barcode-lock-screen-widget/id6843732819"
+  }
+ ],
+ "thumb_words": "10 NEW UTILITIES APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6002"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/flickey/id6836665970"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/rpn-1xc/id6843621122"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/floaty-web-tools/id6836256795"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/universal-ruler-off-grid-kit/id6822944259"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/game-table-score-keeper/id6816164563"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/super-calc-2000/id6838455606"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/presspal/id6832833086"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/domino-score-pro/id6843490649"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/simtap/id6838823314"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/my-barcode-lock-screen-widget/id6843732819"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

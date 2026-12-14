@@ -1,0 +1,98 @@
+{
+ "slug": "new-reference-apps-2026-12-14",
+ "date": "2026-12-14",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "6 new reference apps climbing the App Store this week",
+ "dek": "Six reference apps from the last seven weeks rose into the US App Store's paid Reference chart this week, led by Iamb, a rhyming dictionary that marks the stress of every word. Four are for Bible and church reading, and Red Panda checks the ethics behind a product from a photo.",
+ "where": "iPhone and iPad, US App Store paid Reference chart this week",
+ "means": "These are the new paid reference apps people in the US bought this week, from 99 cents to $4.99; four of the six are about the Bible or hymns.",
+ "todo": "Writers can try Iamb for rhymes and rhythm; Red Panda's verdicts are its own research, so read its case before you decide about a product.",
+ "apps": [
+  "Iamb: Rhyming Dictionary",
+  "Holy Bible Duo",
+  "Red Panda",
+  "Hebrew Interlinear Bible",
+  "Espérance",
+  "Steadfast: Bible Atlas Premium"
+ ],
+ "list": [
+  {
+   "name": "Iamb: Rhyming Dictionary",
+   "what": "A rhyming dictionary that shows exact and near rhymes with stress marks, so you can see which fit your line.",
+   "price": "$0.99",
+   "maker": "Hiroaki Tajima",
+   "url": "https://apps.apple.com/us/app/iamb-rhyming-dictionary/id6832129177"
+  },
+  {
+   "name": "Holy Bible Duo",
+   "what": "A Bible that looks and sounds like a leather book, with five texts in four languages built in; it works without internet.",
+   "price": "$1.99",
+   "maker": "KEVIN JOSEPH COELHO",
+   "url": "https://apps.apple.com/us/app/holy-bible-duo/id6829237729"
+  },
+  {
+   "name": "Red Panda",
+   "what": "Snap a product or its barcode and a panda looks into how it's made and who owns the company, then gives a verdict.",
+   "price": "$3.99, in-app purchases",
+   "maker": "Made by FUMMA",
+   "url": "https://apps.apple.com/us/app/red-panda/id6840462130"
+  },
+  {
+   "name": "Hebrew Interlinear Bible",
+   "what": "The Old and New Testaments in Hebrew with each word's English meaning underneath and the King James beside it.",
+   "price": "$1.99",
+   "maker": "CHRISTOPHER JASON LAMBE",
+   "url": "https://apps.apple.com/us/app/hebrew-interlinear-bible/id6827218054"
+  },
+  {
+   "name": "Espérance",
+   "what": "Hymns sung in Haitian churches in French and Kreyòl: 13 hymnals with more than 1,400 hymns.",
+   "price": "$2.99",
+   "maker": "Sophia Faustin",
+   "url": "https://apps.apple.com/us/app/esp%C3%A9rance/id6826340684"
+  },
+  {
+   "name": "Steadfast: Bible Atlas Premium",
+   "what": "Interactive maps and timelines of the people, places and events of the Bible, with offline access.",
+   "price": "$4.99",
+   "maker": "Logan Robertson",
+   "url": "https://apps.apple.com/us/app/steadfast-bible-atlas-premium/id6789962716"
+  }
+ ],
+ "thumb_words": "6 NEW REFERENCE APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6006"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/iamb-rhyming-dictionary/id6832129177"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/holy-bible-duo/id6829237729"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/red-panda/id6840462130"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/hebrew-interlinear-bible/id6827218054"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/esp%C3%A9rance/id6826340684"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/steadfast-bible-atlas-premium/id6789962716"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

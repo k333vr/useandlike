@@ -1,0 +1,27 @@
+{
+ "slug": "glyph2gif-text-to-gif-maker-app",
+ "date": "2026-12-13",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Design",
+ "tag": "New app",
+ "head": "Glyph2Gif: text to GIF app for iPhone, iPad and Mac with no AI",
+ "dek": "Glyph2Gif turns a line of text into an animated GIF or a still image, with your own fonts, colours and backgrounds. It's a $3.99 one-time purchase and was #37 among paid Graphics & Design apps on the US App Store on 13 December.",
+ "details": "You can set the text and the background to a solid colour, a gradient or a picture, then record yourself typing or pick an animation for the GIF. It uses any font installed on your device, sizes the text by itself and takes dictation. Version 1.2 added a font size slider, an outline for the text, photo filters and sliders for line height and letter spacing. The maker, William Wilcosky, says it has no AI, no ads and no outside services, and its privacy label says no data is collected; it came out on 4 December.",
+ "where": "App Store, $3.99 one-time, no in-app purchases; iPhone and iPad (iOS 17.6 or later), Mac (macOS 14.6 or later)",
+ "means": "If you want a moving text GIF for a chat, a story or a slide, this makes one on your phone without a subscription or an AI service.",
+ "todo": "Check that the fonts you want are installed on your device first, since the app uses the ones you already have.",
+ "thumb_words": "GLYPH2GIF TURNS TEXT INTO GIFS",
+ "apps": [
+  "Glyph2Gif"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/glyph2gif/id6841672835"
+  }
+ ],
+ "item": 287805,
+ "idea": "newcomer",
+ "traction": 0
+}

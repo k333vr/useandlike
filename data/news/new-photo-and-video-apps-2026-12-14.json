@@ -1,0 +1,98 @@
+{
+ "slug": "new-photo-and-video-apps-2026-12-14",
+ "date": "2026-12-14",
+ "added": "2026-12-14",
+ "checked": "2026-12-14",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "6 new photo and video apps climbing the App Store this week",
+ "dek": "Six photo and video apps from the last four weeks rose into the US App Store's paid Photo & Video chart this week, led by VHS Effect, which plays your videos through a simulated VCR. There are two silent cameras, a clock made of your photos, a black and white editor and a $79.99 add-on for Final Cut Pro.",
+ "where": "iPhone and iPad (CommandPost runs on Mac with iPhone, iPad and Apple Vision Pro companions), US App Store paid Photo & Video chart this week",
+ "means": "These are the new paid photo and video apps people in the US bought this week; most cost $0.99 to $4.99, and CommandPost is a pro tool for video editors at $79.99.",
+ "todo": "If you want a camera with no shutter sound, DualShot and mute both do that; DualShot can also send a photo only to your clipboard, not your library.",
+ "apps": [
+  "VHS Effect: 80s Retro Video",
+  "CommandPost",
+  "Pictock",
+  "DualShot – Silent Copy Camera",
+  "mute - Silent Camera",
+  "Blackie Darkroom"
+ ],
+ "list": [
+  {
+   "name": "VHS Effect: 80s Retro Video",
+   "what": "Plays your video through a simulated VCR, with 480 lines, color bleed, tape wobble and hiss.",
+   "price": "$4.99",
+   "maker": "Apposite",
+   "url": "https://apps.apple.com/us/app/vhs-effect-80s-retro-video/id6838953813"
+  },
+  {
+   "name": "CommandPost",
+   "what": "A Mac add-on for Final Cut Pro editors with hundreds of features, plus a companion app to trigger actions from iPhone and iPad.",
+   "price": "$79.99",
+   "maker": "LateNite Films Pty Ltd",
+   "url": "https://apps.apple.com/us/app/commandpost/id6749635291"
+  },
+  {
+   "name": "Pictock",
+   "what": "Turns your photos into a clock: assign a photo to each minute and show it in widgets on your Home Screen and Lock Screen.",
+   "price": "$0.99",
+   "maker": "Bryco, Inc.",
+   "url": "https://apps.apple.com/us/app/pictock/id6841169437"
+  },
+  {
+   "name": "DualShot – Silent Copy Camera",
+   "what": "A camera with silent shots that can copy a photo straight to the clipboard instead of your photo library.",
+   "price": "$1.99",
+   "maker": "Seok kyu Lee",
+   "url": "https://apps.apple.com/us/app/dualshot-silent-copy-camera/id6835464736"
+  },
+  {
+   "name": "mute - Silent Camera",
+   "what": "A camera with no shutter sound for photos and video, for a sleeping baby, a recital or a quiet room.",
+   "price": "$3.99",
+   "maker": "forYou inc.",
+   "url": "https://apps.apple.com/us/app/mute-silent-camera/id6831678517"
+  },
+  {
+   "name": "Blackie Darkroom",
+   "what": "A black and white photo editor with film looks, color lens filters, grain and edits you can always undo.",
+   "price": "$3.99",
+   "maker": "Brutality Arts",
+   "url": "https://apps.apple.com/us/app/blackie-darkroom/id1243525680"
+  }
+ ],
+ "thumb_words": "6 NEW PHOTO AND VIDEO APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6008"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/vhs-effect-80s-retro-video/id6838953813"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/commandpost/id6749635291"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pictock/id6841169437"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/dualshot-silent-copy-camera/id6835464736"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/mute-silent-camera/id6831678517"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/blackie-darkroom/id1243525680"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}
