@@ -4,13 +4,17 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "Music",
- "tag": "Quick",
- "head": "Forgotten Favorites plays the songs of your school years back to you",
- "dek": "Forgotten Favorites: Rewind, a $1.99 iPhone and iPad app out since 13 December, asks your birth year and the styles you grew up with, plays 30-second previews of songs from your high school years and learns from what you remember. It has no account, ads or tracking, and was #58 among paid Music apps on the US App Store on 14 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "Forgotten Favorites app finds songs from your high school years",
+ "dek": "Forgotten Favorites: Rewind is a $1.99 iPhone app that asks your birth year and the music styles you grew up with, then plays 30-second previews of hits from your high school years. It came out on 13 December and was #58 among paid Music apps on the US App Store on 14 December.",
+ "details": "After each preview you answer whether you remember the song; songs you love bring more like them, and passing on one plays less of that artist. Saved songs go to a Rediscovered list with a link to the full song in Apple Music. You can mix in your parents' music and up to three artists you'd never skip. It has no account, ads or tracking, needs an internet connection and is made by Harrison Lavenue.",
+ "where": "iPhone (iOS 18 or later), $1.99",
+ "means": "If you've lost track of the songs you loved as a teenager, the app does the digging and gives you a list to play in Apple Music.",
+ "todo": "Enter your birth year and styles, answer a few previews, then open the Rediscovered list to play the full songs.",
  "apps": [
   "Forgotten Favorites: Rewind"
  ],
+ "thumb_words": "APP BRINGS BACK YOUR SCHOOL SONGS",
  "sources": [
   {
    "name": "App Store",
@@ -18,6 +22,6 @@
   }
  ],
  "item": 294839,
- "idea": "newcomer",
+ "idea": "request",
  "traction": 0
 }

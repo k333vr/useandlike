@@ -4,14 +4,18 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "Apple",
- "tag": "Quick",
- "head": "HomePod Software 27.3 brings Siri AI to HomePod mini 2",
- "dek": "Apple's 14 December HomePod update adds Siri AI to the HomePod mini 2 only, in six languages, and it needs an iPhone or iPad with Apple Intelligence for setup. Install it in the Home app under Home Settings, Software Update.",
- "quick": true,
+ "tag": "Update",
+ "head": "HomePod mini 2 Siri AI update: HomePod Software 27.3 is out",
+ "dek": "Apple released HomePod Software 27.3 on 14 December, and it brings Siri AI to the HomePod mini 2 only. Siri on the speaker can now answer open questions, find music and podcasts from a plain request and run several smart home actions at once.",
+ "details": "Personal requests, like a flight number someone texted you, go through your iPhone with Apple Intelligence, because the HomePod mini 2 has only 2GB of RAM. Siri AI works in English, French, Japanese, Korean, Portuguese and Spanish, and setup needs an iPhone or iPad with Apple Intelligence. Apple says daily usage limits apply to some features, with more use on some iCloud+ plans in some markets. The update also fixes HomePod mini 2 and HomePod (2nd generation) not staying connected to a Mac; older HomePods don't get Siri AI.",
+ "where": "HomePod mini 2, out now; six languages",
+ "means": "If you have a HomePod mini 2 and an iPhone with Apple Intelligence, the speaker's Siri can now handle longer questions and personal requests. Older HomePods keep the current Siri.",
+ "todo": "In the Home app on iPhone, iPad or Mac, tap More, then Home Settings, then Software Update. With automatic updates on, it installs by itself.",
  "apps": [
   "HomePod",
   "Siri"
  ],
+ "thumb_words": "HOMEPOD MINI 2 GETS SIRI AI",
  "sources": [
   {
    "name": "MacRumors",

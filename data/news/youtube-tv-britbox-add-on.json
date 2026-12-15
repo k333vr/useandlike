@@ -2,23 +2,32 @@
  "slug": "youtube-tv-britbox-add-on",
  "date": "2026-12-13",
  "added": "2026-12-14",
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "topic": "Streaming",
- "tag": "Quick",
- "quick": true,
- "head": "BritBox is now an add-on on YouTube TV and Primetime Channels",
- "dek": "You can add BritBox through YouTube Primetime Channels in the US and Canada, and through YouTube TV in the US, for $10.99 a month or $109.99 a year.",
+ "tag": "Update",
+ "head": "BritBox on YouTube TV: add-on price and how to add it",
+ "dek": "BritBox is now an add-on for YouTube TV in the US and a Primetime Channel on YouTube in the US and Canada. It costs $10.99 a month or $109.99 a year.",
+ "details": "On YouTube TV you add it to your existing plan; through Primetime Channels you can subscribe without any YouTube TV base plan, from BritBox's YouTube page. BritBox has more than 7,000 hours of British TV, including The Other Bennet Sister, which returns with a three-part Christmas special, Ludwig, Blue Lights and Agatha Christie adaptations. YouTube TV has more than 50 premium add-ons, among them HBO Max and AMC+.",
+ "where": "YouTube TV in the US; Primetime Channels in the US and Canada",
+ "means": "If you already pay for YouTube TV or watch on YouTube, you can keep BritBox on the same bill instead of another app and account.",
+ "todo": "On YouTube TV, look for BritBox among the add-ons for your plan. Without YouTube TV, sign up from BritBox's YouTube page. If you already pay BritBox directly, cancel one so you don't pay twice.",
  "apps": [
   "YouTube TV",
-  "BritBox"
+  "BritBox",
+  "YouTube"
  ],
+ "thumb_words": "BRITBOX COMES TO YOUTUBE TV",
  "sources": [
   {
    "name": "Cord Cutters News",
    "url": "https://cordcuttersnews.com/youtube-tv-adds-a-britbox-add-on/"
+  },
+  {
+   "name": "The Streamable",
+   "url": "https://thestreamable.com/britbox-now-available-youtube-tv-primetime-channels"
   }
  ],
  "item": 286271,
- "idea": "news",
+ "idea": "request",
  "traction": 0
 }

@@ -4,17 +4,26 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "Video",
- "tag": "Quick",
- "head": "YouTube now lets you add GIFs to comments in its mobile app",
- "dek": "You can now post a GIF in a YouTube comment from the phone app, a feature first shown in September; the web version is still rolling out. YouTube's Create app also got a built-in camera and teleprompter.",
- "quick": true,
+ "tag": "New feature",
+ "head": "YouTube GIF comments arrive in the mobile app",
+ "dek": "You can now post a GIF in comments in the YouTube app, on videos and Shorts, picked from a library inside the app. YouTube first showed the feature in September, and the web version is still rolling out.",
+ "details": "It doesn't need YouTube Premium. The rollout has been gradual since October, so some people see GIFs from others before they get the button themselves. Whether you can upload your own GIFs isn't clear. YouTube's Create app also got a built-in camera and a teleprompter, so creators can write, film and edit in one app.",
+ "where": "YouTube app on phones, rolling out; web later",
+ "means": "If you comment on YouTube from your phone, you can now reply with a GIF instead of text, and you'll see more of them under videos.",
+ "todo": "Update the YouTube app and look for the GIF option when you write a comment. If it isn't there yet, it's still on its way.",
  "apps": [
-  "YouTube"
+  "YouTube",
+  "YouTube Create"
  ],
+ "thumb_words": "YOUTUBE ADDS GIF COMMENTS",
  "sources": [
   {
    "name": "Social Media Today",
    "url": "https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/"
+  },
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/10/14/youtube-begins-rolling-out-gif-support/"
   }
  ],
  "item": 288742,

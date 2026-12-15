@@ -4,13 +4,17 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "Health",
- "tag": "Quick",
- "head": "EenReps guides a 12-minute daily eye routine for screen users",
- "dek": "The $2.99 iPhone app walks you through 12 eye exercises with voice cues, including blinking, focus drills and 3D pictures; it was #73 in paid Health and Fitness on the US App Store on 14 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "EenReps eye exercises app: a 12-minute daily routine for screens",
+ "dek": "EenReps is a $2.99 iPhone and iPad app with a daily routine of twelve eye exercises in about twelve minutes, guided by voice, for people who look at screens for hours. It came out on 9 December and was #73 among paid Health and Fitness apps on the US App Store on 14 December.",
+ "details": "The routine covers blinking and relaxing, eye movements in lines, zigzags and circles, hidden 3D pictures with a beginner tutorial, near and far focus, a screen break and palming at the end. You can change the routine, skip exercises, shuffle movements and keep a streak. It works offline with no account, ads or tracking. The maker, Argus Wharf Consulting, says it's a wellness app, not a medical device, and no substitute for an eye exam.",
+ "where": "iPhone and iPad (iOS 15 or later), $2.99",
+ "means": "If your eyes feel tired after a day at the screen, it gives you a set break routine; it won't fix a vision problem.",
+ "todo": "Read the in-app safety information first, then try the routine once a day. See an eye doctor for pain or lasting trouble.",
  "apps": [
   "EenReps"
  ],
+ "thumb_words": "EYE GYM APP FOR SCREEN USERS",
  "sources": [
   {
    "name": "App Store",
@@ -18,6 +22,6 @@
   }
  ],
  "item": 294836,
- "idea": "newcomer",
+ "idea": "request",
  "traction": 0
 }

@@ -4,20 +4,25 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "Travel",
- "tag": "Quick",
- "head": "Uber adds hotel bookings in South Africa through Expedia",
- "dek": "Uber users in South Africa can now search and book hotels at home and abroad under the Hotels icon in the app. Uber One members get at least 20% off a rotating set of hotels and 10% back in Uber credits.",
- "quick": true,
+ "tag": "New feature",
+ "head": "Uber Hotels launches in South Africa with Expedia stays",
+ "dek": "Uber users in South Africa can now search, compare and book hotels at home and abroad in the Uber app, through Expedia Group. It's the first African country with Hotels on Uber.",
+ "details": "Tap Hotels on the home screen, enter where, when and how many guests, filter by price, ratings or amenities, check the price, extra charges and cancellation policy, and pay; the confirmation comes by email. Uber One members get at least 20% off a rotating set of more than 10,000 hotels and 10% back in Uber credits on eligible bookings, added within 24 hours of check-in. The credits work on rides and Uber Eats in the member's home country.",
+ "where": "South Africa, in the Uber app now",
+ "means": "If you're in South Africa and plan a trip, you can book the hotel and the airport ride in the same app, without a new account.",
+ "todo": "Open the Uber app and tap Hotels. Uber One members should check the offer terms, fees and cancellation policy in the app before they book.",
  "apps": [
-  "Uber"
+  "Uber",
+  "Expedia"
  ],
- "item": 291854,
- "idea": "news",
- "traction": 15,
+ "thumb_words": "UBER NOW BOOKS HOTELS IN SA",
  "sources": [
   {
    "name": "Sunday World",
    "url": "https://sundayworld.co.za/lifestyle/uber-launches-hotel-bookings-in-south-africa-through-expedia-partnership/"
   }
- ]
+ ],
+ "item": 291854,
+ "idea": "news",
+ "traction": 15
 }

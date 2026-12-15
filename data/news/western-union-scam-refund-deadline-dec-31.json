@@ -2,22 +2,30 @@
  "slug": "western-union-scam-refund-deadline-dec-31",
  "date": "2026-12-13",
  "added": "2026-12-14",
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "topic": "Money",
- "tag": "Quick",
- "quick": true,
- "head": "Western Union scam refunds: claims close on 31 December",
- "dek": "People who lost money to a scam sent through Western Union between 1 January 2004 and 9 March 2020, and weren't fully paid back before, can file a claim in the US Justice Department's refund program until 31 December. Filing costs nothing; anyone asking for a fee is a scammer.",
+ "tag": "Heads-up",
+ "head": "Western Union refund for scam victims: file by December 31",
+ "dek": "If you lost money to a scam that went through Western Union between 1 January 2004 and 9 March 2020 and weren't fully paid back, you can still claim a refund from the US Justice Department's program until 31 December 2026. Filing costs nothing, and you don't need to be a US citizen or live in the US.",
+ "details": "The money comes from the $586 million Western Union agreed to forfeit in 2017. Earlier rounds paid more than $436.9 million to more than 180,000 people; the third round opened on 7 October with $3.4 million to 1,294 victims. Claims go online or by mail postmarked by 31 December, through the administrator Verita Global, which also runs a phone help line; email isn't accepted. Ordinary money sent to family doesn't count, the Justice Department decides every claim, and no payment date for new claims has been announced.",
+ "where": "Worldwide claims, deadline 31 December 2026",
+ "means": "If a scammer once got you to send money by Western Union, this is the last chance to ask for it back. Anyone who asks you for a fee to file is running another scam.",
+ "todo": "Gather what you have: the 10-digit MTCN from the receipt or email, bank statements and messages with the scammer. File on the official Western Union Remission Phase 3 site or call its help line before 31 December. Never pay anyone to file for you.",
  "apps": [
   "Western Union"
  ],
+ "thumb_words": "WESTERN UNION SCAM REFUND: DEC 31",
  "sources": [
   {
    "name": "CubaHeadlines",
    "url": "https://www.cubaheadlines.com/articles/347961"
+  },
+  {
+   "name": "Latin Times",
+   "url": "https://www.latintimes.com/last-shot-western-union-fraud-victims-have-until-dec-31-claim-federal-money-599952"
   }
  ],
  "item": 284750,
- "idea": "news",
+ "idea": "request",
  "traction": 0
 }

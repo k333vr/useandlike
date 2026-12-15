@@ -4,20 +4,24 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "Windows",
- "tag": "Quick",
- "head": "Windows 11's new taskbar Search rolls out with the December update",
- "dek": "Microsoft's rebuilt taskbar Search for Windows 11 25H2 and 26H2 arrives gradually with the December update KB5135566: it opens faster, puts apps, files and settings in one list and is English-only for now. Windows Latest shows how to turn it on early with the free ViVeTool.",
- "quick": true,
+ "tag": "New feature",
+ "head": "Windows 11 new search bar rolls out: how to enable it now",
+ "dek": "Microsoft's rebuilt taskbar Search for Windows 11 25H2 and 26H2 is arriving gradually with the December update KB5135566. It opens faster and shows apps, files and settings in one compact list, in English only for now.",
+ "details": "It drops the large preview pane, puts the search box at the bottom and lets you change brightness, dark mode, Bluetooth and mute right from the results; with Phone Link you can call or text contacts. Windows Latest measured about 26MB of memory and shows how to switch it on early with the free ViVeTool. It ignores a taskbar that isn't at the bottom for now; Microsoft says other taskbar positions and the new Search in Start come next year.",
+ "where": "Windows 11 25H2 and 26H2 with KB5135566, rolling out gradually; English only",
+ "means": "If Win + S still opens the old Search after the December update, the new one hasn't reached your PC yet. It will come over time, or you can turn it on yourself.",
+ "todo": "Install KB5135566 in Settings, Windows Update and restart. To get it now, download ViVeTool from its official GitHub page, run vivetool /enable /id:58381341 in an admin Command Prompt and restart; the same ID with /disable undoes it.",
  "apps": [
   "Windows 11"
  ],
- "item": 288650,
- "idea": "news",
- "traction": 18,
+ "thumb_words": "WINDOWS 11 GETS NEW SEARCH",
  "sources": [
   {
    "name": "Windows Latest",
    "url": "https://www.windowslatest.com/2026/12/14/windows-11s-modern-taskbar-search-released-how-to-enable-it-right-now/"
   }
- ]
+ ],
+ "item": 288650,
+ "idea": "news",
+ "traction": 18
 }

@@ -4,20 +4,26 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "Browsers",
- "tag": "Quick",
- "head": "Perplexity's Comet browser adds Peek link previews",
- "dek": "Comet now opens a link in a small floating window over the page when you press and hold it, or right-click and choose Peek link, so you can look without opening a new tab.",
- "quick": true,
+ "tag": "New feature",
+ "head": "Comet browser adds Peek: preview links without a new tab",
+ "dek": "Perplexity's Comet browser now shows a link in a floating window over the page you're reading, so you can look at it without opening a new tab. PiunikaWeb saw the feature announced in a pop-up when it opened Comet on 14 December.",
+ "details": "Press and hold a link, or right-click it and choose \"Peek link\". The page behind the preview is dimmed, and buttons at the top of the window open settings, open the page in a full tab or close the preview. Peek is a feature known from the Arc browser, which shuts down on 22 December. Perplexity hasn't published release notes for it; PiunikaWeb notes that Comet has no public changelog.",
+ "where": "Comet desktop browser; platforms and rollout not stated",
+ "means": "If you open a lot of links just to glance at them, Peek saves you a pile of tabs. If you're leaving Arc, it's one of its features you can keep using.",
+ "todo": "Open Comet, then press and hold a link (or right-click it and pick Peek link). Close the window to get back to where you were.",
  "apps": [
-  "Comet"
+  "Comet",
+  "Perplexity",
+  "Arc"
  ],
- "item": 289228,
- "idea": "news",
- "traction": 0,
+ "thumb_words": "COMET ADDS PEEK LINK PREVIEWS",
  "sources": [
   {
    "name": "PiunikaWeb",
    "url": "https://piunikaweb.com/2026/12/14/comet-peek-arc-link-preview/"
   }
- ]
+ ],
+ "item": 289228,
+ "idea": "request",
+ "traction": 0
 }

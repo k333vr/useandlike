@@ -4,13 +4,18 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "Apple",
- "tag": "Quick",
- "head": "iOS 27.3 lets you build shortcuts by describing them to Siri",
- "dek": "With iOS 27.3 you can create a shortcut by telling Siri what it should do, on iPhone, iPad and Mac. iPhone Duo owners also get actions to lock the rotation of either screen and open apps in Split View.",
- "quick": true,
+ "tag": "New feature",
+ "head": "iOS 27.3 Shortcuts: create a shortcut by describing it to Siri",
+ "dek": "In iOS 27.3 the Shortcuts editor lets you make a shortcut by telling Siri what it should do, for example summarizing your email every morning. 9to5Mac lists it for iPhone, iPad and Mac, from an Apple support document.",
+ "details": "Apple's main iOS 27.3 release notes don't mention the Siri feature, and how it works in detail isn't described yet. iPhone Duo owners get an updated Set Orientation Lock action for the inner screen, the outer screen or both, and Open App can now open apps in Split View on the inner screen. Get Details of Shortcut can now show the date a shortcut was made.",
+ "where": "iOS 27.3, iPadOS 27.3 and macOS 27.3, out since 14 December",
+ "means": "If you never built a shortcut because the editor looked hard, you can now describe the routine in plain words and let Siri set it up.",
+ "todo": "Update to iOS 27.3 in Settings, General, Software Update, then open Shortcuts and start a new shortcut to try it.",
  "apps": [
-  "Shortcuts"
+  "Shortcuts",
+  "Siri"
  ],
+ "thumb_words": "SIRI BUILDS YOUR SHORTCUTS",
  "sources": [
   {
    "name": "9to5Mac",

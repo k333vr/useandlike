@@ -2,16 +2,20 @@
  "slug": "ios-28-multitasking-revamp-report",
  "date": "2026-12-13",
  "added": "2026-12-14",
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "topic": "Apple",
- "tag": "Quick",
- "head": "iOS 28 may rework iPhone multitasking, report says",
- "dek": "Bloomberg's Mark Gurman says Apple is rethinking multitasking and app switching for iOS 28, aimed at the iPhone Duo and larger-screen iPhones; there are no details yet and Apple hasn't confirmed it.",
- "quick": true,
- "rumor": true,
+ "tag": "Rumor",
+ "head": "iOS 28 may bring new iPhone multitasking, Gurman reports",
+ "dek": "Bloomberg's Mark Gurman reports that Apple is working on a multitasking and app-switching rethink for iOS 28 and its other systems, aimed at bigger iPhone screens. Apple hasn't confirmed it, and Gurman says he has no details on the changes yet.",
+ "details": "In his Power On newsletter of 13 December, Gurman calls the features a main part of iOS 28 and says work is speeding up, with a reveal expected at Apple's developer conference in June. He names the iPhone Duo and the next iPhone Pro models, which are rumored to get bigger screens, and says the iPhone Duo needs more advanced picture-in-picture. iPhone Duo already shows two apps side by side on its inner screen.",
+ "where": "Reported for iOS 28, expected to be shown in June 2027; not confirmed",
+ "means": "If you use an iPhone Duo or plan a bigger iPhone, switching between apps and using two at once may change next year. Nothing changes on your phone now.",
+ "todo": "Nothing to do yet.",
  "apps": [
-  "iOS"
+  "iOS",
+  "iPhone"
  ],
+ "thumb_words": "IOS 28 MULTITASKING REVAMP?",
  "sources": [
   {
    "name": "9to5Mac",
@@ -27,5 +31,6 @@
   290343
  ],
  "idea": "news",
- "traction": 21
+ "traction": 21,
+ "rumor": true
 }

@@ -4,13 +4,17 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "AI",
- "tag": "Quick",
- "head": "Gemini on Android gets a voice speed slider",
- "dek": "Google is gradually rolling out a speed slider for Gemini Live and spoken replies in Settings, Voice on Android, with a swipe-through voice picker; Google hasn't announced it.",
- "quick": true,
+ "tag": "In testing",
+ "head": "Gemini voice speed slider shows up for some Android users",
+ "dek": "Android Authority found a slider for Gemini's voice speed in the Google app on Android, under Settings, Voice. Google hasn't announced it, and it showed up on only one of the reporter's devices, so it may be a test.",
+ "details": "Until now you could only ask Gemini Live out loud to talk faster or slower. In Android Authority's short test, the slider changed the speed of both Gemini Live and spoken replies. The voice picker also changes from a list to voices you swipe through. A July teardown had found sliders for speed, energy, warmth and formality; only speed is in this version.",
+ "where": "Google app 17.83.19 on Android, a few users; not announced",
+ "means": "If Gemini's voice talks too fast or too slow for you, a setting for it may be on the way, so you won't have to ask each time.",
+ "todo": "Look in the Gemini app under Settings, Voice. If there's no slider yet, you can still tell Gemini Live to speak slower or faster.",
  "apps": [
   "Gemini"
  ],
+ "thumb_words": "GEMINI VOICE SPEED SLIDER?",
  "sources": [
   {
    "name": "Android Authority",
@@ -19,5 +23,6 @@
  ],
  "item": 291593,
  "idea": "news",
- "traction": 18
+ "traction": 18,
+ "rumor": true
 }

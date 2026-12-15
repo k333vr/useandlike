@@ -4,20 +4,28 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "Productivity",
- "tag": "Quick",
- "head": "iA Writer 8.3 flags passive voice offline in 16 languages",
- "dek": "The writing app iA Writer adds passive-voice detection to its style check in version 8.3; every check runs on the device, with no internet connection needed.",
- "quick": true,
+ "tag": "New feature",
+ "head": "iA Writer passive voice check now works offline in many languages",
+ "dek": "The writing app iA Writer now marks passive voice as part of its style check in version 8.3, and every check runs on your device with no internet connection. Its maker says it finds passive voice and parts of speech in 20 languages; AlternativeTo's report says 16.",
+ "details": "The languages include Japanese, Korean, Chinese, Nordic languages and Romance languages. The Swiss maker, Information Architects, replaced Apple's language tagger with its own engine, which also highlights parts of speech so weak verbs, extra adjectives and repeated nouns stand out. In iA's own test of 640 sentences it caught 97.2% of passives with 3.1% false alarms. The style check already flagged clichés, filler words, redundancies and common AI phrasing.",
+ "where": "iA Writer 8.3; paid app with a trial",
+ "means": "If you write in more than one language or keep drafts off other companies' servers, you can check for passive voice without uploading your text.",
+ "todo": "Update iA Writer to 8.3; passive voice now shows up in its style check. The trial version has it too, so you can test it before paying.",
  "apps": [
   "iA Writer"
  ],
- "item": 289507,
- "idea": "newcomer",
- "traction": 0,
+ "thumb_words": "IA WRITER SPOTS PASSIVE VOICE",
  "sources": [
+  {
+   "name": "iA",
+   "url": "https://ia.net/?p=15124"
+  },
   {
    "name": "AlternativeTo",
    "url": "https://alternativeto.net/news/2026/12/ia-writer-introduces-passive-voice-detection-across-16-languages-and-it-s-fully-offline/"
   }
- ]
+ ],
+ "item": 289507,
+ "idea": "request",
+ "traction": 0
 }

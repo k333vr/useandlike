@@ -4,20 +4,25 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "Phones",
- "tag": "Quick",
- "head": "Motorola teases a new foldable for January 6, 2027",
- "dek": "Motorola posted a teaser on X reading \"A whole new way to flex\" with the date January 6, 2027 and CES hashtags. It hasn't named the phone; Digital Trends expects the Razr Flex seen in earlier leaks.",
- "quick": true,
+ "tag": "Rumor",
+ "rumor": true,
+ "head": "Motorola Razr Flex: January 6 teaser, leaked specs and price",
+ "dek": "Motorola posted a teaser on X on 14 December that reads \"A whole new way to flex, coming soon\" with the date January 6, 2027 and a CES 2027 hashtag. It doesn't name the phone; Digital Trends expects the Razr Flex 27, a compact foldable seen in earlier leaks.",
+ "details": "According to earlier leaks reported by Digital Trends, the phone has a 4.97-inch cover screen, a 6.92-inch inner screen at up to 165Hz, a Snapdragon 8 Gen 5 chip, 12GB of memory, 256GB of storage, a 5,000mAh battery with wireless charging and two 50-megapixel rear cameras. Leaked promo pictures shared by Evan Blass showed someone drawing on the inner screen with a stylus. A retailer listing suggested about €1,511 ($1,680), which may be a placeholder. Motorola hasn't confirmed any specs or the price.",
+ "where": "Teaser for January 6, 2027 (CES 2027); no countries or price confirmed",
+ "means": "If you're waiting for a smaller foldable, Motorola's next one may be shown in about three weeks. Everything beyond the date is a leak for now.",
+ "todo": "Nothing to do yet. If you're thinking about a foldable, wait for Motorola's January 6 announcement before you buy.",
  "apps": [
   "Motorola"
  ],
- "item": 291298,
- "idea": "news",
- "traction": 0,
+ "thumb_words": "MOTOROLA RAZR FLEX: JANUARY 6?",
  "sources": [
   {
    "name": "Digital Trends",
    "url": "https://www.digitaltrends.com/phones/motorolas-flex-teaser-hints-at-its-upcoming-compact-foldable-to-rival-the-iphone-duo/"
   }
- ]
+ ],
+ "item": 291298,
+ "idea": "request",
+ "traction": 0
 }

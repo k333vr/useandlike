@@ -4,12 +4,17 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "Apps",
- "tag": "Quick",
- "head": "Retro Album turns iPhone photo albums into flip-through photo books",
- "dek": "Retro Album: Photo Book, out since 12 December for $2.99, shows the albums already in your Photos app as books with full-screen covers and turning pages, plus a Guest Mode; it needs iOS 27.1 and was #39 among paid Photo & Video apps on the US App Store on 14 December.",
+ "tag": "New app",
+ "head": "Retro Album photo book app turns iPhone albums into books",
+ "dek": "Retro Album: Photo Book is a $2.99 iPhone app that shows the albums already in your Photos app as books you flip through, with full-screen covers and turning pages. It came out on 12 December and was #39 among paid Photo & Video apps on the US App Store on 14 December.",
+ "details": "You can pick a Classic plastic-sleeve look or a Paper look with photo corners, add captions that save to Photos and sync through iCloud, and play videos and Live Photos on the page. Guest Mode locks the phone to one album so others can flip through it, unlocked again with Face ID, Touch ID or your passcode. On the foldable iPhone Duo it opens as a two-page spread. It needs iOS 27.1 or later, does all its work on the phone, and the developer, Bipul Wagle, says it collects no data.",
+ "where": "iPhone (iOS 27.1 or later), $2.99 once, no subscription",
+ "means": "If you show holiday photos on your phone, this lets people flip through one album without seeing the rest of your library.",
+ "todo": "Open an album, pick Classic or Paper, and turn on Guest Mode before you hand your phone over.",
  "apps": [
   "Retro Album"
  ],
+ "thumb_words": "IPHONE ALBUMS BECOME PHOTO BOOKS",
  "sources": [
   {
    "name": "App Store",
@@ -17,7 +22,6 @@
   }
  ],
  "item": 294822,
- "idea": "newcomer",
- "traction": 0,
- "quick": true
+ "idea": "request",
+ "traction": 0
 }
