@@ -1,0 +1,18 @@
+{
+ "_about": "Switch offers (Kevin, 15 Dec 2026): on a 'cancel X' / 'refund from X' video title we offer ONE alternative to X, never X itself, and only where it clearly makes sense for the viewer; every other cancel/refund title gets no affiliate line, as before. Hand-curated. match: lowercase brand names or phrases as titles write them (whole words). kind: cancel (cancel/unsubscribe titles), refund (titles with 'refund') or both. offer: the slug of a short link in _redirects (never a FlexOffers or paused link, never a brand of its own match list; scripts/check.js fails on those). line: the reason the team page shows. lead (optional): the words before the name in the line, instead of 'Switching? Try'. Read by scripts/build-editor-lists.py (lines_for and the team page's new-video box); re-run it after a change.",
+ "switch": [
+  {"match": ["elevenlabs", "eleven labs"], "kind": "cancel", "offer": "fishaudio", "line": "Looking for another AI voice tool?"},
+  {"match": ["murf ai", "murf"], "kind": "cancel", "offer": "elevenlabs", "line": "Looking for another AI voice tool?"},
+  {"match": ["malwarebytes"], "kind": "cancel", "offer": "bitdefender", "line": "Looking for another antivirus?"},
+  {"match": ["norton", "mcafee", "avast", "avg antivirus", "avg internet security", "kaspersky", "bitdefender"], "kind": "cancel", "offer": "malwarebytes", "line": "Looking for another antivirus?"},
+  {"match": ["musicbed", "artlist", "soundstripe"], "kind": "cancel", "offer": "epidemicsound", "line": "Looking for another music library for your videos?"},
+  {"match": ["dropbox", "google one", "onedrive", "icloud+", "icloud storage"], "kind": "cancel", "offer": "pcloud", "line": "Looking for other cloud storage?"},
+  {"match": ["pcloud"], "kind": "cancel", "offer": "protondrive", "line": "Looking for other cloud storage?"},
+  {"match": ["proton drive"], "kind": "cancel", "offer": "pcloud", "line": "Looking for other cloud storage?"},
+  {"match": ["nordvpn", "nord vpn"], "kind": "cancel", "offer": "surfshark", "line": "Looking for another VPN?"},
+  {"match": ["surfshark", "expressvpn", "express vpn", "cyberghost", "purevpn", "tunnelbear", "private internet access", "proton vpn", "protonvpn"], "kind": "cancel", "offer": "nordvpn", "line": "Looking for another VPN?"},
+  {"match": ["resume.io", "resume io", "zety", "resume genius"], "kind": "cancel", "offer": "myperfectresume", "line": "Looking for another resume builder?"},
+  {"match": ["freelancer membership", "freelancer.com"], "kind": "cancel", "offer": "upwork", "line": "Looking for another place to find freelance work?"},
+  {"match": ["qatar airways", "emirates", "ryanair", "pegasus", "philippine airlines", "cebu pacific"], "kind": "refund", "offer": "airhelp", "line": "A claims service for flights the airline cancelled or delayed; it doesn't help when you cancel yourself.", "lead": "Flight cancelled or delayed by the airline? Try"}
+ ]
+}

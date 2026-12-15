@@ -12,7 +12,7 @@ below (Kevin, 13 Oct: "a box where the editor or manager can add the video title
 pinned comment"). It goes live with the next push to main.
   videos-<channel>.csv    each channel's videos (Shorts left out), most viewed first, with the exact lines to paste
                           (How To Rocket and Guide Glimpse; Logic Protocol's uploads are music remixes, left out)
-Run after changing TOOLS, _redirects or the cancel guides: python3 scripts/build-editor-lists.py
+Run after changing TOOLS, _redirects, data/switch-offers.json or the cancel guides: python3 scripts/build-editor-lists.py
 Needs data/channel-videos.tsv (scripts/fetch-videos.sh) and the subscriptionchef repo next to this one (for cancel guides).
 """
 import csv, html, importlib.util, json, os, re, subprocess, sys, urllib.parse
@@ -42,6 +42,8 @@ GAME_FIXES = os.path.join(ROOT, "data", "game-category.json")
 TOPIC_IDEAS = os.path.join(ROOT, "data", "topic-ideas.json")
 # Everyday English words (lowercase in a sentence), for the new-video box: see the file's header.
 COMMON_WORDS = os.path.join(ROOT, "data", "common-words.txt")
+# Switch offers (Kevin, 15 Dec): on a "cancel X" / "refund from X" title, ONE alternative to X, never X itself.
+SWITCH_OFFERS = os.path.join(ROOT, "data", "switch-offers.json")
 # What each link is for (Kevin, 29 Oct: "the editor then has field where he types in budget and/or budgeting and get the
 # list of all affiliate offers that fit"): the page's search finds links by topic, and the new-video box suggests the
 # offers whose topics a title names when it names none of our tools. See the file's _about.
@@ -98,6 +100,13 @@ NEW_DAYS = 7  # "New" badge
 NEWS_DAYS = 30  # how far back "What's new" and "Removed" look
 FOLD = 40  # a day in "What's new" with more than FOLD + 10 new links shows the rest behind "N more"
 CANCEL = re.compile(r"\bcancel|unsubscribe|end (your |my )?(membership|subscription)|stop (your |my )?subscription", re.I)
+# Switch offers (data/switch-offers.json, Kevin 15 Dec: on a cancel or refund title we offer ONE alternative to the brand,
+# never the brand itself, only where the hand-made list has a pair; every other cancel/refund title: no affiliate line).
+REFUND = re.compile(r"\brefund", re.I)
+# ... and never on these (cracks, "for free", account deletions, scam videos), whatever the list says.
+NO_SWITCH = re.compile(r"for free|premium free|free premium|license key|crack|trial reset|bypass|mod apk|\bhack|"
+                       r"delete\b[^|]{0,40}?\baccount|deactivate|close (your |my )?account|scam|without paying", re.I)
+SWITCH_LEAD = "Switching? Try"
 SEGMENTS = re.compile(r"\s+[-–—|:]\s+|\s*\|\s*|:\s+")  # title parts ("Hostinger vs IONOS: 5 Truths" -> 2 parts)
 VS = re.compile(r"\s+vs\.?\s+", re.I)
 # Extra ways a cancel guide's service is written in titles.
@@ -128,6 +137,30 @@ def cancel_guides():
     return [(g["slug"], g["name"], GUIDE_ALIASES.get(g["slug"], [g["name"].lower().replace("+", "")])) for g in gmod.GUIDES]
 
 
+def load_switch(links):
+    """data/switch-offers.json as [{"k": [title phrases], "kind", "s": slug, "why", "lead"}]: only the pairs whose offer
+    is one of our links right now (read_links leaves paused ones out), never a FlexOffers link, never the brand itself."""
+    if not os.path.exists(SWITCH_OFFERS):
+        return []
+    by = {l["slug"]: l for l in links}
+    out = []
+    for e in json.load(open(SWITCH_OFFERS, encoding="utf-8")).get("switch", []):
+        l, keys = by.get(e.get("offer")), [k.lower().strip() for k in e.get("match", []) if k.strip()]
+        if not l or l["source"] == "FlexOffers" or l["play"] or not keys or e.get("kind") not in ("cancel", "refund", "both"):
+            print("WARN: switch offer %s -> /%s left out (no such link, a paused or FlexOffers link, or a bad entry)" % (
+                ", ".join(keys) or "?", e.get("offer")))
+            continue
+        if e["offer"] in keys or l["name"].lower() in keys:
+            print("WARN: switch offer /%s left out: it is the brand being cancelled" % e["offer"])
+            continue
+        out.append({"k": keys, "kind": e["kind"], "s": l["slug"], "why": e.get("line", ""), "lead": e.get("lead") or SWITCH_LEAD})
+    return out
+
+
+def switch_line(lead, written, href):
+    return "👉 %s %s (affiliate): %s" % (lead, written, href)
+
+
 def link_keys(l):
     """How the page's box and lines_for find a link-only short link in a title: its name (not the ones in NO_AUTO), and
     a name's first word when it is the slug ("CyberGhost VPN" also as "cyberghost")."""
@@ -140,7 +173,8 @@ def link_keys(l):
 
 
 def make_matcher(tools, links=None):
-    """Returns lines_for(title, channel=None) -> (kind, [lines to put at the top of the description]). With links
+    """Returns lines_for(title, channel=None) -> (kind, [lines to put at the top of the description]); kind is "tool",
+    "cancel guide", "switch offer" (a cancel/refund title with a pair in data/switch-offers.json) or "newsletter only". With links
     (read_links), the link-only short links count too, found by their names as in the page's box (29 Oct: uploads about
     DistroKid, Trip.com ... got no 👉 line); a link for one channel only ("only" in short-links.json) needs that channel."""
     href = {t["name"]: "useandlike.com/" + t["slug"] for t in tools}
@@ -165,6 +199,25 @@ def make_matcher(tools, links=None):
 
     not_about = {**bv.NOT_ABOUT, **LINK_NOT_ABOUT}
 
+    # Switch offers: one alternative on a cancel/refund title (the link's own channel rule and direct link kept).
+    sw_links = {l["slug"]: l for l in (links if links is not None else read_links(tools))}
+    spat = sorted(((k, e) for e in load_switch(sw_links.values()) for k in e["k"]), key=lambda x: -len(x[0]))
+    spat = [(re.compile(r"(?<![a-z0-9])" + re.escape(k) + r"(?![a-z0-9])"), e) for k, e in spat]
+
+    def switch_for(title, channel):
+        c, r = bool(CANCEL.search(title)), bool(REFUND.search(title))
+        if not (c or r) or NO_SWITCH.search(title):
+            return None
+        tl = " " + title.lower() + " "
+        for rx, e in spat:
+            if (e["kind"] == "cancel" and not c) or (e["kind"] == "refund" and not r) or not rx.search(tl):
+                continue
+            l = sw_links[e["s"]]
+            if l["only"] and l["only"] != channel:
+                continue
+            return switch_line(e["lead"], l["written"], l["href"])
+        return None
+
     def tool_in(text, title, channel):
         # Same "other product with the same name" rule as the site (bv.NOT_ABOUT): no Wise link on Wise Care videos.
         tl = " " + text.lower() + " "
@@ -174,10 +227,14 @@ def make_matcher(tools, links=None):
 
     def lines_for(title, channel=None):
         tl = " " + title.lower() + " "
+        sw = switch_for(title, channel)
         if CANCEL.search(title):
             g = next((s for rx, s in gpat if rx.search(tl)), None)
-            if g:
-                return "cancel guide", ["👉 Step-by-step guide: subscriptionchef.app/cancel/" + g, NEWSLETTER_LINE]
+            if g or sw:   # the cancel guide first, then the one alternative (never the cancelled brand)
+                return "switch offer" if sw else "cancel guide", (
+                    ["👉 Step-by-step guide: subscriptionchef.app/cancel/" + g] if g else []) + ([sw] if sw else []) + [NEWSLETTER_LINE]
+        elif sw:   # a refund title with a pair in the list
+            return "switch offer", [sw, NEWSLETTER_LINE]
         elif not bv.EXCLUDE.search(title):
             # "A vs B (vs C)": a 👉 line for each compared tool we have a link for, in the title's order (13 Oct).
             found = []
@@ -397,7 +454,7 @@ def write_links_page(tools):
         news.append('<div class="gone"><h3>Removed: don’t use these any more</h3><ul>%s</ul></div>\n' % "".join(
             '<li><code>useandlike.com/%s</code> taken out %s</li>' % (esc(s), nice_day(d)) for s, d in gone))
     # The "new video" box: the same title rules as make_matcher (aliases, other products with the same name, no affiliate
-    # line on cancel/refund/free videos), over every link on the page (link-only ones by their name).
+    # line on cancel/refund/free videos except the one alternative of data/switch-offers.json), over every link on the page (link-only ones by their name).
     items = []
     for l in sorted(links, key=lambda l: l["name"].lower()):
         if l["slug"] in by_slug:
@@ -417,6 +474,7 @@ def write_links_page(tools):
                       **({"tp": offers[l["slug"]], "dl": int(l["deal"]), "st": int(l["tool"]), "v": l["worth"]}
                          if offers.get(l["slug"]) else {})})
     box = {"items": items, "sets": sets, "guides": [{"s": s, "n": n, "k": k} for s, n, k in cancel_guides()],
+           "sw": load_switch(links), "refund": REFUND.pattern, "noswitch": NO_SWITCH.pattern,
            "exclude": bv.EXCLUDE.pattern, "cancel": CANCEL.pattern, "suffix": bv.SUFFIX.pattern, "pinNews": PINNED_NEWS,
            "common": " ".join(l.strip() for l in open(COMMON_WORDS, encoding="utf-8") if l.strip() and not l.startswith("#"))}
     page = (LINKS_TEMPLATE.replace("/*BOX_JS*/", BOX_JS).replace("/*BOX*/", json.dumps(box, ensure_ascii=False).replace("</", "<\\/"))
@@ -914,6 +972,21 @@ BOX_JS = r"""  // New video box: title -> pinned comment and the lines for the d
     it.k.forEach(function (k) { keys.push({ k: k, it: it, rx: word(k) }); });
   });
   BOX.guides.forEach(function (g) { g.k.forEach(function (k) { gkeys.push({ k: k, g: g, rx: word(k) }); }); });
+  // Switch offers (data/switch-offers.json, Kevin 15 Dec): a cancel or refund title gets ONE alternative to the brand,
+  // never the brand itself, and only when the hand-made list has a pair for it (same rule as lines_for).
+  var REFUND = new RegExp(BOX.refund, "i"), NOSWITCH = new RegExp(BOX.noswitch, "i"), swkeys = [];
+  BOX.sw.forEach(function (e) { e.k.forEach(function (k) { swkeys.push({ k: k, e: e, rx: word(k) }); }); });
+  swkeys.sort(function (a, b) { return b.k.length - a.k.length; });
+  function switchFor(title) {
+    var c = CANCEL.test(title), r = REFUND.test(title), tl = " " + title.toLowerCase() + " ", j, e, it;
+    if (!(c || r) || NOSWITCH.test(title)) return null;
+    for (j = 0; j < swkeys.length; j++) {
+      e = swkeys[j].e; it = bySlug[e.s];
+      if ((e.kind === "cancel" && !c) || (e.kind === "refund" && !r) || !swkeys[j].rx.test(tl) || !it || !chOk(it)) continue;
+      return { e: e, it: it, refund: !c, line: "👉 " + e.lead + " " + it.w + " (affiliate): " + (it.u || "useandlike.com/" + it.s) };
+    }
+    return null;
+  }
   // same name twice (a brand with its own How To Rocket link, 17 Nov): the channel's link first, the other one when it isn't picked
   keys.sort(function (a, b) { return b.k.length - a.k.length || (b.it.c ? 1 : 0) - (a.it.c ? 1 : 0); });
   gkeys.sort(function (a, b) { return b.k.length - a.k.length; });
@@ -1145,14 +1218,17 @@ BOX_JS = r"""  // New video box: title -> pinned comment and the lines for the d
   // A video plan for any title (Kevin, 29 Oct: "give the editors ideas how to structure the video ... for affiliates we
   // use or how we present them the best way for the user ... all titles that have no clear app"): the viewer's problem
   // first, then at most one of our offers where it really helps, with the spoken affiliate note; none on cancel, refund
-  // or "free" videos (our rule). Offers: the title's tools, else its topic fits, else every tool on the site.
+  // or "free" videos (our rule), except a cancel/refund title's one alternative (sw, data/switch-offers.json). Offers: the title's tools, else its topic fits, else every tool on the site.
   var OUTRO = "Want to see what all your subscriptions cost? Get our free Subscription Tracker: the link is in the description.";
-  function planPrompt(title, its, fits, noOffer) {
+  function planPrompt(title, its, fits, noOffer, sw) {
     var t = title.replace(SUFFIX, "").trim(), list, offer;
     var say = "say once: \"The link is in the description. It's an affiliate link, so we may earn a small commission " +
               "at no extra cost to you.\"";
     var line = function (it) { return "- " + it.n + ": " + it.d; };
-    if (noOffer) offer = "No product or affiliate offer in this video (our rule for this kind of title).";
+    if (sw) offer = "Don't recommend the brand the title is about. After the main steps, ONE short scene for " +
+      "viewers it fits: " + sw.it.n + " (" + sw.it.d + "). " + sw.e.why + " Say only what " +
+      "it is, don't compare prices or call it better, and " + say;
+    else if (noOffer) offer = "No product or affiliate offer in this video (our rule for this kind of title).";
     else if (its.length) offer = "The video is about " + names(its) + ". Show it in use. Where it fits naturally (for " +
       "example right after the main steps), " + say;
     else {
@@ -1228,6 +1304,7 @@ BOX_JS = r"""  // New video box: title -> pinned comment and the lines for the d
     // Topic suggestions only for a title that names none of our tools (a Skool settings video names one)
     var named = !cancel && !excluded && (compared(title).length > 1 || toolIn(title, title).length || toolIn(title, title, true).length);
     var fits = cancel || excluded || named || SAFETY.test(title.toLowerCase()) ? [] : topicFits(title);
+    var sw = cancel || excluded ? switchFor(title) : null;
     if (cancel) {
       for (j = 0; j < gkeys.length && !guide; j++) if (gkeys[j].rx.test(tl)) guide = gkeys[j].g;
       note = "";
@@ -1252,26 +1329,32 @@ BOX_JS = r"""  // New video box: title -> pinned comment and the lines for the d
     sel.value = it ? it.s : ruled && manual === ruled.s ? manual : "";
     sel.disabled = cancel || excluded;
     PROTECT = {};
-    (its.length ? names(its) : guide ? guide.n : "").toLowerCase().split(/[^a-z0-9']+/).forEach(function (w) { if (w) PROTECT[w] = 1; });
-    var links = guide ? ["👉 Step-by-step guide: subscriptionchef.app/cancel/" + guide.s]
+    ((its.length ? names(its) : guide ? guide.n : "") + (sw ? " " + sw.it.n : "")).toLowerCase().split(/[^a-z0-9']+/).forEach(function (w) { if (w) PROTECT[w] = 1; });
+    // a cancel/refund title: the cancel guide first (if we have one), then the one alternative (if the list has a pair)
+    var links = cancel || excluded ? (guide ? ["👉 Step-by-step guide: subscriptionchef.app/cancel/" + guide.s] : []).concat(sw ? [sw.line] : [])
               : its.map(function (x) { return (x.pl ? "👉 Play " + x.w + " free on PC (affiliate): " : "👉 Try " + x.w + " (affiliate): ") + (x.u || "useandlike.com/" + x.s); });
     its.forEach(function (x) { if (x.pl && note.indexOf(x.pn) < 0) note = (note ? note + " " : "") + x.pn; });
+    if (sw) note = "Why " + sw.it.n + ": " + lowerFirst(sw.e.why) + " If it doesn't fit this video, delete that 👉 line." +
+      (sw.it.u ? " " + sw.it.n + " doesn't allow short links: keep its full link." : "");
     var subj = it ? it.n : guide ? guide.n : "";
     var cmp = its.length > 1 ? its : null;   // a comparison of our tools: their clean names for the question and sentence
     pin.value = [question(title, subj, cmp)].concat(links, [BOX.pinNews]).join("\n");
     var top = links.concat([NEWS]).filter(Boolean).join("\n");
-    desc.value = onlytop.checked ? top : top + "\n\n" + capFirst(extend(title, subj, cmp)) + "\n\n" + closing(!!it);
-    aiprompt.value = aiPrompt(title, links, !!it);
-    planprompt.value = planPrompt(title, its, fits, cancel || excluded || !!ruled || SAFETY.test(title.toLowerCase()));
+    desc.value = onlytop.checked ? top : top + "\n\n" + capFirst(extend(title, subj, cmp)) + "\n\n" + closing(!!it || !!sw);
+    aiprompt.value = aiPrompt(title, links, !!it || !!sw);
+    planprompt.value = planPrompt(title, its, fits, cancel || excluded || !!ruled || SAFETY.test(title.toLowerCase()), sw);
     // a warning video says so in its title ("… mod APK: the risks", "… crack: why it's a trap"): no warning then
     if (RISKY.test(title) && !/\b(risks?|warnings?|dangers?|dangerous|trap|scams?|unsafe|avoid)\b/i.test(title)) note = RISK_NOTE + (note ? " " + note : "");
     vnote.textContent = note;
     showTopics(fits);
-    vstatus.className = "vstatus" + (it ? " yes" : cancel || excluded || ruled ? " warn" : "");
+    vstatus.className = "vstatus" + (it || sw ? " yes" : cancel || excluded || ruled ? " warn" : "");
     vstatus.textContent = its.length > 1 ? "✓ We have affiliate links for " + names(its) + ": one 👉 line each."
       : it ? "✓ We have an affiliate link: " + it.n + " → " + (it.u || "useandlike.com/" + it.s)
       : fits.length && manual === null ? "No app from our list in the title, but " + (fits.length === 1 ? "one of our offers fits" :
           fits.length + " of our offers fit") + " its topic. Pick one only if it really fits the video:"
+      : sw ? (sw.refund ? "Refund" : "Cancel") + " title: we offer one alternative, never the " +
+          (sw.refund ? "brand in the title" : "cancelled brand") + ": " + sw.it.n + " → " + (sw.it.u || "useandlike.com/" + sw.it.s) +
+          (guide ? ". The cancel guide goes first." : ".")
       : cancel ? "Cancel video: no affiliate link" + (guide ? ", the cancel guide goes in instead" : "") + " (our rule)."
       : excluded ? "No affiliate link: video about refunds, free versions, cracks or alternatives (our rule)."
       : ruled && !chOk(ruled) ? "Our " + ruled.n + " link is only for " + CH[ruled.c] + " videos" +

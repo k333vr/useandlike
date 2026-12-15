@@ -176,6 +176,28 @@ function readRedirects(errors, warnings) {
         const age = (Date.now() - Date.parse((po.updated || "") + "T00:00:00Z")) / 864e5;
         if (!(age <= 3)) warnings.push(`data/partner-offers.json is ${Math.floor(age) || "?"} days old: run python3 scripts/partner-offers.py (the daily news run does)`);
       }
+      // Switch offers (data/switch-offers.json, Kevin 15 Dec: on a cancel/refund title ONE alternative, never the brand
+      // itself; read by scripts/build-editor-lists.py): the offer needs its short link, never a FlexOffers or paused
+      // one, and never a brand of its own match list.
+      let sw = { switch: [] };
+      try { sw = JSON.parse(fs.readFileSync(path.resolve(__dirname, "..", "data", "switch-offers.json"), "utf8")); }
+      catch (e) { if (e.code !== "ENOENT") errors.push("data/switch-offers.json could not be read: " + e.message); }
+      const plain = s => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+      for (const e of sw.switch || []) {
+        const who = `switch offer "${(e.match || []).join(", ") || "?"}" -> /${e.offer}`;
+        const to = redirects.get(e.offer), meta = linkMeta[e.offer] || {}, tool = data.TOOLS.find(t => t.slug === e.offer);
+        if (!Array.isArray(e.match) || !e.match.length || e.match.some(m => typeof m !== "string" || !m.trim() || m !== m.toLowerCase()))
+          errors.push(`${who}: "match" must be a list of lowercase phrases`);
+        if (!["cancel", "refund", "both"].includes(e.kind)) errors.push(`${who}: "kind" must be cancel, refund or both`);
+        if (!e.line || BANNED.test(e.line + " " + (e.lead || ""))) errors.push(`${who}: "line" is missing or has a superlative`);
+        if (!to) { errors.push(`${who}: /${e.offer} is not in _redirects`); continue; }
+        let flex = meta.source === "FlexOffers";
+        try { flex = flex || FLEX.test(new URL(to).hostname); } catch (_) {}
+        if (flex) errors.push(`${who}: /${e.offer} is a FlexOffers link (How To Rocket only, never a switch offer)`);
+        if (meta.paused) errors.push(`${who}: /${e.offer} is a paused link`);
+        const own = [e.offer, tool ? tool.name : meta.name].map(plain).filter(Boolean);
+        if ((e.match || []).some(m => own.includes(plain(m)))) errors.push(`${who}: the offer is the brand being cancelled (never pair a brand with itself)`);
+      }
       if (data.NEWSLETTER.ready && !redirects.has("newsletter"))
         errors.push('NEWSLETTER.ready is true but _redirects has no "/newsletter" line');
       if (!data.CHANNELS.length) warnings.push("CHANNELS is empty, so the Videos tab has no channel links");

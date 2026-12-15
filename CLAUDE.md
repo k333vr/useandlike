@@ -210,8 +210,21 @@ The owner is a beginner. Explain things in plain language and do as much as poss
   that keeps our lines on top (uploaders had moved the link down as "🔗 Get …"; the page now says the 👉 line is always
   the first line), and a video-plan prompt for the editor (Kevin, 29 Oct: structure ideas for titles with no clear app):
   scenes that solve the viewer's problem first, then at most one of our offers where it really helps (the title's tool,
-  else its topic fits, else every site tool), with the spoken affiliate note; none on cancel/refund/"free" titles. Since 29 Oct `make_matcher(tools, read_links(tools))` also finds link-only brands by name (as the box
+  else its topic fits, else every site tool), with the spoken affiliate note; none on cancel/refund/"free" titles (except a switch offer, below). Since 29 Oct `make_matcher(tools, read_links(tools))` also finds link-only brands by name (as the box
   does; `NO_AUTO`, `NO_AUTO_FIRST`, `LINK_NOT_ABOUT`), and `lines_for(title, channel)` keeps "only" links to their channel.
+  Switch offers (15 Dec 2026, Kevin; before that a cancel/refund title never got an affiliate line, only the
+  subscriptionchef.app cancel-guide line when a guide exists): on a "cancel X" / "refund from X" title we offer ONE
+  alternative to X, never X itself, and only where `data/switch-offers.json` has a hand-made pair: `match` (lowercase
+  names as titles write them), `kind` (cancel / refund / both), `offer` (a short link's slug), `line` (the reason the box
+  shows), optional `lead` (the words before the name instead of "Switching? Try"; AirHelp on airline refund titles).
+  `lines_for` (kind "switch offer") and the box then give: the cancel-guide line if there is one, then
+  `👉 Switching? Try <Name> (affiliate): useandlike.com/<slug>`, then the 📩 line; the box says why and the video-plan
+  prompt allows one short scene for that alternative. Every other cancel/refund title: no affiliate line, as before; never
+  on crack / "for free" / delete-account / scam titles (`NO_SWITCH`). Add a pair only when the offer is a real alternative
+  for that viewer (none for shopping or tax refunds, money transfers, account deletions, or a category where we carry
+  nothing else). The offer's `direct` link and `only` channel are kept; check.js fails on an offer without a redirect,
+  a FlexOffers or paused link, or a brand paired with itself. Re-run build-editor-lists.py after a change. The site's
+  shelves and tool pages are unchanged (build-videos.py still drops cancel/refund titles).
 - Affiliate links live ONLY in `_redirects` (Cloudflare short links), e.g.
   `/wise  https://wise.prf.hn/click/camref:...  302`. Each tool's `slug` in `TOOLS` points at one,
   and its Visit button goes to `/slug`. The owner also uses these short links in YouTube descriptions,
