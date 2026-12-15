@@ -32,7 +32,10 @@
    "name": "kmfm",
    "url": "https://www.kmfm.co.uk/news/entertainment/streaming-service-users-will-have-to-pay-bbc-licence-fee-even-if-they-dont-watch-its-programmes-report/"
   },
-  {"name": "GOV.UK: BBC Charter Review consultation", "url": "https://www.gov.uk/government/consultations/britains-story-the-next-chapter-the-bbc-royal-charter-review-green-paper-and-public-consultation"}
+  {
+   "name": "GOV.UK: BBC Charter Review consultation",
+   "url": "https://www.gov.uk/government/consultations/britains-story-the-next-chapter-the-bbc-royal-charter-review-green-paper-and-public-consultation"
+  }
  ],
  "item": 191999,
  "items": [
@@ -41,5 +44,6 @@
   234204
  ],
  "idea": "news",
- "traction": 40
+ "traction": 40,
+ "video": "86njaX4wpMo"
 }

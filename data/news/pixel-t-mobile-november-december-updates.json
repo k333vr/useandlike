@@ -11,7 +11,10 @@
   "Google Pixel"
  ],
  "item": 234202,
- "items": [246538, 238837],
+ "items": [
+  246538,
+  238837
+ ],
  "idea": "request",
  "traction": 0,
  "sources": [
@@ -24,5 +27,6 @@
  "where": "US, Pixel phones on T-Mobile, Mint Mobile and Tello, rolling out now",
  "means": "If your Pixel on T-Mobile, Mint or Tello was stuck on the October update, the missing security patches and November features should now reach you, though not every feature at once.",
  "todo": "Open Settings, then System, then Software updates to check for the update. If Create My Widget is missing afterwards, it may still be on its way.",
- "thumb_words": "T-MOBILE PIXELS GET 2 UPDATES AT ONCE"
+ "thumb_words": "T-MOBILE PIXELS GET 2 UPDATES AT ONCE",
+ "video": "K_kY_ssY3ic"
 }

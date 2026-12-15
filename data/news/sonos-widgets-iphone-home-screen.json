@@ -16,7 +16,10 @@
   "Sonos"
  ],
  "item": 226194,
- "items": [224082, 268358],
+ "items": [
+  224082,
+  268358
+ ],
  "idea": "news",
  "traction": 0,
  "sources": [
@@ -24,5 +27,6 @@
    "name": "Sonos release notes",
    "url": "https://support.sonos.com/en-us/article/release-notes-for-sonos-s2"
   }
- ]
+ ],
+ "video": "vbTn1JtXakU"
 }

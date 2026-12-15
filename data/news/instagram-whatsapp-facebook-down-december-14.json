@@ -1,0 +1,34 @@
+{
+ "slug": "instagram-whatsapp-facebook-down-december-14",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Social",
+ "tag": "Heads-up",
+ "head": "Instagram, WhatsApp and Facebook down on 14 December, now fixed",
+ "thumb_words": "META APPS DOWN, NOW FIXED",
+ "dek": "Instagram, WhatsApp, Facebook and Messenger stopped working for many people around the world from late on 13 December US time, the morning of 14 December in Asia. Meta told the BBC the problem was resolved, and by midday US Eastern time on 14 December the apps were back to normal.",
+ "details": "WhatsApp messages, photos and stickers stuck on the clock icon, and WhatsApp Web and linked devices wouldn't connect; on Instagram and Facebook, feeds didn't load and posts didn't upload. Downdetector showed more than 30,000 Instagram reports in the US, about 8,000 for Facebook and more than 3,100 for WhatsApp; Threads and WhatsApp Business were flagged too. Meta also reported problems with Ads Manager and the WhatsApp Business Platform. Meta apologised but hasn't said what caused it.",
+ "where": "Worldwide, Android, iPhone and web; resolved on 14 December",
+ "means": "If your messages didn't send or Instagram wouldn't load on Sunday night or Monday morning, it was Meta's outage, not your phone or your connection.",
+ "todo": "Open WhatsApp and check that messages stuck on the clock icon have gone out; resend any that didn't. Next time, check Downdetector before you reinstall the app or reset your network settings.",
+ "apps": [
+  "Instagram",
+  "WhatsApp",
+  "Facebook",
+  "Messenger"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/whatsapp-instagram-facebook-down-outage-3745902/"
+  },
+  {
+   "name": "Unbox PH",
+   "url": "https://unbox.ph/news/facebook-instagram-whatsapp-down-december-14/"
+  }
+ ],
+ "item": 288617,
+ "idea": "news",
+ "traction": 56
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "chatgpt-skydive-mac-voice-control",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "ChatGPT Skydive on Mac: ChatGPT controls your computer by voice",
+ "dek": "OpenAI's new Skydive feature in the ChatGPT app for Mac clicks and types for you while you say or type what you want done. It's rolling out from 14 December to Pro subscribers outside the EEA, UK and Switzerland and to Business Premium users everywhere.",
+ "details": "Skydive watches a live video feed of your whole desktop, where ChatGPT's earlier computer use took screenshots one after another. OpenAI says it doesn't store the screen video or audio or train on it, but may keep transcripts, screen summaries and records of actions when its safety checks flag a concern. It can also circle the button you need in an app so you do the step yourself, and OpenAI says a Windows version is coming soon. It runs on the GPT-6.1 Terra model at launch.",
+ "where": "Mac, ChatGPT app; Pro (not in the EEA, UK or Switzerland) and Business Premium, rolling out from 14 December",
+ "means": "If you pay for ChatGPT Pro or Business Premium, you can hand clicks and typing on your Mac over to ChatGPT by talking to it. While it works, it sees everything on your screen.",
+ "todo": "Update ChatGPT for Mac and look for the new icon next to your profile. Before you start it, close anything on screen you don't want it to see.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/"
+  },
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/openai-skydive-chatgpt-mac-computer-use-voice"
+  }
+ ],
+ "thumb_words": "CHATGPT SKYDIVE CONTROLS YOUR MAC",
+ "item": 292557,
+ "idea": "news",
+ "traction": 80
+}

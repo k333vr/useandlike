@@ -1,0 +1,31 @@
+{
+ "slug": "iphone-handoff-verizon-10-dollars",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Apple",
+ "tag": "New feature",
+ "head": "iPhone Handoff on Verizon: now rolling out for $10 a month",
+ "dek": "Verizon has started turning on iPhone Handoff, the iOS 27 feature that moves your phone number between two iPhones, for $10 a month. It comes through a carrier update, so not everyone sees it yet.",
+ "details": "T-Mobile has offered it since launch for $5 a month; AT&T hasn't committed to it and points customers to its eSIM transfer options. Calls, voicemail, messages and Find My location follow whichever iPhone is active, while a paired Apple Watch, call forwarding and caller ID stay with the main iPhone. It needs iOS 27.3 and the carrier update.",
+ "where": "US, Verizon, rolling out now; iPhone with iOS 27.3",
+ "means": "If you're on Verizon and use two iPhones, you can now keep one number on both and answer on whichever you have with you, for an extra $10 a month.",
+ "todo": "Update to iOS 27.3, then look under Cellular in the Settings app once the carrier update reaches your phone. You can also set it up while setting up a new iPhone.",
+ "apps": [
+  "iPhone"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/14/iphone-handoff-now-rolling-out-on-verizon-for-10-per-month/"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/14/verizon-iphone-handoff/"
+  }
+ ],
+ "thumb_words": "IPHONE HANDOFF ON VERIZON: $10/MONTH",
+ "item": 292101,
+ "idea": "news",
+ "traction": 52
+}

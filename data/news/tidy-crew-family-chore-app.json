@@ -1,0 +1,27 @@
+{
+ "slug": "tidy-crew-family-chore-app",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "Tidy Crew: a family chore app that hands out chores fairly",
+ "dek": "Tidy Crew, out since 12 December, gives each family member their daily chores and avoids repeating a chore within a week where it can, or lets parents assign everything themselves. It costs $1.99 once and was #67 among paid Lifestyle apps on the US App Store on 14 December.",
+ "details": "It comes with more than 140 chores, and you choose on which days and for whom each one counts. A 4-digit PIN locks the parents' area, where you can mark someone away for a sick day and spread their chores to the others. You can send the family's setup to another phone or tablet by QR code, link or AirDrop, but each device keeps its own copy after that. There are no ads, accounts or in-app purchases; the maker is Lemma Data LLC.",
+ "where": "iPhone and iPad, App Store, $1.99",
+ "means": "If chores at home end in arguments about whose turn it is, the app decides for you each day, and the kids can check off their list on a shared iPad.",
+ "todo": "Set it up on the device the family uses most, since copies on other devices don't stay in sync.",
+ "apps": [
+  "Tidy Crew"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/tidy-crew/id6845875274"
+  }
+ ],
+ "thumb_words": "TIDY CREW SPLITS FAMILY CHORES",
+ "item": 294829,
+ "idea": "newcomer",
+ "traction": 0
+}

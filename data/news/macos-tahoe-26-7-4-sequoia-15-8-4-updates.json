@@ -1,0 +1,24 @@
+{
+ "slug": "macos-tahoe-26-7-4-sequoia-15-8-4-updates",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "Apple updates older Macs and iPads: macOS Tahoe 26.7.4 and Sequoia 15.8.4",
+ "dek": "Next to iOS 27.3, Apple released macOS Tahoe 26.7.4, macOS Sequoia 15.8.4 and iOS and iPadOS 26.7.4 on 14 December for devices that stay on the older versions; they're listed on Apple's security updates page.",
+ "quick": true,
+ "apps": [
+  "macOS",
+  "iPadOS"
+ ],
+ "item": 292576,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Apple",
+   "url": "https://support.apple.com/en-us/100100"
+  }
+ ]
+}

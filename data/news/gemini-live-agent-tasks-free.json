@@ -1,0 +1,27 @@
+{
+ "slug": "gemini-live-agent-tasks-free",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Gemini Live agent tasks: hand off work that continues after the call",
+ "thumb_words": "GEMINI LIVE NOW DOES TASKS",
+ "dek": "Gemini Live on Android and iPhone can now take on tasks that keep running after you end the voice chat, working across Gmail, Calendar, Drive, Docs, Sheets and the web. Google is rolling it out worldwide today to all users at no cost, in more than 70 languages.",
+ "details": "You can also point the camera or share your screen to start a task, for example scanning items into a holiday wishlist, listing what's in storage bins in a Google Sheet or comparing products and saving the result in a Google Doc. When the work is done, Gemini sends a notification that a Doc, Sheet, email draft or research is ready to review. Separately, Google says its Gemini agent will soon read and help answer Google Messages chats, first as an Android-only beta you connect yourself.",
+ "where": "Gemini app on Android and iPhone, worldwide, rolling out now, free",
+ "means": "If you use Gemini Live for quick questions, you can now ask it to do the follow-up work, such as a list or a draft, and check the result later.",
+ "todo": "Update the Gemini app, start Gemini Live and ask it for a task; look for the notification when it's ready, and check the Doc, Sheet or draft before you use or send it.",
+ "apps": [
+  "Gemini"
+ ],
+ "item": 291898,
+ "idea": "news",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/"
+  }
+ ]
+}

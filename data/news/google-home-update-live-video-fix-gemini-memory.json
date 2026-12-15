@@ -14,7 +14,10 @@
   }
  ],
  "item": 262989,
- "items": [266595, 286744],
+ "items": [
+  266595,
+  286744
+ ],
  "idea": "request",
  "traction": 0,
  "added": "2026-12-10",
@@ -24,5 +27,6 @@
  "where": "Google Home app on Android and iPhone, rolling out now; Gemini memory in the US over the coming weeks",
  "means": "If your Nest camera's live view kept failing, especially with several cameras on one screen, this update should make it more reliable. Home Premium subscribers in the US get a Gemini that remembers things about your home.",
  "todo": "Update the Google Home app from the Play Store or App Store. Premium subscribers in the US can try saying 'Remember ...' to Gemini once it arrives.",
- "thumb_words": "GOOGLE HOME FIXES NEST LIVE VIEW"
+ "thumb_words": "GOOGLE HOME FIXES NEST LIVE VIEW",
+ "video": "FCCegdq6rA8"
 }

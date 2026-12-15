@@ -1,0 +1,38 @@
+{
+ "slug": "ios-27-3-out-now-new-features",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Apple",
+ "tag": "Update",
+ "head": "iOS 27.3 is out: new features in Health, Siri AI, Safari and iPhone Duo",
+ "thumb_words": "IOS 27.3 IS OUT NOW",
+ "dek": "Apple released iOS 27.3 and iPadOS 27.3 on 14 December as a free update for every iPhone and iPad that runs iOS 27. It brings a redesigned Health app with a Health Age estimate, more Siri AI actions with daily usage limits, and vertical tabs and Adaptive Dark Mode in Safari.",
+ "details": "The new Health app has an Insights tab with summaries across heart, sleep, fitness and cycle data, and a Longevity tab with Health Age; it needs an iPhone 15 Pro or an iPhone 16 or newer and isn't offered in mainland China. Siri AI can now find up to 1,000 emails, messages, photos and files in one request, act inside more apps and speaks four new languages: Chinese (Traditional), Vietnamese, Turkish and Norwegian; it isn't available on iPhone in the EU. Apple says some Apple Intelligence and Siri AI features now have daily limits, with more use on some iCloud+ plans. iPhone Duo gets unlock with the front camera, Close to Lock and Reachability, and Apple Music adds Selfie Sing on iPhone 16 Pro and newer.",
+ "where": "Free for all iPhones and iPads that run iOS 27, out now; some features need an iPhone 15 Pro or newer and vary by region",
+ "means": "If you have a recent iPhone, you get a new Health app and a Siri that can do more, but heavy Siri AI use can now hit a daily limit.",
+ "todo": "Back up your iPhone, then go to Settings, General, Software Update and install iOS 27.3. Open the Health app afterwards to find the new Insights and Longevity tabs.",
+ "apps": [
+  "iOS",
+  "Health",
+  "Siri",
+  "Safari"
+ ],
+ "item": 292115,
+ "items": [
+  292334,
+  294604
+ ],
+ "idea": "news",
+ "traction": 59,
+ "sources": [
+  {
+   "name": "Apple Newsroom",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "ios-27-4-siri-expressive-voices-leak",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Apple",
+ "tag": "Leak",
+ "rumor": true,
+ "head": "iOS 27.4 may bring Siri AI expressive voices to Australian English",
+ "thumb_words": "SIRI EXPRESSIVE VOICES FOR AUSTRALIA?",
+ "dek": "Siri AI's expressive voices, which let you change how fast and how lively Siri sounds, may come to Australian English in iOS 27.4, according to a leak shared by pdfu on X. Apple hasn't confirmed it.",
+ "details": "Today the feature only has American and British English voices. pdfu says Apple has published model updates for iOS 27.4 that point to the Australian voice; Irish and South African voices are reportedly in development but not shipping yet. 9to5Mac writes that the feature needs an A19 Pro or A20 Pro chip with 12 GB of memory: iPhone 17 Pro and Pro Max, iPhone Air, iPhone Duo and iPhone 18 Pro and Pro Max. 9to5Mac expects the first iOS 27.4 beta this week, based on Apple's past schedule.",
+ "where": "Leak only; iOS 27.4 beta expected this week, no public date",
+ "means": "If you use Siri in Australian English on a recent Pro iPhone, you may get the expressive voices later; older iPhones won't get them.",
+ "todo": "Nothing to do yet. Install iOS 27.3 now; iOS 27.4 arrives as a beta first.",
+ "apps": [
+  "Siri",
+  "iOS"
+ ],
+ "item": 291729,
+ "idea": "news",
+ "traction": 71,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak/"
+  }
+ ]
+}

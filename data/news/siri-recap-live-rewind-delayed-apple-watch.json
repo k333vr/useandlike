@@ -1,0 +1,36 @@
+{
+ "slug": "siri-recap-live-rewind-delayed-apple-watch",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Apple",
+ "tag": "Update",
+ "head": "Siri Recap and Live Rewind delayed on Apple Watch, no new date",
+ "thumb_words": "APPLE DELAYS SIRI RECAP",
+ "dek": "Apple has put off the public release of Siri Recap and Live Rewind, the always-listening Apple Watch features for Series 12 and Ultra 4, and left them out of the public watchOS 27.3 update. Apple says it wants to refine them and address feedback; it gave no new date.",
+ "details": "Both features stay available in Apple's developer and public betas. Siri Recap listens through the day and writes short summaries of conversations; Live Rewind shows a transcript of the last 15 seconds after a double press of the Digital Crown. Apple announced them in September for later this year. They drew privacy complaints after 404 Media found they picked up other people's talks, and New Hampshire is reviewing them.",
+ "where": "Apple Watch Series 12 and Ultra 4; still in the watchOS betas, not in the public watchOS 27.3",
+ "means": "If you bought a Series 12 or Ultra 4 for these features, you'll wait longer unless you join the beta, and people around a beta tester's watch may still be picked up.",
+ "todo": "Nothing to do on the public update. If you test the beta, Siri Recap is off unless you turn it on, and you can schedule it or switch it off in Control Center.",
+ "apps": [
+  "Apple Watch",
+  "Siri"
+ ],
+ "item": 292099,
+ "idea": "news",
+ "traction": 71,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/"
+  },
+  {
+   "name": "Digital Trends",
+   "url": "https://www.digitaltrends.com/wearables/apple-delays-siri-recap-and-live-rewind-after-reports-of-apple-wach-overhearing-a-little-too-much/"
+  }
+ ]
+}

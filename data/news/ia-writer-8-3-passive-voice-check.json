@@ -1,0 +1,23 @@
+{
+ "slug": "ia-writer-8-3-passive-voice-check",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Productivity",
+ "tag": "Quick",
+ "head": "iA Writer 8.3 flags passive voice offline in 16 languages",
+ "dek": "The writing app iA Writer adds passive-voice detection to its style check in version 8.3; every check runs on the device, with no internet connection needed.",
+ "quick": true,
+ "apps": [
+  "iA Writer"
+ ],
+ "item": 289507,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/ia-writer-introduces-passive-voice-detection-across-16-languages-and-it-s-fully-offline/"
+  }
+ ]
+}

@@ -17,7 +17,11 @@
   "Android Auto"
  ],
  "item": 231644,
- "items": [247403, 249552, 261649],
+ "items": [
+  247403,
+  249552,
+  261649
+ ],
  "idea": "news",
  "traction": 48,
  "sources": [
@@ -29,5 +33,6 @@
    "name": "Android Authority",
    "url": "https://www.androidauthority.com/android-auto-youtube-app-3743098/"
   }
- ]
+ ],
+ "video": "J15XXFz7RnA"
 }

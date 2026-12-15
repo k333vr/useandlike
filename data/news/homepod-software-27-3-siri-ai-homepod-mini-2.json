@@ -1,0 +1,24 @@
+{
+ "slug": "homepod-software-27-3-siri-ai-homepod-mini-2",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "HomePod Software 27.3 brings Siri AI to HomePod mini 2",
+ "dek": "Apple's 14 December HomePod update adds Siri AI to the HomePod mini 2 only, in six languages, and it needs an iPhone or iPad with Apple Intelligence for setup. Install it in the Home app under Home Settings, Software Update.",
+ "quick": true,
+ "apps": [
+  "HomePod",
+  "Siri"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/"
+  }
+ ],
+ "item": 292116,
+ "idea": "news",
+ "traction": 57
+}

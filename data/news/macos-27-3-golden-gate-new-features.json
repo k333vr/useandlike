@@ -1,0 +1,33 @@
+{
+ "slug": "macos-27-3-golden-gate-new-features",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Apple",
+ "tag": "Update",
+ "head": "macOS 27.3 Golden Gate out: new features and AI privacy controls",
+ "thumb_words": "MACOS 27.3 IS OUT",
+ "dek": "Apple released macOS Golden Gate 27.3 to all Mac users on 14 December, after three betas and a release candidate. It adds Live Activities from Mac apps in the menu bar, vertical tabs and Adaptive Dark Mode in Safari, and stricter controls for apps that ask for Full Disk Access.",
+ "details": "An app that asks for Full Disk Access now shows a large warning, and you can pick which protected folders it gets instead of giving it everything; access you granted before stays in place. A Live Activity shows how many apps use the new System and App Protection Override setting, and a small menu bar privacy indicator can't be turned off. Siri AI adds Traditional Chinese, Norwegian, Turkish and Vietnamese and works in more apps, and QuickLook now shows Markdown files as formatted text. On Macs, Siri AI is also available in the EU.",
+ "where": "All Macs that run macOS Golden Gate, out now as a free update",
+ "means": "If you use automation tools or apps with Full Disk Access, expect new permission prompts and a privacy indicator after updating; the apps you already allowed keep working.",
+ "todo": "Back up your Mac, then install macOS 27.3 from Software Update in System Settings. Turn on Safari's vertical tabs from the View menu if you want them.",
+ "apps": [
+  "macOS",
+  "Safari",
+  "Siri"
+ ],
+ "item": 292104,
+ "idea": "news",
+ "traction": 71,
+ "sources": [
+  {
+   "name": "Apple Newsroom",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/14/apple-releases-macos-27-3-golden-gate-heres-everything-new/"
+  }
+ ]
+}

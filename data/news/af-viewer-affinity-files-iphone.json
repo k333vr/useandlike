@@ -1,0 +1,27 @@
+{
+ "slug": "af-viewer-affinity-files-iphone",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "Open Affinity files on iPhone and iPad with .af Viewer, a 99-cent app",
+ "dek": ".af Viewer, out since 1 December, opens Affinity design files (.af, .afdesign, .afphoto and .afpub) on iPhone and iPad for 99 cents. It was #30 among paid Graphics & Design apps on the US App Store on 14 December.",
+ "details": "It shows the preview picture Affinity saves inside each file, so a document with several pages shows only one, at up to 1024 pixels on the long side. Previews also show in the Files app and Mail, and it can pull out photos and logos placed in a document at their original size. It doesn't edit files, never connects to the internet and isn't made by Serif or Canva; the maker is Cristian Rossi. It needs iOS 17.",
+ "where": "iPhone and iPad, App Store, $0.99, no in-app purchases listed",
+ "means": "If someone sends you an Affinity file and you don't have Affinity with you, you can look at it and save the pictures in it from your phone.",
+ "todo": "It's a viewer for checking files, not for printing or editing, so keep Affinity for changes.",
+ "apps": [
+  ".af Viewer"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/af-viewer/id6841648353"
+  }
+ ],
+ "thumb_words": "OPEN AFFINITY FILES ON IPHONE",
+ "item": 294825,
+ "idea": "newcomer",
+ "traction": 38
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "samsung-notes-s-note-memo-import-ends-2027",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Samsung",
+ "tag": "Heads-up",
+ "head": "Samsung Notes stops importing S Note and Memo files after July 2027",
+ "thumb_words": "SAMSUNG NOTES IMPORT ENDS 2027",
+ "dek": "Samsung Notes will stop importing notes from the old S Note, Memo and Scrapbook apps after July 2027, according to an \"Import end of service\" notice at the top of the All notes screen. Notes you already moved into Samsung Notes stay where they are.",
+ "details": "The notice was first reported by SammyGuru and may not have reached every phone yet; Samsung hasn't explained the change. Old files that were never imported, such as .spd files kept in your Samsung account, are the ones at risk, and Samsung hasn't said what happens to them after the deadline. Imported notes may not keep their original creation dates.",
+ "where": "Samsung Notes on Galaxy phones and tablets, until July 2027",
+ "means": "If you have old S Note, Memo or Scrapbook notes you never moved over, you have until July 2027 to bring them into Samsung Notes.",
+ "todo": "Open Samsung Notes and sign in to the Samsung account with your old notes. Tap the three-line menu, then the gear icon, then Advanced and Import notes, pick S Note, Memo or Scrapbook, select the files and tap Done. Note down any dates you need first.",
+ "apps": [
+  "Samsung Notes"
+ ],
+ "item": 290156,
+ "idea": "news",
+ "traction": 37,
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-notes-import-end-of-service-3746099/"
+  },
+  {
+   "name": "TalkAndroid",
+   "url": "https://www.talkandroid.com/539957-samsung-notes-s-note-memo-scrapbook-import-end-july-2027/"
+  }
+ ]
+}

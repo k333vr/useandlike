@@ -1,0 +1,27 @@
+{
+ "slug": "chrome-android-bottom-toolbar-turn-off",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Android",
+ "tag": "Heads-up",
+ "head": "Chrome Android bottom toolbar: how to turn off the new address bar",
+ "thumb_words": "CHROME'S BOTTOM BAR: TURN IT OFF",
+ "dek": "Chrome on Android is rolling out a new layout with the address bar in a rounded row near the bottom of the screen and a second row of buttons under it. A switch in Chrome's settings brings the old layout back.",
+ "details": "The address bar row has the back button on its left and share on its right. The row below holds home, the Gemini button, new tab, the tab counter and the menu. PiunikaWeb reports the layout is now reaching everyone after months of tests with a few users, and that some users on X don't like it.",
+ "where": "Chrome on Android, rolling out now",
+ "means": "If your Chrome suddenly looks different and you'd rather have the address bar at the top, you can switch it back in seconds.",
+ "todo": "Open Chrome's Settings, tap Appearance and turn off Toolbar. The old layout comes back right away, without a restart.",
+ "apps": [
+  "Chrome"
+ ],
+ "item": 289533,
+ "idea": "news",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/14/chrome-android-bottom-toolbar-turn-off/"
+  }
+ ]
+}

@@ -23,5 +23,6 @@
  "where": "Some Android phones, several brands; the cause is still unknown",
  "means": "If a PDF or other document won't attach in Gemini on your Android phone, the problem is likely on Google's side, not your phone.",
  "todo": "Open the PDF in your Files app and use Share to send it to Gemini, or use Gemini in a web browser. Clearing the Google app's cache helps for a short while, but the problem reportedly comes back.",
- "thumb_words": "GEMINI WON'T ATTACH PDFS"
+ "thumb_words": "GEMINI WON'T ATTACH PDFS",
+ "video": "P26leXUnDfI"
 }

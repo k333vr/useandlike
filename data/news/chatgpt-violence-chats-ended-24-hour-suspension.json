@@ -16,7 +16,11 @@
   "ChatGPT"
  ],
  "item": 264191,
- "items": [278940, 265360, 268581],
+ "items": [
+  278940,
+  265360,
+  268581
+ ],
  "idea": "news",
  "traction": 48,
  "sources": [
@@ -24,5 +28,6 @@
    "name": "OpenAI Help Center",
    "url": "https://help.openai.com/en/articles/20001424"
   }
- ]
+ ],
+ "video": "OP51b1sc3aE"
 }

@@ -11,12 +11,18 @@
  "where": "UK, WhatsApp, in the run-up to Christmas",
  "means": "If a friend sends you a free hamper, voucher or chocolate offer, it may be the scam passing itself on, not a real gift from them or the brand.",
  "todo": "Don't open the link or forward it. Check any real giveaway on the brand's own website or social media accounts. If you already typed in card or bank details, call your bank right away and change any password you use in more than one place.",
- "apps": ["WhatsApp"],
+ "apps": [
+  "WhatsApp"
+ ],
  "sources": [
-  {"name": "Express (via AOL)", "url": "https://www.aol.co.uk/articles/whatsapp-text-scams-back-uk-125900000.html"}
+  {
+   "name": "Express (via AOL)",
+   "url": "https://www.aol.co.uk/articles/whatsapp-text-scams-back-uk-125900000.html"
+  }
  ],
  "idea": "news",
  "traction": 26,
  "thumb_words": "WHATSAPP CHRISTMAS HAMPER SCAM",
- "item": 240590
+ "item": 240590,
+ "video": "jxPY-YeUB9U"
 }

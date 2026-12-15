@@ -1,0 +1,32 @@
+{
+ "slug": "chatgpt-work-tab-merged-into-chat",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "AI",
+ "tag": "Update",
+ "head": "ChatGPT Work mode is gone: agent tools move into normal chats",
+ "thumb_words": "CHATGPT DROPS THE WORK TAB",
+ "dek": "OpenAI has removed ChatGPT's separate Chat and Work tabs, so slides, sites, the built-in browser and other agent tasks now start from a normal chat. It's rolling out worldwide to Plus, Pro and Business users, and ChatGPT and Codex now share one usage allowance.",
+ "details": "Chats start on Instant, and for harder tasks ChatGPT switches to a higher reasoning level by itself or suggests it, showing the model in use in the chat. Text chats on Instant stay unlimited; higher reasoning, more advanced models, voice and image generation count toward the shared allowance. Plus has a five-hour and a weekly limit, Pro only a weekly one, and Settings > Usage shows what's left. Enterprise users get the change in the coming weeks; Codex stays a separate part of the desktop app.",
+ "where": "Plus, Pro and Business plans, worldwide, rolling out now; Enterprise in the coming weeks",
+ "means": "If you used the Work tab, you'll now find its tools in any chat, and heavy tasks, voice and images draw on the same allowance as Codex.",
+ "todo": "To stop automatic switching to higher reasoning, turn off Higher Intelligence in Settings > General. Check Settings > Usage to see how much of your allowance is left and when it resets.",
+ "apps": [
+  "ChatGPT",
+  "Codex"
+ ],
+ "item": 292881,
+ "idea": "news",
+ "traction": 67,
+ "sources": [
+  {
+   "name": "OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/"
+  }
+ ]
+}

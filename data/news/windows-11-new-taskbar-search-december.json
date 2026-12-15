@@ -1,0 +1,23 @@
+{
+ "slug": "windows-11-new-taskbar-search-december",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Windows",
+ "tag": "Quick",
+ "head": "Windows 11's new taskbar Search rolls out with the December update",
+ "dek": "Microsoft's rebuilt taskbar Search for Windows 11 25H2 and 26H2 arrives gradually with the December update KB5135566: it opens faster, puts apps, files and settings in one list and is English-only for now. Windows Latest shows how to turn it on early with the free ViVeTool.",
+ "quick": true,
+ "apps": [
+  "Windows 11"
+ ],
+ "item": 288650,
+ "idea": "news",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/14/windows-11s-modern-taskbar-search-released-how-to-enable-it-right-now/"
+  }
+ ]
+}

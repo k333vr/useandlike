@@ -19,7 +19,11 @@
   "Gemini"
  ],
  "item": 270820,
- "items": [274016,278826],
+ "items": [
+  274016,
+  278826,
+  290330
+ ],
  "idea": "news",
  "traction": 47,
  "sources": [
@@ -31,5 +35,6 @@
    "name": "MacRumors",
    "url": "https://www.macrumors.com/2026/12/10/apple-releases-27-3-homeview-software/"
   }
- ]
+ ],
+ "video": "Qe8zKFDEtpA"
 }

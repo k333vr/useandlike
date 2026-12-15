@@ -1,0 +1,31 @@
+{
+ "slug": "gemini-agent-tab-free-four-countries",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Gemini agent rollout: a free Agent tab that runs errands for you",
+ "thumb_words": "GEMINI AGENT GOES FREE",
+ "dek": "Google is rolling out a free Gemini agent from 14 December in the US, Canada, Australia and South Korea: one ongoing chat in a new Agent tab that keeps track of your inbox and calendar and does tasks for you. It works on phones, the web, Mac and Windows, and more countries follow early next year.",
+ "details": "Each morning it gives a rundown of your priorities, schedule clashes and important emails, and otherwise speaks up only when something needs you, such as a double booking or an unpaid invoice. It can sort your Google Calendar, draft Gmail replies, research products and watch prices, sign in to sites through Google Password Manager with your permission, and call businesses for quotes or appointments (US, Canada, Australia and New Zealand only). Checkout with Google Pay is US-only. Sending a message or buying something needs your OK by voice or one tap, and you can watch its progress or take over at any time.",
+ "where": "US, Canada, Australia and South Korea, Gemini app on Android, iPhone, web, Mac and Windows; rolling out over the next few days, free",
+ "means": "If you use Gemini with Gmail and Calendar, it can now keep an eye on both and take small jobs off your list, like getting a quote by phone.",
+ "todo": "Update the Gemini app and tap Agent in the left menu. Choose which Google apps it may use, and check each message or purchase before you approve it.",
+ "apps": [
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  },
+  {
+   "name": "Droid Life",
+   "url": "https://www.droid-life.com/2026/12/14/everyone-can-use-geminis-new-agent-for-free/"
+  }
+ ],
+ "item": 292077,
+ "idea": "news",
+ "traction": 21
+}

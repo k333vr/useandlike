@@ -1,0 +1,23 @@
+{
+ "slug": "gemini-voice-speed-slider-android",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Gemini on Android gets a voice speed slider",
+ "dek": "Google is gradually rolling out a speed slider for Gemini Live and spoken replies in Settings, Voice on Android, with a swipe-through voice picker; Google hasn't announced it.",
+ "quick": true,
+ "apps": [
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-gemini-voice-speed-control-3746185/"
+  }
+ ],
+ "item": 291593,
+ "idea": "news",
+ "traction": 18
+}

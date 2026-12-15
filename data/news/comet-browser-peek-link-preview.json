@@ -1,0 +1,23 @@
+{
+ "slug": "comet-browser-peek-link-preview",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Browsers",
+ "tag": "Quick",
+ "head": "Perplexity's Comet browser adds Peek link previews",
+ "dek": "Comet now opens a link in a small floating window over the page when you press and hold it, or right-click and choose Peek link, so you can look without opening a new tab.",
+ "quick": true,
+ "apps": [
+  "Comet"
+ ],
+ "item": 289228,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/14/comet-peek-arc-link-preview/"
+  }
+ ]
+}

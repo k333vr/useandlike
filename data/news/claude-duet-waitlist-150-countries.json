@@ -17,7 +17,10 @@
   "Claude"
  ],
  "item": 270819,
- "items": [278232],
+ "items": [
+  278232,
+  294153
+ ],
  "idea": "news",
  "traction": 73,
  "sources": [
@@ -29,5 +32,6 @@
    "name": "The Decoder",
    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
   }
- ]
+ ],
+ "video": "4cobCuZl9Bk"
 }

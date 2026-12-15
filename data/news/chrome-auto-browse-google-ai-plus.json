@@ -22,12 +22,16 @@
   }
  ],
  "item": 232230,
- "items": [245208, 250305],
+ "items": [
+  245208,
+  250305
+ ],
  "idea": "request",
  "traction": 21,
  "details": "Google's Jacob Bank announced the change on X on 3 December; he said he used auto browse to fill in a school lottery form of more than 10 pages for his daughter. AI Plus is sold in more than 160 countries and territories, but auto browse isn't, and Google hasn't said whether it will expand. Google's help page says auto browse works in Chrome on computers only, for people 18 and over with the device language set to English, and is rolling out gradually. Chrome asks before Gemini submits forms, sends messages or signs in for you, and you finish payments yourself.",
  "where": "AI Plus subscribers in the US and India (plus AI Pro and Ultra); Chrome on computers, rolling out gradually",
  "means": "If you pay for Google AI Plus in the US or India, Chrome can now click through long web tasks for you without moving to a pricier plan.",
  "todo": "Open Chrome on your computer, click Ask Gemini at the top, describe the task, check Gemini's plan and click Start Task. To switch it off: Settings > AI Innovations > Gemini in Chrome, turn off \"Let Gemini browse for you\".",
- "thumb_words": "CHROME AUTO BROWSE COMES TO AI PLUS"
+ "thumb_words": "CHROME AUTO BROWSE COMES TO AI PLUS",
+ "video": "CWBzTYDy5TU"
 }

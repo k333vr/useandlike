@@ -1,0 +1,36 @@
+{
+ "slug": "claude-home-screen-widgets-iphone-android",
+ "date": "2026-12-14",
+ "rank": 1,
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Claude widgets on iOS and Android: Home Screen widgets from a prompt",
+ "thumb_words": "CLAUDE NOW MAKES PHONE WIDGETS",
+ "dek": "The Claude app can now build a Home Screen widget from a plain request, such as your next meeting with a join button or a countdown with a task list. It's in beta for Pro, Max and Ultra subscribers on iPhone, iPad and Android.",
+ "details": "You need iOS or iPadOS 26.4 or later, or Android 12 or later, and the latest Claude app. Widgets refresh about every 15 to 60 minutes, also when Claude is closed, but pause if you don't open the app for seven days. Creating a widget and each of its requests count toward your plan's usage limits, and each widget can use one connected app or websites you approve. Most health and finance connectors aren't supported, and widgets can't be shared yet.",
+ "where": "Pro, Max and Ultra plans, beta; iPhone and iPad (iOS 26.4+) and Android 12+",
+ "means": "If you pay for Claude, you can make a widget for something you check often without writing code, but it uses some of your usage allowance even when the app is closed.",
+ "todo": "Update the Claude app and ask it for a Home Screen widget, saying what it should show and how it should look. On iPhone, touch and hold the Home Screen, tap Edit, then Add Widget, and pick Claude.",
+ "apps": [
+  "Claude"
+ ],
+ "item": 292899,
+ "idea": "news",
+ "traction": 88,
+ "sources": [
+  {
+   "name": "Anthropic",
+   "url": "https://claude.com/resources/articles/make-widgets"
+  },
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/claude-widget-generator-3746353/"
+  }
+ ]
+}
