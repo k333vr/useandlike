@@ -4,12 +4,17 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "Apps",
- "tag": "Quick",
- "head": "Lapster Swimster runs swim workouts on Apple Watch",
- "dek": "Lapster Swimster, $5 once since 2 December, guides structured swim workouts on Apple Watch or from the pool deck and shows swim history from Apple Health; its AI workout maker sends prompts to OpenAI and has request limits. It was #70 among paid Health & Fitness apps on the US App Store on 14 December.",
+ "tag": "New app",
+ "head": "Lapster Swimster Apple Watch swim workout app guides every set",
+ "dek": "Lapster Swimster is a new $5 Apple Watch swim workout app that shows what to swim now, what comes next and when to go, and lets a coach run up to three pace groups from an iPhone or iPad on the pool deck. It came out on 2 December and was #70 among paid Health & Fitness apps on the US App Store on 14 December.",
+ "details": "You can describe a workout in your own words and its AI turns it into a plan to check before saving; that sends your description, paces and pool length through Cloudflare to OpenAI, and there are request limits. Recent Swims shows the last 14 days of swims in Apple Health, also ones recorded by other apps, with heart rate and distance by stroke. Version 1.0.2 on 15 December added custom pool lengths and marks gaps in heart-rate readings. It's one purchase with no subscription, made by Matt Reason; the wrist features need an Apple Watch, coaching doesn't.",
+ "where": "Apple Watch, iPhone and iPad (iOS 27 or later), $5 once",
+ "means": "If you swim laps with an Apple Watch, this gives you set-by-set instructions on your wrist instead of a basic lap counter.",
+ "todo": "Pick your pool length before you start, and read through any AI-made workout before you swim it.",
  "apps": [
   "Lapster Swimster"
  ],
+ "thumb_words": "LAPSTER: SWIM SETS ON APPLE WATCH",
  "sources": [
   {
    "name": "App Store",
@@ -17,7 +22,6 @@
   }
  ],
  "item": 294835,
- "idea": "newcomer",
- "traction": 0,
- "quick": true
+ "idea": "request",
+ "traction": 0
 }

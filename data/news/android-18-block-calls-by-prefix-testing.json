@@ -1,0 +1,28 @@
+{
+ "slug": "android-18-block-calls-by-prefix-testing",
+ "date": "2026-12-13",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Android",
+ "tag": "In testing",
+ "rumor": true,
+ "head": "Block spam calls on Android by prefix: Android 18 may add it",
+ "dek": "Android 18 may let you block spam calls by the first digits of a number, such as an area code, instead of one number at a time, according to code Android Authority found in Android 18 Beta 1. Google hasn't announced it, and the feature can't be turned on yet.",
+ "details": "In the code, Android's list of blocked numbers gets two kinds of match: the exact number, as today, and a prefix that covers every number starting with the digits you enter. It also seems to check a number in its international format. The change sits in Android itself rather than only in the Google Phone app, and since calling and messaging apps share that blocklist, it could cover texts too. Android Authority notes the work is unfinished and may not ship; Xiaomi and OPPO phones already offer prefix blocking.",
+ "where": "Not out: found in the code of Android 18 Beta 1; no date from Google",
+ "means": "If spam calls reach you from a new number every day, a prefix block could stop a whole range at once, but only if Google finishes and releases it.",
+ "todo": "Nothing to do yet. Until then, keep blocking numbers one at a time and use your phone app's spam filter.",
+ "apps": [
+  "Android"
+ ],
+ "thumb_words": "ANDROID 18 MAY BLOCK SPAM BY PREFIX",
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/android-18-block-calls-area-code-prefix-apk-teardown-3745886/"
+  }
+ ],
+ "item": 291308,
+ "idea": "news",
+ "traction": 21
+}

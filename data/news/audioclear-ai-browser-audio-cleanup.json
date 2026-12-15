@@ -2,21 +2,29 @@
  "slug": "audioclear-ai-browser-audio-cleanup",
  "date": "2026-12-13",
  "added": "2026-12-14",
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "topic": "AI",
- "tag": "Quick",
- "head": "Audioclear AI cleans up noisy recordings in the browser",
- "dek": "Audioclear AI takes an audio or video file, or a YouTube or TikTok link, removes noise and room echo, sharpens voices or splits a song into vocals and instruments. You preview the result before downloading and pay by the minute with credits.",
- "quick": true,
+ "tag": "New app",
+ "head": "AudioClear: remove background noise from audio in your browser",
+ "dek": "AudioClear is a new browser tool that cleans up noisy recordings: it cuts hiss, hum and room echo, makes voices clearer and splits songs into vocals and instruments. You upload a file or paste a public YouTube, TikTok or Instagram link and listen to the result before downloading.",
+ "details": "Every tool costs 10 credits per minute of audio, rounded up, and the cost shows before a job starts. New accounts get free credits to try any tool and listen to the results, but downloads need a paid plan. It also turns recordings into MIDI or sheet music, finds chords and changes voices. AudioClear is made by Sphoten Ltd.",
+ "where": "Web, in the browser; sign in with Google. No phone app mentioned.",
+ "means": "If a podcast, lecture or video has a noisy or echoey voice, you can hear what a cleanup sounds like for free before you pay anything.",
+ "todo": "Try a short clip with the free credits and compare the preview with the original before buying a plan. Only paste links to videos you have the right to use.",
  "apps": [
-  "Audioclear AI"
+  "AudioClear"
  ],
  "sources": [
+  {
+   "name": "AudioClear",
+   "url": "https://audioclear.app/"
+  },
   {
    "name": "BetaList",
    "url": "https://betalist.com/startups/audioclear-ai"
   }
  ],
+ "thumb_words": "AUDIOCLEAR CLEANS NOISY AUDIO",
  "item": 286074,
  "idea": "newcomer",
  "traction": 0

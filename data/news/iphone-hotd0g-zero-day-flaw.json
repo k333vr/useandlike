@@ -1,0 +1,28 @@
+{
+ "slug": "iphone-hotd0g-zero-day-flaw",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "iPhone zero-day Hotd0g lets an app read other apps' files, no fix yet",
+ "dek": "An iPhone zero-day called Hotd0g lets an app on the phone read and change files that belong to other apps, according to the researcher lostfnm, who published it on 11 December. They list iOS 15.0 up to the iOS 27.3 release candidate, and Gridinsoft found no Apple notice of a fix as of 12 December.",
+ "details": "The researcher says a system service used by Shortcuts handed out file access without checking whether the app asking was allowed to have it, and a second flaw in the Photos file provider widened what could be reached. Apple's Keychain is reportedly out of its reach, and the attack needs an app already running on the phone; Gridinsoft found no verified case of an App Store app using it to steal data. Developer kolbicz showed it working in his file manager WQFiles on 12 December. The researcher says they reported it to Apple on 24 July.",
+ "where": "iPhone and iPad, iOS 15.0 to the iOS 27.3 release candidate (researcher's list); no fix announced yet",
+ "means": "If you install apps only from trusted makers, the risk is small, because the flaw needs an app on your phone to use it.",
+ "todo": "Don't install any app that offers to test your iPhone for Hotd0g, and install updates from Settings, General, Software Update as soon as Apple releases one. An \"up to date\" message doesn't yet mean this flaw is fixed.",
+ "apps": [
+  "iPhone",
+  "iOS"
+ ],
+ "thumb_words": "IPHONE FLAW HOTD0G: NO FIX YET",
+ "sources": [
+  {
+   "name": "Gridinsoft",
+   "url": "https://blog.gridinsoft.com/hotd0g-iphone-zero-day/"
+  }
+ ],
+ "item": 294290,
+ "idea": "news",
+ "traction": 2
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "whatsapp-calendar-call-links-beta",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "head": "WhatsApp tests call links from Google Calendar and Outlook",
+ "dek": "Some WhatsApp beta testers on Android can install a plug-in for Google Calendar or Outlook and add a WhatsApp voice or video call link to an event; people without WhatsApp wait in a waiting room until the host lets them in. WhatsApp hasn't said when everyone gets it.",
+ "apps": [
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "WABetaInfo",
+   "url": "https://wabetainfo.com/whatsapp-is-rolling-out-calendar-integrations-on-android/"
+  }
+ ],
+ "item": 289866,
+ "idea": "news",
+ "traction": 39,
+ "quick": true
+}

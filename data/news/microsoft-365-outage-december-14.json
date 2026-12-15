@@ -1,0 +1,38 @@
+{
+ "slug": "microsoft-365-outage-december-14",
+ "date": "2026-12-14",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Business",
+ "tag": "Heads-up",
+ "head": "Microsoft 365 outage December 14: Teams and OneDrive hit",
+ "dek": "Microsoft 365 had an outage on Monday, December 14, with problems reported in Teams, OneDrive and Outlook. Microsoft 365 Status traced it to a fault in the Azure Front Door routing layer in its West Europe region and tracked it as incident MO1591835.",
+ "details": "An independent blog that follows Microsoft's incident posts puts the impact at about 11:05 to 16:00 UK time, and says Microsoft later named an Azure DNS issue as the preliminary cause and fixed it by rerouting traffic; that blog lists Teams, SharePoint, OneDrive and Office for the web as affected, and says Outlook.com showed as working. Earlier the same day, a separate Azure Storage outage hit businesses around the world; Microsoft said that one wasn't a cyberattack and customer data wasn't at risk. About 12% of IndiGo's flights on Monday were cancelled during that earlier disruption.",
+ "where": "Microsoft 365, mostly users routed through West Europe, December 14",
+ "means": "If Teams, OneDrive or other Microsoft 365 apps failed for you on Monday, the problem was on Microsoft's side, not your computer.",
+ "todo": "Check status.cloud.microsoft when Microsoft apps stop working. Redo anything that failed during the outage, like an upload or a message. If an Office app keeps asking you to sign in, close it and open it again.",
+ "apps": [
+  "Microsoft 365",
+  "Microsoft Teams",
+  "OneDrive",
+  "Outlook"
+ ],
+ "sources": [
+  {
+   "name": "IBTimes India",
+   "url": "https://www.ibtimes.co.in/microsoft-teams-outlook-onedrive-hit-by-new-azure-glitch-909154"
+  },
+  {
+   "name": "Social News XYZ",
+   "url": "https://www.socialnews.xyz/2026/12/14/microsoft-teams-outlook-onedrive-hit-by-new-azure-glitch"
+  },
+  {
+   "name": "azureblog.co.uk",
+   "url": "https://azureblog.co.uk/posts/microsoft-365-outage-14-december-2026/"
+  }
+ ],
+ "thumb_words": "MICROSOFT 365 DOWN AGAIN",
+ "item": 291960,
+ "idea": "news",
+ "traction": 15
+}

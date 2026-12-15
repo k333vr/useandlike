@@ -2,12 +2,15 @@
  "slug": "xiaomi-phone-prices-keep-rising-memory",
  "date": "2026-12-13",
  "added": "2026-12-14",
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "topic": "Android",
- "tag": "Quick",
- "quick": true,
- "head": "Xiaomi says phone prices will keep going up",
- "dek": "Xiaomi president Lu Weibing wrote on Weibo before the Xiaomi 18 launch that memory prices rose 400% this year and phone prices will keep climbing, The Next Web reports.",
+ "tag": "Heads-up",
+ "head": "Xiaomi phone prices will keep rising as memory costs jump",
+ "dek": "Xiaomi president Lu Weibing says phone prices will keep climbing because memory chips got far more expensive this year: he wrote on Weibo that memory prices rose 400%. He made the comments around the Xiaomi 18 launch in China on 10 December.",
+ "details": "Lu said the memory price rises are far from over, even though the last month was flat, and advised people who need a phone to buy now, as costs are expected to rise next year. He ruled out the roughly $750 price rumored for the Xiaomi 18. The Xiaomi 18 launched in China with 12GB of RAM and 256GB of storage; the Xiaomi 18 Pro and Pro Max went on sale worldwide in mid-November at 1,399 and 1,599 euros.",
+ "where": "Statement from Xiaomi's president in China; the price outlook is about new phones in general.",
+ "means": "If you plan to buy a new phone in the coming months, Xiaomi expects prices to be higher than today, not lower.",
+ "todo": "If your phone needs replacing anyway, compare current prices now rather than waiting for new models to get cheaper. If your phone works fine, there's nothing you need to do.",
  "apps": [
   "Xiaomi"
  ],
@@ -15,8 +18,13 @@
   {
    "name": "The Next Web",
    "url": "https://thenextweb.com/news/phone-launches-gemini-glasses-huawei-pura-x-max-xiaomi-18"
+  },
+  {
+   "name": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Xiaomi-18-can-t-be-priced-cheaper.1472838.0.html"
   }
  ],
+ "thumb_words": "XIAOMI: PHONE PRICES WILL RISE",
  "item": 285475,
  "idea": "news",
  "traction": 0

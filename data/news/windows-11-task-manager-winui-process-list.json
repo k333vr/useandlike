@@ -1,0 +1,24 @@
+{
+ "slug": "windows-11-task-manager-winui-process-list",
+ "date": "2026-12-13",
+ "added": "2026-12-15",
+ "checked": "2026-12-15",
+ "topic": "Windows",
+ "tag": "Quick",
+ "head": "Windows 11 Task Manager may get a new process list",
+ "dek": "Windows Latest spotted a change requested by the Task Manager team in Microsoft's WinUI code that suggests the old Windows 10-style process list could be replaced with a newer table; Microsoft hasn't announced it.",
+ "quick": true,
+ "rumor": true,
+ "apps": [
+  "Windows 11"
+ ],
+ "sources": [
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/13/windows-11s-task-manager-could-finally-replace-its-windows-10-era-process-list-with-winui/"
+  }
+ ],
+ "item": 284776,
+ "idea": "news",
+ "traction": 18
+}

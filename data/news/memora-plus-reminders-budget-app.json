@@ -4,12 +4,17 @@
  "added": "2026-12-15",
  "checked": "2026-12-15",
  "topic": "Apps",
- "tag": "Quick",
- "head": "Memora+ puts reminders, voice alarms, memos and a budget in one app",
- "dek": "Memora+ Reminders & Budget, out since 11 December, costs $9.99 once with no subscription: spoken alerts in English or Spanish, voice memos, a receipt scanner and a budget, stored on the phone without an account. It was #80 among paid Productivity apps on the US App Store on 14 December.",
+ "tag": "New app",
+ "head": "Memora+ voice reminder app for iPhone speaks your reminders out loud",
+ "dek": "Memora+ Reminders & Budget is a new iPhone and iPad app that reads your reminders out loud in a synthetic voice, in English or Spanish, and keeps voice memos, subscription payments and a monthly budget in the same place. It costs $9.99 once, came out on 11 December and was #80 among paid Productivity apps on the US App Store on 14 December.",
+ "details": "Reminders fall into five groups: subscriptions, health (with medicine every so many hours), car maintenance, personal milestones and a monthly budget. A voice memo can get its own reminder after one, three or six hours, or at a time you choose, and a receipt scanner reads the total and date from a photo on the phone. Everything stays on the device with no account and no ads; the listing says there is no cloud sync and no manual export when you change phones. It's made by Emet Life Sciences and needs iOS 16.4 or later.",
+ "where": "iPhone and iPad (iOS 16.4 or later), $9.99 once, no subscription",
+ "means": "If you miss reminders because a beep is easy to ignore, this app says what the reminder is about instead, and nothing is uploaded.",
+ "todo": "Since there's no sync or export, keep your iPhone backup on before you rely on it, and set your first reminder to Voice or Both.",
  "apps": [
   "Memora+"
  ],
+ "thumb_words": "MEMORA+: REMINDERS THAT TALK",
  "sources": [
   {
    "name": "App Store",
@@ -17,7 +22,6 @@
   }
  ],
  "item": 294815,
- "idea": "newcomer",
- "traction": 0,
- "quick": true
+ "idea": "request",
+ "traction": 0
 }
