@@ -1,0 +1,32 @@
+{
+ "slug": "ios-27-3-security-update-125-fixes",
+ "date": "2026-12-14",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "iOS 27.3 security update fixes more than 125 iPhone flaws",
+ "thumb_words": "IOS 27.3 FIXES 125+ SECURITY FLAWS",
+ "dek": "iOS 27.3, out since 14 December, also closes more than 125 security holes on iPhone and iPad, by 9to5Mac's count of Apple's security notes. Apple's list doesn't mark any of them as used in attacks.",
+ "details": "The fixes reach across the system: WebKit, the engine behind Safari, the kernel, Messages, Contacts, Siri and iCloud. Among them are a Messages flaw that could let an app leak your sign-in details, a Contacts flaw that could let an app see information about your contacts, and an iCloud flaw that could let an app reach sensitive data. The update is for iPhone 11 and later. Apple also published security notes for iOS 26.7.4 and iPadOS 26.7.4 for devices on the older system; 9to5Mac says only the iPad version was out on 14 December.",
+ "where": "iPhone 11 and later and recent iPads, free, out now",
+ "means": "If you held off on iOS 27.3 because you don't need the new features, the security fixes are the reason to install it anyway.",
+ "todo": "Back up your iPhone, then open Settings, General, Software Update and install iOS 27.3. Keep the phone on Wi-Fi and on its charger while it installs.",
+ "apps": [
+  "iOS",
+  "iPhone"
+ ],
+ "sources": [
+  {
+   "name": "Apple Support",
+   "url": "https://support.apple.com/en-us/150141"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/"
+  }
+ ],
+ "item": 297112,
+ "idea": "news",
+ "traction": 25
+}

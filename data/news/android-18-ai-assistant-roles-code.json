@@ -1,0 +1,25 @@
+{
+ "slug": "android-18-ai-assistant-roles-code",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Android",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "Android 18 code hints at more powers for rival AI assistants",
+ "dek": "Android Authority found hidden, switched-off settings in Android 18 Beta 1 that could let assistants other than Gemini capture parts of the screen, use their own wake word and control apps for you. Google hasn't announced any of it.",
+ "apps": [
+  "Android 18",
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/android-18-beta-1-ai-assistant-roles-apk-teardown-3746753/"
+  }
+ ],
+ "item": 299198,
+ "idea": "news",
+ "traction": 0
+}

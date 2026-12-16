@@ -1,0 +1,27 @@
+{
+ "slug": "have-i-been-pwned-rewind-breach-timeline",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Security",
+ "tag": "New feature",
+ "head": "Have I Been Pwned Rewind: see your data breach history as a timeline",
+ "thumb_words": "HAVE I BEEN PWNED ADDS REWIND",
+ "dek": "Have I Been Pwned, the site where you look up whether your email address was in a data breach, added Pwned Rewind on 15 December: a year-in-review style timeline of the breaches your address was in. You open it with the Rewind button after searching your email on the site.",
+ "details": "Founder Troy Hunt compares it to Spotify's Wrapped. The timeline differs with how many breaches you were in and when they happened. Hunt writes that no email address is sent to Rewind: the breaches are packed into the link itself and matched in your browser, so a link you share shows which breaches you were in but not your address, and breaches marked as sensitive are left out. He isn't sure Rewind will stay up after Christmas and asks for feedback.",
+ "where": "On the web at haveibeenpwned.com, out now; may not stay after Christmas",
+ "means": "If you've never looked up your email address there, Rewind is a quick way to see which breaches it was part of and when.",
+ "todo": "Search your email address on Have I Been Pwned, then tap the Rewind button. Change the password of any breached account where you still use the old one.",
+ "apps": [
+  "Have I Been Pwned"
+ ],
+ "item": 299653,
+ "idea": "news",
+ "traction": 55,
+ "sources": [
+  {
+   "name": "Troy Hunt",
+   "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/"
+  }
+ ]
+}

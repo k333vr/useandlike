@@ -1,0 +1,23 @@
+{
+ "slug": "chatgpt-dots-dotmail-send-emails",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "AI",
+ "head": "ChatGPT Dots can now send emails to other people for you",
+ "dek": "OpenAI updated Dotmail so a ChatGPT Dot can write to someone first from its own address, for example to ask restaurants about a table, and handle the replies; it introduces itself and copies you in unless you say otherwise. It's rolling out to ChatGPT Pro and Business users, 9to5Mac reports.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/15/chatgpt-dots-send-emails-on-your-behalf/"
+  }
+ ],
+ "item": 299521,
+ "idea": "news",
+ "traction": 0
+}

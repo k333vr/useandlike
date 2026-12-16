@@ -1,0 +1,27 @@
+{
+ "slug": "safari-global-privacy-control-ios-27-3",
+ "date": "2026-12-14",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Privacy",
+ "tag": "Privacy",
+ "head": "Safari Global Privacy Control in iOS 27.3: how to turn it on",
+ "dek": "Safari has a new switch in iOS 27.3, iPadOS 27.3, macOS 27.3 and visionOS 27.3 that tells every website you visit not to sell or share your data. It's off by default and sits in the Advanced section of Safari's settings.",
+ "details": "Apple notes that each website decides how it responds to the signal. Laws in some countries, regions and states require certain businesses to honour it; in California it counts as a do-not-sell request under the California Consumer Privacy Act. Some sites may behave differently or stop working properly with it on, and when you switch it off again Safari asks whether to remove website data, because sites can keep your choice in cookies. Some sites may also stop showing cookie pop-ups, but that's up to each site.",
+ "where": "iPhone, iPad, Mac and Vision Pro on version 27.3, off by default",
+ "means": "Instead of opting out on one website after another, you send the same request to all of them with one switch. Whether a site follows it depends on the site and the law where you live.",
+ "todo": "Update to iOS 27.3, open Safari's settings, go to Advanced and turn on Global Privacy Control. If a site then acts up, switch it off there and let Safari remove that site's data.",
+ "apps": [
+  "Safari"
+ ],
+ "thumb_words": "SAFARI: NEW DO-NOT-SELL SWITCH",
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control/"
+  }
+ ],
+ "item": 294952,
+ "idea": "news",
+ "traction": 59
+}

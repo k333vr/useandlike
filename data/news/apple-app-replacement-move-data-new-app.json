@@ -1,0 +1,24 @@
+{
+ "slug": "apple-app-replacement-move-data-new-app",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "Apple's App Replacement moves your data when an app is replaced",
+ "dek": "With a feature Apple calls App Replacement, a new app from the same developer can ask on first launch to take over the old app's data and settings; it then takes the old icon's place and the old app is removed, iClarified reports. It works on iOS 27.2 and iPadOS 27.2 or later.",
+ "quick": true,
+ "apps": [
+  "iPhone",
+  "iPad"
+ ],
+ "sources": [
+  {
+   "name": "iClarified",
+   "url": "https://www.iclarified.com/104448/apple-lets-developers-move-iphone-users-to-new-apps-without-losing-data"
+  }
+ ],
+ "item": 296023,
+ "idea": "news",
+ "traction": 0
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "trend-micro-partner-portal-breach-nemesiis",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Security",
+ "tag": "Quick",
+ "head": "Trend Micro says partner portal passwords leaked in a server attack",
+ "dek": "Trend Micro says attackers took names, company names, email addresses, usernames and passwords of some Partner Portal accounts from one of its servers. It reset the passwords, says its products and services aren't affected, and tells anyone who reused that password elsewhere to change it.",
+ "quick": true,
+ "apps": [
+  "Trend Micro"
+ ],
+ "sources": [
+  {
+   "name": "Trend Micro",
+   "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
+  }
+ ],
+ "item": 301211,
+ "idea": "news",
+ "traction": 0
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "windows-11-no-tpm-freeze-november-updates",
+ "date": "2026-12-14",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Windows",
+ "tag": "Heads-up",
+ "head": "Windows 11 freezing after update on PCs without TPM 2.0, Microsoft says",
+ "dek": "Microsoft warned on 14 December that Windows 11 devices running without a TPM can slow down or stop responding after the November 2026 security updates. The alert centers on virtual desktops used at work and on some third-party virtual TPM setups, and Microsoft is still investigating.",
+ "details": "The signs: Task Manager shows high CPU use by svchost.exe, startup or sign-in takes longer, and apps or typing stop responding. Event Viewer may list repeated KeyPreGenTask failures with the codes 0x80090010 or 0x80090030. It affects Windows 11 versions 24H2, 25H2, 26H1 and 26H2 and Windows Server 2025. Microsoft's workaround is to turn on TPM 2.0; until then, IT teams can apply a Known Issue Rollback through Group Policy, and no cause or date for a fix has been named.",
+ "where": "Windows 11 24H2 to 26H2 and Windows Server 2025 without a TPM, mainly virtual desktops",
+ "means": "If your PC runs Windows 11 with TPM 2.0 switched on, as Windows 11 normally requires, this alert isn't about your computer. If you work on a virtual desktop or your PC runs without a TPM, slowdowns since November may come from this.",
+ "todo": "If your PC has a TPM that is switched off, turn on TPM 2.0 in its BIOS or UEFI settings (Intel calls it PTT, AMD calls it fTPM). On a work computer or virtual desktop, tell your IT team: Microsoft has a rollback they can apply.",
+ "apps": [
+  "Windows 11"
+ ],
+ "thumb_words": "WINDOWS 11 FREEZES WITHOUT TPM",
+ "sources": [
+  {
+   "name": "Born City",
+   "url": "https://borncity.com/news/windows-11-ohne-tpm-2-0-november-update-kann-geraete-ausbremsen/"
+  },
+  {
+   "name": "TechBytes",
+   "url": "https://techbytes.app/posts/microsoft-warns-of-freezes-performance-issues-on-pcs-without-tpm/"
+  }
+ ],
+ "item": 298671,
+ "idea": "news",
+ "traction": 62
+}

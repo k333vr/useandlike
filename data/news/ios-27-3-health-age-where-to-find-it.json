@@ -1,0 +1,37 @@
+{
+ "slug": "ios-27-3-health-age-where-to-find-it",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Apple",
+ "tag": "New feature",
+ "head": "iOS 27.3 Health Age: where to find it in the new Health app on iPhone",
+ "thumb_words": "IPHONE NOW SHOWS YOUR HEALTH AGE",
+ "dek": "Health Age, the number that compares your body's signals with your real age, sits in the new Longevity tab of the Health app that arrived with iOS 27.3 on 14 December. Apple has said it needs Apple Watch data.",
+ "details": "Apple describes Health Age as a quick-glance figure for how some daily habits and changeable measurements may affect your long-term health; its example screen shows \"-3.9 years\". When Apple announced the feature in November it named four inputs, VO2 max, resting heart rate, sleep and heart rate variability, and said lab values such as A1c and LDL cholesterol can be added. The redesigned Health app runs on the iPhone 15 Pro and Pro Max and every iPhone 16 or later, and isn't offered in mainland China, MacRumors reports. Apple hasn't published how the figure is calculated; it's an estimate.",
+ "where": "Health app in iOS 27.3, Longevity tab; iPhone 15 Pro or iPhone 16 and later, with Apple Watch data; not in mainland China",
+ "means": "If you wear an Apple Watch and have a recent iPhone, you now get one figure for how your sleep, heart and fitness numbers compare with your age.",
+ "todo": "Install iOS 27.3 in Settings, General, Software Update, open the Health app and tap Longevity. No Health Age there? Check your iPhone model and that your Apple Watch has been recording sleep and heart data.",
+ "apps": [
+  "Health",
+  "iOS",
+  "Apple Watch"
+ ],
+ "item": 298037,
+ "idea": "news",
+ "traction": 57,
+ "sources": [
+  {
+   "name": "Apple Newsroom",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/"
+  },
+  {
+   "name": "Make Tech Easier",
+   "url": "https://maketecheasier.com/apple-health-age-ios-27-3/"
+  }
+ ]
+}

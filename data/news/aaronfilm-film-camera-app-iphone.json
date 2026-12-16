@@ -1,0 +1,27 @@
+{
+ "slug": "aaronfilm-film-camera-app-iphone",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Photo",
+ "tag": "New app",
+ "head": "AaronFilm: free iPhone film camera app develops RAW photos like film",
+ "thumb_words": "AARONFILM: FILM LOOK FROM RAW",
+ "dek": "AaronFilm is a new free iPhone camera that takes a RAW photo and develops it on the phone the way film is developed, simulating exposure, grain and scanning. It came out on 13 December, is made by Aanalog and was #23 among free Photo & Video apps on the US App Store on 15 December.",
+ "details": "The free version has unlimited shots, one tungsten-balanced color film called Liminal 640T, import of RAW and Apple ProRAW files, JPEG export and a Grain microscope for zooming into the simulated grain. Photos develop in a queue while you keep shooting. One optional purchase, AaronFilm Pro, adds two more films (Impossible 640T and the black-and-white Technoir BW), editing after capture, RAW and 32-bit TIFF export and 48 MP ProRAW capture on supported iPhones. There's no subscription and no account; it needs iOS 18, and shooting with the rear camera needs an iPhone that can save RAW.",
+ "where": "iPhone (iOS 18 or later), free with one optional Pro purchase",
+ "means": "If you like the look of film, you get it from a physics simulation of a negative instead of a filter, and the free version doesn't limit how many photos you take.",
+ "todo": "Update to version 1.0.1 before you try it: it fixes a bug that could stop RAW photos from developing.",
+ "apps": [
+  "AaronFilm"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/aaronfilm/id6834455803"
+  }
+ ],
+ "item": 302378,
+ "idea": "newcomer",
+ "traction": 0
+}

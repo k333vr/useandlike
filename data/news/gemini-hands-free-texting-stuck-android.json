@@ -1,0 +1,24 @@
+{
+ "slug": "gemini-hands-free-texting-stuck-android",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Gemini hands-free texting gets stuck on \"Connecting to Messages\" for some",
+ "dek": "Some Samsung Galaxy and Pixel owners report that Gemini takes a voice request to send a text but hangs on \"Connecting to Messages\" after they confirm it, mostly with Google Messages, Android Authority reports. Tapping Send on screen sometimes only works on the second try; Google hasn't commented.",
+ "apps": [
+  "Gemini",
+  "Google Messages"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/gemini-voice-commands-texting-bug-3746901/"
+  }
+ ],
+ "item": 300855,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

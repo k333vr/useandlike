@@ -1,0 +1,23 @@
+{
+ "slug": "videoproc-converter-ai-9-0-new-interface",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Video",
+ "head": "VideoProc Converter AI 9.0 brings a new interface and an AI agent",
+ "dek": "Version 9.0 of the video converter for Windows and Mac came out on 15 December with a redesigned interface, a built-in AI agent, AI noise reduction for audio during conversion and live previews of edits. Its release notes also list H.266 and ProRes RAW support, and downloads that resume after a restart.",
+ "apps": [
+  "VideoProc Converter AI"
+ ],
+ "sources": [
+  {
+   "name": "VideoProc release notes",
+   "url": "https://www.videoproc.com/video-converting-software/ui/update-history.htm"
+  }
+ ],
+ "item": 301720,
+ "idea": "newcomer",
+ "traction": 0
+}

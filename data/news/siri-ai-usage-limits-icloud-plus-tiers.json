@@ -1,0 +1,24 @@
+{
+ "slug": "siri-ai-usage-limits-icloud-plus-tiers",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Apple",
+ "head": "Siri AI daily limits: bigger iCloud+ plans get up to 20 times more",
+ "dek": "Apple's support pages now spell out how Siri AI's daily limits grow with iCloud+ from software version 27.3: no increase on 50 GB, up to 2 times on 200 GB, 5 times on 2 TB, 10 times on 6 TB and 20 times on 12 TB, IBTimes UK reports. The higher allowances aren't offered in the UK, the EU, China, Brazil or South Korea, and Apple gives no number of requests.",
+ "apps": [
+  "Siri",
+  "iCloud"
+ ],
+ "sources": [
+  {
+   "name": "IBTimes UK",
+   "url": "https://www.ibtimes.co.uk/apple-siri-ai-usage-limits-uk-icloud-plus-1838978"
+  }
+ ],
+ "item": 301039,
+ "idea": "news",
+ "traction": 0
+}

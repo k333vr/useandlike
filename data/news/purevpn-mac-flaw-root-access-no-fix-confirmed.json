@@ -1,0 +1,28 @@
+{
+ "slug": "purevpn-mac-flaw-root-access-no-fix-confirmed",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "PureVPN Mac app flaw could give malware root access, researcher says",
+ "thumb_words": "PUREVPN MAC FLAW: NO FIX CONFIRMED",
+ "dek": "A security flaw published on 13 December as CVE-2026-150717 affects PureVPN for macOS version 7.2.1 and earlier: malware already running on the Mac could use the app's background helper to run commands as root, TechRadar reports. The researcher says PureVPN never answered the report, and no fix has been publicly confirmed.",
+ "details": "It's rated high severity, and the researcher has published a technical report and working example code. An attacker can't use it from the internet: it needs a malicious program that is already on the Mac, and it doesn't break the VPN's encryption or expose your traffic. Version 7.2.1 dates from December 2019, while the newest listed version is 9.48.0 from 25 November 2026; there's no verified sign that the newer version is affected, but PureVPN hasn't said so and didn't answer TechRadar's questions. No attacks using the flaw have been publicly reported.",
+ "where": "PureVPN for Mac, version 7.2.1 and earlier; newer versions not confirmed either way",
+ "means": "If you use PureVPN on a Mac and haven't updated it in years, a bad app on your Mac could gain full control of the system.",
+ "todo": "Open PureVPN on your Mac, check which version you have and install the latest update. Don't install software from sources you don't trust, and ask PureVPN support whether your version is affected.",
+ "apps": [
+  "PureVPN"
+ ],
+ "category": "VPN & Privacy",
+ "item": 298489,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "TechRadar",
+   "url": "https://www.techradar.com/vpn/vpn-services/purevpn-mac-security-flaw-could-give-hackers-powerful-access-to-your-mac-and-the-company-hasnt-responded"
+  }
+ ]
+}

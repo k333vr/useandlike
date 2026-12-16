@@ -1,0 +1,24 @@
+{
+ "slug": "ios-27-3-siri-ai-apple-notes-controls",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "Siri AI can now create, edit and format Apple Notes in iOS 27.3",
+ "dek": "With iOS 27.3, Siri AI can create, update or delete notes, folders and tags in Apple Notes, insert and replace text and format or highlight a selection, 9to5Mac reports. One example from its test: saving a link to the page you're viewing at a chosen spot in a note.",
+ "quick": true,
+ "apps": [
+  "Notes",
+  "Siri"
+ ],
+ "item": 300674,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3/"
+  }
+ ]
+}

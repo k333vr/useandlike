@@ -1,0 +1,33 @@
+{
+ "slug": "icloud-private-relay-ip-leak-ios-27-3",
+ "date": "2026-12-15",
+ "rank": 1,
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Privacy",
+ "tag": "Privacy",
+ "head": "iCloud Private Relay leaks your real IP address again in iOS 27.3",
+ "thumb_words": "PRIVATE RELAY LEAKS IP IN IOS 27.3",
+ "dek": "Apple's iCloud Private Relay, which is meant to hide your IP address from websites in Safari, can reveal it again since iOS 27.3 came out on 14 December, say security researchers Tommy Mysk and Talal Haj Bakry. Apple hasn't commented and there's no fix yet.",
+ "details": "The leak goes through WebTransport, a web technology that still bypasses Private Relay in iOS 27.3. The two researchers first reported it in August along with two other leaks; Apple fixed them in iOS 26.6.1, and The Hacker News writes that the fix held until iOS 27.2.1. Mysk suspects the earlier fix wasn't carried over when Apple changed how WebTransport handles proxies in iOS 27.3. 9to5Mac expects a fix in iOS 27.3.1, which Apple hasn't announced.",
+ "where": "iPhones on iOS 27.3 with Private Relay on; no fix yet",
+ "means": "If you count on Private Relay to keep your IP address from the sites you visit in Safari, a site can currently find it out on iOS 27.3.",
+ "todo": "Keep Private Relay on and install the next iOS update when it arrives. Until then, 9to5Mac suggests a VPN, which covers all traffic, and The Hacker News notes that Lockdown Mode switches WebTransport off and so blocks this leak.",
+ "apps": [
+  "iCloud",
+  "iOS"
+ ],
+ "item": 295220,
+ "idea": "news",
+ "traction": 37,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/15/icloud-private-relay-privacy-failure-is-back-in-ios-27-3/"
+  },
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+  }
+ ]
+}

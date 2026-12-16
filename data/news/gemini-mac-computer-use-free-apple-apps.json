@@ -1,0 +1,35 @@
+{
+ "slug": "gemini-mac-computer-use-free-apple-apps",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Gemini for Mac: computer use is now free, plus Apple Mail and Messages",
+ "thumb_words": "GEMINI COMPUTER USE ON MAC: FREE",
+ "dek": "Google has dropped the paid plan requirement for computer use in the Gemini app for Mac: from 15 December it's free in English for personal Google accounts (18 and older) in the US, India, Japan and South Korea. In the US, the app can also connect to Apple Mail, Messages, Notes, Reminders and Calendar.",
+ "details": "Computer use lets Gemini scroll, click and type in desktop apps, local files and websites inside its own virtual display, so your screen and cursor stay free; at its November launch it needed a Google AI Plus, Pro or Ultra plan in the US. With the Apple apps connected, Gemini can pull details from message and email threads, draft replies and turn notes into plans, and it asks before it sends or saves anything; Google says more countries will follow. Europe and the UK don't get computer use. Gemini for Windows gets a floating mini chat (Alt+G) and window sharing, rolling out to all users worldwide.",
+ "where": "Gemini app for Mac: computer use free in English in the US, India, Japan and South Korea; Apple apps in the US first; rolling out now",
+ "means": "If you use Gemini on a Mac in one of the four countries, you can hand it click-and-type tasks without paying for a Google AI plan.",
+ "todo": "Update the Gemini app for Mac, then pick which apps Gemini may use before you give it a task. Watch its steps in the chat, and stop it if it goes wrong.",
+ "apps": [
+  "Gemini"
+ ],
+ "item": 299520,
+ "idea": "news",
+ "traction": 38,
+ "sources": [
+  {
+   "name": "Google (Gemini release notes)",
+   "url": "https://gemini.google/release-notes/"
+  },
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
+  },
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/google-gemini-mac-computer-use-free-four-countries"
+  }
+ ]
+}

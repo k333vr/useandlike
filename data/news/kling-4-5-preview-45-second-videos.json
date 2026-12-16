@@ -1,0 +1,27 @@
+{
+ "slug": "kling-4-5-preview-45-second-videos",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Kling 4.5 Preview: 45-second AI videos and a 480p Draft Mode",
+ "thumb_words": "KLING 4.5: 45-SECOND AI VIDEOS",
+ "dek": "Kling AI has opened Kling 4.5 Preview to its subscribers, AlternativeTo reported on 15 December. The AI video maker can now produce a clip of up to 45 seconds in one go, and a new Draft Mode lets you try an idea in 480p before you make the final 1080p video.",
+ "details": "Prompts can be much longer, up to 16,000 tokens. The preview also updates motion, how characters act, dialogue in more languages, music and sound effects, made in the same pass as the video. A Precision Mode with finer prompt control is only for select business customers who use Kling through its API. Kling announced the preview on X; the report doesn't say which plans get it or what it costs.",
+ "where": "Kling subscribers, preview open now",
+ "means": "If you make AI clips with Kling, you can get a longer scene from one prompt and check a low-resolution draft before you render the final video.",
+ "todo": "If you subscribe to Kling, look for 4.5 Preview in the model list and try Draft Mode first on a new idea.",
+ "apps": [
+  "Kling AI"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/kling-4-5-preview-opens-with-longer-videos-and-draft-mode/"
+  }
+ ],
+ "item": 300091,
+ "idea": "newcomer",
+ "traction": 0
+}

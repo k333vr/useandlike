@@ -1,0 +1,28 @@
+{
+ "slug": "giddy-party-mode-apple-music-shared-queue",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Music",
+ "tag": "New feature",
+ "head": "Giddy Party Mode for Apple Music lets friends build one shared queue",
+ "dek": "Giddy, a free player for Apple Music on iPhone, Android and the web, announced Party Mode on 15 December: everyone in a party hears the same song at the same moment and adds tracks to one queue from wherever they are. Each guest needs a free Giddy account and their own Apple Music subscription.",
+ "details": "A party can be public or invite-only. The host controls playback and can make it listen-only; each guest adds one song per round, and guests can chat while the music plays. When it ends, the final playlist can be saved to the library of every listener who opted in. Giddy comes from Easy Song in Minnetonka, Minnesota, and shows the queue as a clock face covering the next 60 minutes; its web demo plays 30-second previews without a subscription.",
+ "where": "iPhone, Android and the web, free; guests need Apple Music",
+ "means": "If your friends use Apple Music, you can run one playlist together from different homes, with everybody adding songs in turn.",
+ "todo": "Make a free Giddy account, start a private party and send the invite. Ask your guests to sign in to Apple Music first.",
+ "apps": [
+  "Giddy",
+  "Apple Music"
+ ],
+ "thumb_words": "GIDDY ADDS A SHARED PARTY QUEUE",
+ "sources": [
+  {
+   "name": "Easy Song (press release)",
+   "url": "https://www.einpresswire.com/article/962636106/giddy-launches-party-mode-for-apple-music-letting-friends-build-one-listening-queue-together"
+  }
+ ],
+ "item": 301983,
+ "idea": "news",
+ "traction": 0
+}

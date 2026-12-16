@@ -1,0 +1,29 @@
+{
+ "slug": "nvidia-shield-tv-2-youtube-code-leak",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Streaming",
+ "tag": "Leak",
+ "rumor": true,
+ "head": "Nvidia Shield TV 2 leak: Android 16 model appears in YouTube code",
+ "dek": "Code in YouTube's open-source Cobalt project names an unreleased Nvidia streaming box, which an engineer labels \"Shield 2\" and which runs Android 16, Android Authority reports. Nvidia hasn't announced a new Shield TV, and no price, chip or date is known.",
+ "details": "The code change was opened on 30 October and merged on 1 November. It says newer Shield firmware, called \"darcy_nova\", reports the model name \"NVIDIA Android TV\"; the engineer calls its testing a \"launch blocker\", which points to a device in internal testing. Today's Shield TVs stop at Android 11, and the codename follows the 2017 and 2019 models, \"darcy\" and \"mdarcy\". \"Shield 2\" is the engineer's label, not an official name.",
+ "where": "Not announced; spotted in YouTube's TV app code",
+ "means": "If you're thinking about buying a Shield TV, a newer model may be on the way, but nothing about it is official.",
+ "todo": "Nothing to do yet. If you can wait, hold off on a new streaming box until Nvidia says something.",
+ "apps": [
+  "Nvidia Shield TV",
+  "YouTube"
+ ],
+ "thumb_words": "NEW NVIDIA SHIELD MAY BE COMING",
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/nvidia-shield-2-youtube-code-android-16-3746432/"
+  }
+ ],
+ "item": 296305,
+ "idea": "news",
+ "traction": 0
+}

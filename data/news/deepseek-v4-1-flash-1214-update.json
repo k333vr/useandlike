@@ -1,0 +1,23 @@
+{
+ "slug": "deepseek-v4-1-flash-1214-update",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "DeepSeek updates its AI model on the web and in its mobile app",
+ "dek": "DeepSeek released V4.1-Flash-1214 on its website, in its mobile app and through its API, AlternativeTo reports. The company says tasks finish faster, and that with an agent framework and permissions the model can read the screen and operate a computer.",
+ "apps": [
+  "DeepSeek"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/deepseek-s-latest-v4-1-flash-1214-ai-model-can-now-run-your-computer-and-help-train-itself/"
+  }
+ ],
+ "item": 296971,
+ "idea": "newcomer",
+ "traction": 0
+}

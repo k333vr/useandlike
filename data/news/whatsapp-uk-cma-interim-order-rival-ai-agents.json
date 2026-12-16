@@ -1,0 +1,23 @@
+{
+ "slug": "whatsapp-uk-cma-interim-order-rival-ai-agents",
+ "date": "2026-12-14",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "head": "UK orders Meta to let rival AI agents back onto WhatsApp for now",
+ "dek": "The UK's Competition and Markets Authority has ordered Meta to allow AI agents other than its own Muse to work on WhatsApp in the UK while it investigates whether Meta broke competition rules, Engadget reports. It's an interim measure; the investigation that started earlier in December continues.",
+ "quick": true,
+ "apps": [
+  "WhatsApp"
+ ],
+ "item": 292878,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
+  }
+ ]
+}

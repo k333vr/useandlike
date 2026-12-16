@@ -1,0 +1,34 @@
+{
+ "slug": "galileo-ai-chat-app-organizes-chatgpt-claude-gemini",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Galileo AI chat app organizes your ChatGPT, Claude and Gemini chats",
+ "thumb_words": "GALILEO SORTS YOUR AI CHATS",
+ "dek": "Galileo, a new app from former Microsoft executive Joe Belfiore and his son Alexander, opened as a public beta on 15 December. It imports your old conversations from ChatGPT, Claude, Gemini and Copilot, sorts them by topic and turns them into editable summary pages.",
+ "details": "Each topic gets a knowledge page with key facts pulled from your chats; you can edit it yourself or ask Galileo to. You can also bookmark and pin chats, strike through wrong answers, delete parts of a reply and share a conversation for others to comment on. New chats inside the app run on Anthropic's Claude models. Belfiore, who led Windows Phone at Microsoft, calls it a \"science project\". Importing is manual for now: ChatGPT chats come from OpenAI's data export, which can take days, Gemini chats through a browser extension the makers built, and there's no continuous sync yet. The beta includes a basic amount of AI use that could last about two to three weeks; heavier users add their own API key.",
+ "where": "Public beta on Windows and Mac, with companion apps for iOS and Android; access by sign-up, opened gradually",
+ "means": "If your AI chats are spread over several apps, this is a way to keep them in one searchable place and save the useful parts.",
+ "todo": "Sign up for the beta if you want to try it. Before importing, remember that your whole chat history goes into a new app that is still an experiment.",
+ "apps": [
+  "Galileo",
+  "ChatGPT",
+  "Claude",
+  "Gemini"
+ ],
+ "item": 300862,
+ "idea": "news",
+ "traction": 64,
+ "sources": [
+  {
+   "name": "AI Parabellum",
+   "url": "https://aiparabellum.com/joe-belfiore-galileo-ai-chat-app-launch/"
+  },
+  {
+   "name": "explainx.ai",
+   "url": "https://explainx.ai/blog/joe-belfiore-galileo-ai-chat-app-beta-import-chatgpt-claude-gemini-knowledge-pages-december-2026"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "waybeam-point-phone-find-places-app",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "WayBeam app shows where a place is when you point your iPhone at it",
+ "dek": "WayBeam is a new $4.99 iPhone and iPad app that draws a beam of light toward a place you pick, so you see which way it lies and how far off it is. It came out on 14 December and was #10 among paid Navigation apps on the US App Store on 15 December.",
+ "details": "You search by address, landmark or coordinates and can save the places you look up often; saved places work with the beam offline. It gives no routes and no turn-by-turn steps: one tap hands the place to Apple Maps for directions. It's made by Joshua Williamson and needs iOS 18 or later.",
+ "where": "iPhone and iPad (iOS 18 or later), $4.99",
+ "means": "If you've ever stood on a hill and wondered where your house or hotel is from there, this answers that one question.",
+ "todo": "Save the places you care about before a trip, so the beam also works without a signal.",
+ "apps": [
+  "WayBeam"
+ ],
+ "thumb_words": "WAYBEAM POINTS TO ANY PLACE",
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/waybeam/id6806494341"
+  }
+ ],
+ "item": 302402,
+ "idea": "newcomer",
+ "traction": 0
+}

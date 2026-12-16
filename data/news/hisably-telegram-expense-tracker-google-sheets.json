@@ -1,0 +1,24 @@
+{
+ "slug": "hisably-telegram-expense-tracker-google-sheets",
+ "date": "2026-12-13",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Money",
+ "head": "Hisably tracks your spending from receipts you send in a Telegram chat",
+ "dek": "Hisably is a new Telegram bot that reads the amount, date, shop and category from a receipt photo, a payment screenshot or a message like \"coffee 4.50 cash\", shows a draft and saves it to your own Google Sheet. Its BetaList page, listed on 13 December, says it never asks for a bank login and deletes photos after reading; it doesn't give a price.",
+ "apps": [
+  "Hisably",
+  "Telegram"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/hisably"
+  }
+ ],
+ "item": 288740,
+ "idea": "newcomer",
+ "traction": 0
+}

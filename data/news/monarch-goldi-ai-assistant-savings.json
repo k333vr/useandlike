@@ -1,0 +1,31 @@
+{
+ "slug": "monarch-goldi-ai-assistant-savings",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Money",
+ "tag": "New feature",
+ "head": "Monarch Goldi: AI assistant finds savings, edits only with your OK",
+ "thumb_words": "MONARCH'S AI GOLDI FINDS SAVINGS",
+ "dek": "Monarch, the budgeting app, has named its AI assistant Goldi and opened it in beta to all members on web, iPhone and Android on 15 December, Unite.AI reports. Goldi looks through your connected accounts for money you could save and can change goals, rules and transactions, but only after you tap Allow.",
+ "details": "It looks for cash that could earn more interest, expensive debt and rising fees or subscriptions; Monarch calls its dollar estimates preliminary, not guaranteed, and savings suggestions first came with its 2 November update. In testing with thousands of households, those that got at least one recommendation had a median of $450 a year in possible savings and earnings, which counts what Goldi found, not money actually saved. Every edit shows a before-and-after preview first. Goldi can't move money, pay bills or trade, and it can't edit budgets yet; members can switch it off for their household.",
+ "where": "All Monarch members, web, iPhone and Android, beta, out now",
+ "means": "If you use Monarch, the assistant now points out possible savings by itself, and nothing in your data changes unless you approve it.",
+ "todo": "Open the assistant in Monarch and look at its savings suggestions; check the numbers yourself, since Monarch calls them preliminary. If you don't want it, you can turn Goldi off for your household.",
+ "apps": [
+  "Monarch"
+ ],
+ "item": 301721,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Monarch",
+   "url": "https://www.monarch.com/whats-new"
+  },
+  {
+   "name": "Unite.AI",
+   "url": "https://www.unite.ai/monarch-launches-goldi-ai-assistant-for-savings-and-approved-edits/"
+  }
+ ]
+}

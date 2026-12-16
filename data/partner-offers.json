@@ -1,6 +1,6 @@
 {
  "_about": "Written by scripts/partner-offers.py from the Studio's deal tracker (the brands' offer lists on our partner network, Yazing). Don't edit by hand: the next daily run rewrites it. Hand-checked deals live in data/deals.json.",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "offers": [
   {
    "slug": "tripo",
@@ -16,7 +16,7 @@
    "group": "AI Tools",
    "text": "New Customers Get 50% off Your First Month Subscription",
    "code": "NEW50",
-   "seen": "2026-12-15"
+   "seen": "2026-12-16"
   },
   {
    "slug": "openart",
@@ -24,7 +24,7 @@
    "group": "AI Tools",
    "text": "50% off Annual Subscription – High-quality Ai Art, Unlimited Generations",
    "code": null,
-   "seen": "2026-12-15"
+   "seen": "2026-12-16"
   },
   {
    "slug": "reccloud",
@@ -32,7 +32,7 @@
    "group": "AI Tools",
    "text": "15% off Basic & Pro Plans",
    "code": "reccloud10",
-   "seen": "2026-12-15"
+   "seen": "2026-12-16"
   },
   {
    "slug": "vistaprint",
@@ -493,7 +493,7 @@
    "group": "Phone Plans & Internet",
    "text": "Thanksgiving Offer: 20% off any Plan",
    "code": "THANKFUL20",
-   "seen": "2026-12-14",
+   "seen": "2026-12-15",
    "where": "US only"
   },
   {
@@ -805,7 +805,7 @@
    "group": "Travel",
    "text": "Car Rental - Up to 70% off When You Search and Compare",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "flightnetwork",
@@ -813,7 +813,7 @@
    "group": "Travel",
    "text": "Save Up to 60% on Flights",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "gotogate",
@@ -821,7 +821,7 @@
    "group": "Travel",
    "text": "Save Up to 60% on Flights Anywhere",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "priceline",
@@ -829,7 +829,7 @@
    "group": "Travel",
    "text": "Save Up to 60% on Hotels with Express Deals",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "applevacations",
@@ -845,7 +845,7 @@
    "group": "Travel",
    "text": "Winter Savings Sale - 55% off Vacation Packages",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "travelup",
@@ -853,7 +853,7 @@
    "group": "Travel",
    "text": "Australia Travel Deals: Save Up to 40% + £15 Extra",
    "code": "AUS15",
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "gadventures",
@@ -861,7 +861,7 @@
    "group": "Travel",
    "text": "Save Up to 30% on Selected Tours",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "tours4fun",
@@ -869,7 +869,7 @@
    "group": "Travel",
    "text": "Save 30% on 17-Day Nordic & Baltic Discovery Tour",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "hertz",
@@ -877,7 +877,7 @@
    "group": "Travel",
    "text": "Save Up to 25% on Base Rates When You Pay Now",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "flighthub",
@@ -885,7 +885,7 @@
    "group": "Travel",
    "text": "Save Up to 20% When You Book Flight + Hotel Together",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "roadtrippers",
@@ -893,7 +893,7 @@
    "group": "Travel",
    "text": "20% off All Memberships",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "europcar",
@@ -901,7 +901,7 @@
    "group": "Travel",
    "text": "Winter Sales - Up to 15%",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "oojo",
@@ -909,7 +909,7 @@
    "group": "Travel",
    "text": "Your Winter, Your Way - Enjoy 15% off All Flights and Turn Your Travel Dreams Into Reality",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "qeeq",
@@ -925,7 +925,7 @@
    "group": "Travel",
    "text": "5% off All Transfers",
    "code": "TRANSFERS5",
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "trainpal",
@@ -933,7 +933,7 @@
    "group": "Travel",
    "text": "New Customers Can Take 5% off European Train Tickets and Existing Customers Can Take 2% off",
    "code": "ITOFERTA26",
-   "seen": "2026-12-14",
+   "seen": "2026-12-15",
    "where": "UK only"
   },
   {
@@ -942,7 +942,7 @@
    "group": "Travel",
    "text": "Make Memories Together: Save on Family Travel!",
    "code": "FAMILY45",
-   "seen": "2026-12-14",
+   "seen": "2026-12-15",
    "where": "Canada only"
   },
   {
@@ -951,7 +951,7 @@
    "group": "Travel",
    "text": "Holiday Sale, The Gift of Travel - Up to $800 off Select Tours Including Favorite Destinations Like Ireland, Italy,…",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "greatvaluevacations",
@@ -959,7 +959,7 @@
    "group": "Travel",
    "text": "Italy Sale: Save Up to $475 Per Person on All Italy Vacations",
    "code": "ROAM2ITALY",
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "onetravel",
@@ -967,7 +967,7 @@
    "group": "Travel",
    "text": "Save on Last Minute Flights",
    "code": "LM45",
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "ovago",
@@ -975,7 +975,7 @@
    "group": "Travel",
    "text": "Save Up to $50 on Thanksgiving Flights",
    "code": "THANKSGIVING50",
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "wondershare",
@@ -1007,7 +1007,7 @@
    "group": "VPN & Privacy",
    "text": "57% off Antivirus Plus",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "incogni",
@@ -1015,7 +1015,7 @@
    "group": "VPN & Privacy",
    "text": "55% off Your Order",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "intego",
@@ -1039,7 +1039,7 @@
    "group": "VPN & Privacy",
    "text": "Holiday Sale: $100 off the Bark Phone, $150 off the Phone Pro and $50 off the Bark Watch",
    "code": "BIGDEAL",
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "eset",
@@ -1047,7 +1047,7 @@
    "group": "VPN & Privacy",
    "text": "Free Home Trial - Multilayered Security Protection and Free Shipping",
    "code": null,
-   "seen": "2026-12-14"
+   "seen": "2026-12-15"
   },
   {
    "slug": "superantispyware",

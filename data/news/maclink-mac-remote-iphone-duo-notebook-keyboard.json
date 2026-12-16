@@ -1,0 +1,32 @@
+{
+ "slug": "maclink-mac-remote-iphone-duo-notebook-keyboard",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "MacLink: control your Mac from iPhone Duo with a laptop-style keyboard",
+ "thumb_words": "MACLINK: YOUR MAC ON IPHONE DUO",
+ "dek": "MacLink is a new iPhone and iPad app that shows your Mac's screen, lets you control it and plays its sound, over Wi-Fi, cellular or a USB-C cable. On an iPhone Duo standing half open, the lower half turns into a Mac keyboard with a Touch Bar and a trackpad.",
+ "details": "The download is free with a 7-day trial; after that Standard costs $2.99 a month or $29.99 a year and Pro $6.99 a month or $55.99 a year, and there are one-time Lifetime options at $99 (launch period) and $179. You pair without a MacLink account: both devices on the same Apple Account, or scan the QR code your Mac shows. The maker, David Murdych, says the connection is end-to-end encrypted and the app collects no data. It needs a Mac with Apple silicon on macOS 26 or later and the free MacLink app for Mac; an iPad can also work as a second display on the same Wi-Fi.",
+ "where": "iPhone and iPad (iOS 26 or later) with an Apple silicon Mac on macOS 26 or later; free download, subscription or one-time purchase after a 7-day trial",
+ "means": "If you own an iPhone Duo and a recent Mac, the folded-open phone can work like a tiny laptop for your Mac, at home or away.",
+ "todo": "Install the free MacLink app on your Mac first, then pair the iPhone. On an iPhone Duo, look under Settings, Notebook Keyboard in the app. Cancel within the 7 days if you don't want to pay.",
+ "apps": [
+  "MacLink",
+  "iPhone Duo"
+ ],
+ "item": 295709,
+ "idea": "news",
+ "traction": 53,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/maclink-remote-display/id6790478207"
+  },
+  {
+   "name": "MacLink",
+   "url": "https://maclink.space/"
+  }
+ ]
+}

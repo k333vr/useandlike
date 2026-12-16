@@ -1,0 +1,23 @@
+{
+ "slug": "enio-local-ai-agent-mac-open-source",
+ "date": "2026-12-14",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Enio is a free AI agent for Mac that runs on your own computer",
+ "dek": "Enio is a new open-source AI agent that runs a model on your own machine and can act in your Mac apps, according to its Product Hunt page. It shows every step it takes and asks for your approval before it changes anything on the computer.",
+ "quick": true,
+ "apps": [
+  "Enio"
+ ],
+ "item": 289651,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/enio"
+  }
+ ]
+}

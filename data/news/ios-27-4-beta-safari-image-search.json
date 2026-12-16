@@ -1,0 +1,24 @@
+{
+ "slug": "ios-27-4-beta-safari-image-search",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Apple",
+ "head": "iOS 27.4 beta adds Image Search to Safari with a camera button",
+ "dek": "The first iOS 27.4 and iPadOS 27.4 betas put a camera icon in Safari's search field: take or pick a photo and Safari uploads it to Google or your chosen search engine, MacRumors reports. Safari asks whether you want it the first time, and a switch called Immediately Upload Attachments in Safari's settings changes it later.",
+ "apps": [
+  "Safari",
+  "iOS"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search/"
+  }
+ ],
+ "item": 299911,
+ "idea": "news",
+ "traction": 0
+}

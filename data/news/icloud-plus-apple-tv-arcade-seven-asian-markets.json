@@ -1,0 +1,33 @@
+{
+ "slug": "icloud-plus-apple-tv-arcade-seven-asian-markets",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Apple",
+ "tag": "Update",
+ "head": "iCloud+ now includes Apple TV and Apple Arcade in 7 more Asian markets",
+ "dek": "Since 15 December, every iCloud+ plan in Hong Kong, Indonesia, Malaysia, the Philippines, Taiwan, Thailand and Vietnam comes with Apple TV, Apple Arcade and Apple Music Select at no extra charge, starting with the 50 GB plan. Subscribers get them automatically.",
+ "details": "Apple Music Select isn't the full Apple Music: it's ad-free radio stations under Home in the Music app, and picking single songs still needs an Apple Music subscription. The extras can be shared with up to five people through Family Sharing. People who pay for Apple TV or Apple Arcade on its own, without iCloud+, are moved to iCloud+ automatically and Apple cancels the separate subscription; Arcade players keep their saved games, and Apple One stays as it is. Apple Arcade is new in Hong Kong, where iCloud+ starts at HK$8 a month for 50 GB according to MacDailyNews; the bundle isn't offered in the US or the UK.",
+ "where": "Hong Kong, Indonesia, Malaysia, the Philippines, Taiwan, Thailand and Vietnam, all iCloud+ plans",
+ "means": "If you live in one of these places and pay for iCloud storage, you now have Apple's streaming service and its games without paying more.",
+ "todo": "Open the Apple TV and Arcade apps and sign in with the Apple Account that pays for iCloud+. If you paid for Apple TV or Arcade separately, look at your subscriptions in Settings to see that the old one has ended.",
+ "apps": [
+  "iCloud+",
+  "Apple TV",
+  "Apple Arcade"
+ ],
+ "thumb_words": "ICLOUD+ ADDS APPLE TV AND ARCADE",
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/15/apple-tv-arcade-bundled-with-icloud-more-countries/"
+  },
+  {
+   "name": "MacDailyNews",
+   "url": "https://macdailynews.com/2026/12/15/apple-bundles-apple-tv-apple-arcade-and-apple-music-select-with-icloud-in-seven-more-asian-markets/"
+  }
+ ],
+ "item": 298020,
+ "idea": "news",
+ "traction": 26
+}

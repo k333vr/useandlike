@@ -1,0 +1,24 @@
+{
+ "slug": "meta-muse-windows-11-app",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Meta's Muse AI agent is now a Windows 11 app",
+ "dek": "Meta's personal AI agent Muse is out as a native app for Windows 11, also on Arm PCs with Snapdragon chips, Windows Central reports on 15 December.",
+ "apps": [
+  "Meta Muse",
+  "Windows 11"
+ ],
+ "sources": [
+  {
+   "name": "Windows Central",
+   "url": "https://www.windowscentral.com/artificial-intelligence/metas-impressive-muse-ai-is-finally-available-for-windows-11-and-microsoft-should-be-paying-attention"
+  }
+ ],
+ "item": 299748,
+ "idea": "news",
+ "traction": 28
+}

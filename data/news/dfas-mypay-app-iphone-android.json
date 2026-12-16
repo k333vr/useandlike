@@ -1,0 +1,23 @@
+{
+ "slug": "dfas-mypay-app-iphone-android",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Money",
+ "tag": "Quick",
+ "head": "DFAS myPay app for US military pay is out on iPhone and Android",
+ "dek": "The US military's pay service MyPay has had a phone app since 15 December, Military Times reports: service members and retirees can see pay details, leave and earnings statements and W-2 forms, and sign in with a passkey after the first login. Changing tax details or an address isn't in the app yet.",
+ "quick": true,
+ "apps": [
+  "DFAS myPay"
+ ],
+ "sources": [
+  {
+   "name": "Military Times",
+   "url": "https://www.militarytimes.com/pay-benefits/2026/12/15/pentagon-debuts-mypay-mobile-app-for-iphone-android/"
+  }
+ ],
+ "item": 300013,
+ "idea": "newcomer",
+ "traction": 0
+}

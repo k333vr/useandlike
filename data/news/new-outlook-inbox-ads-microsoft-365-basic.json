@@ -1,0 +1,27 @@
+{
+ "slug": "new-outlook-inbox-ads-microsoft-365-basic",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Email",
+ "tag": "Heads-up",
+ "head": "New Outlook ads in your inbox: removing them costs $1.99 a month",
+ "thumb_words": "OUTLOOK ADS: $1.99 TO REMOVE",
+ "dek": "Free accounts in the new Outlook for Windows, the app that replaced Windows Mail, see ads between their emails, Windows Latest reported on 15 December. Microsoft 365 Basic, at $1.99 a month or $19.99 a year in the US, takes them out.",
+ "details": "The ad rows carry a small \"Ad\" label next to the three-dot menu and can sit at the top of the inbox like a message; the author saw one for Norton VPN. They show on free Outlook.com accounts and on accounts that sign in with a Gmail address, in the app and in Outlook on the web, while an account with Microsoft 365 Family showed none at first. You can dismiss an ad, but the same one may come back in the same session, and the article found no setting that turns ads off. Microsoft 365 Basic removes ads in Outlook on desktop, phone and web and includes 100 GB of cloud storage; Microsoft ended support for Windows Mail on 31 December 2024 and began moving people to the new Outlook in January 2025.",
+ "where": "New Outlook for Windows and Outlook on the web, free accounts; prices are for the US",
+ "means": "If you moved from Windows Mail to the new Outlook with a free account, some rows in your inbox are ads, not emails, so look for the \"Ad\" label before you click.",
+ "todo": "Check for the \"Ad\" label on rows at the top of your inbox. To remove ads, Microsoft 365 Basic costs $1.99 a month or $19.99 a year in the US; dismissing a single ad doesn't keep it from coming back.",
+ "apps": [
+  "Outlook"
+ ],
+ "item": 298650,
+ "idea": "news",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/15/windows-11-mail-app-was-free-but-the-new-outlook-that-replaced-it-puts-ads-between-your-emails-and-removing-them-costs-1-99-a-month/"
+  }
+ ]
+}

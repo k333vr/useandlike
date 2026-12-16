@@ -1,0 +1,23 @@
+{
+ "slug": "chrome-android-pdf-annotation-toolbar",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Google",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Chrome on Android gets its own PDF annotation toolbar",
+ "dek": "Chrome for Android has started opening a toolbar with a highlighter, sketch, eraser, undo and redo inside the browser instead of sending you to Drive's PDF viewer, PiunikaWeb reports. It's a staged rollout on the stable version, so not everyone has it yet.",
+ "apps": [
+  "Chrome"
+ ],
+ "sources": [
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/15/chrome-on-android-now-has-built-in-annotation-toolbar-for-pdfs/"
+  }
+ ],
+ "item": 299606,
+ "idea": "news",
+ "traction": 15
+}

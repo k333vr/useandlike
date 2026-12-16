@@ -1,0 +1,24 @@
+{
+ "slug": "watchos-27-3-out-siri-smart-home-safety-alerts",
+ "date": "2026-12-14",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Apple",
+ "head": "watchOS 27.3 is out with Siri AI smart home control and safety alerts",
+ "dek": "Apple released watchOS 27.3 on 14 December: Siri AI can run several smart home devices and scenes in one command on Apple Watch Series 9, Ultra 2, SE 3 and later, and Enhanced Safety Alerts show a map for floods and other disasters. Live Rewind and Siri Recap aren't in it and come in a later update.",
+ "apps": [
+  "watchOS",
+  "Apple Watch"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/14/apple-releases-watchos-27-3/"
+  }
+ ],
+ "item": 292117,
+ "idea": "news",
+ "traction": 0
+}

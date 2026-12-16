@@ -1,0 +1,31 @@
+{
+ "slug": "vicut-ai-youtube-documentary-maker",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "ViCut AI video maker turns an idea into a long YouTube documentary",
+ "thumb_words": "VICUT: AI MAKES LONG YOUTUBE VIDEOS",
+ "dek": "ViCut is a new web tool that turns an idea or your own voiceover into a finished documentary-style YouTube video of 8 to 35 minutes: it writes the script, finds licensed footage and cuts it to the narration. Plans start at $25 a month, and its site doesn't mention a free trial.",
+ "details": "Footage comes from Wikimedia Commons, Openverse, Pexels, Pixabay and historical maps of the US Geological Survey, and each shot shows its source and license. You review every scene on a storyboard and can replace shots before the video is rendered. Starter costs $25 a month for 55 video minutes, Creator $85 for 200 minutes and Studio $249 for 595 minutes. Scripts, AI narration with 36 voices and subtitles come in English, Spanish and German; uploading straight to YouTube is open only to testers for now.",
+ "where": "Web, paid plans from $25 a month, sign-up open",
+ "means": "If you want to run a YouTube channel without filming yourself, this does the research, script and editing, and you still check each scene yourself before it's made.",
+ "todo": "Work out the minutes you need first: the Starter plan covers 55 minutes of video a month, and the site says failed renders give their credits back.",
+ "apps": [
+  "ViCut"
+ ],
+ "sources": [
+  {
+   "name": "ViCut",
+   "url": "https://vicut.io/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/vicut"
+  }
+ ],
+ "item": 297671,
+ "idea": "newcomer",
+ "traction": 0
+}

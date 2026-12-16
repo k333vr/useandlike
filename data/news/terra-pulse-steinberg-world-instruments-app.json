@@ -1,0 +1,27 @@
+{
+ "slug": "terra-pulse-steinberg-world-instruments-app",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "Terra Pulse: Steinberg's world instruments app for iPhone and iPad",
+ "thumb_words": "STEINBERG'S WORLD MUSIC APP",
+ "dek": "Terra Pulse: World Instruments is a new music-making app from Steinberg with instruments and percussion from musical traditions around the world, played with chord pads and ready-made phrases. It costs $14.99, came out on 14 December and was #40 among paid Music apps on the US App Store on 15 December.",
+ "details": "A control in the middle of the screen, called RIM, switches with one tap between the melodic instruments and the percussion. Phrasers trigger patterns and grooves, and Chord Pads with built-in progressions let you play with one finger. Eight Quick Controls on the main page change filters, envelopes, delay and reverb. It also runs as an AUv3 instrument inside other music apps and needs iOS 17.2 or later.",
+ "where": "iPhone and iPad (iOS 17.2 or later), $14.99",
+ "means": "If you make music on an iPhone or iPad, this adds world instruments and rhythms you can play alone or load inside the music app you already use.",
+ "todo": "Check that your music app supports AUv3 instruments if you want to use it there, since the listing shows no free version to try first.",
+ "apps": [
+  "Terra Pulse"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/terra-pulse-world-instruments/id6787051708"
+  }
+ ],
+ "item": 302392,
+ "idea": "newcomer",
+ "traction": 0
+}

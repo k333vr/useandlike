@@ -1,0 +1,31 @@
+{
+ "slug": "tabbit-mac-ai-autocomplete-free",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Tabbit for Mac: free AI autocomplete that works in most apps",
+ "thumb_words": "TABBIT: FREE AI AUTOCOMPLETE ON MAC",
+ "dek": "Tabbit is a free, open-source Mac app that suggests your next words in grey at the cursor in most apps; you press Tab to take a word. It went up on Product Hunt on 15 December, and the suggestions are made on your Mac, so your text stays there.",
+ "details": "The backtick key accepts the rest of a suggestion, and Option plus backtick rewrites selected text in a tone you pick; it also suggests typo fixes and learns your names and acronyms. Its site says there's no paid tier, trial, word limit or account. It needs macOS 14 Sonoma or later and an Apple silicon Mac; Intel Macs aren't supported. Password, one-time-code and card fields are always skipped and terminal apps are off by default; Product Hunt lists English, French, German, Italian and Spanish, and the maker is Alex Platret.",
+ "where": "Mac with Apple silicon, macOS 14 or later; free download from the maker's site",
+ "means": "If you write a lot on a Mac, you get autocomplete in apps that don't have their own, without your text going to a server.",
+ "todo": "Download Tabbit from the maker's site and drag it into Applications. In its settings you can switch it off for single apps and sites.",
+ "apps": [
+  "Tabbit"
+ ],
+ "item": 297129,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Tabbit",
+   "url": "https://tabbit.alexplatret.com"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/tabbit-3"
+  }
+ ]
+}

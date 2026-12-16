@@ -1,0 +1,27 @@
+{
+ "slug": "bluesky-edit-posts-beta-five-minutes",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Social",
+ "tag": "New feature",
+ "head": "Bluesky edit post: you can now edit posts within five minutes",
+ "thumb_words": "BLUESKY ADDS POST EDITING (BETA)",
+ "dek": "Bluesky announced on 15 December that people can change a post after sharing it. It's a beta feature you switch on in Settings, and each post can be changed once, in its first five minutes.",
+ "details": "With Beta features turned on in Settings, an \"Edit post\" button appears in the three-dot menu under your posts; Engadget saw a countdown timer next to it. You can change the text and the descriptions and alt text of images and videos, but you can't add, remove or swap the pictures or videos themselves. An edited post is marked \"Edited\", and Bluesky says the edit history is public, so anyone can see what changed. On X, editing still needs a paid Premium account; Threads has a five-minute window at no cost.",
+ "where": "Bluesky, as a beta feature you turn on in Settings; announced 15 December",
+ "means": "If you spot a typo right after posting on Bluesky, you no longer have to delete the post and write it again, as long as you're quick.",
+ "todo": "Open Settings in Bluesky and turn on Beta features. To fix a post, open its three-dot menu and choose Edit post within five minutes; you get one edit, and people can see the earlier version.",
+ "apps": [
+  "Bluesky"
+ ],
+ "item": 300853,
+ "idea": "news",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/"
+  }
+ ]
+}

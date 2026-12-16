@@ -1,0 +1,23 @@
+{
+ "slug": "apple-music-selfie-sing-iphone-16-pro-required",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Music",
+ "tag": "Quick",
+ "head": "Apple Music Selfie Sing needs an iPhone 16 Pro or newer",
+ "dek": "Selfie Sing, the new Apple Music feature in iOS 27.3 that films you singing along with the lyrics on screen, only works on iPhone 16 Pro and later, iPhone Air and iPhone Duo, 9to5Mac reports from Apple's announcement. An Apple support page also lists the regular iPhone 17.",
+ "quick": true,
+ "apps": [
+  "Apple Music"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model/"
+  }
+ ],
+ "item": 299337,
+ "idea": "news",
+ "traction": 0
+}

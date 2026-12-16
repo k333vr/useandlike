@@ -1,0 +1,32 @@
+{
+ "slug": "google-lyria-4-flow-music-hum-melody",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Google Lyria 4 in Flow Music makes songs from a hummed melody",
+ "dek": "Google's new music model, Lyria 4, has been rolling out in the Flow Music app on Android, iPhone and the web since 15 December. You can upload a hummed tune, a guitar riff or a drum pattern as the start of a song, and tracks run from 45 seconds to five minutes.",
+ "details": "Google says Lyria 4 plans a song before it makes it: intro, verses, chorus, bridge and outro. After listening you can change one section, its lyrics or an instrument without making the whole song again, switch the genre or translate the lyrics. Flow Music's new design is built around one continuous chat; Android Headlines reports a free tier with daily credits for roughly two dozen tracks or edits and paid plans from $6 to $48 a month. In the Gemini app, an early preview is open only to Google AI Ultra subscribers, with more plans to follow in the coming months, and every track carries a SynthID audio watermark.",
+ "where": "Flow Music on Android, iPhone and the web, rolling out; Gemini app: Google AI Ultra only for now",
+ "means": "If you have a tune in your head but play no instrument, you can hum it into Flow Music and get a full song around it.",
+ "todo": "Open Flow Music, upload a short recording of your melody and describe the style you want. If one part sounds off, ask it to change just that section.",
+ "apps": [
+  "Flow Music",
+  "Gemini"
+ ],
+ "thumb_words": "LYRIA 4 TURNS HUMMING INTO SONGS",
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/15/lyria-4-music/"
+  },
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/google-lyria-4-ai-music-model-flow-music.html"
+  }
+ ],
+ "item": 299910,
+ "idea": "news",
+ "traction": 18
+}

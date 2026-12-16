@@ -1,0 +1,31 @@
+{
+ "slug": "canva-dream-lab-ai-video-audio-relaunch",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Canva Dream Lab AI adds video and audio generation with 15+ models",
+ "thumb_words": "CANVA DREAM LAB ADDS AI VIDEO",
+ "dek": "Canva relaunched Dream Lab on 15 December: the tool that started as an image generator in 2024 now also makes video clips, music and sound effects, with more than 15 AI models from other companies built in. A take you like opens in the Canva editor in one click.",
+ "details": "Canva names Kling, Seedance and MiniMax for video and ElevenLabs for audio. You can run one idea through several models and compare the results side by side, and ready-made recipes for things like unboxing videos, virtual try-ons and brand mockups come with the prompt, model and settings filled in; you add your product photo or logo. According to Cut.Pro, it's on the Free, Pro and Business plans, while Enterprise, Education and Nonprofit accounts don't get video, audio and recipes for now. Every generation uses your AI quota, which is limited on the free plan; the cost depends on the model, length and quality, a bar shows it before you generate, and which models you see depends on your plan. Canva hasn't published how many videos each plan allows.",
+ "where": "Canva Free, Pro and Business, out now; models and limits depend on the plan",
+ "means": "If you make posts or Reels in Canva, you can now generate a short clip and its sound in the same place where you edit.",
+ "todo": "Open Dream Lab in Canva and check which models your plan shows. Look at the usage bar before each video, because a clip uses more quota than an image.",
+ "apps": [
+  "Canva"
+ ],
+ "item": 301388,
+ "idea": "news",
+ "traction": 23,
+ "sources": [
+  {
+   "name": "explainx.ai",
+   "url": "https://explainx.ai/blog/canva-dream-lab-15-models-video-audio-relaunch-december-2026"
+  },
+  {
+   "name": "Cut.Pro",
+   "url": "https://cut.pro/en/blog/canva-dream-lab-ai-video-2026"
+  }
+ ]
+}

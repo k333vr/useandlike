@@ -1,0 +1,24 @@
+{
+ "slug": "whatsapp-call-screening-unknown-callers-android-beta",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "head": "WhatsApp is testing call screening for unknown callers on Android",
+ "dek": "Some testers of the WhatsApp beta for Android (2.26.49.7) can now choose call screening for unknown numbers: WhatsApp asks the caller why they're calling and shows you a transcript made on your phone before you answer, WABetaInfo reports. It doesn't work for video or group calls and supports six language packs so far.",
+ "quick": true,
+ "rumor": true,
+ "apps": [
+  "WhatsApp"
+ ],
+ "item": 289132,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "WABetaInfo",
+   "url": "https://wabetainfo.com/whatsapp-is-rolling-out-a-call-screening-update-on-android/"
+  }
+ ]
+}

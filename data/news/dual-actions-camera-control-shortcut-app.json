@@ -1,0 +1,28 @@
+{
+ "slug": "dual-actions-camera-control-shortcut-app",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "Dual Actions runs an Apple shortcut from the iPhone Camera Control",
+ "thumb_words": "DUAL ACTIONS: SHORTCUT ON CAMERA BUTTON",
+ "dek": "Dual Actions is a new $1.99 iPhone app that starts a shortcut of your choice when you press Camera Control, for example to play music or turn on the flashlight. It came out on 15 December and was #65 among paid Utilities apps on the US App Store that day.",
+ "details": "Setup takes three steps: type the name of a shortcut you already have in Apple's Shortcuts app, allow camera access, then pick Dual Actions under Settings, Camera, Camera Control. The shortcut itself stays unchanged; if you rename it, you update the name in the app. The maker, JYITECH, says the camera permission is only needed for the Lock Screen entry point and the app doesn't take photos or record video. A locked iPhone asks you to authenticate first, and the shortcut can also be started from Control Center.",
+ "where": "iPhone with Camera Control (iOS 18 or later), $1.99 once",
+ "means": "If you rarely use Camera Control for photos, the button can start one of your own shortcuts instead.",
+ "todo": "Build and test your shortcut in the Shortcuts app first, then enter its exact name in Dual Actions and tap Try It.",
+ "apps": [
+  "Dual Actions",
+  "Shortcuts"
+ ],
+ "item": 302376,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/dual-actions/id6829757012"
+  }
+ ]
+}

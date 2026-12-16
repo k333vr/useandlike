@@ -1,0 +1,25 @@
+{
+ "slug": "apple-music-app-store-ask-search-ios-27-4",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Apple",
+ "rumor": true,
+ "head": "Apple Music and the App Store may get \"Ask\" AI search, beta code shows",
+ "dek": "MacRumors found mentions of unreleased \"Ask Music\" and \"Ask the App Store\" features in the iOS 27.4 beta's code: chat-style search for finding music, making playlists and comparing apps. Apple hasn't announced either one.",
+ "apps": [
+  "Apple Music",
+  "App Store"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/15/apple-music-app-store-conversational-ai-search/"
+  }
+ ],
+ "item": 300331,
+ "idea": "news",
+ "traction": 0
+}

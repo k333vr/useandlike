@@ -1,0 +1,24 @@
+{
+ "slug": "gmail-iphone-meet-tab-1-1-calls-workspace",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Email",
+ "tag": "Quick",
+ "head": "Gmail on iPhone: Workspace users can make 1:1 Meet calls from the Meet tab",
+ "dek": "Google Workspace accounts can now start and answer 1:1 calls in the Meet tab of Gmail's iPhone app, with contact search and a call history; the rollout began on 14 December. Android follows in early 2027 and the web later; personal Google accounts aren't included.",
+ "apps": [
+  "Gmail",
+  "Google Meet"
+ ],
+ "sources": [
+  {
+   "name": "Google Workspace Updates",
+   "url": "https://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html"
+  }
+ ],
+ "item": 300306,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

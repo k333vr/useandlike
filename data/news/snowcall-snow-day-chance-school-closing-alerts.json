@@ -1,0 +1,27 @@
+{
+ "slug": "snowcall-snow-day-chance-school-closing-alerts",
+ "date": "2026-12-15",
+ "added": "2026-12-16",
+ "checked": "2026-12-16",
+ "topic": "Weather",
+ "tag": "New app",
+ "head": "Snowcall app shows your school's snow day chance and closing alerts",
+ "thumb_words": "SNOWCALL: SNOW DAY ODDS FOR SCHOOLS",
+ "dek": "Snowcall is a new free iPhone app that shows the odds of your school closing, going remote or starting late, and sends an alert when the district makes the call. It came out on 12 December and was #74 among free Weather apps on the US App Store on 15 December.",
+ "details": "The chance updates every hour through the night and comes with its reasons: how much snow is coming, how cold it will be at the bus stop and how many nearby districts have already decided. The app watches districts' own websites and public feeds and says alerts usually arrive within a few minutes of a posting. It covers more than 18,000 districts and 100,000 schools in the United States, you can follow up to 25 schools, and a map shows every district's chance. The maker, Katherine Case, says there are no ads, no subscription and no tracking; version 1.1 on 15 December added the chance that a delay turns into a closing and a search by county.",
+ "where": "iPhone (iOS 26 or later), free, United States schools only",
+ "means": "If you have kids in a US school, you can see the night before how likely a snow day is instead of refreshing the district's website.",
+ "todo": "Add your schools and allow notifications. Treat the number as a prediction and go by what your own district announces.",
+ "apps": [
+  "Snowcall"
+ ],
+ "item": 302404,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/snowcall-snow-day-chances/id6846245507"
+  }
+ ]
+}
