@@ -1,0 +1,33 @@
+{
+ "slug": "the-range-wilko-homebase-data-breach-customers",
+ "date": "2026-12-15",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "The Range, Wilko and Homebase data breach: what customers should do",
+ "thumb_words": "THE RANGE, WILKO, HOMEBASE BREACH",
+ "dek": "CDS Superstores, the company behind The Range, Wilko and Homebase in the UK, emailed customers on 15 December about a cybersecurity incident. An unauthorised third party accessed names, email addresses and phone numbers of shoppers at all three.",
+ "details": "For Range customers who placed orders, card expiry dates, the card type and partial card numbers may also have been accessed, AOL reports. CDS says no bank account details, full card numbers or security codes were accessed. It shut down the affected systems, blocked the access and brought in cybersecurity specialists; the websites still work. The same day the Wimbledon Shop warned its customers after a break-in at its reviews provider Yotpo, LBC reports.",
+ "where": "UK; customers of The Range, Wilko and Homebase, emails sent 15 December",
+ "means": "If you've shopped at one of the three, expect scam emails, texts or calls that use your name or mention an order and look real.",
+ "todo": "Change your password if you have an account at The Range, as CDS advises. Don't click links in unexpected messages about orders, and never give a password, card details or a security code to someone who contacts you.",
+ "apps": [
+  "The Range",
+  "Wilko",
+  "Homebase"
+ ],
+ "sources": [
+  {
+   "name": "AOL",
+   "url": "https://www.aol.co.uk/articles/range-homebase-wilko-hit-cybersecurity-142400000.html"
+  },
+  {
+   "name": "LBC",
+   "url": "https://www.lbc.co.uk/article/wimbledon-shop-homebase-wilko-range-cyber-attack-5HjdpXN_2/"
+  }
+ ],
+ "item": 302614,
+ "idea": "news",
+ "traction": 26
+}

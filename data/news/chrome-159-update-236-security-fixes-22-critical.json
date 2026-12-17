@@ -1,0 +1,31 @@
+{
+ "slug": "chrome-159-update-236-security-fixes-22-critical",
+ "date": "2026-12-15",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Security",
+ "tag": "Update",
+ "head": "Chrome security update: 236 fixes, 22 critical, how to update now",
+ "thumb_words": "CHROME: 22 CRITICAL FIXES",
+ "dek": "Google released another Chrome 159 update on 15 December with 236 security fixes, 22 of them rated critical. It's rolling out to Windows, Mac, Linux and Android over the coming days and weeks.",
+ "details": "The fixed versions are 159.0.8154.107 or .108 on Windows and Mac and .107 on Linux and Android. PiunikaWeb counts 196 fixes rated high, 11 medium and 7 low. Several of the critical bugs are in Tint, a part of Chrome's graphics code, and Malwarebytes warns that flaws like these could let a malicious website run code on your computer. It's the second large batch this month: the Chrome 159 release on 8 December had 273 fixes.",
+ "where": "Windows, Mac, Linux and Android, rolling out since 15 December",
+ "means": "If you use Chrome, your version may still have these holes until it updates, and the staged rollout may not have reached you yet.",
+ "todo": "On a computer, open the three-dot menu, go to Help, then About Google Chrome, let it download the update and click Relaunch. On Android, open the Play Store, search for Google Chrome and tap Update.",
+ "apps": [
+  "Google Chrome"
+ ],
+ "sources": [
+  {
+   "name": "Malwarebytes",
+   "url": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical"
+  },
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/16/chrome-159-236-security-fixes/"
+  }
+ ],
+ "item": 304503,
+ "idea": "news",
+ "traction": 29
+}

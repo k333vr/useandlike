@@ -1,0 +1,24 @@
+{
+ "slug": "google-ftc-1-billion-gemini-children-settlement",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Privacy",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Google to pay $1 billion in FTC settlement over Gemini for children",
+ "dek": "The US FTC said on 16 December that Google agreed to pay $1 billion over charges that it turned Gemini and a Gemini chat mode in Search on by default for children under 13 without properly telling parents or getting their consent. Under the proposed order, which a judge still has to approve, Google must give parents a control to turn Gemini on and off and offer a version of Search without the chatbot.",
+ "apps": [
+  "Gemini",
+  "Google"
+ ],
+ "sources": [
+  {
+   "name": "FTC",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+  }
+ ],
+ "item": 307493,
+ "idea": "news",
+ "traction": 0
+}

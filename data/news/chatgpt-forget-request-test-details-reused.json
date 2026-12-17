@@ -1,0 +1,23 @@
+{
+ "slug": "chatgpt-forget-request-test-details-reused",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Privacy",
+ "tag": "Quick",
+ "head": "ChatGPT reused details it agreed to forget in a test",
+ "dek": "Researchers had ChatGPT review visa documents and translate a lease, then asked it to forget the parents' details, the address and the contact details, The Decoder reports. It agreed each time, yet in a new chat it filled 16 of the 24 affected form fields with that information.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/"
+  }
+ ],
+ "item": 305176,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

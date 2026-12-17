@@ -1,0 +1,23 @@
+{
+ "slug": "sign-in-with-claude-beta-launch",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Sign in with Claude launches in beta for more than 20 apps",
+ "dek": "Anthropic has launched Sign in with Claude in beta: you can use your Claude account to log in to apps that plug into Claude, among them Zapier, Airtable, Wix and WordPress.com, The Next Web reports. It's for login only and doesn't give those apps any of your plan's usage; it works on the Free, Pro, Max, Ultra and Team plans.",
+ "apps": [
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps"
+  }
+ ],
+ "item": 307855,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

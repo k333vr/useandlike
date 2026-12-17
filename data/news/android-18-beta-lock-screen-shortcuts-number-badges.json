@@ -1,0 +1,23 @@
+{
+ "slug": "android-18-beta-lock-screen-shortcuts-number-badges",
+ "date": "2026-12-15",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Android",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Android 18 Beta gets lock screen app shortcuts and number badges",
+ "dek": "Two Android 18 Beta 1 features are reaching more testers without an update, 9to5Google reports: you can put any app in the two bottom corners of the lock screen (Wallpaper & style > Lock screen > Shortcuts), and notification badges can show a number instead of a dot (Settings > Notifications > Notification badges). Not every beta phone has them yet.",
+ "apps": [
+  "Android"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/15/android-18-beta-features-rollout/"
+  }
+ ],
+ "item": 303190,
+ "idea": "news",
+ "traction": 0
+}

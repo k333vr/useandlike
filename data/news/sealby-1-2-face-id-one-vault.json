@@ -1,0 +1,23 @@
+{
+ "slug": "sealby-1-2-face-id-one-vault",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Privacy",
+ "tag": "Quick",
+ "head": "Sealby 1.2 photo vault adds Face ID for one vault only",
+ "dek": "Sealby 1.2 for iPhone adds optional Face ID or Touch ID for a single vault of your choice, while the other vaults keep their own PIN, and it now uses the full iPhone Duo screen, its maker Sunset Works says. The app is free with up to 20 items per vault, and Android and Mac versions are planned for January.",
+ "apps": [
+  "Sealby"
+ ],
+ "sources": [
+  {
+   "name": "Sealby press release (MENAFN)",
+   "url": "https://menafn.com/1112125338/Photo-Vault-Sealby-Adds-Face-ID-And-Iphone-Duo-Support-With-Android-And-Mac-Versions-On-The-Way"
+  }
+ ],
+ "item": 308929,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

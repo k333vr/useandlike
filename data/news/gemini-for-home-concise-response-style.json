@@ -1,0 +1,24 @@
+{
+ "slug": "gemini-for-home-concise-response-style",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Smart home",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Gemini for Home gets a setting for shorter answers",
+ "dek": "A new concise response style for Gemini for Home is rolling out: in the Google Home app, open the Gemini for Home voice assistant settings and choose \"Response style and voice\". It applies to every speaker and display in your home, Android Authority reports; larger pictures, sports scores and stock views on smart displays follow over the coming weeks.",
+ "apps": [
+  "Google Home",
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-home-smart-display-dec-update-3747361/"
+  }
+ ],
+ "item": 307875,
+ "idea": "news",
+ "traction": 0
+}

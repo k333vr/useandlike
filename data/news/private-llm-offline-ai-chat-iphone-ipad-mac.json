@@ -1,0 +1,31 @@
+{
+ "slug": "private-llm-offline-ai-chat-iphone-ipad-mac",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Private LLM offline AI chat app for iPhone, iPad and Mac costs $4.99 once",
+ "thumb_words": "PRIVATE LLM: AI CHAT WITH NO INTERNET",
+ "dek": "Private LLM - Offline AI Chat, out since 14 December from Numen Technologies, runs AI models on your own iPhone, iPad or Mac: you download a model once and then chat without an internet connection, an account or ads. It costs $4.99 and was #46 among paid Productivity apps on the US App Store on 16 December.",
+ "details": "You choose from several open models; bigger ones need more memory, and the largest run only on a Mac. It can answer questions about PDFs, text files and images you attach, reads replies aloud in 37 English voices, and has incognito chats that aren't saved. Web search is optional and goes straight from your device. The maker's site says one purchase covers iPhone, iPad and Mac with Family Sharing, and there's no subscription.",
+ "where": "App Store, iPhone XS or later, iPad and Apple silicon Macs (iOS 27, iPadOS 27 or macOS 27), $4.99",
+ "means": "If you'd rather not send your questions to a company's servers, this keeps the AI and your chats on your device for a one-time price.",
+ "todo": "Check that your device runs iOS 27, iPadOS 27 or macOS 27 before buying. Download a model while you're on Wi-Fi; after that it works offline.",
+ "apps": [
+  "Private LLM"
+ ],
+ "item": 309706,
+ "idea": "newcomer",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/private-llm-offline-ai-chat/id6815791955"
+  },
+  {
+   "name": "Private LLM",
+   "url": "https://privatellm.app"
+  }
+ ]
+}

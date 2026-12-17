@@ -1,0 +1,27 @@
+{
+ "slug": "fim-budget-app-without-linking-bank",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Money",
+ "tag": "Quick",
+ "head": "FIM shows where your money goes without linking your bank",
+ "dek": "FIM is a personal finance manager from ZEON Commerce where you add a file from your bank yourself instead of connecting the account; it sorts spending into categories, finds subscriptions and tracks budgets and savings goals. Signing up is free according to its BetaList listing, and a demo household can be tried without an account.",
+ "apps": [
+  "FIM"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/fim"
+  },
+  {
+   "name": "FIM",
+   "url": "https://getfim.com"
+  }
+ ],
+ "item": 304112,
+ "idea": "newcomer",
+ "traction": 0,
+ "quick": true
+}

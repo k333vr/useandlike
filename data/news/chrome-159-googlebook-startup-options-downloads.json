@@ -1,0 +1,24 @@
+{
+ "slug": "chrome-159-googlebook-startup-options-downloads",
+ "date": "2026-12-15",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Browsers",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Chrome 159 for Googlebook adds startup options and a download prompt",
+ "dek": "Chrome 159 is rolling out to Googlebooks through the Play Store, 9to5Google reports: you can choose what Chrome opens with (Settings > On startup), have it ask where to save each download, and toggle vertical tabs with Ctrl + Shift + L. One known bug: right-clicking items in the bookmark bar doesn't work.",
+ "apps": [
+  "Chrome",
+  "Googlebook"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/15/chrome-159-googlebook/"
+  }
+ ],
+ "item": 301111,
+ "idea": "news",
+ "traction": 0
+}

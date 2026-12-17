@@ -1,0 +1,23 @@
+{
+ "slug": "whatsapp-zaps-android-beta-rollout",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "head": "WhatsApp Zaps reach some Android beta testers",
+ "dek": "WhatsApp beta 2.26.49.8 for Android gives a small number of testers Zaps: swipe up in a chat to shoot a photo or a video of up to 12 seconds with filters, WABetaInfo reports. A Zap can be replayed until it expires after 24 hours, screenshots of it are blocked and nothing can be sent from the gallery.",
+ "apps": [
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "WABetaInfo",
+   "url": "https://wabetainfo.com/whatsapp-is-rolling-out-zaps-for-photos-and-videos-on-android/"
+  }
+ ],
+ "item": 308653,
+ "idea": "news",
+ "traction": 15,
+ "quick": true
+}

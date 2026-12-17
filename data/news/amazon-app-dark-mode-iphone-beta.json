@@ -1,0 +1,27 @@
+{
+ "slug": "amazon-app-dark-mode-iphone-beta",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Shopping",
+ "tag": "New feature",
+ "head": "Amazon app dark mode on iPhone: how to turn it on",
+ "dek": "Amazon's iPhone shopping app now has a dark mode, labelled as a beta, that some users started seeing this week, 9to5Mac reports. It's off until you switch it on, and not every account has it yet.",
+ "details": "The setting is under the You tab: tap the gear at the top right, then Appearance, and pick Dark Mode or Use device settings, which follows your iPhone. Amazon's note in the app says the dark look covers most of the shopping experience, so some screens may still be light. 9to5Mac says it's unclear how many accounts have it so far, and its report doesn't cover iPad or Android.",
+ "where": "iPhone, Amazon Shopping app, beta, reaching accounts step by step",
+ "means": "If the bright white Amazon app bothers you at night, you may be able to switch it to dark now; if the option isn't there, your account doesn't have it yet.",
+ "todo": "Update the Amazon app, open the You tab, tap the gear at the top right, then Appearance, and choose Dark Mode or Use device settings. No Appearance entry means it hasn't reached your account.",
+ "apps": [
+  "Amazon"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/16/amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it/"
+  }
+ ],
+ "thumb_words": "AMAZON APP GETS DARK MODE",
+ "item": 306289,
+ "idea": "news",
+ "traction": 21
+}

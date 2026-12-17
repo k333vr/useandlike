@@ -1,0 +1,24 @@
+{
+ "slug": "galaxy-watch-deep-erase-reset-option",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Samsung",
+ "tag": "Quick",
+ "head": "Samsung may add a Deep erase option for resetting a Galaxy Watch",
+ "dek": "Android Authority found a Deep erase option in Samsung's Galaxy Watch Manager app that would overwrite a watch's data during a reset, for example before you sell it, instead of only deleting it. It isn't live, the watch models aren't known and Samsung hasn't announced it.",
+ "apps": [
+  "Galaxy Watch"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/galaxy-watch-deep-erase-3747334/"
+  }
+ ],
+ "item": 307513,
+ "idea": "news",
+ "traction": 0,
+ "quick": true,
+ "rumor": true
+}

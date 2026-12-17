@@ -1,0 +1,23 @@
+{
+ "slug": "plexamp-4-75-carplay-pins-download-limit",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Music",
+ "tag": "Quick",
+ "head": "Plexamp 4.75 adds pins in CarPlay and removes the download limit",
+ "dek": "Plexamp 4.75 for iPhone and iPad lets you pin albums, artists, playlists and stations to the top of the Home tab, where they also show first in CarPlay, 9to5Mac reports. The download limit is gone and there are Home Screen widgets and word-by-word lyrics; the app is free but needs a Plex Media Server, and downloads need Plex Pass.",
+ "apps": [
+  "Plexamp"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/"
+  }
+ ],
+ "item": 308137,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

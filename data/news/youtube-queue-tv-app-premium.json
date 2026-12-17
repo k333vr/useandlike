@@ -1,0 +1,31 @@
+{
+ "slug": "youtube-queue-tv-app-premium",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Streaming",
+ "tag": "New feature",
+ "head": "YouTube queue on TV: Premium members can now line up videos",
+ "thumb_words": "YOUTUBE TV APP GETS A PREMIUM QUEUE",
+ "dek": "YouTube's TV app is getting a queue for Premium members: press and hold the select button on a video to add it, then start any video and the rest follow in your order. It's rolling out now, 9to5Google reports; the phone app already had a queue for Premium.",
+ "details": "In the Watch next list under a playing video, a long press offers Play next or Play last. Scroll down while watching to see the queue or clear it. Android Authority tried it on Google TV and says it works as described. Neither outlet lists the supported TVs or countries, and the queue isn't offered without Premium.",
+ "where": "YouTube app on TVs, YouTube Premium only, rolling out",
+ "means": "If you pay for Premium, you can pick the evening's videos once instead of going back to the home page after each one.",
+ "todo": "On your TV, hold the select button on a video and look for Add to Premium queue. If it isn't there yet, update the YouTube app and check again in a few days.",
+ "apps": [
+  "YouTube"
+ ],
+ "item": 306737,
+ "idea": "news",
+ "traction": 29,
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/16/youtube-brings-video-queues-to-tv-but-only-for-premium-users/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/youtube-premium-perks-queue-tv-app-3747309/"
+  }
+ ]
+}

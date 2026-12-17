@@ -1,0 +1,31 @@
+{
+ "slug": "chatgpt-memory-sensitive-details-37-percent",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Privacy",
+ "tag": "Privacy",
+ "head": "ChatGPT memory saved sensitive details for 37% of users, analysis finds",
+ "thumb_words": "CHATGPT MEMORY KEEPS SENSITIVE DATA",
+ "dek": "A Bloomberg analysis published on 16 December found that ChatGPT's memory had saved sensitive information for 37% of the 581 users it looked at, Let's Data Science reports. OpenAI had said the chatbot would avoid saving such details.",
+ "details": "The saved details included medical diagnoses, sexual orientation, HIV status and political views, according to the report. The data came from more than a million ChatGPT messages collected by Rutgers University over two years ending in February 2026, and Bloomberg's tests found memory is on by default in many countries. OpenAI's help page says sensitive information you share can appear in memory, and that deleting a chat doesn't delete a memory made from it.",
+ "where": "ChatGPT accounts with Memory on; the analysis covers 581 users",
+ "means": "If you've told ChatGPT about your health, your money or your relationships, some of it may sit in its memory and shape later answers, even after you delete the chat.",
+ "todo": "Open Settings, then Personalization, then Memory to see what's saved. Delete single items there or ask ChatGPT to forget them, turn Memory off if you don't want it, and use a Temporary Chat for a conversation you don't want remembered.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/8590148-memory-faq"
+  },
+  {
+   "name": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/bloomberg-analysis-finds-chatgpt-memory-saves-sensitive-data-5af53b17"
+  }
+ ],
+ "item": 308395,
+ "idea": "news",
+ "traction": 55
+}

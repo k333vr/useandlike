@@ -1,0 +1,36 @@
+{
+ "slug": "photoshop-lightroom-turn-off-generative-ai",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Photo",
+ "tag": "New feature",
+ "head": "Turn off generative AI in Adobe Photoshop and Lightroom: new setting",
+ "dek": "Adobe added a switch on 16 December that turns off every generative AI feature in Photoshop and Lightroom at once. It's in Preferences, called \"Enable generative AI features\", and it's on until you untick it.",
+ "details": "You need Photoshop 28.1, Lightroom 10.1 or Lightroom Classic 16.1. With the box unticked, tools such as Generative Fill, Generative Expand and Generative Remove are greyed out in Photoshop and greyed out or hidden in Lightroom, while AI tools that don't generate anything, like Select Subject and Masking, keep working. The switch doesn't remove AI metadata that's already in a file and doesn't touch third-party plugins. Illustrator and InDesign get it in January, Premiere and After Effects in spring, and Adobe says the mobile apps follow, with no date.",
+ "where": "Photoshop (desktop and web), Lightroom (desktop and web) and Lightroom Classic, out now; not in the mobile apps yet",
+ "means": "If you edit photos for a client, a newsroom or a contest that doesn't allow generative AI, you can now make sure you don't use one of those tools by accident.",
+ "todo": "Update to Photoshop 28.1, Lightroom 10.1 or Lightroom Classic 16.1, open Preferences, go to the Generative AI page and untick \"Enable generative AI features\". Tick it again whenever you want the tools back.",
+ "apps": [
+  "Photoshop",
+  "Lightroom"
+ ],
+ "sources": [
+  {
+   "name": "Adobe Blog",
+   "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+  },
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting"
+  }
+ ],
+ "thumb_words": "PHOTOSHOP GETS AN AI OFF SWITCH",
+ "item": 305967,
+ "idea": "news",
+ "traction": 40
+}

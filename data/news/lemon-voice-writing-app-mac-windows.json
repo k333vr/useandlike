@@ -1,0 +1,31 @@
+{
+ "slug": "lemon-voice-writing-app-mac-windows",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Lemon voice dictation app for Mac and Windows writes your messages",
+ "thumb_words": "LEMON WRITES WHAT YOU SAY ALOUD",
+ "dek": "Lemon is a Mac and Windows app that writes for you from speech: hold a key, say what you want in plain words, and it types the finished email or message where your cursor is. It's free to start without a credit card, and Lemon Pro costs $15 a month, according to its BetaList listing of 16 December.",
+ "details": "It works in any app where you can type; the maker names Gmail, Slack, Google Docs, Outlook, WhatsApp, ChatGPT and Claude among others. Holding fn starts it, and holding control gives plain dictation with filler words removed. You can set different writing styles for work chats, personal chats and email. The Mac version needs macOS 13 or later; the maker is Hey Lemon Computing, Inc.",
+ "where": "Mac (macOS 13 or later) and Windows; free to start, Lemon Pro $15 a month",
+ "means": "If typing replies slows you down, you can say the gist and get a written message in the app you're already in.",
+ "todo": "Download it from the maker's site and use the free start first. Check what the free part covers before paying $15 a month.",
+ "apps": [
+  "Lemon"
+ ],
+ "item": 305382,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Lemon",
+   "url": "https://heylemon.ai"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/heylemon"
+  }
+ ]
+}

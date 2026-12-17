@@ -1,0 +1,31 @@
+{
+ "slug": "gemini-notebook-immersive-audio-overviews",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Gemini Notebook Audio Overview gets music and sound effects: Immersive",
+ "dek": "Google announced Immersive Audio Overviews for Gemini Notebook on 16 December: a beta format that turns your sources into audio with music, sound effects and several speakers. It reaches the web and the mobile apps over the coming weeks.",
+ "details": "It sits in the Studio next to the two formats you know, Deep Dive and Brief, which stay. Notebook suggests formats that fit your sources, and a Custom option lets you describe your own; 9to5Google counts up to 10 speakers and more than 80 languages and accents. Google's examples: vocabulary notes as a language lesson, a dense report as a short explainer, class notes as a documentary-style piece. It's for eligible personal, Workspace and Education accounts of people 18 and older; Google names no plan or limit.",
+ "where": "Web and mobile, eligible personal, Workspace and Education accounts (18+), rolling out over the coming weeks",
+ "means": "If you listen to Audio Overviews to study or to get through long documents, you'll soon be able to make them sound more like a produced show, or like a lesson built your way.",
+ "todo": "Nothing to do yet. Over the next weeks, open a notebook, look in the Studio for the Immersive option next to Deep Dive and Brief, and try one of the suggested formats or Custom.",
+ "apps": [
+  "Gemini Notebook"
+ ],
+ "sources": [
+  {
+   "name": "Google blog",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
+  },
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/"
+  }
+ ],
+ "thumb_words": "GEMINI NOTEBOOK AUDIO GETS MUSIC",
+ "item": 295503,
+ "idea": "news",
+ "traction": 0
+}

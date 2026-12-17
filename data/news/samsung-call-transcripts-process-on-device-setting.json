@@ -1,0 +1,23 @@
+{
+ "slug": "samsung-call-transcripts-process-on-device-setting",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Privacy",
+ "tag": "Quick",
+ "head": "Samsung call transcripts can go to Samsung's cloud unless you change a setting",
+ "dek": "Galaxy S and Z phones on One UI 7 or later can record, transcribe and summarize calls, and Engadget notes the data can be processed in Samsung's cloud depending on your settings. To keep it on the phone, open the Phone app's More options > Settings > Record calls > Transcript assist > Summarize transcripts and turn on \"Process data only on the device\".",
+ "apps": [
+  "Samsung"
+ ],
+ "sources": [
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/"
+  }
+ ],
+ "item": 305782,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

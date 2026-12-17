@@ -1,0 +1,27 @@
+{
+ "slug": "hermes-agent-nous-research-iphone-app",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Hermes Agent app for iPhone: Nous Research's AI agent on your phone",
+ "thumb_words": "HERMES AGENT LANDS ON IPHONE",
+ "dek": "Nous Research released an iPhone and iPad app for Hermes Agent, its open source AI agent, on 16 December: you send it a task from your phone and it works while you're away from your desk. It was #32 in Productivity on the US App Store's free chart on 16 December.",
+ "details": "According to the listing, the agent can search the web, write and run code, edit files, make images and use apps you connect, such as Notion, Slack, Asana and Canva, and it notifies you when a task is done or needs your approval. The download is free, and so is connecting to a Hermes you run on your own computer or server. An agent hosted on Hermes Cloud needs a monthly plan (Plus $29.99, Super $149.99, Ultra $299.99) or credit packs from $14.99. There's also live voice, scheduled routines such as a morning briefing, and a Face ID lock.",
+ "where": "iPhone and iPad with iOS 26 or later, App Store; free download, hosted agents from $29.99 a month",
+ "means": "If you want an AI that carries out tasks instead of only answering, this puts one on your phone. Unless you host it yourself, it costs at least $29.99 a month or pay-as-you-go credits.",
+ "todo": "Look at the plan prices in the listing before you sign in. If you already run Hermes Agent on your own machine, connect the app to it over your home Wi-Fi at no extra charge.",
+ "apps": [
+  "Hermes Agent by Nous Research"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/hermes-agent-by-nous-research/id6807440627"
+  }
+ ],
+ "item": 309705,
+ "idea": "newcomer",
+ "traction": 0
+}

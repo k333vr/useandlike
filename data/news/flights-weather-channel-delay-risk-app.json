@@ -1,0 +1,31 @@
+{
+ "slug": "flights-weather-channel-delay-risk-app",
+ "date": "2026-12-15",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "Flights by The Weather Channel: free app shows flight delay risk",
+ "dek": "The Weather Channel released Flights on 15 December, a free iPhone and iPad app that gives each flight you track one delay-risk rating and lists the causes: storms, wind, low visibility, de-icing, a late incoming plane or a busy airport.",
+ "details": "Where's My Plane follows the aircraft flying in for your flight, and Departure Window shows when bad weather around takeoff should improve. The app also shows turbulence along the route, how much time headwinds or tailwinds add or save, and when to leave for the airport based on drive time, security wait and boarding. The first flight needs no account; a free account or a Weather Channel login tracks more flights and syncs them between devices. The listing says the estimates are for planning only and the airline stays the official source for times, gates and delays.",
+ "where": "iPhone and iPad (iOS 16.4 or later), App Store, free",
+ "means": "If you're flying soon, you can see ahead of time whether weather or a late incoming plane is likely to hold up your flight, and why.",
+ "todo": "Add your flight by airline and flight number in the app; no sign-in is needed for the first one. Still check your airline for the official departure time and gate.",
+ "apps": [
+  "Flights by The Weather Channel"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/flights-by-the-weather-channel/id6832674356"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/15/flights-by-the-weather-channel-iphone-ipad/"
+  }
+ ],
+ "thumb_words": "WEATHER CHANNEL'S FLIGHT DELAY APP",
+ "item": 303410,
+ "idea": "newcomer",
+ "traction": 15
+}

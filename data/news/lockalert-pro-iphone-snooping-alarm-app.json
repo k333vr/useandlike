@@ -1,0 +1,27 @@
+{
+ "slug": "lockalert-pro-iphone-snooping-alarm-app",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Security",
+ "tag": "New app",
+ "head": "LockAlert Pro: iPhone alarm app photographs whoever grabs your phone",
+ "dek": "LockAlert Pro is a new $1.99 iPhone app that sounds a loud alarm and takes a photo when someone touches or picks up your phone while you're away from it. It came out on 9 December and was #86 among paid Utilities apps on the US App Store on 16 December.",
+ "details": "You arm it and leave the phone on its screen; the alarm goes off unless you disarm it within three seconds with Face ID, Touch ID or a 4-digit PIN, and it sounds even when the phone is on silent. There are four sounds: dog bark, glass break, police whistle and siren. Photos stay on the phone and aren't uploaded, and since version 1.1 on 16 December the photo is taken two seconds after a touch, with none kept if you disarm it yourself. It only works while the app is open and armed, and the listing calls it a deterrent, not a replacement for your passcode. It's made by Jeff Bardon and needs iOS 18.4 or later.",
+ "where": "iPhone, App Store, $1.99; needs iOS 18.4",
+ "means": "If you leave your phone on a desk, at the gym or charging in a shared room, this makes noise and keeps a photo when someone picks it up, but only while the app stays open.",
+ "todo": "If you try it, keep your passcode and Face ID on as usual, and test the alarm sound at home first so you know how loud it is.",
+ "apps": [
+  "LockAlert Pro"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/lockalert-pro/id6744992098"
+  }
+ ],
+ "thumb_words": "LOCKALERT: ALARM WHEN PHONE IS TOUCHED",
+ "item": 309712,
+ "idea": "newcomer",
+ "traction": 0
+}

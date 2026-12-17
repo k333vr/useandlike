@@ -1,0 +1,23 @@
+{
+ "slug": "classic-outlook-support-until-2035",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Email",
+ "tag": "Quick",
+ "head": "Classic Outlook for Windows gets support until at least 2035",
+ "dek": "Microsoft said on 16 December that classic Outlook for Windows stays supported until at least 2035 instead of 2029, How-To Geek reports from a Microsoft 365 Message Center note. Organizations still aren't forced onto new Outlook, and from January 2027 admins can offer a button that opens new Outlook while classic keeps running.",
+ "apps": [
+  "Outlook"
+ ],
+ "sources": [
+  {
+   "name": "How-To Geek",
+   "url": "https://www.howtogeek.com/microsoft-extends-classic-outlook-support-to-2035/"
+  }
+ ],
+ "item": 305861,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "home-e-homey-pro-iphone-app",
+ "date": "2026-12-10",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Smart home",
+ "tag": "Quick",
+ "head": "Home E: an iPhone app for Homey Pro smart homes",
+ "dek": "Home E shows a Homey Pro smart home room by room on the iPhone, with device cards, light groups and Homey and HomeKit cameras side by side. It costs $0.99, needs a Homey Pro from 2023 or later and isn't made by Homey's maker Athom; it was #47 in Lifestyle on the US App Store's paid chart on 16 December.",
+ "apps": [
+  "Home E Smart Home"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/home-e-smart-home/id6837971601"
+  }
+ ],
+ "item": 309722,
+ "idea": "newcomer",
+ "traction": 0,
+ "quick": true
+}

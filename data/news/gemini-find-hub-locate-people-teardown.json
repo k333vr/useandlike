@@ -1,0 +1,25 @@
+{
+ "slug": "gemini-find-hub-locate-people-teardown",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Google",
+ "tag": "Quick",
+ "head": "Gemini may be able to look up friends' locations through Find Hub",
+ "dek": "Code in Find Hub version 4.0.019-02, examined by Android Authority, points to Gemini fetching the live location of people who share theirs with you. The function is switched off, would likely need Android 16 or newer, and Google hasn't announced it.",
+ "apps": [
+  "Gemini",
+  "Find Hub"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-find-hub-gemini-expand-people-location-apk-teardown-3747208/"
+  }
+ ],
+ "item": 306663,
+ "idea": "news",
+ "traction": 0,
+ "quick": true,
+ "rumor": true
+}

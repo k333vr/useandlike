@@ -1,0 +1,23 @@
+{
+ "slug": "chatgpt-skydive-iphone-mirroring-workaround",
+ "date": "2026-12-15",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "ChatGPT Skydive can operate an iPhone through iPhone Mirroring",
+ "dek": "ChatGPT's Skydive agent runs only in the Mac app, but it can also work the apps of an iPhone that is mirrored to the Mac with Apple's iPhone Mirroring, as an X user showed and 9to5Mac confirmed in its own test. Skydive is rolling out to ChatGPT Pro subscribers outside the EEA, the UK and Switzerland and to Business Premium users.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/"
+  }
+ ],
+ "item": 303032,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

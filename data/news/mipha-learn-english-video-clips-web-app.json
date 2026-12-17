@@ -1,0 +1,31 @@
+{
+ "slug": "mipha-learn-english-video-clips-web-app",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Education",
+ "tag": "New app",
+ "head": "Mipha: learn English from real videos with tap-to-explain subtitles",
+ "thumb_words": "MIPHA: LEARN ENGLISH FROM VIDEOS",
+ "dek": "Mipha is a new web app for learning English from video clips: tap a word in the subtitles to see its meaning in your language, and saved words come back later as quiz questions with the original clip. BetaList featured it on 16 December.",
+ "details": "It runs in a phone or computer browser at mipha.ai with no download, and BetaList says each subtitle is checked by a person and translated into 12 languages. Lookups, replays, slow playback and the core explanations are free without an account, according to BetaList. Pro costs $3.99 a month or $35.88 a year and adds unlimited explanations, practice and spaced review. You study clips from Mipha's own library of talks, interviews, vlogs and film and TV clips; you can't add your own video links, the site says.",
+ "where": "Web (mipha.ai), phone or computer browser; free to start, Pro $3.99 a month",
+ "means": "If you learn English and get lost when people speak fast in videos, you can stop on any word or phrase and see what it means in your own language.",
+ "todo": "Try the free lookups first; you don't need an account or a card. Pay for Pro only if you want the scheduled reviews of your saved words.",
+ "apps": [
+  "Mipha"
+ ],
+ "sources": [
+  {
+   "name": "Mipha",
+   "url": "https://mipha.ai/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/mipha"
+  }
+ ],
+ "item": 307535,
+ "idea": "newcomer",
+ "traction": 0
+}

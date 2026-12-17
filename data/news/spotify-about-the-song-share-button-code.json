@@ -1,0 +1,24 @@
+{
+ "slug": "spotify-about-the-song-share-button-code",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Music",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Spotify may let you share song trivia to WhatsApp and Snapchat",
+ "dek": "Android Authority found an unfinished Share button for the \"About the song\" card in Spotify's Android app (version 9.2.12.1356), with options for WhatsApp, WhatsApp status, Snapchat, SMS and a copied link. It isn't live and Spotify hasn't confirmed it; the card itself is a Premium beta feature in some regions.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-android-about-the-song-sharing-apk-teardown-3747143/"
+  }
+ ],
+ "item": 305149,
+ "rumor": true,
+ "idea": "news",
+ "traction": 0
+}

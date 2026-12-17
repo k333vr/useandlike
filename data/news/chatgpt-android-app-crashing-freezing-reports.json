@@ -1,0 +1,31 @@
+{
+ "slug": "chatgpt-android-app-crashing-freezing-reports",
+ "date": "2026-12-16",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "AI",
+ "tag": "Heads-up",
+ "head": "ChatGPT Android app keeps crashing: freezes and memory errors reported",
+ "thumb_words": "CHATGPT KEEPS CRASHING ON ANDROID",
+ "dek": "Some people using ChatGPT on Android say the app closes or freezes again and again, often right after they send a message or open a long conversation. Reports on OpenAI's community forum and Reddit cover Samsung, Google, Xiaomi, POCO and Motorola phones, and an update from 13 December didn't stop it for some.",
+ "details": "Several crash logs show the app running out of memory: one Galaxy S22 Ultra owner counted 40 crashes, 25 of them memory errors, and a Moto G Stylus owner logged 24 \"not responding\" events in two days. A POCO X7 Pro owner saw the errors in Voice Mode. OpenAI Support confirmed a memory failure in one Xiaomi 14T Pro case and passed other reports on for review, but OpenAI hasn't publicly acknowledged a wider problem, Android Authority reports. Reinstalling the app and starting new chats didn't help several users, and it's unclear how many people are affected.",
+ "where": "ChatGPT app on Android, several phone brands and Android versions; no fix announced",
+ "means": "If ChatGPT keeps closing on your Android phone, the cause is probably the app and not your phone, and there's no confirmed fix yet.",
+ "todo": "Keep the app updated, and use ChatGPT in your phone's browser when the app won't stay open. To report it, post your crash details on OpenAI's community forum, where its support team has been answering.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "item": 304408,
+ "idea": "news",
+ "traction": 63,
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/chatgpt-android-app-crashing-3747027/"
+  },
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/chatgpt-android-persistent-crashes-freezes-memory-errors.html"
+  }
+ ]
+}

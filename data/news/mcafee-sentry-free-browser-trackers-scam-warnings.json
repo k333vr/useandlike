@@ -1,0 +1,27 @@
+{
+ "slug": "mcafee-sentry-free-browser-trackers-scam-warnings",
+ "date": "2026-12-17",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "topic": "Security",
+ "tag": "New app",
+ "head": "McAfee Sentry browser: free, blocks trackers and warns at unsafe checkouts",
+ "thumb_words": "MCAFEE LAUNCHES FREE SENTRY BROWSER",
+ "dek": "McAfee has introduced Sentry, a free web browser that blocks third-party trackers and ads and warns you before a risky download, with the reason why, or when the checkout page of an unfamiliar shop looks unsafe. You don't need a McAfee account to use it, PiunikaWeb reports.",
+ "details": "The ad blocker and an energy saver are on by default, and a Site reputation button near the address bar shows a website's risk level. Sentry can import bookmarks, passwords and settings from other browsers, has vertical tabs and split view, and shows no ads on its start page. PiunikaWeb, which tried it on a computer, found no built-in AI features and doesn't list the systems it runs on. McAfee itself says no browser can promise complete protection or anonymity.",
+ "where": "Free from McAfee, no account needed; the report doesn't name the supported systems",
+ "means": "If you shop on sites you don't know, this browser adds a warning at the checkout and before risky downloads, at no cost.",
+ "todo": "Download it only from McAfee's own website. If you try it, let it import your bookmarks and passwords so you can compare it with the browser you use now.",
+ "apps": [
+  "McAfee Sentry"
+ ],
+ "item": 307574,
+ "idea": "news",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/17/mcafee-announces-free-sentry-browser-blocks-trackers-gives-warnings/"
+  }
+ ]
+}
