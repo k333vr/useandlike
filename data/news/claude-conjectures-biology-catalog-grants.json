@@ -1,0 +1,23 @@
+{
+ "slug": "claude-conjectures-biology-catalog-grants",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Anthropic opens Claude Conjectures, a catalog of AI-found biology ideas",
+ "dek": "Anthropic published Claude Conjectures on 17 December: 270 untested biology findings that Claude agents drew from public genome and protein data, open for anyone to read, SiliconANGLE reports. None is peer-reviewed, and Anthropic offers up to $100 million in grants to academic and nonprofit labs that test them.",
+ "apps": [
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+  }
+ ],
+ "item": 314671,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

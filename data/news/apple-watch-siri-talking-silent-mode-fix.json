@@ -1,0 +1,24 @@
+{
+ "slug": "apple-watch-siri-talking-silent-mode-fix",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Apple",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Apple Watch Siri talks in Silent Mode on watchOS 27: the setting that stops it",
+ "dek": "Since watchOS 27, Siri can speak its answers out loud even with the watch in Silent Mode, 9to5Mac reports. On the watch, go to Settings, Siri, Siri Responses and set Spoken Responses to Control with Silent Mode.",
+ "apps": [
+  "Siri",
+  "Apple Watch"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting/"
+  }
+ ],
+ "item": 321186,
+ "idea": "news",
+ "traction": 34
+}

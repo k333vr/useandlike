@@ -1,0 +1,24 @@
+{
+ "slug": "windows-backup-onedrive-5gb-new-pc",
+ "date": "2026-12-17",
+ "topic": "Windows",
+ "head": "Windows Backup for a new PC needs OneDrive space, and 5 GB fills fast",
+ "dek": "Windows 11 now points you to Windows Backup, which saves to OneDrive, to move files to a new PC, and it offered no local drive in Windows Latest's test on 17 December. The tester's Documents and Videos folders came to about 12 GB against the 5 GB that comes with a Microsoft account; File History in Control Panel still backs up to a USB drive.",
+ "apps": [
+  "Windows 11",
+  "OneDrive"
+ ],
+ "sources": [
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/17/windows-11-now-wants-you-to-move-pcs-with-onedrive-backup-but-its-free-5gb-couldnt-fit-two-of-my-iphone-videos-or-even-my-documents-folder/"
+  }
+ ],
+ "item": 313426,
+ "idea": "news",
+ "traction": 0,
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "tag": "Quick",
+ "quick": true
+}

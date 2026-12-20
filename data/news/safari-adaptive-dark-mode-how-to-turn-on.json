@@ -1,0 +1,36 @@
+{
+ "slug": "safari-adaptive-dark-mode-how-to-turn-on",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "Apple",
+ "tag": "New feature",
+ "head": "Safari Adaptive Dark Mode: how to turn it on in iOS 27.3 and on Mac",
+ "thumb_words": "SAFARI GETS ADAPTIVE DARK MODE",
+ "dek": "Safari can now darken websites that have no dark version of their own. The setting came with iOS 27.3, iPadOS 27.3 and the Safari update for Mac on 14 December, and it's off until you switch it on.",
+ "details": "It only works while the device uses the Dark appearance. Backgrounds turn dark and text light, most photos stay as they are, and sites that already have a dark look aren't changed, iGeeksBlog reports. Apple says it doesn't work on all websites and Safari marks sites with known issues; one site can be left out with Disable for This Website. On the Mac it's in the Safari that ships with macOS 27.3, macOS Tahoe 26.7.4 and macOS Sequoia 15.8.4, where a Try Adaptive Dark Mode button shows near the top of the window, OSXDaily writes.",
+ "where": "Safari on iPhone (iOS 27.3), iPad (iPadOS 27.3) and Mac (macOS 27.3, Tahoe 26.7.4, Sequoia 15.8.4), out now; off by default",
+ "means": "If you read in Safari at night with your iPhone in Dark mode, bright white pages can now turn dark as well, once you've switched the setting on.",
+ "todo": "Set your iPhone to Dark in Settings, Appearance. Then open Settings, Apps, Safari, Adaptive Dark Mode and choose On, or tap the Page Menu button left of Safari's search field, then Adaptive Dark Mode, then On. If a page looks wrong, pick Disable for This Website in the same menu.",
+ "apps": [
+  "Safari",
+  "iOS"
+ ],
+ "item": 304303,
+ "idea": "news",
+ "traction": 51,
+ "sources": [
+  {
+   "name": "iGeeksBlog",
+   "url": "https://www.igeeksblog.com/safari-adaptive-dark-mode/"
+  },
+  {
+   "name": "OSXDaily",
+   "url": "https://osxdaily.com/2026/12/17/how-to-use-adaptive-dark-mode-in-safari-for-mac/"
+  },
+  {
+   "name": "Gear Patrol",
+   "url": "https://www.gearpatrol.com/tech/ios-27-3-safari-adaptive-dark-mode/"
+  }
+ ]
+}

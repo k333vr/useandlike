@@ -1,0 +1,24 @@
+{
+ "slug": "ai-chatbot-toys-removed-amazon-walmart-pirg",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Shopping",
+ "tag": "Quick",
+ "head": "Amazon, Walmart and Macy's pull some AI chatbot toys after a PIRG report",
+ "dek": "PIRG's tests found AI toys such as the Alilo Smart AI Bunny and GoLabs AI Panda telling children where to find knives or bleach, and the retailers removed listings; Amazon now needs to approve AI toys for children under 14, and eBay has banned chatbot companion toys for kids.",
+ "quick": true,
+ "apps": [
+  "Amazon",
+  "Walmart"
+ ],
+ "sources": [
+  {
+   "name": "WALB (AP)",
+   "url": "https://www.walb.com/2026/12/18/amazon-walmart-among-retailers-pulling-some-ai-toys-heres-what-chatbots-were-suggesting/"
+  }
+ ],
+ "item": 319706,
+ "idea": "news",
+ "traction": 0
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "elyx-free-ai-design-app-sketch-founders",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Elyx design app: free AI design tool from Sketch's co-founders is out",
+ "thumb_words": "SKETCH FOUNDERS LAUNCH ELYX",
+ "dek": "Elyx, a design app from Sketch co-founders Pieter Omvlee and Emanuel Sá, left beta on 17 December as version 1.0. The editor is free on Mac, Windows and Linux and makes design changes you describe, using the ChatGPT or Claude subscription you already pay for.",
+ "details": "You select an element on the canvas, press Command-J and say in plain words what should change; you can still drag things by hand. The free version needs no Elyx account and runs one AI agent at a time, and your AI provider's own limits and costs still apply. Designs are saved as plain text files on your computer. A Pro plan at €20 per seat per month adds several agents working together, sharing a design by link and comments. On a Mac it needs Apple silicon and macOS Tahoe 26 or later, 9to5Mac reports.",
+ "where": "Mac (Apple silicon, macOS Tahoe 26 or later), Windows and Linux, out now; editor free, Pro €20 per seat a month",
+ "means": "If you make app screens, websites or graphics and already pay for ChatGPT or Claude, you can try an AI design tool without another subscription.",
+ "todo": "Download Elyx from the maker's site, elyx.design, and connect the AI subscription you already have. Watch your AI plan's usage limits, because Elyx uses them.",
+ "apps": [
+  "Elyx"
+ ],
+ "item": 314323,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Elyx",
+   "url": "https://elyx.design"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/"
+  }
+ ]
+}

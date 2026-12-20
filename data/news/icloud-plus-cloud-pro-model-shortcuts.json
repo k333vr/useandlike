@@ -1,0 +1,25 @@
+{
+ "slug": "icloud-plus-cloud-pro-model-shortcuts",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "Apple",
+ "tag": "Quick",
+ "quick": true,
+ "head": "iCloud+ 200GB and bigger plans unlock the Cloud Pro model in Shortcuts",
+ "dek": "With iOS 27.3, the Use Model action in Apple's Shortcuts app offers a Cloud Pro option that needs an iCloud+ plan of 200GB or more, 9to5Mac reports. The same plans raise the daily limits for server-based AI such as complex Siri AI requests and Image Playground; the $0.99 plan gets neither.",
+ "apps": [
+  "iCloud",
+  "Shortcuts",
+  "iOS"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits/"
+  }
+ ],
+ "item": 315263,
+ "idea": "news",
+ "traction": 0
+}

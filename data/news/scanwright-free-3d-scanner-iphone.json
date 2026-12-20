@@ -1,0 +1,27 @@
+{
+ "slug": "scanwright-free-3d-scanner-iphone",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "Scanwright: free 3D scanner app for iPhone, ready for 3D printing",
+ "thumb_words": "SCANWRIGHT: 3D SCANS ON YOUR IPHONE",
+ "dek": "Scanwright turns an iPhone or iPad into a 3D scanner and saves models in formats like STL and 3MF for 3D printing. It came out on 29 November, was #27 among paid Graphics & Design apps on the US App Store on 18 December, and its listing now says it's free again.",
+ "details": "You can walk around an object, turn it on a stand, or scan bigger things like furniture with LiDAR; scanning needs an iPhone or iPad with a LiDAR Scanner (iPhone 12 Pro or later Pro models). A print tool removes the floor, fills holes, cuts a flat base and checks the model is watertight. Importing, measuring and exporting work on any supported device. The developer, Asim Atasert, says everything runs on the device with no account, ads or tracking.",
+ "where": "iPhone and iPad (iOS 18 or later), free on the App Store; scanning needs LiDAR",
+ "means": "If you have a Pro iPhone and a 3D printer, you can scan a small object and send it to your slicer without a subscription.",
+ "todo": "Get Scanwright from the App Store and check that your iPhone or iPad has LiDAR before you try scanning. It has no ratings yet.",
+ "apps": [
+  "Scanwright"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/scanwright-3d-scanner/id6832110491"
+  }
+ ],
+ "item": 324741,
+ "idea": "newcomer",
+ "traction": 0
+}

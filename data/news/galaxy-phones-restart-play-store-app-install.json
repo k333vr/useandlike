@@ -1,0 +1,28 @@
+{
+ "slug": "galaxy-phones-restart-play-store-app-install",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "Android",
+ "tag": "Heads-up",
+ "head": "Samsung phone restarts when installing apps from Play Store: what helps",
+ "thumb_words": "GALAXY PHONES RESTART ON APP INSTALLS",
+ "dek": "Some Galaxy owners say their phone crashes and reboots the moment an app from Google Play starts to install, Android Authority reports. Most reports are about older and mid-range models on the November security patch.",
+ "details": "The download itself runs normally, and the crash also hits app updates. The models named are the Galaxy S21 FE, the Galaxy A73 5G and the XCover6 Pro, in reports on Reddit and Samsung's community forum over about two weeks; a Galaxy S23 FE the site tried had no problem. Whether the November update is the cause isn't confirmed, and Samsung and Google hadn't answered Android Authority when it published on 17 December. Clearing the Play Store's cache and data helped some owners and not others.",
+ "where": "Some Galaxy phones (reports name the S21 FE, A73 5G and XCover6 Pro) on the November security patch; no fix announced",
+ "means": "If your Galaxy restarts when you install or update an app, it's likely this bug and not a fault in your phone or in the app.",
+ "todo": "Install the app from Samsung's Galaxy Store, which owners say works. You can also clear the Play Store's cache and data, which helped some people. Then watch for a software update from Samsung.",
+ "apps": [
+  "Samsung Galaxy",
+  "Google Play"
+ ],
+ "item": 314166,
+ "idea": "news",
+ "traction": 46,
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-galaxy-app-install-crash-3747709/"
+  }
+ ]
+}

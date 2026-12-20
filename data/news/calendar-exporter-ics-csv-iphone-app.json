@@ -1,0 +1,23 @@
+{
+ "slug": "calendar-exporter-ics-csv-iphone-app",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Productivity",
+ "tag": "Quick",
+ "head": "Calendar Exporter saves iPhone calendars as ICS or CSV files",
+ "dek": "Calendar Exporter ($2) exports one or more calendars for a date range you pick into an ICS file for another calendar app or a CSV spreadsheet, without changing them; it has no account, ads or tracking. It was #67 in paid Productivity apps on the US App Store on 18 December.",
+ "quick": true,
+ "apps": [
+  "Calendar Exporter"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/calendar-exporter/id6822061458"
+  }
+ ],
+ "item": 324724,
+ "idea": "newcomer",
+ "traction": 0
+}

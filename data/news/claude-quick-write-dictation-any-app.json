@@ -1,0 +1,41 @@
+{
+ "slug": "claude-quick-write-dictation-any-app",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Claude quick write: dictation in any app on Mac, Windows and Linux",
+ "thumb_words": "CLAUDE NOW TYPES WHAT YOU SAY",
+ "dek": "Claude's desktop app has a new quick write beta: hold a key, speak, and your words are typed at the cursor in almost any app on your computer. It's on the Free, Pro, Max and Ultra plans since 17 December.",
+ "details": "Hold Right Command on a Mac, or Right Ctrl on Windows and Linux, to dictate; by default Claude cleans up the text, including when you correct yourself mid-sentence, and you can switch that off. Holding Right Command and Right Option (Right Ctrl and Right Shift on Windows and Linux) lets you ask Claude to write or shorten text instead. Anthropic says quick write takes no screenshots, doesn't store audio and isn't used to train its models unless a request is flagged for safety review. It doesn't type into terminals, password managers or password fields; Team and Enterprise accounts don't have the beta.",
+ "where": "Claude desktop app 19.28495.0 or later: macOS 14 or later, Windows, Linux (X11); Free, Pro, Max and Ultra plans",
+ "means": "If you type a lot of emails or messages on a computer, you can now speak them into any app with Claude instead of copying text over from a chat.",
+ "todo": "Update the Claude desktop app, then go to Settings > Desktop app and turn on \"Dictate anywhere\" under Quick write. On a Mac, allow Accessibility and Microphone access when asked.",
+ "apps": [
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "Anthropic (Claude changelog)",
+   "url": "https://claude.com/changelog/dictate-with-quick-write"
+  },
+  {
+   "name": "Claude Help Center",
+   "url": "https://support.claude.com/en/articles/18981055"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/"
+  }
+ ],
+ "item": 314791,
+ "idea": "news",
+ "traction": 52,
+ "items": [
+  314791,
+  314791,
+  326770,
+  317988
+ ]
+}

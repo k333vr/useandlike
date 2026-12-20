@@ -1,0 +1,25 @@
+{
+ "slug": "galaxy-store-unverified-developer-warnings",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Samsung",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "Galaxy Store may warn when an app's developer isn't verified",
+ "dek": "Galaxy Store 4.6.14.5 contains new messages saying an app can't be installed, or can't be updated, because its developer isn't verified by Android, Android Authority reports; they haven't been seen in use yet. Google's developer checks start rolling out worldwide in January 2027.",
+ "apps": [
+  "Galaxy Store",
+  "Samsung"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-galaxy-store-unverified-developer-messages-3748487/"
+  }
+ ],
+ "item": 323348,
+ "idea": "news",
+ "traction": 15
+}

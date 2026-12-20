@@ -1,0 +1,28 @@
+{
+ "slug": "gemini-google-messages-connector-android",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Gemini Google Messages connector: how to let Gemini read your texts",
+ "thumb_words": "GEMINI CAN NOW READ YOUR TEXTS",
+ "dek": "Google is rolling out a Google Messages connector in the Gemini app on Android, so Gemini can pull details from your texts and catch you up on chats. You switch it on yourself under Connectors in the Gemini app.",
+ "details": "Until now, Gemini's Messages tool could only write and send a text or picture for you. With the connector, your RCS and SMS history becomes a source for answers, the way Gmail, Calendar and Keep already are, for example plans you made with friends. Google says your message history stays private to you in Private AI Compute and Gemini only looks at messages that fit your request. In 9to5Google's test, the connection took a while to go live while messages synced in the background.",
+ "where": "Android, Gemini app with Google Messages; rolling out now",
+ "means": "If you use Google Messages and Gemini, you can ask Gemini about things people texted you instead of scrolling back. It also means Gemini gets access to your text history once you connect it.",
+ "todo": "In the Gemini app, open the side panel, tap More, then Connectors, then Installed, and tap Messages. Tap Continue on the Google Messages card. Stay on Wi-Fi and charging so the first sync finishes sooner. If you'd rather keep texts out of Gemini, leave it off.",
+ "apps": [
+  "Gemini",
+  "Google Messages"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/"
+  }
+ ],
+ "item": 324954,
+ "idea": "news",
+ "traction": 58
+}

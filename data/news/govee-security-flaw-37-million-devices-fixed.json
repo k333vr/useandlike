@@ -1,0 +1,32 @@
+{
+ "slug": "govee-security-flaw-37-million-devices-fixed",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Govee security flaw exposed 37 million smart home devices; most now fixed",
+ "thumb_words": "GOVEE FLAW HIT 37 MILLION DEVICES",
+ "dek": "A researcher found that one shared key in the Govee Home app let him sign in as any Govee user and control their lights, plugs, heaters and kettles. Govee has fixed the main problems and says it found no sign that anyone misused them.",
+ "details": "Sammy Azdoufal reported the flaws in October; he says about 37.6 million devices and 14.7 million account email addresses were reachable, plus home locations for about 399,000 accounts. Govee was told on 3 October, rolled out the main fix on 5 November and says the remaining work runs until the end of the first quarter. In some of his tests an empty Smart Kettle Pro stayed switched on for more than 90 seconds, which Govee couldn't reproduce.",
+ "where": "All Govee Home users; fixed on Govee's servers, made public on 17 December",
+ "means": "If you use Govee lights or appliances, a stranger could have controlled them until the fix, so it's worth checking what's linked to your account.",
+ "todo": "Update the Govee Home app. In each device's sharing settings, remove accounts you don't know, delete scenes and automations you didn't make, and unlink voice assistants you don't use. Don't leave a Smart Kettle Pro empty, plugged in and online while you're away.",
+ "apps": [
+  "Govee Home"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/18/govee-security-flaws/"
+  },
+  {
+   "name": "Techaeris",
+   "url": "https://techaeris.com/2026/12/18/govee-security-flaw/"
+  }
+ ],
+ "item": 320637,
+ "items": [323931],
+ "idea": "news",
+ "traction": 23
+}

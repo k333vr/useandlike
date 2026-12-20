@@ -1,0 +1,27 @@
+{
+ "slug": "ulpaso-ai-song-maker-edit-tracks",
+ "date": "2026-12-19",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "ulpaso makes songs with AI that you can edit track by track",
+ "dek": "ulpaso, a new web app from solo maker Minkyu Lee, writes a song from lyrics or a style, then lets you mute parts, add a piano line or have an eight-voice choir sing your words. An 8-second clip works without signing up; full songs use credits, and downloads need Pro.",
+ "apps": [
+  "ulpaso"
+ ],
+ "sources": [
+  {
+   "name": "ulpaso",
+   "url": "https://ulpaso.app/"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/ulpaso-2"
+  }
+ ],
+ "item": 319300,
+ "idea": "newcomer",
+ "traction": 0,
+ "quick": true
+}

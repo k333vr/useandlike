@@ -1,0 +1,35 @@
+{
+ "slug": "instinct-ai-app-iphone-personal-assistant",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Instinct AI app for iPhone: an assistant you message to get tasks done",
+ "thumb_words": "INSTINCT AI GETS AN IPHONE APP",
+ "dek": "Instinct, the AI assistant that does tasks for you by text, has a free iPhone app out since 16 December. It was #47 among free Productivity apps on the US App Store on 17 December.",
+ "details": "You send it text, photos, files or voice notes, or share things from other apps, and it can order groceries, book a train or send flowers, checking with you before purchases and other sensitive steps. It can keep your calendar, follow-ups and reminders that go off when you arrive at or leave a place, and you can optionally link Gmail and Google Calendar. A Vault behind Face ID or Touch ID keeps logins and cards so it can fill in forms you approve, and you can answer its requests inside iMessage. The maker is Spear Street Technology; the app came days after Meta's block on Instinct in WhatsApp started on 14 December in most countries.",
+ "where": "Free on the iPhone App Store (iOS 17 or later); Instinct's site also names Android, Signal, Telegram and RCS",
+ "means": "If you lost Instinct in WhatsApp, the iPhone app is another way to message it; it can act for you, so the permissions you give it matter.",
+ "todo": "Search Instinct: Personal Assistant in the App Store. Every permission is optional and can be changed in its Settings, where you can also delete your data or account.",
+ "apps": [
+  "Instinct"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/instinct-personal-assistant/id6759595676"
+  },
+  {
+   "name": "Instinct",
+   "url": "https://instinct.com"
+  },
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+  }
+ ],
+ "item": 317304,
+ "idea": "newcomer",
+ "traction": 15
+}

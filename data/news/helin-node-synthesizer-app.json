@@ -1,0 +1,23 @@
+{
+ "slug": "helin-node-synthesizer-app",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Music",
+ "tag": "Quick",
+ "head": "Helin synthesizer app lets you build sounds by wiring nodes",
+ "dek": "Helin, a $19.99 synthesizer by Tanel Teemusk for iPhone, iPad and Apple silicon Macs, has you connect notes, sound sources, filters and effects with on-screen cables and plays with a MIDI keyboard or as an AUv3 instrument. It was #64 in Music on the US App Store's paid chart on 18 December, ten days after release.",
+ "apps": [
+  "Helin"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/helin/id6829395587"
+  }
+ ],
+ "item": 324755,
+ "idea": "newcomer",
+ "traction": 0,
+ "quick": true
+}

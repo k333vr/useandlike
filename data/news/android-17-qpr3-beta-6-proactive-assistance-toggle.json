@@ -1,0 +1,29 @@
+{
+ "slug": "android-17-qpr3-beta-6-proactive-assistance-toggle",
+ "date": "2026-12-16",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Android 17 QPR3 Beta 6 adds a switch for Gemini's suggestions",
+ "dek": "The beta, out for Pixel 6 to Pixel 11 phones since 16 December, has a new Proactive Assistance switch in Settings that turns off Gemini's suggestions based on what's on your screen, Android Police reports. It's on by default and can be pinned to Quick Settings; the stable version is expected in early 2027.",
+ "apps": [
+  "Android",
+  "Gemini",
+  "Pixel"
+ ],
+ "sources": [
+  {
+   "name": "Android Police",
+   "url": "https://www.androidpolice.com/android-17-qpr3-beta-6-update-adds-one-tap-kill-switch-to-block-gemini/"
+  },
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/android-17-qpr3-beta-6-lets-you-disable-gemini-suggestions.html"
+  }
+ ],
+ "item": 311635,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

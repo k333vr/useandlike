@@ -1,0 +1,27 @@
+{
+ "slug": "sleep-cat-sleep-score-cat-photo-app",
+ "date": "2026-12-17",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "Sleep Cat app scores your sleep and shows a cat photo that matches",
+ "thumb_words": "SLEEP CAT RATES YOUR NIGHT IN CATS",
+ "dek": "Sleep Cat is a $2.99 iPhone and Apple Watch app that scores last night's sleep from 0 to 100 and picks a real cat photo that looks the way you slept. It came out on 11 December and was #25 among paid Health & Fitness apps on the US App Store on 17 December.",
+ "details": "The score weighs how long you slept against your target, sleep debt over the last 10 nights, how often you woke, and how regular your bedtime is. It reads sleep from Apple Health, so it works with an Apple Watch or another watch, ring or band that syncs there; without one, the iPhone estimates sleep from a schedule, less exactly. The app holds more than 800 cat photos and has widgets and Watch complications. The maker, Douglas Christopher Pendleton, says there is no account, no ads and no server, and that it is not a medical device.",
+ "where": "iPhone and iPad (iOS 18 or later) and Apple Watch, $2.99 on the App Store",
+ "means": "If sleep numbers bore you, this turns the same data into one score and a cat you can read at a glance.",
+ "todo": "Search Sleep Cat in the App Store and allow it to read sleep data from Apple Health. Fitbit users need a separate sync app first, the listing says.",
+ "apps": [
+  "Sleep Cat"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/sleep-cat/id6836384040"
+  }
+ ],
+ "item": 317323,
+ "idea": "newcomer",
+ "traction": 0,
+ "added": "2026-12-18",
+ "checked": "2026-12-18"
+}

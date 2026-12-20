@@ -1,0 +1,32 @@
+{
+ "slug": "galaxy-s27-ai-agent-live-updates-20-apps",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "Android",
+ "tag": "Leak",
+ "head": "Galaxy S27 may give 20 AI agent apps their own Live Updates look",
+ "thumb_words": "GALAXY S27: AI AGENTS IN STATUS BAR?",
+ "dek": "Code in One UI 9.5 Beta 3 lists 20 apps that Samsung treats as AI agents, among them Gemini, ChatGPT, Claude, Copilot and Perplexity, and gives their Live Updates a different look in a new status bar, Android Authority found. Samsung hasn't announced it, and unfinished code may never ship.",
+ "details": "Beta 2 had seven entries; Beta 3 drops the Google app and two Samsung test apps, puts Gemini in, and adds Meta AI, Grok, DeepSeek, Kimi, Qwen, Doubao, Manus and Genspark, among others. In Android Authority's test on a Galaxy S26 Ultra with the status bar forced on, listed agents showed a bare icon while other apps sat on a blue tile; only the Google app and Bixby have their own animation so far. The new status bar is off on current phones and looks aimed at the Galaxy S27 with Samsung's next Galaxy AI version. Samsung can change the list from its servers, so the count may differ at launch.",
+ "where": "Spotted in One UI 9.5 Beta 3 code; switched off on current Galaxy phones, expected with the Galaxy S27",
+ "means": "If you let an AI app work on a task in the background, a Galaxy S27 may show its progress at the top of the screen in a way that sets it apart from other apps.",
+ "todo": "Nothing to do yet. It's unfinished code, and Samsung hasn't said which apps or phones get it.",
+ "apps": [
+  "Samsung Galaxy",
+  "One UI",
+  "Gemini",
+  "ChatGPT",
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/one-ui-9-5-beta-3-ai-agent-live-updates-apk-teardown-3695857/"
+  }
+ ],
+ "item": 313212,
+ "idea": "news",
+ "traction": 0,
+ "rumor": true
+}

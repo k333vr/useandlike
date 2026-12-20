@@ -1,0 +1,23 @@
+{
+ "slug": "youtube-music-save-song-multiple-playlists",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "Music",
+ "tag": "Quick",
+ "head": "YouTube Music lets you save a song to several playlists at once",
+ "dek": "On Android, YouTube Music's \"Save to playlist\" sheet now lets you tick more than one playlist and shows which ones already hold the song, Android Authority reports. It's being switched on from Google's side, so not every phone has it yet.",
+ "apps": [
+  "YouTube Music"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/youtube-music-save-to-multiple-playlists-3747596/"
+  }
+ ],
+ "item": 312258,
+ "idea": "news",
+ "traction": 21,
+ "quick": true
+}

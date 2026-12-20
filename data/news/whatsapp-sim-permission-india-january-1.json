@@ -1,0 +1,33 @@
+{
+ "slug": "whatsapp-sim-permission-india-january-1",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Messaging",
+ "tag": "Heads-up",
+ "head": "WhatsApp SIM binding in India: new SIM permission before 1 January",
+ "thumb_words": "WHATSAPP SIM CHECK STARTS IN INDIA",
+ "dek": "WhatsApp has started rolling out SIM binding checks in India: a new SIM permission setting warns that you may lose access if you remove or swap the SIM linked to your number. From 1 January 2027 new accounts must be tied to the phone's SIM, and existing accounts get automatic checks.",
+ "details": "On 12 December India's telecoms ministry said that from 1 January 2027 messaging apps such as WhatsApp, Telegram and Signal may only create new accounts with SIM binding, two days after it had told companies the rule was no longer mandatory. Accounts active on 31 December 2026 will be checked automatically. A government official told Reuters that existing users who still don't comply after several prompts will eventually be logged out; no cutoff date has been set. Digit reports that WhatsApp will send reminders and offer help first, and that people with dual-SIM phones, no SIM or a different SIM may get notifications with next steps.",
+ "where": "India, WhatsApp on phones; rolling out now, rules start 1 January 2027",
+ "means": "If your WhatsApp number's SIM is in the phone you use, most likely nothing changes. If you keep that SIM in another phone, use a different SIM, or use WhatsApp on a phone without one, you may get prompts and could lose access later.",
+ "todo": "When WhatsApp asks, allow the SIM check permission. Keep the SIM of your WhatsApp number in the phone where you use WhatsApp, and read any notification WhatsApp sends about it.",
+ "apps": [
+  "WhatsApp",
+  "Telegram",
+  "Signal"
+ ],
+ "sources": [
+  {
+   "name": "Digit",
+   "url": "https://www.digit.in/news/apps/whatsapp-rolls-out-sim-binding-checks-in-india-ahead-of-january-1-deadline-what-users-should-know.html"
+  },
+  {
+   "name": "Khaleej Times (Reuters)",
+   "url": "https://www.khaleejtimes.com/world/asia/india-sim-binding-new-users-whatsapp-messaging-apps"
+  }
+ ],
+ "item": 314213,
+ "idea": "news",
+ "traction": 40
+}

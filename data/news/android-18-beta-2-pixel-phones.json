@@ -1,0 +1,23 @@
+{
+ "slug": "android-18-beta-2-pixel-phones",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Android",
+ "head": "Android 18 Beta 2 rolls out to Pixel phones with fixes",
+ "dek": "Google's second Android 18 beta reaches the Pixel 7 and newer, the Pixel Tablet and Fold phones about two weeks after the first, with a Proactive Assistance quick settings tile and fixes for Microsoft Teams setup and a Pixel Launcher crash, 9to5Google reports. Leaving the beta? Restart once before installing the downgrade: some phones show a corrupted screen after it.",
+ "apps": [
+  "Android"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/"
+  }
+ ],
+ "item": 315930,
+ "idea": "news",
+ "traction": 0
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "google-discover-not-working-third-party-launchers",
+ "date": "2026-12-17",
+ "topic": "Android",
+ "tag": "Heads-up",
+ "head": "Google Discover not working on Nova, Lawnchair and Smart Launcher",
+ "thumb_words": "GOOGLE DISCOVER GONE FROM LAUNCHERS",
+ "dek": "The Google Discover feed has stopped loading on several third-party Android launchers after a recent Google app update, Android Authority reported on 17 December. The makers of Lawnchair and Smart Launcher confirmed it on X, and users of Nova and Hyperion report the same.",
+ "details": "These launchers reached the feed through unofficial bridge apps, because Google doesn't officially open Discover to them. The report ties the break to Google app versions after 17.82. Lawnchair's developer calls the change intentional and warns it may stay this way; Google hadn't answered Android Authority's question when the report came out. Some users say leaving the Google app beta or uninstalling its latest update brought the feed back, others say it didn't.",
+ "where": "Android phones with a third-party launcher (Lawnchair, Smart Launcher, Nova, Hyperion) and a recent Google app update",
+ "means": "If you swipe to Discover from a launcher that isn't your phone's own, that page may now stay empty, and no fix is promised.",
+ "todo": "Tap the G logo on the Google Search widget, or open the Google app, to read Discover there. Smart Launcher points its users to its own Your Feed page instead.",
+ "apps": [
+  "Google Discover",
+  "Nova Launcher",
+  "Lawnchair",
+  "Smart Launcher"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-discover-third-party-launchers-3747198/"
+  }
+ ],
+ "item": 312177,
+ "idea": "news",
+ "traction": 26,
+ "added": "2026-12-18",
+ "checked": "2026-12-18"
+}

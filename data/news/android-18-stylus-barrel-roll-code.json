@@ -1,0 +1,24 @@
+{
+ "slug": "android-18-stylus-barrel-roll-code",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Android 18 may support stylus barrel roll for tablets",
+ "dek": "Code in Android 18 Beta 2 points to a way for apps to read how you twist a stylus, so a brush or pen tip can turn with it, Android Authority found. It doesn't work yet and Google hasn't announced it.",
+ "quick": true,
+ "rumor": true,
+ "apps": [
+  "Android 18"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/android-18-stylus-barrel-roll-3747577/"
+  }
+ ],
+ "item": 319513,
+ "idea": "news",
+ "traction": 0
+}

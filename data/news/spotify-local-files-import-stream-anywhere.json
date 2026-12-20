@@ -1,0 +1,35 @@
+{
+ "slug": "spotify-local-files-import-stream-anywhere",
+ "date": "2026-12-17",
+ "topic": "Music",
+ "tag": "New feature",
+ "head": "Spotify Local Files: upload your own music and stream it on any device",
+ "thumb_words": "SPOTIFY STREAMS YOUR OWN FILES",
+ "dek": "Spotify now lets you import your own audio and play it on your other devices: free accounts get 10 hours, Premium 100 hours. It's rolling out on mobile and desktop to listeners aged 18 and over in select markets, Spotify said on 17 December.",
+ "details": "Imported tracks are private by default and sit in Your Library under Local Files. You can share a music track with up to 10 friends and take that access away at any time. Spotify says the feature is for personal listening, not for releasing music: imports earn no royalties and don't show up in search, recommendations or charts. Files you added the old way stay on the device they were added on and don't count toward the limit.",
+ "where": "Mobile and desktop apps, free and Premium, age 18+, select markets (Spotify doesn't name them), rolling out now",
+ "means": "If you have songs, recordings or voice notes that aren't on Spotify, you can keep them next to your playlists and hear them on your phone, laptop or TV.",
+ "todo": "Update Spotify, tap Create, choose Import to Your Library and pick the audio. It then appears in Your Library under Local Files. If you don't see the option yet, the rollout hasn't reached your account.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Spotify",
+   "url": "https://newsroom.spotify.com/2026-12-17/local-files-import-your-audio/"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/"
+  }
+ ],
+ "item": 313929,
+ "items": [
+  318224,
+  326435
+ ],
+ "idea": "news",
+ "traction": 42,
+ "added": "2026-12-18",
+ "checked": "2026-12-18"
+}

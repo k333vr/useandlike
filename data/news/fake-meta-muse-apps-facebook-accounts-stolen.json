@@ -1,0 +1,28 @@
+{
+ "slug": "fake-meta-muse-apps-facebook-accounts-stolen",
+ "date": "2026-12-19",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Fake Meta Muse apps on the App Store stole Facebook accounts, even with 2FA",
+ "thumb_words": "FAKE MUSE APPS STOLE FACEBOOK LOGINS",
+ "dek": "Five iPhone apps posing as Meta's Muse AI agent showed a Facebook login inside the app and passed the signed-in session to the people behind them, so two-factor codes didn't help. Apple has removed all five, The Hacker News reports.",
+ "details": "The apps were Muse Agent - Advertisers, Agen AI – Profit Tracker, Business Manager Pilot AI, Muse: AI Agent - AI Assistant and Muse Ai Prompt Helper: Agent, none of them from Meta. Security researcher Hussein Saleh found that they looked like harmless AI tools during Apple's review and were switched to the fake login later from a server. With the stolen session, attackers could reach Pages, ad accounts and linked Instagram and WhatsApp accounts. The report gives no download numbers.",
+ "where": "iPhone App Store; all five apps removed",
+ "means": "If you signed in to Facebook inside one of these apps, someone else may still be logged in to your account, and a new password alone may not shut them out.",
+ "todo": "Delete any of the five apps. On a device you trust, sign out of all other Facebook sessions, then change your password. Get Muse only from Meta's own listing.",
+ "apps": [
+  "Facebook",
+  "Muse"
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+  }
+ ],
+ "item": 326142,
+ "idea": "news",
+ "traction": 21
+}

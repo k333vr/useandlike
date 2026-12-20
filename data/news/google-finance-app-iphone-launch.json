@@ -1,0 +1,35 @@
+{
+ "slug": "google-finance-app-iphone-launch",
+ "date": "2026-12-17",
+ "topic": "Money",
+ "tag": "New app",
+ "head": "Google Finance app for iPhone: download it now, with AI answers",
+ "thumb_words": "GOOGLE FINANCE LANDS ON IPHONE",
+ "dek": "Google released a Google Finance app for iPhone and iPad on 17 December, worldwide and at no cost. It shows market data and news, your watchlists and portfolios, and answers money questions with AI.",
+ "details": "Portfolios sync between the app and the Google Finance website, and the app shows how your holdings are spread, where they are concentrated and how they moved that day. Charts mark key moments that explain why a stock moved. AI answers come with links to pages on the web. The Android app came out in June; the iPhone version needs iOS 26 or later.",
+ "where": "iPhone and iPad (iOS 26 or later), App Store worldwide per Google, free; Android since June",
+ "means": "If you follow stocks on Google Finance in a browser, you can now keep the same watchlists and portfolios in an app on your iPhone.",
+ "todo": "Search Google Finance in the App Store and check that the maker is Google LLC. Treat the AI answers as a starting point and open the linked pages before you act on them.",
+ "apps": [
+  "Google Finance"
+ ],
+ "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/google-finance/id6829861794"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/"
+  }
+ ],
+ "item": 314175,
+ "idea": "news",
+ "traction": 23,
+ "added": "2026-12-18",
+ "checked": "2026-12-18"
+}

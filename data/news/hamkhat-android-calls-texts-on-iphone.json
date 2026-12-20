@@ -1,0 +1,27 @@
+{
+ "slug": "hamkhat-android-calls-texts-on-iphone",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "HamKhat app: answer Android calls and texts on your iPhone",
+ "thumb_words": "ANDROID CALLS ON YOUR IPHONE",
+ "dek": "HamKhat is a free iPhone app that brings calls and text messages from a second phone running Android to your iPhone, so you can use both numbers from one phone. It was #34 in Productivity on the US App Store's free chart on 18 December.",
+ "details": "You install HamKhat Host on the Android phone, open HamKhat on the iPhone and scan a QR code to pair them. You can answer and make calls with the Android SIM, read and reply to texts, copy verification codes and see contacts and recent calls. The listing says the phones talk over an encrypted Bluetooth connection with no cloud server, so both need Bluetooth on and must stay in range. It needs iOS 16 or later, comes from Code Wave Developer Ltd and came out on 16 December; your Android carrier's normal call and text charges apply.",
+ "where": "iPhone (iOS 16 or later) plus an Android phone with an active SIM; free on the App Store",
+ "means": "If you carry an Android phone for a second number, for work or travel, you could leave it in your bag and handle its calls and texts on your iPhone.",
+ "todo": "Check what access the app asks for before pairing. Install HamKhat Host on the Android phone first, then pair with the QR code, and keep both phones within Bluetooth range.",
+ "apps": [
+  "HamKhat"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/hamkhat/id6846485316"
+  }
+ ],
+ "item": 324722,
+ "idea": "newcomer",
+ "traction": 15
+}

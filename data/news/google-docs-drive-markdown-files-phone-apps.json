@@ -1,0 +1,24 @@
+{
+ "slug": "google-docs-drive-markdown-files-phone-apps",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Google",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Google Docs and Drive phone apps now open and edit Markdown files",
+ "dek": "The Docs and Drive apps for Android and iPhone can now preview, edit and co-edit Markdown (.md) files, as the web version already could. It's rolling out to personal Google accounts and all Workspace customers, with no setting to turn on.",
+ "apps": [
+  "Google Docs",
+  "Google Drive"
+ ],
+ "sources": [
+  {
+   "name": "Google Workspace Updates",
+   "url": "https://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html"
+  }
+ ],
+ "item": 315818,
+ "idea": "news",
+ "traction": 0
+}

@@ -1,0 +1,37 @@
+{
+ "slug": "microsoft-365-outage-december-17-login-503",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "Business",
+ "tag": "Heads-up",
+ "head": "Microsoft 365 login problems on December 17: sign-in loops, 503 errors",
+ "thumb_words": "MICROSOFT 365 SIGN-IN TROUBLE AGAIN",
+ "dek": "Microsoft 365 had sign-in trouble on Thursday, December 17: some people were asked to log in again and again or got an HTTP 503 error. Microsoft said it was investigating a disruption to several Microsoft 365 apps and tracks it as incident MO1596765.",
+ "details": "Later on Thursday Microsoft wrote on X that its automatic retry systems were working as intended and easing the impact, and that affected users may no longer see the repeated prompts or the 503 errors. It was still analysing the problem to confirm that everything is back, and hasn't named a cause. Oneindia counts it as the second disruption Microsoft reported this week, after Monday's network problem. The reports don't say which apps or countries were hit.",
+ "where": "Microsoft 365 sign-in, some users, Thursday December 17; Microsoft says the impact is easing",
+ "means": "If Microsoft 365 kept asking you to sign in on Thursday or showed a 503 error, the fault was on Microsoft's side, not your password or your computer.",
+ "todo": "Try signing in again; Microsoft says the repeated prompts and 503 errors should be gone for most people. If your work account still fails, tell your IT admin: they can follow incident MO1596765 in the Microsoft 365 admin center.",
+ "apps": [
+  "Microsoft 365",
+  "Outlook",
+  "Microsoft Teams"
+ ],
+ "sources": [
+  {
+   "name": "IBTimes India",
+   "url": "https://www.ibtimes.co.in/microsoft-365-faces-login-disruptions-users-report-http-503-errors-909223"
+  },
+  {
+   "name": "Oneindia",
+   "url": "https://www.oneindia.com/india/microsoft-365-down-users-face-login-issues-and-http-503-errors-8292499.html"
+  },
+  {
+   "name": "The Morung Express",
+   "url": "https://www.morungexpress.com/microsoft-365-faces-login-disruptions-users-report-http-503-errors"
+  }
+ ],
+ "item": 312484,
+ "idea": "news",
+ "traction": 50
+}

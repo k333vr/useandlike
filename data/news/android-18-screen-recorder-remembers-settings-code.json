@@ -1,0 +1,24 @@
+{
+ "slug": "android-18-screen-recorder-remembers-settings-code",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Android 18's screen recorder may remember your last settings",
+ "dek": "Hidden code in the second Android 18 beta lets the built-in screen recorder keep your choices for device audio, microphone, selfie camera and touch indicators between recordings, Android Authority found. It isn't live yet and may not ship.",
+ "apps": [
+  "Android"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/android-18-screen-recording-remember-settings-3748019/"
+  }
+ ],
+ "item": 319391,
+ "idea": "news",
+ "traction": 0,
+ "quick": true,
+ "rumor": true
+}

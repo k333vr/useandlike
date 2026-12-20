@@ -1,0 +1,31 @@
+{
+ "slug": "chatgpt-skydive-windows-free-plus-trial",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "ChatGPT Skydive on Windows: Plus users get an hour a week free",
+ "dek": "Skydive, the ChatGPT mode that clicks, types and switches apps for you when you speak or type a request, now runs in the ChatGPT app for Windows as well as on Mac. Until 2 January, Plus and Business Standard users can use it for up to 60 minutes each week at no extra cost.",
+ "details": "OpenAI announced the Windows version on 18 December, a few days after the Mac launch. Skydive stays included in the Pro 100, Pro 200 and Pro 500 plans outside the EEA, the UK and Switzerland, and in Business Premium seats everywhere ChatGPT is available. The free Plus offer doesn't cover the EEA, the UK or Switzerland, runs at Default speed, and ends on 2 January 2027 at 10 a.m. Pacific time even if minutes are left; it's rolling out gradually. OpenAI says it doesn't keep video or audio from Skydive and doesn't train on it.",
+ "where": "Windows and Mac, ChatGPT desktop app; Plus outside the EEA, UK and Switzerland and Business Standard, up to 60 minutes a week until 2 January 2027",
+ "means": "If you pay for ChatGPT Plus, you can let ChatGPT operate apps on your Windows PC or Mac for about an hour a week over the holidays. While it runs, it can see whatever is on your screen.",
+ "todo": "Update the ChatGPT app, then select Skydive at the bottom of the sidebar and follow the setup steps; allow the microphone if you want to speak to it. If it doesn't show up, check you're signed in to the paid account, install updates and restart ChatGPT. Close anything private on screen before you start, and press Stop to end a task.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+  },
+  {
+   "name": "Digit",
+   "url": "https://www.digit.in/news/general/chatgpts-skydive-computer-control-now-available-on-windows-here-is-how-to-set-it-up.html"
+  }
+ ],
+ "thumb_words": "CHATGPT SKYDIVE COMES TO WINDOWS",
+ "item": 324787,
+ "idea": "news",
+ "traction": 62
+}

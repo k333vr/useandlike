@@ -1,0 +1,33 @@
+{
+ "slug": "meta-muse-interests-facebook-instagram-default",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Privacy",
+ "tag": "Privacy",
+ "head": "Meta Muse Interests: how to turn off sharing with Facebook and Instagram",
+ "thumb_words": "MUSE SHARES YOUR INTERESTS WITH IG",
+ "dek": "Meta's Muse AI agent has a new Interests connector that sends a summary of your interests and shopping preferences from your Muse chats to Instagram and Facebook. It's on by default for new Muse users who have other profiles in their Meta account.",
+ "details": "Meta announced it on 18 December, rolling out in most regions over the following days. Full conversations aren't shared, and Meta says the summary leaves out highly personal information. The summaries will shape content and recommendations, and Meta says it won't use them for ads before 31 March. Existing users can switch it on themselves; Meta's Vishal Shah told reporters it stays optional, but didn't promise the same features, prices or limits for people who turn it off.",
+ "where": "Muse, most regions, rolling out from 18 December; on by default for new users with Facebook or Instagram in their Meta account",
+ "means": "If you're new to Muse, what you chat about, like a trip or something you plan to buy, can shape what Instagram and Facebook show you. Turning it off stops new sharing, but Meta may keep what it already got.",
+ "todo": "In Muse, open Settings and the Interests connector to read your summary. Ask Muse to remove interests you don't want shared, or disconnect Interests to stop sharing.",
+ "apps": [
+  "Muse",
+  "Instagram",
+  "Facebook"
+ ],
+ "sources": [
+  {
+   "name": "Muse (Meta)",
+   "url": "https://muse.ai/blog/muse-interests-connector"
+  },
+  {
+   "name": "iThinkDifferent",
+   "url": "https://www.ithinkdiff.com/meta-muse-interests-connector-facebook-instagram/"
+  }
+ ],
+ "item": 325103,
+ "idea": "news",
+ "traction": 18
+}

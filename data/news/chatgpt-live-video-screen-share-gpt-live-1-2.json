@@ -1,0 +1,40 @@
+{
+ "slug": "chatgpt-live-video-screen-share-gpt-live-1-2",
+ "date": "2026-12-18",
+ "rank": 1,
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "ChatGPT live video and screen share: new GPT-Live-1.2 voice model",
+ "dek": "ChatGPT's voice mode can now watch through your phone camera or your shared phone screen while you talk, on OpenAI's new GPT-Live-1.2 model. It's the default voice for Plus, Pro, Business and Enterprise users on iPhone and Android since 18 December.",
+ "details": "Free and Go users get a lighter model, GPT-Live-1.2 Quip, as their default voice; OpenAI doesn't say they get video or screen sharing. 15 new voices bring ChatGPT to 41 voices in 11 languages, among them English voices from the UK, India, Australia and Ireland, Egyptian Arabic, Mandarin, Spanish from Spain and Turkish. Video and screen sharing used to run on Advanced Voice, which OpenAI retired earlier in December. OpenAI warns the model can miss quick movements, misread small text or think you finished a step you skipped.",
+ "where": "iPhone and Android, Plus, Pro, Business and Enterprise; since 18 December",
+ "means": "If you pay for ChatGPT, you can point your camera at a menu, a plant or a broken dishwasher, or share your screen for help with a phone setting, and keep talking while it looks. The camera is only on while live video is on.",
+ "todo": "Update the ChatGPT app and start a voice chat. For the camera, tap the video icon at the top right; to share your screen, tap + and choose Share screen, then Start Sharing. Check small print and each step yourself.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video/"
+  }
+ ],
+ "thumb_words": "CHATGPT VOICE CAN NOW SEE",
+ "item": 321451,
+ "idea": "news",
+ "traction": 67,
+ "items": [
+  321451,
+  325169
+ ]
+}

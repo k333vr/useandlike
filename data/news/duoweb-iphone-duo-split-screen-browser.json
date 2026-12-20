@@ -1,0 +1,28 @@
+{
+ "slug": "duoweb-iphone-duo-split-screen-browser",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "iPhone Duo browser DuoWeb shows two web pages side by side",
+ "thumb_words": "DUOWEB: TWO PAGES ON IPHONE DUO",
+ "dek": "DuoWeb is a $4.99 web browser made for the foldable iPhone Duo: it opens two pages side by side on the inner screen and turns the phone into a small laptop when half folded, with the lower half as keyboard and trackpad. It came out on 17 December and was #32 among paid Utilities apps on the US App Store on 18 December.",
+ "details": "You can drag the divider to one third, half or two thirds, drag links and text from one side to the other, and show a page next to its translation, done on the phone with Apple's translation. It blocks ads, trackers and cookie pop-ups, can darken sites without a dark mode and summarizes pages on iPhones with Apple Intelligence. Version 1.1 added a start page, background play for videos, read-aloud and an iPad version. It also runs on other iPhones with the features each one supports; the maker is listed as Thanh Nguyen.",
+ "where": "iPhone and iPad (iOS 17 or later), $4.99 one-time; made for iPhone Duo",
+ "means": "If you have an iPhone Duo and Safari feels stretched on the big inner screen, this uses both halves and the fold.",
+ "todo": "Search DuoWeb in the App Store. On an iPhone Duo, try Split View first, then fold it halfway for laptop mode.",
+ "apps": [
+  "DuoWeb",
+  "iPhone Duo"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/duoweb/id6847946846"
+  }
+ ],
+ "item": 324730,
+ "idea": "newcomer",
+ "traction": 0
+}

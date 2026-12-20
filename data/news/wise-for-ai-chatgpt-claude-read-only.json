@@ -1,0 +1,35 @@
+{
+ "slug": "wise-for-ai-chatgpt-claude-read-only",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Money",
+ "tag": "New feature",
+ "category": "Money & Trading",
+ "head": "Wise ChatGPT and Claude connector: check balances and rates by chat",
+ "thumb_words": "WISE NOW WORKS IN CHATGPT AND CLAUDE",
+ "dek": "Wise launched Wise for AI, an official connector that lets ChatGPT and Claude read your Wise balances, transfers and exchange rates and make quotes. It can't move money or change your account.",
+ "details": "You can ask about combined balances across currencies, where a transfer is and when it should arrive, whether a payment came in, and what a conversion would cost with Wise's fees. A quote shows the rate, fees and delivery time but doesn't send anything; creating, funding or cancelling transfers and changing recipients stay in the Wise app or website. You approve access with your Wise login, no password sharing or API token, and pick which personal or business profiles and data types to share. The connection costs nothing extra; normal Wise prices and your AI plan's fees still apply.",
+ "where": "Wise customers using ChatGPT or Claude; out now",
+ "means": "If you use Wise and an AI assistant, you can check a rate or a transfer by asking in chat. Whatever you share is passed to the AI company and handled under its rules.",
+ "todo": "Install the Wise connector in ChatGPT or Claude using Wise's guide, sign in to Wise, and share only the profiles and data you need. You can remove access from your AI app at any time; that doesn't delete what was already shared.",
+ "apps": [
+  "Wise",
+  "ChatGPT",
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "Wise",
+   "url": "https://wise.com/feature/wise-for-ai-mcp"
+  },
+  {
+   "name": "The Paypers",
+   "url": "https://thepaypers.com/fintech/news/wise-launches-mcp-server-to-connect-accounts-with-chatgpt-and-claude"
+  }
+ ],
+ "item": 328942,
+ "items": [324363],
+ "idea": "news",
+ "traction": 15
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "maps-driving-simulator-browser-game",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "Games",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Google Maps Driving Simulator: drive cars and trains on real roads in a browser",
+ "dek": "Google Maps Driving Simulator is a free browser game by Ciprian Popescu, not affiliated with Google, that puts 10 cars, three trucks and two trains on real OpenStreetMap roads and rails. It needs no install or sign-up and was on Product Hunt on 17 December.",
+ "apps": [
+  "Google Maps Driving Simulator"
+ ],
+ "sources": [
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/google-maps-driving-simulator"
+  }
+ ],
+ "item": 312551,
+ "idea": "newcomer",
+ "traction": 0
+}

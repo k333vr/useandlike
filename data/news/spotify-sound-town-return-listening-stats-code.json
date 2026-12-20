@@ -1,0 +1,24 @@
+{
+ "slug": "spotify-sound-town-return-listening-stats-code",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Music",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "Spotify's Sound Town may return to match you with a city's music",
+ "dek": "Code in Spotify 9.2.12 for Android suggests Sound Town, the Wrapped 2023 feature that matched your taste to a city, could come back inside Listening Stats with a map and that city's popular songs, Android Authority found. It still shows sample data, and Spotify hasn't confirmed it.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-sound-town-city-based-music-apk-teardown-3748060/"
+  }
+ ],
+ "item": 319388,
+ "idea": "news",
+ "traction": 0
+}

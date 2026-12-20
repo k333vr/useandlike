@@ -1,0 +1,35 @@
+{
+ "slug": "gemini-helium-replaces-hydrogen",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "AI",
+ "tag": "New model",
+ "head": "Gemini Helium vs Hydrogen: Google's new model takes over in Gemini",
+ "thumb_words": "GEMINI HELIUM REPLACES HYDROGEN",
+ "dek": "Google's new Gemini Helium model replaces Gemini Hydrogen, which came out only about five weeks ago, and is rolling out in the Gemini app from 18 December. AI Pro and Ultra subscribers get it directly; free users get it through Auto model selection when Google's system picks it for a prompt.",
+ "details": "Google says Helium matches Hydrogen's top score on its intelligence tests while writing over 40% fewer words in its answers, so replies come faster. It is also the default model for the new Gemini agent, which handles multi-step tasks in one chat. Google says most quick prompts from free users will still go to Flash-Lite. The model names also drop the \"4\": it's Gemini Helium, not Gemini 4 Helium, and developers pay the same price as for Hydrogen.",
+ "where": "Gemini app worldwide: AI Pro and Ultra now, free users through Auto; AI Mode in Search and some Workspace features for Pro and Ultra",
+ "means": "If you pay for Google AI Pro or Ultra, your Gemini answers now come from a faster model at no extra cost. On the free plan, you may get Helium on some prompts without seeing a switch.",
+ "todo": "Update the Gemini app. On AI Pro or Ultra, check the model menu for Helium; on the free plan, leave the model on Auto.",
+ "apps": [
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+  }
+ ],
+ "item": 321185,
+ "items": [
+  321185,
+  321179
+ ],
+ "idea": "news",
+ "traction": 80
+}

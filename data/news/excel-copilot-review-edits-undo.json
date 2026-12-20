@@ -1,0 +1,24 @@
+{
+ "slug": "excel-copilot-review-edits-undo",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Excel's Review edits lets you undo single Copilot changes",
+ "dek": "Excel's Copilot now lists the changes it made for your last request and lets you undo only the ones you don't want; it's reaching Excel on the web and the Insiders Beta Channel first, and should be out for all by late January 2027.",
+ "apps": [
+  "Excel",
+  "Copilot"
+ ],
+ "sources": [
+  {
+   "name": "Digital Trends",
+   "url": "https://www.digitaltrends.com/computing/excel-now-lets-you-undo-individual-copilot-edits-instead-of-rolling-back-the-whole-batch/"
+  }
+ ],
+ "item": 312872,
+ "idea": "news",
+ "traction": 18
+}

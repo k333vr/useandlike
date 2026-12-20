@@ -1,0 +1,31 @@
+{
+ "slug": "windows-11-update-error-0x800f081f-reinstall",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Windows",
+ "tag": "Heads-up",
+ "head": "Windows 11 update error 0x800f081f: Microsoft's fix is a repair reinstall",
+ "dek": "If the December security update for Windows 11 (KB5135566) keeps failing with error 0x800f081f, sometimes at 99 percent, Microsoft now says Windows Update should repair the PC by itself. If it doesn't, a built-in reinstall of your current Windows version fixes it and keeps your apps, files and settings.",
+ "details": "Microsoft says the error hits PCs that had installed the October 2026 preview update (KB5127936), and it can block later updates too. Windows 11 versions 26H2, 25H2 and 24H2 are affected. Microsoft marked the problem as mitigated on 18 December and plans to fix the cause in a future update.",
+ "where": "Windows 11 26H2, 25H2 and 24H2 PCs that installed the October preview update",
+ "means": "If your PC keeps failing the December update, it's missing this month's security fixes. The repair reinstall puts the same Windows version back without wiping your PC.",
+ "todo": "First try Windows Update again: Microsoft says affected PCs now start an automatic repair. If the update still fails, open Start, Settings, System, Recovery and under Fix problems using Windows Update select Reinstall now. Back up important files first to be safe.",
+ "thumb_words": "WINDOWS 11 UPDATE ERROR: REINSTALL FIX",
+ "apps": [
+  "Windows 11"
+ ],
+ "sources": [
+  {
+   "name": "Microsoft Windows release health",
+   "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
+  },
+  {
+   "name": "Windows Central",
+   "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-has-a-fix-for-windows-11-update-errors-reinstall-the-os-but-its-not-as-bad-as-it-sounds"
+  }
+ ],
+ "item": 315928,
+ "idea": "news",
+ "traction": 40
+}

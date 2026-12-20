@@ -1,0 +1,34 @@
+{
+ "slug": "claude-custom-home-screen-widgets-beta",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Claude widgets on iPhone and Android: make your own by describing it",
+ "thumb_words": "CLAUDE BUILDS YOUR PHONE WIDGETS",
+ "dek": "Claude's mobile app can now build a custom Home Screen widget from a description, on iPhone, iPad and Android. It's a beta for the paid Pro, Max and Ultra plans and needs iOS 26.4 or Android 12 or later.",
+ "details": "You describe what the widget should show and how it should look, ask Claude for changes, then add it to your Home Screen. Each widget can use one connected app or websites you approve, and it keeps updating with the app closed, usually every 15 to 60 minutes; after seven days without opening Claude the updates pause. On Android, widgets can also scroll through lists, take typed text and match your wallpaper. Making widgets and their updates count toward your plan's usage limits, widgets can't be shared yet, and most health and finance connections aren't supported.",
+ "where": "Claude app on iPhone and iPad (iOS 26.4+) and Android 12+, beta for Pro, Max and Ultra plans",
+ "means": "If you pay for Claude, you can get a widget made for one job, like your next meeting or a countdown, without looking for an app that does it.",
+ "todo": "Update the Claude app and describe the widget you want. On iPhone, touch and hold the Home Screen, tap Edit, Add Widget, then Claude, and choose your widget.",
+ "apps": [
+  "Claude"
+ ],
+ "item": 314977,
+ "items": [
+  327115
+ ],
+ "idea": "news",
+ "traction": 48,
+ "sources": [
+  {
+   "name": "Claude",
+   "url": "https://claude.com/resources/articles/make-widgets"
+  },
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/claude-can-now-build-custom-phone-widgets-in-its-mobile-app/"
+  }
+ ]
+}

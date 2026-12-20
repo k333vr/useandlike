@@ -1,0 +1,24 @@
+{
+ "slug": "spotify-early-access-experimental-features-code",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Music",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "Spotify may add an Early access page to try experimental features",
+ "dek": "Android Authority found an \"Early access\" settings page in the code of Spotify 9.2.12 for Android, with switches to turn test features on or off one by one or all at once. It doesn't work yet, it isn't known if it would be for Premium only, and Spotify hasn't confirmed it.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-early-access-3747845/"
+  }
+ ],
+ "item": 315721,
+ "idea": "news",
+ "traction": 18
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "chatgpt-skydive-unofficial-android-port-joyride",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Joyride: unofficial Android port of ChatGPT Skydive appears on GitHub",
+ "dek": "Developers at fun.inc released Joyride, an experimental, unofficial Android version of OpenAI's Skydive agent that signs in with a ChatGPT account and needs accessibility access plus Android 13, Android Authority reports. It sends your screen and microphone audio to OpenAI; OpenAI hasn't announced Skydive for Android.",
+ "apps": [
+  "ChatGPT",
+  "Skydive"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/openai-skydive-android-port-3748007/"
+  }
+ ],
+ "item": 319091,
+ "idea": "news",
+ "traction": 6
+}

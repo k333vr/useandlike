@@ -1,0 +1,35 @@
+{
+ "slug": "spotify-settings-redesign-custom-shortcuts-code",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "Music",
+ "tag": "Rumor",
+ "head": "Spotify settings on Android may get a new layout and custom shortcuts",
+ "thumb_words": "SPOTIFY MAY REDESIGN ITS SETTINGS",
+ "dek": "Android Authority found an unfinished redesign of the settings page in Spotify's Android app (version 9.2.12.1356): an Add button to pin your own shortcuts at the top and a tidier list of sections. It isn't live and Spotify hasn't confirmed it.",
+ "details": "Today the top of the page has three fixed shortcuts: Data saver, Offline mode and Private session. In the version the site switched on, the Add button searches the whole settings menu and takes up to three more, six in all. The \"Content and display\" section is split into \"Content\" and \"Appearance\". Android Central adds, from the same findings, that the Recents list may move from the side menu to the Home page, as a header above the eight tiles or as one of the tiles.",
+ "where": "Found in the code of Spotify for Android; not switched on for users, no date",
+ "means": "If you often dig through Spotify's settings for the same switch, you may later be able to pin it at the top. Features found in code can change or never arrive.",
+ "todo": "Nothing to do yet.",
+ "apps": [
+  "Spotify"
+ ],
+ "item": 311944,
+ "items": [
+  313298
+ ],
+ "rumor": true,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-redesigned-settings-page-customizable-shortcuts-apk-teardown-3747466/"
+  },
+  {
+   "name": "Android Central",
+   "url": "https://www.androidcentral.com/apps-software/spotify/spotify-is-tipped-to-roll-out-some-much-needed-layout-revamps-for-its-settings-and-home-pages-but-its-the-neglected-library-section-that-needs-the-most-work"
+  }
+ ]
+}

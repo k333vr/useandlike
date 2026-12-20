@@ -1,0 +1,35 @@
+{
+ "slug": "angaro-mail-email-app-safety-check",
+ "date": "2026-12-19",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Email",
+ "tag": "New app",
+ "head": "Angaro Mail: email app for Gmail and Outlook rates every email for scams",
+ "thumb_words": "ANGARO MAIL FLAGS SCAM EMAILS",
+ "dek": "Angaro Mail is a new email app from Austria that puts Gmail, Outlook, iCloud, Yahoo and other accounts in one inbox, so you keep your current address. It runs on iPhone, iPad, Mac, Android, Windows, Linux and the web, and the basic plan is free.",
+ "details": "Its Safety Check gives each email a green, yellow or red rating with reasons, looking for fake senders, look-alike brand names, short links and scam phrases; the maker says the check runs on your device. The free plan has unlimited accounts, a calendar, contacts and blocking of tracking pixels. Pro costs €6.99 a month or €69.99 a year with a 14-day trial and adds the PEYK AI assistant, an app lock, quarantine for suspicious emails and more. The apps are open source, and settings sync end-to-end encrypted to servers in Germany.",
+ "where": "iPhone, iPad and Apple Watch (App Store, since 9 November), Mac, Windows, Linux, Android and the web",
+ "means": "If phishing emails worry you, this app labels each message before you tap a link, and you keep your current email address.",
+ "todo": "Download Angaro Mail and add your account. Try the free plan first; quarantine and the AI check come with Pro.",
+ "apps": [
+  "Angaro Mail"
+ ],
+ "sources": [
+  {
+   "name": "Angaro",
+   "url": "https://angaro.io/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/angaro-mail/id6831792485"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/angaro-mail"
+  }
+ ],
+ "item": 325444,
+ "idea": "newcomer",
+ "traction": 0
+}

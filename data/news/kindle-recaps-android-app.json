@@ -1,0 +1,23 @@
+{
+ "slug": "kindle-recaps-android-app",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Books",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Kindle Recaps comes to the Kindle app for Android",
+ "dek": "Amazon's Recaps, AI-made and human-checked summaries of what happened so far in a book series, has reached the Kindle app for Android after Kindle devices and the iPhone app, Good e-Reader reports. It covers thousands of English-language series bought or borrowed in the US store.",
+ "apps": [
+  "Kindle"
+ ],
+ "sources": [
+  {
+   "name": "Good e-Reader",
+   "url": "https://goodereader.com/blog/kindle/kindle-recaps-is-now-available-for-kindle-for-android"
+  }
+ ],
+ "item": 323317,
+ "idea": "news",
+ "traction": 13
+}

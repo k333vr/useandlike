@@ -1,0 +1,23 @@
+{
+ "slug": "zotero-2-android-epub-pdf-reading-mode",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Productivity",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Zotero 2.0 for Android reads EPUBs and reflows PDFs",
+ "dek": "The free research manager's Android app now opens and annotates EPUBs and web snapshots with synced notes, and adds a PDF Reading Mode with resizable single-column text.",
+ "apps": [
+  "Zotero"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/zotero-2-0-for-android-adds-epubs-and-pdf-reading-mode/"
+  }
+ ],
+ "item": 322249,
+ "idea": "newcomer",
+ "traction": 0
+}

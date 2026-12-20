@@ -1,0 +1,28 @@
+{
+ "slug": "elevenlabs-elevencreative-chatgpt-app",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "ElevenLabs' ElevenCreative makes music, voices and images inside ChatGPT",
+ "dek": "ElevenLabs' ElevenCreative connector is in ChatGPT's app directory, TestingCatalog reports: connect it, sign in with an ElevenLabs account, and ChatGPT can make music, sound effects, voices and images in the chat. ElevenLabs says everything it makes is also saved to your ElevenCreative workspace.",
+ "apps": [
+  "ElevenLabs",
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "ElevenLabs",
+   "url": "https://elevenlabs.io/blog/introducing-voice-music-image-and-video-generation-in-the-elevenlabs-mcp"
+  },
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/elevenlabs-launches-elevencreative-mcp-for-chatgpt/"
+  }
+ ],
+ "item": 310198,
+ "idea": "news",
+ "traction": 18,
+ "quick": true
+}

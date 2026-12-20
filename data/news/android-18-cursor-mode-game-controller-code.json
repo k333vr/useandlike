@@ -1,0 +1,24 @@
+{
+ "slug": "android-18-cursor-mode-game-controller-code",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Android 18 may let a game controller work as a mouse",
+ "dek": "Code in the second Android 18 beta includes a Cursor Mode that turns on when you hold a controller's Select button for five seconds: the left stick moves a pointer and the right stick scrolls, Android Authority found. It isn't working yet, and Google hasn't announced it.",
+ "apps": [
+  "Android"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/android-18-gamepad-mouse-cursor-controls-teardown-3748138/"
+  }
+ ],
+ "item": 319691,
+ "idea": "news",
+ "traction": 0,
+ "quick": true,
+ "rumor": true
+}

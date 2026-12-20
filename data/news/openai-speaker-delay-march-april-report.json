@@ -1,0 +1,27 @@
+{
+ "slug": "openai-speaker-delay-march-april-report",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "AI",
+ "rumor": true,
+ "head": "OpenAI's first smart speaker reportedly delayed to March or April",
+ "dek": "OpenAI's screenless, doughnut-shaped speaker with cameras and microphones was aimed at February 2027 and has slipped to March or April at the earliest, The Information reports, according to Android Authority; it's said to cost over $300. OpenAI hasn't confirmed any of it.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/openai-ai-speaker-launch-delay-3748089/"
+  }
+ ],
+ "item": 319511,
+ "items": [
+  318810
+ ],
+ "idea": "news",
+ "traction": 42
+}

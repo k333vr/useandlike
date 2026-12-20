@@ -1,0 +1,24 @@
+{
+ "slug": "spotify-listening-habits-page-code",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Music",
+ "rumor": true,
+ "head": "Spotify may add a Listening habits page with your daily listening time",
+ "dek": "Android Authority found an unfinished Listening habits page in Spotify's Android app (version 9.2.12) that charts your listening time per day of the week, split into morning, evening and night and into music, podcasts and audiobooks. Spotify hasn't announced it.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-listening-habits-page-apk-teardown-3747970/"
+  }
+ ],
+ "item": 318884,
+ "idea": "news",
+ "traction": 0
+}

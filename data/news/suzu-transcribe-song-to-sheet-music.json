@@ -1,0 +1,23 @@
+{
+ "slug": "suzu-transcribe-song-to-sheet-music",
+ "date": "2026-12-19",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Music",
+ "tag": "Quick",
+ "head": "Suzu Transcribe turns a song into sheet music for each instrument",
+ "dek": "Suzu Transcribe, a new browser tool, takes a YouTube link or an audio file and writes a score with one staff per instrument, flagging bars it's unsure about. The first song is free, and scores export as PDF, MuseScore, MusicXML or MIDI.",
+ "quick": true,
+ "apps": [
+  "Suzu Transcribe"
+ ],
+ "sources": [
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/suzu-transcribe"
+  }
+ ],
+ "item": 319276,
+ "idea": "newcomer",
+ "traction": 0
+}

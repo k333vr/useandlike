@@ -1,0 +1,35 @@
+{
+ "slug": "zackem-free-email-app-all-accounts",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Email",
+ "tag": "New app",
+ "head": "Zackem: free unified inbox app for Gmail, Outlook and Yahoo",
+ "thumb_words": "ZACKEM: ALL YOUR EMAIL IN ONE INBOX",
+ "dek": "Zackem is a new email app for Windows, Mac, iPhone and Android that puts all your accounts, such as Gmail, Outlook, Yahoo and iCloud, in one inbox. The main app is free with no limit on accounts.",
+ "details": "It sorts mail into Focused and Other, searches every account offline, sends replies from the address the mail came to and has a one-click unsubscribe manager. Mail goes straight from your provider to your device; the maker, Emaili LLC, says it runs no mail servers. AI replies and summaries are optional: 50 free tokens, then packs from 15 dollars, or your own Claude, ChatGPT or Gemini account for 49 dollars a year, or a free AI on your computer. Extras like Plan My Day cost from 29 dollars a year, or 149 dollars a year for everything.",
+ "where": "Windows 10 and 11, macOS 13 or later, iPhone and Android; the core app is free",
+ "means": "If you juggle a personal Gmail, a work Outlook and an old Yahoo, you can read them in one place without paying, and decide later whether you want the AI or the paid extras.",
+ "todo": "Download it from zackem.ai, the App Store or Google Play, add your accounts, and leave the AI off if you don't need it.",
+ "apps": [
+  "Zackem"
+ ],
+ "sources": [
+  {
+   "name": "Zackem",
+   "url": "https://zackem.ai/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/app/id6834430838"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/zackem"
+  }
+ ],
+ "item": 320481,
+ "idea": "newcomer",
+ "traction": 15
+}

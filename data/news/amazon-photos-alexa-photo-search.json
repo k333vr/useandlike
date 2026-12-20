@@ -1,0 +1,28 @@
+{
+ "slug": "amazon-photos-alexa-photo-search",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Alexa comes to the Amazon Photos app for photo search and albums",
+ "dek": "Alexa is rolling out in the Amazon Photos app on iPhone and Android in the US over the coming weeks, for Prime members and Alexa+ subscribers: ask for photos in plain words, skip blurry shots and duplicates, and make albums or slideshows to share.",
+ "apps": [
+  "Amazon Photos",
+  "Alexa"
+ ],
+ "sources": [
+  {
+   "name": "T3",
+   "url": "https://www.t3.com/tech/ai/amazon-prime-just-gave-you-a-new-free-perk-and-you-dont-even-need-amazon-prime-to-use-it"
+  },
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/amazon-brings-alexa-to-amazon-photos-app-us.html"
+  }
+ ],
+ "item": 312289,
+ "idea": "news",
+ "traction": 15
+}

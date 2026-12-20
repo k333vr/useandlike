@@ -1,0 +1,33 @@
+{
+ "slug": "google-wallet-gemini-add-loyalty-gift-cards-code",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Google",
+ "tag": "Rumor",
+ "rumor": true,
+ "head": "Google Wallet Gemini integration may add loyalty and gift cards",
+ "dek": "Code in the Google Wallet app for Android, spotted by Android Authority, describes a way for Gemini to open Wallet's add-a-pass screen for a loyalty card, gift card or transit pass, for example after you show it the card on camera. Google hasn't announced it, and it may never ship.",
+ "details": "The code, in Wallet version 26.50, leaves out debit and credit cards, and you would finish adding the pass in Wallet yourself. Supervised accounts could only add loyalty and gift cards, a parent could block it, and transit passes wouldn't be offered in Japan. Gemini can already look at your Wallet spending and the loyalty cards and travel passes saved there. There's no sign of when it could arrive.",
+ "where": "Android, found in Google Wallet's code; not out",
+ "means": "If you keep store cards in Google Wallet, Gemini may one day take you straight to the right screen to save a new one. For now nothing changes.",
+ "todo": "Nothing to do yet.",
+ "apps": [
+  "Google Wallet",
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/wallet-gemini-passes-3748389/"
+  },
+  {
+   "name": "Android Police",
+   "url": "https://www.androidpolice.com/google-wallet-could-get-more-help-from-gemini/"
+  }
+ ],
+ "thumb_words": "GEMINI MAY ADD CARDS TO WALLET",
+ "item": 322150,
+ "idea": "news",
+ "traction": 64
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "hostelworld-whatsapp-scam-booking-details",
+ "date": "2026-12-17",
+ "topic": "Security",
+ "tag": "Safety",
+ "category": "Travel",
+ "head": "Hostelworld WhatsApp scam: fake messages use real booking details",
+ "thumb_words": "HOSTELWORLD SCAM HITS WHATSAPP",
+ "dek": "People who booked through Hostelworld are getting WhatsApp messages that show their real name, hostel and stay dates and tell them to confirm the booking through a link, Malwarebytes reported on 17 December. The link opens a fake payment page; Hostelworld says it doesn't use WhatsApp to communicate about reservations.",
+ "details": "The messages follow a break-in at Hostelworld's booking systems on 10 December, which the company says it closed within hours of finding it. Hostelworld says names, email addresses, phone numbers, booking dates and the property booked were taken, and that passwords and payment or banking details were not. Researcher Joshua Rogers says the fake page comes already filled in with the victim's name, email and phone number. Hostelworld hasn't said how many customers are affected.",
+ "where": "Hostelworld customers whose booking data was taken on 10 December; messages arrive on WhatsApp",
+ "means": "If you have a Hostelworld booking, a WhatsApp message with your exact dates is no proof that it comes from the hostel or from Hostelworld.",
+ "todo": "Don't reply and don't tap the link. Check your booking in the Hostelworld app or with the contact details in your confirmation email. If you entered card details or paid, call your bank or card provider right away.",
+ "apps": [
+  "Hostelworld",
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "Malwarebytes",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details"
+  }
+ ],
+ "item": 313259,
+ "items": [
+  322810
+ ],
+ "idea": "news",
+ "traction": 18,
+ "added": "2026-12-18",
+ "checked": "2026-12-18"
+}

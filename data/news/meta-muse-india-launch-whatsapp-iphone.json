@@ -2,23 +2,36 @@
  "slug": "meta-muse-india-launch-whatsapp-iphone",
  "date": "2026-12-16",
  "added": "2026-12-17",
- "checked": "2026-12-17",
+ "checked": "2026-12-18",
+ "updated": "2026-12-18",
  "topic": "AI",
- "tag": "Quick",
- "quick": true,
- "head": "Meta's Muse AI agent launches in India on WhatsApp and iPhone",
- "dek": "Meta's AI agent Muse arrived in India this week, on iPhone and inside WhatsApp, with Android to follow, Digital Trends reports. Zomato and MakeMyTrip are connected from the start among nearly 20 local partners; the same report says the new Windows app comes from the Microsoft Store and lets you grant file access and computer control separately.",
+ "tag": "New app",
+ "head": "Muse from Meta app in India: what Meta's free AI agent does on iPhone",
+ "thumb_words": "META'S MUSE AGENT LANDS IN INDIA",
+ "dek": "Muse from Meta, the AI agent that handles email, bookings and budgets after asking you, has been on India's App Store since 15 December as a free iPhone and iPad app, and topped the free apps chart there on 16 December. It also works inside WhatsApp; Android is \"coming soon\", Digital Trends reports.",
+ "details": "The App Store listing says Muse can sort out calendar clashes, make reservations, track spending, find forgotten subscriptions and cancel them, compare prices and plan a trip from start to finish, and that it keeps working after you close the app. You choose what it may connect to, such as email, calendar, Instagram, Facebook, health data and finances; it asks before it spends, sends or shares anything, keeps an activity log, and any connection can be cut again. Meta's own listing warns that Muse may be inaccurate or take unexpected actions. Zomato and MakeMyTrip are among nearly 20 local partners in India, and the app needs iOS 18.",
+ "where": "India: iPhone and iPad (iOS 18 or later) and WhatsApp, free; Android coming soon",
+ "means": "If you're in India, you can now hand chores like bookings, subscription checks and price tracking to Meta's agent from your iPhone or a WhatsApp chat.",
+ "todo": "Download Muse from Meta from the App Store, start with one connection you're comfortable with, and read each approval request before you tap yes. Check the activity log now and then, as Meta itself advises.",
  "apps": [
   "Meta Muse",
   "WhatsApp"
  ],
  "sources": [
   {
+   "name": "App Store",
+   "url": "https://apps.apple.com/in/app/muse-from-meta/id6760173601"
+  },
+  {
    "name": "Digital Trends",
    "url": "https://www.digitaltrends.com/computing/meta-muse-windows-global-expansion/"
   }
  ],
  "item": 305652,
- "idea": "news",
- "traction": 15
+ "items": [
+  309936,
+  328740
+ ],
+ "idea": "newcomer",
+ "traction": 46
 }

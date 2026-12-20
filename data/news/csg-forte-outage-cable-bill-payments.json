@@ -1,0 +1,37 @@
+{
+ "slug": "csg-forte-outage-cable-bill-payments",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Money",
+ "tag": "Heads-up",
+ "head": "CSG Forte outage: online bill payments hit after a cyberattack",
+ "dek": "CSG, whose Forte platform handles payments for many cable and satellite TV companies, says a cybersecurity incident has disrupted its services since 16 December. It's working with the FBI and hasn't said when everything will work again.",
+ "details": "Cord Cutters News reports that CSG's platforms support billing for Comcast, Charter Spectrum, DISH, DIRECTV, AT&T and Verizon, and that online bill pay, card terminals, phone payments and recurring payments were slowed or down. CSG hasn't said whether any customer data was affected. Its latest update on 19 December says services will come back step by step after security checks.",
+ "where": "US, customers of providers that bill through CSG Forte, since 16 December",
+ "means": "If you pay a cable, satellite or phone bill online, your payment or autopay may not go through right now, even though your provider's site looks normal.",
+ "todo": "Check that your latest bill payment went through. If an online or phone payment fails, use another way to pay that your provider offers. CSG posts updates on its service update page twice a day.",
+ "thumb_words": "CSG FORTE OUTAGE HITS BILL PAYMENTS",
+ "apps": [
+  "Comcast",
+  "Spectrum",
+  "DIRECTV"
+ ],
+ "sources": [
+  {
+   "name": "CSG",
+   "url": "https://www.csgi.com/csg-service-update"
+  },
+  {
+   "name": "CSG Forte status",
+   "url": "https://status.forte.net/"
+  },
+  {
+   "name": "Cord Cutters News",
+   "url": "https://cordcuttersnews.com/a-massive-hack-impacts-services-at-comcast-spectrum-dish-directv-more-after-a-3rd-party-payment-vendor-is-targeted/"
+  }
+ ],
+ "item": 321104,
+ "idea": "news",
+ "traction": 15
+}

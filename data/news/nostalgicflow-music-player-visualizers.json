@@ -1,0 +1,23 @@
+{
+ "slug": "nostalgicflow-music-player-visualizers",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Music",
+ "tag": "Quick",
+ "head": "NostalgicFlow plays your own music files with retro-style visualizers",
+ "dek": "NostalgicFlow, a 2.99-dollar iPhone music player, plays local files including FLAC and other lossless formats, works with Plex, Navidrome, Jellyfin and Emby, and has no ads or subscription. It was #31 among paid Music apps on the US App Store on 17 December.",
+ "quick": true,
+ "apps": [
+  "NostalgicFlow"
+ ],
+ "sources": [
+  {
+   "name": "App Store (NostalgicFlow)",
+   "url": "https://apps.apple.com/us/app/nostalgicflow/id6795240497"
+  }
+ ],
+ "item": 317327,
+ "idea": "newcomer",
+ "traction": 0
+}

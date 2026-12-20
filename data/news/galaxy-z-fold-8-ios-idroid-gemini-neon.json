@@ -1,0 +1,24 @@
+{
+ "slug": "galaxy-z-fold-8-ios-idroid-gemini-neon",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Developer runs iOS on a Galaxy Z Fold 8 with help from Gemini Neon",
+ "dek": "X user Paolo Rosson had four Gemini Neon agents work overnight on iDroid, an open-source project that runs iOS on Android phones, and got an iPhone Duo-style setup on a Galaxy Z Fold 8 that folds and unfolds; several apps work, the camera doesn't, and it isn't ready for everyday use.",
+ "quick": true,
+ "apps": [
+  "Gemini",
+  "iPhone Duo"
+ ],
+ "sources": [
+  {
+   "name": "MakeUseOf",
+   "url": "https://www.makeuseof.com/google-gemini-turned-galaxy-z-fold-8-into-iphone-duo/"
+  }
+ ],
+ "item": 321309,
+ "idea": "news",
+ "traction": 49
+}

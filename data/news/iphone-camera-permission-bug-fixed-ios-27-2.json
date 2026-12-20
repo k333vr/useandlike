@@ -1,0 +1,24 @@
+{
+ "slug": "iphone-camera-permission-bug-fixed-ios-27-2",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Security",
+ "tag": "Quick",
+ "head": "Fixed iPhone bug let an app see the camera after you tapped Don't Allow",
+ "dek": "A researcher showed that a malicious app could get live camera frames without permission and without the green light, by borrowing the Measure app's camera access. Apple fixed it in iOS 27.2 on 26 October (and iOS 18.7.11 for the iPhone XS and XR), and no attacks are reported.",
+ "quick": true,
+ "apps": [
+  "iOS",
+  "Camera"
+ ],
+ "sources": [
+  {
+   "name": "iThinkDiff",
+   "url": "https://www.ithinkdiff.com/iphone-camera-bug-permission-bypass-ios-27-2/"
+  }
+ ],
+ "item": 313946,
+ "idea": "news",
+ "traction": 21
+}

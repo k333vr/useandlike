@@ -1,0 +1,23 @@
+{
+ "slug": "wisdom-ai-picks-chatgpt-claude-gemini-grok",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Wisdom sends each question to ChatGPT, Claude, Gemini or Grok",
+ "dek": "The London-made web service tests the four chatbots daily by question type and passes yours to the one scoring highest for it, with live web results and sources; the first 10 questions are free, Wisdom Plus is £5.99 a month.",
+ "apps": [
+  "Wisdom"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/wisdom"
+  }
+ ],
+ "item": 318074,
+ "idea": "newcomer",
+ "traction": 15
+}

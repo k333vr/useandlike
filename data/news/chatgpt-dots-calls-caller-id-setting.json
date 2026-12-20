@@ -1,0 +1,24 @@
+{
+ "slug": "chatgpt-dots-calls-caller-id-setting",
+ "date": "2026-12-17",
+ "topic": "AI",
+ "rumor": true,
+ "head": "ChatGPT Dots calls: a Phone setting to show your own number spotted",
+ "dek": "TestingCatalog found a new Phone page in ChatGPT's settings on 17 December: you verify your number by SMS, and a \"Show my number on calls\" switch decides whether people see your number or ChatGPT's when a Dot calls for you. OpenAI is still testing those calls with a small group and hasn't given a release date.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/openai-prepares-verified-caller-id-for-chatgpt-dots-calls/"
+  }
+ ],
+ "item": 314515,
+ "idea": "news",
+ "traction": 0,
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "tag": "Quick",
+ "quick": true
+}

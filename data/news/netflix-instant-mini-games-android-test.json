@@ -1,0 +1,24 @@
+{
+ "slug": "netflix-instant-mini-games-android-test",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "quick": true,
+ "tag": "Quick",
+ "topic": "Streaming",
+ "rumor": true,
+ "head": "Netflix tests instant mini-games like Stickman Hook on Android",
+ "dek": "Some US Netflix members on Android can play small games that start instantly, including Stickman Hook, Family Sort and Hexcellent, in a test Netflix confirmed to What's on Netflix.",
+ "apps": [
+  "Netflix"
+ ],
+ "sources": [
+  {
+   "name": "What's on Netflix",
+   "url": "https://www.whats-on-netflix.com/news/netflix-is-testing-instantly-playable-mini-games-on-android/"
+  }
+ ],
+ "item": 315312,
+ "idea": "news",
+ "traction": 0
+}

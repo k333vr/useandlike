@@ -1,0 +1,27 @@
+{
+ "slug": "skyairplane-apple-watch-plane-radar",
+ "date": "2026-12-19",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "SkyAirplane: Apple Watch flight tracker shows planes within 10 km",
+ "thumb_words": "PLANE RADAR ON YOUR WATCH",
+ "dek": "SkyAirplane is a 99-cent Apple Watch app that shows planes flying within 10 kilometers of you on a round radar, with their callsign, type and altitude when that data exists. It came out on 29 November and was #59 among paid Travel apps on the US App Store on 19 December.",
+ "details": "The radar turns with your watch's compass and refreshes about every 10 seconds while the app is open. The center point stays fixed for three minutes before it moves to your new location. It runs on the watch only, needs location access and the internet through Wi-Fi or the paired iPhone, and has no account or ads. Its maker, Paulo Vasconcelos, says an empty radar doesn't prove there are no planes and that the app is for plane spotting, not navigation.",
+ "where": "Apple Watch, $0.99 on the App Store",
+ "means": "If you wonder which plane is flying over you, your watch can tell you without taking out your phone.",
+ "todo": "Install SkyAirplane on your Apple Watch from the App Store and allow location access.",
+ "apps": [
+  "SkyAirplane"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/skyairplane/id6837422499"
+  }
+ ],
+ "item": 329283,
+ "idea": "newcomer",
+ "traction": 0
+}

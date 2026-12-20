@@ -4,25 +4,34 @@
  "topic": "Messaging",
  "tag": "In testing",
  "rumor": true,
- "head": "WhatsApp sticker, GIF and emoji picker redesign spotted in Android beta",
- "dek": "Code in WhatsApp beta 2.26.47.6 for Android shows new emoji, GIF and sticker pickers with search bars and a floating bar to switch between them, Android Authority found. Testers can't use them yet, and WhatsApp hasn't announced them.",
+ "head": "WhatsApp emoji, GIF and sticker keyboard redesign reaches Android beta",
+ "dek": "WhatsApp beta 2.27.1.3 for Android is giving some testers a new emoji, GIF and sticker keyboard, WABetaInfo reported on 19 December: a search bar in every tab with the emoji categories inside it, and the switcher moved to the bottom. Code for it was first found in November; WhatsApp hasn't announced a date for everyone.",
  "apps": [
   "WhatsApp"
  ],
  "sources": [
+  {
+   "name": "WABetaInfo",
+   "url": "https://wabetainfo.com/whatsapp-is-rolling-out-a-redesigned-emoji-keyboard-on-android/"
+  },
   {
    "name": "Android Authority",
    "url": "https://www.androidauthority.com/whatsapp-emoji-gif-sticker-picker-redesign-3738712/"
   }
  ],
  "item": 163368,
+ "items": [
+  325721
+ ],
  "idea": "request",
  "traction": 0,
  "added": "2026-11-25",
- "checked": "2026-11-26",
- "details": "Today each picker has its own tab at the top. In the new design the emoji search becomes a pill-shaped bar with the categories scrolling inside it; the GIF and sticker pickers get categories such as funny, greetings and celebrations plus Create sticker and Discover buttons, and an Organize icon replaces the pencil for stickers. Android Authority says the change would bring Android closer to the iPhone app's design. Earlier in November, some beta users got a floating navigation bar on the main screen.",
- "where": "Found in WhatsApp beta 2.26.47.6 for Android; not switched on for testers",
+ "checked": "2026-12-20",
+ "details": "In the new keyboard the GIF tab gets shortcuts to turn a GIF into a sticker and to see trending GIFs, and the sticker tab gets Create, Discover and a shortcut to manage your stickers in bulk, WABetaInfo says. WABetaInfo expects it to reach more accounts over the coming weeks. Android Authority first found the design in beta 2.26.47.6 in November and said it would bring Android closer to the iPhone app's design.",
+ "where": "Some testers of WhatsApp beta 2.27.1.3 for Android, rolling out gradually; no date for the regular app",
  "means": "If you send a lot of stickers and GIFs on Android, finding them may get quicker with search bars and categories.",
  "todo": "Nothing to do yet; keep WhatsApp updated from Google Play.",
- "thumb_words": "WHATSAPP STICKER PICKER REDESIGN SPOTTED"
+ "thumb_words": "WHATSAPP KEYBOARD REDESIGN IN BETA",
+ "updated": "2026-12-20",
+ "video": "nnqD74JmGjQ"
 }

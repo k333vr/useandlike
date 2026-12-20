@@ -1,0 +1,36 @@
+{
+ "slug": "skipinn-ai-hotel-review-checker-app",
+ "date": "2026-12-19",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "SkipInn: AI hotel review checker tells you to book it or skip it",
+ "dek": "SkipInn reads a hotel's guest reviews from Booking, Google, Tripadvisor, Trip.com and other sites, checks them against what matters to you, such as quiet rooms or a good breakfast, and gives a verdict. New accounts get 2 free checks, then it's pay per check or a travel pass.",
+ "details": "It runs on the web, iPhone and Android; the iPhone app came out on 2 December, and BetaList featured it on 19 December. Packs cost $2.99 for 2 hotels up to $14.85 for 15, and passes are $25 for 14 days with 30 checks or $99 for 90 days with 200 checks. It also flags hidden problems and inflated ratings, compares hotels side by side and lets you chat about the reviews. It's made by Aleksei Solovev in Belgrade, Serbia, and it doesn't book rooms.",
+ "where": "Web, iPhone and Android; 2 free checks, then from $2.99",
+ "means": "If you're torn between hotels, you can get a summary of hundreds of reviews in about a minute and a half instead of reading them yourself.",
+ "todo": "Sign up on the website or in the app, set the criteria that matter to you and use the 2 free checks on hotels you're already considering; still read a few recent reviews yourself before you book.",
+ "apps": [
+  "SkipInn"
+ ],
+ "category": "Travel",
+ "sources": [
+  {
+   "name": "SkipInn",
+   "url": "https://skipinn.app/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/skipinn-hotel-review-checker/id6833842785"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/skipinn"
+  }
+ ],
+ "thumb_words": "SKIPINN: BOOK IT OR SKIP IT",
+ "item": 326223,
+ "idea": "newcomer",
+ "traction": 0
+}

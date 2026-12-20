@@ -1,0 +1,32 @@
+{
+ "slug": "gemini-live-1-new-voice-model-gemini-app",
+ "date": "2026-12-16",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "AI",
+ "tag": "Update",
+ "head": "Gemini Live new model: Gemini Live 1 rolls out in the Gemini app",
+ "thumb_words": "GEMINI LIVE GETS A NEW VOICE MODEL",
+ "dek": "Google started rolling out a new voice model, Gemini Live 1, to Gemini Live in the Gemini app on phones on 16 December. Google says it has warmer voices, understands live video and your screen in real time and works in more than 70 languages.",
+ "details": "It replaces the Gemini 4 Live model that Google launched on 2 December, and Google says it talks more smoothly while it works through tasks with several steps. A second model, Gemini Live Duplex 1, keeps listening and watching while it speaks, so you can interrupt it or say a quick \"okay\" without stopping it, and it can cut in itself to correct a mistake. Duplex 1 is tuned mainly for English and is so far only listed for developers, in Google AI Studio and through an API, not for the Gemini app. Google adds that availability varies, some features need a subscription, and every audio stream carries an inaudible SynthID watermark.",
+ "where": "Gemini Live in the Gemini app on phones, rolling out now; availability varies and some features need a subscription",
+ "means": "If you talk to Gemini Live on your phone, the voice and the way it handles longer tasks may change in the coming days without you doing anything.",
+ "todo": "Update the Gemini app and start a Gemini Live conversation to try it. The model that lets you talk over it, Duplex 1, isn't in the app yet.",
+ "apps": [
+  "Gemini",
+  "Gemini Live"
+ ],
+ "item": 307893,
+ "idea": "news",
+ "traction": 72,
+ "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/"
+  }
+ ]
+}

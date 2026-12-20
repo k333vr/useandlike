@@ -1,0 +1,28 @@
+{
+ "slug": "google-ai-tools-gmail-drive-30-day-data-limit",
+ "date": "2026-12-16",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Privacy",
+ "tag": "Quick",
+ "quick": true,
+ "head": "AI tools linked to Gmail and Drive face a 30-day data limit from February",
+ "dek": "From 1 February 2027, AI tools that read Gmail and Drive must connect through Google's own MCP servers, may keep data built from your mail and files for at most 30 days, can't train AI on it and must delete it when you disconnect, Android Authority reports on Google's new rules. If you've linked an AI tool such as Claude to Gmail, watch for notices from it before February.",
+ "apps": [
+  "Gmail",
+  "Google Drive"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/"
+  },
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/google-workspace-ai-agents-mcp-servers-rules"
+  }
+ ],
+ "item": 312587,
+ "idea": "news",
+ "traction": 53
+}

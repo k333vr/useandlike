@@ -1,0 +1,24 @@
+{
+ "slug": "zplayer-zune-style-spotify-player",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "Music",
+ "tag": "Quick",
+ "head": "ZPLAYER: a Zune-style Spotify player for Windows, Android and TV",
+ "dek": "ZPLAYER is a free player for Spotify with a look inspired by the Zune HD, for Windows, Android phones and Android TV, listed on Product Hunt by its maker Piyush Dubey. It needs Spotify Premium and your own Client ID from Spotify's developer dashboard, so setup takes a few extra steps.",
+ "apps": [
+  "ZPLAYER",
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/zplayer"
+  }
+ ],
+ "item": 312547,
+ "idea": "newcomer",
+ "traction": 0,
+ "quick": true
+}

@@ -1,0 +1,34 @@
+{
+ "slug": "lovable-native-ios-android-apps",
+ "date": "2026-12-17",
+ "added": "2026-12-18",
+ "checked": "2026-12-18",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Lovable iOS app builder: make native iPhone and Android apps by chatting",
+ "thumb_words": "LOVABLE NOW BUILDS PHONE APPS",
+ "dek": "Lovable, the AI app builder, can make native iPhone and Android apps from a chat since 17 December, not only web apps. You test the app on your own phone and send it to the App Store or Google Play from the same project.",
+ "details": "It's included in every Lovable plan and uses regular credits; until 31 December the first prompt that starts a mobile app is free, up to 20 credits, once per workspace. Lovable prepares the store listing with icon, description and screenshots, checks it against Apple's and Google's rules and helps you fix what a reviewer sends back. You need your own developer account with Apple or Google, and a new personal Google Play account has to run a closed test with at least 12 testers for 14 days first. Test builds through TestFlight expire after 90 days.",
+ "where": "All Lovable plans, out now; first mobile app prompt free until 31 December (up to 20 credits)",
+ "means": "If you have an app idea but can't code, you can now get it onto your phone and into the stores from one tool, though the store accounts and reviews are still yours to pass.",
+ "todo": "Start a mobile app in Lovable before 31 December to use the free first prompt. Open an Apple or Google developer account before you plan a launch.",
+ "apps": [
+  "Lovable"
+ ],
+ "item": 314706,
+ "items": [
+  328193
+ ],
+ "idea": "news",
+ "traction": 23,
+ "sources": [
+  {
+   "name": "Lovable",
+   "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+  }
+ ]
+}

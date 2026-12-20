@@ -1,0 +1,39 @@
+{
+ "slug": "chatgpt-apple-watch-app-dots",
+ "date": "2026-12-17",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "ChatGPT Apple Watch app is out: message and call your Dot from the wrist",
+ "thumb_words": "CHATGPT LANDS ON APPLE WATCH",
+ "dek": "OpenAI's first ChatGPT app for Apple Watch came out on 17 December, and it is built around Dots, ChatGPT's personal AI agents: you can read your Dot's messages, type or dictate a reply and start a voice call. Regular ChatGPT chats aren't available on the watch.",
+ "details": "The watch needs watchOS 26 or later, the latest ChatGPT app on the paired iPhone and an active Dot; after you sign in on the iPhone, the watch can also connect over Wi-Fi or cellular without the phone nearby. OpenAI lists it for Plus, Pro and Business users aged 18 and older worldwide, not for Enterprise, Edu or Healthcare workspaces. You can add shortcuts for chat, dictation and calls to a watch face. The same day, Dots on iPhone got actions in Reminders, Home, Contacts and alarms, and the Mac app can show your Dot in the menu bar.",
+ "where": "Apple Watch with watchOS 26 or later; ChatGPT Plus, Pro and Business, age 18+, worldwide",
+ "means": "If you pay for ChatGPT Plus or Pro and wear an Apple Watch, you can reach your Dot without taking out your phone. On the free plan there's nothing on the watch for you yet.",
+ "todo": "Update ChatGPT on your iPhone. If the watch app doesn't install by itself, open the Watch app on your iPhone, go to My Watch, then Apps, and install ChatGPT. Then add its shortcuts to a watch face.",
+ "apps": [
+  "ChatGPT",
+  "Apple Watch"
+ ],
+ "sources": [
+  {
+   "name": "OpenAI",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/"
+  }
+ ],
+ "item": 318418,
+ "items": [
+  320035
+ ],
+ "idea": "news",
+ "traction": 78
+}

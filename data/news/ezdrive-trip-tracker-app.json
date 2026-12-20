@@ -1,0 +1,23 @@
+{
+ "slug": "ezdrive-trip-tracker-app",
+ "date": "2026-12-18",
+ "added": "2026-12-20",
+ "checked": "2026-12-20",
+ "topic": "Travel",
+ "tag": "Quick",
+ "head": "EZDrive records your drives as trip reports with route and speed",
+ "dek": "EZDrive: Trip Tracker, a 99-cent iPhone app by David Agresti, logs route, mileage, speed and elevation, can share an arrival time and works with the screen locked; it isn't turn-by-turn navigation. It was #88 among paid Travel apps on the US App Store on 18 December.",
+ "quick": true,
+ "apps": [
+  "EZDrive"
+ ],
+ "sources": [
+  {
+   "name": "App Store (EZDrive)",
+   "url": "https://apps.apple.com/us/app/ezdrive-trip-tracker/id6848288305"
+  }
+ ],
+ "item": 324752,
+ "idea": "newcomer",
+ "traction": 0
+}
