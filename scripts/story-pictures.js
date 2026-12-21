@@ -220,7 +220,9 @@ function defaultPage(seed) {
   const keep = new Set(stories.map(s => s.slug));
   let removed = 0;
   for (const f of fs.readdirSync(OUT)) {
-    const slug = f.replace(/(-art|-thumb|-lead\d)?\.jpg$/, "");
+    // a slug can itself end in "-art" (youtube-music-full-screen-album-art, 21 Dec 2026): try the whole name first
+    const base = f.replace(/\.jpg$/, "");
+    const slug = keep.has(base) ? base : f.replace(/(-art|-thumb|-lead\d)?\.jpg$/, "");
     if (!keep.has(slug)) { fs.unlinkSync(path.join(OUT, f)); removed++; }
   }
   for (const k of Object.keys(done)) if (!keep.has(k)) delete done[k];
