@@ -1,0 +1,23 @@
+{
+ "slug": "netflix-pakistan-local-payments-safepay",
+ "date": "2026-12-20",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "Streaming",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Netflix in Pakistan now charges in rupees through a local payment firm",
+ "dek": "Netflix subscriptions in Pakistan are now paid in rupees through Karachi-based Safepay instead of as foreign payments, so some bank customers no longer pay extra fees, Dunya News reports; list prices stay the same. Charges may show as SFPY*Netflix Pakistan, Karachi.",
+ "apps": [
+  "Netflix"
+ ],
+ "sources": [
+  {
+   "name": "Dunya News",
+   "url": "https://dunyanews.tv/en/Entertainment/989282-netflix-introduces-local-payment-system-to-make-subscriptions-cheaper-"
+  }
+ ],
+ "item": 330170,
+ "idea": "news",
+ "traction": 0
+}

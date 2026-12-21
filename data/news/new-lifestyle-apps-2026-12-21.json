@@ -1,0 +1,98 @@
+{
+ "slug": "new-lifestyle-apps-2026-12-21",
+ "date": "2026-12-21",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "6 new lifestyle apps climbing the App Store this week",
+ "dek": "Six lifestyle apps from the last eight weeks rose into the US App Store's Lifestyle charts this week, led by Murmurings, a 60-day devotional, and Orrery, an AI chat app that remembers you. The rest are a baby tracker, a perfume diary, a baby monitor made from two iPhones and the 16Personalities test.",
+ "where": "iPhone and iPad, US App Store Lifestyle charts (paid; 16Personalities in free) this week",
+ "means": "These are the new lifestyle apps people in the US picked up this week; five cost from 99 cents to $29.99, and 16Personalities is free with a paid report.",
+ "todo": "Two are for new parents: Private Baby Tracker shares only when both parents use an iPhone with iCloud, and EarHorn needs two iPhones. Orrery needs a key from OpenRouter, which its listing says is free to make.",
+ "apps": [
+  "Murmurings",
+  "Orrery: AI That Remembers",
+  "Private Baby Tracker",
+  "Bale: Perfume Diary & Share",
+  "EarHorn",
+  "16Personalities"
+ ],
+ "list": [
+  {
+   "name": "Murmurings",
+   "what": "A 60-day Christian devotional about the words you speak, with a verse, a short story, a prayer and a journal prompt each day, all narrated.",
+   "price": "$4.99",
+   "maker": "Robert Guimary",
+   "url": "https://apps.apple.com/us/app/murmurings/id6847802894"
+  },
+  {
+   "name": "Orrery: AI That Remembers",
+   "what": "An AI chat app that keeps one memory of you across conversations and model changes; you add your own OpenRouter key, and an xAI key for voice and images.",
+   "price": "$29.99",
+   "maker": "Kevin Ostanek",
+   "url": "https://apps.apple.com/us/app/orrery-ai-that-remembers/id6822549176"
+  },
+  {
+   "name": "Private Baby Tracker",
+   "what": "One-tap logging of a newborn's feeds, diapers, sleep and medicine, shared with a partner's iPhone through iCloud, with no account or subscription.",
+   "price": "$1.99",
+   "maker": "Jesse Krautwurst",
+   "url": "https://apps.apple.com/us/app/private-baby-tracker/id6818406094"
+  },
+  {
+   "name": "Bale: Perfume Diary & Share",
+   "what": "A scent guide and diary for perfumes, candles and diffusers: log the notes and how long a scent lasted, keep a wishlist and compare notes with a friend.",
+   "price": "$0.99, in-app purchases",
+   "maker": "Peyton Jay Broyles",
+   "url": "https://apps.apple.com/us/app/bale-perfume-diary-share/id6841816079"
+  },
+  {
+   "name": "EarHorn",
+   "what": "Turns two iPhones you own into a baby monitor that sends sound from the nursery phone when the room gets louder than a level you set.",
+   "price": "$4.99",
+   "maker": "Braeside Dev LLC",
+   "url": "https://apps.apple.com/us/app/earhorn/id6774424609"
+  },
+  {
+   "name": "16Personalities",
+   "what": "The 16Personalities test as an app: about 10 minutes of questions for one of 16 personality types, with core results free and a paid Premium Report.",
+   "price": "Free, in-app purchases",
+   "maker": "NERIS Analytics Limited",
+   "url": "https://apps.apple.com/us/app/16personalities/id6627336149"
+  }
+ ],
+ "thumb_words": "6 NEW LIFESTYLE APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6012"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/murmurings/id6847802894"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/orrery-ai-that-remembers/id6822549176"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/private-baby-tracker/id6818406094"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/bale-perfume-diary-share/id6841816079"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/earhorn/id6774424609"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/16personalities/id6627336149"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

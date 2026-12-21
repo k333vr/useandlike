@@ -1,0 +1,28 @@
+{
+ "slug": "sidefill-iphone-duo-outer-display-safari",
+ "date": "2026-12-20",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "Sidefill: full-screen Safari on the iPhone Duo outer display",
+ "thumb_words": "SIDEFILL: FULL-WIDTH SAFARI ON DUO",
+ "dek": "Sidefill is a $1.99 Safari extension that lets web pages use the strip that Safari keeps for its controls down the side of the iPhone Duo's outer screen. It was #43 among paid Utilities apps on the US App Store on 20 December.",
+ "details": "Phone-width pages are laid out across the whole outer display, and links or buttons that would end up under Safari's controls move back into reach; an optional blur keeps the controls readable. You choose Wide or Off from Safari's page menu for every site, and can leave any single site as it is. Desktop-width pages aren't changed, and on other iPhones there's nothing for it to do. The maker, Trappist, says it has no account, no analytics and no network requests, and there are no in-app purchases.",
+ "where": "iPhone Duo, $1.99 once; out since 3 November",
+ "means": "If you browse on your iPhone Duo while it's folded, this gives pages the side strip Safari leaves empty. On any other iPhone it changes nothing, so don't buy it for one.",
+ "todo": "After installing, go to Settings, Apps, Safari, Extensions, Sidefill, turn on Allow Extension and allow it on all websites. Then pick Wide from Safari's page menu.",
+ "apps": [
+  "Sidefill",
+  "iPhone Duo"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/sidefill-full-screen-safari/id6830004679"
+  }
+ ],
+ "item": 332876,
+ "idea": "newcomer",
+ "traction": 0
+}

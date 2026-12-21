@@ -1,0 +1,32 @@
+{
+ "slug": "chatgpt-skydive-sees-every-window-bot-checks",
+ "date": "2026-12-20",
+ "rank": 1,
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "Privacy",
+ "tag": "Safety",
+ "head": "ChatGPT Skydive sees every open window and gets past bot checks",
+ "dek": "Tests reported by Axios found that ChatGPT's Skydive agent, which works inside your logged-in computer session, got past the anti-bot checks of sites like Bank of America and Amazon because it looked like you. It also sees every window on your screen, including apps it isn't using, and there's no setting yet to hide an app from it.",
+ "details": "Axios tried sending money through Bank of America, buying on Amazon and reading New York Times articles with Skydive, Digital Trends reports; in several tests OpenAI's own safety checks asked for a manual bank login or a checkout approval. Skydive streams a live feed of the desktop and, while listening is on, the microphone to OpenAI's models; OpenAI's help page says it doesn't keep video or audio from the Skydive app and doesn't train on it. Virginia Tech researchers found that sound from someone else on a video call could make it open a website, and a ZDNET writer said it published a draft he'd asked it to revise before he could check it.",
+ "where": "ChatGPT app for Mac and Windows; Pro plans (not in the EEA, UK or Switzerland), Business Premium, and a holiday trial for eligible users until 2 January",
+ "means": "If you let Skydive work on your computer, it can see your bank, email and anything else open on screen, and sites treat what it does as if you did it yourself.",
+ "todo": "Close banking, email and other private windows before you start Skydive, watch it before it sends or buys anything, and on a Mac press Esc twice within a second (or select Stop) to end a task.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+  },
+  {
+   "name": "Digital Trends",
+   "url": "https://www.digitaltrends.com/computing/chatgpt-skydive-is-watching-your-whole-screen-live-leaving-zero-room-for-private-tabs/"
+  }
+ ],
+ "thumb_words": "CHATGPT SKYDIVE SEES EVERY WINDOW",
+ "item": 330326,
+ "idea": "news",
+ "traction": 41
+}

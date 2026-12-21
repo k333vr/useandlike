@@ -1,0 +1,27 @@
+{
+ "slug": "autoreply-pro-auto-reply-text-messages-iphone",
+ "date": "2026-12-20",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "Messaging",
+ "tag": "New app",
+ "head": "Auto reply text messages on iPhone: AutoReply Pro answers while you're busy",
+ "dek": "AutoReply Pro is a new $1.99 iPhone app that sends an automatic answer to incoming Messages notifications when you can't reply. It came out on 14 December and was #56 among paid Productivity apps on the US App Store on 20 December.",
+ "details": "You pick a ready-made or your own reply, set when it should answer, leave out certain contacts, and it has protection against two auto-replies answering each other. It needs Apple's Shortcuts app and a Messages automation you set up yourself. Settings stay on the phone, and the latest version adds a Missed Texts inbox. It's made by P.O.A. Gear LLC and needs iOS 27.",
+ "where": "iPhone, App Store, $1.99; needs iOS 27 and the Shortcuts app",
+ "means": "If you want people to get a reply while you're driving, in a meeting or on holiday, this does it for texts, but only after you set up a Shortcuts automation.",
+ "todo": "If you try it, add family or work contacts you don't want auto-answered to its exclusion list, and send yourself a test message first.",
+ "apps": [
+  "AutoReply Pro"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/autoreply-pro/id6846774245"
+  }
+ ],
+ "thumb_words": "AUTOREPLY PRO ANSWERS YOUR TEXTS",
+ "item": 332869,
+ "idea": "newcomer",
+ "traction": 0
+}

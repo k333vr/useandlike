@@ -1,0 +1,27 @@
+{
+ "slug": "yourpod-click-wheel-music-app-iphone",
+ "date": "2026-12-20",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "YourPod: iPod for iPhone app with a click wheel for your music",
+ "thumb_words": "YOURPOD PUTS A CLICK WHEEL ON IPHONE",
+ "dek": "YourPod is a new $1.99 iPhone app that puts a click wheel on your screen for scrolling through the music library on your phone, with a tick you feel at each step. It came out on 17 December and was #11 among all paid apps on the US App Store on 20 December.",
+ "details": "Turning the wheel scrolls artists, albums and songs, changes the volume, or, after one press of the centre button, moves through a song. You can pick a Silver, Graphite or Limited look, set the wheel speed and the strength of the haptics, and choose the menu shortcuts. On an iPhone Duo held open and sideways, a wall of album covers sits beside the player. It doesn't include a streaming subscription: some songs need a download, an internet connection or your own Apple Music subscription.",
+ "where": "iPhone and iPad with iOS 27 or later, $1.99 once; made by Aaron Strickland",
+ "means": "If you miss scrolling through music with a wheel, this brings that to the songs already on your iPhone, without a separate player.",
+ "todo": "To look around before giving the app access to your music, choose Try Demo Albums during setup.",
+ "apps": [
+  "YourPod"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/yourpod/id6848137130"
+  }
+ ],
+ "item": 330652,
+ "idea": "newcomer",
+ "traction": 15
+}

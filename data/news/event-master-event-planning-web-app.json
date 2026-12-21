@@ -1,0 +1,27 @@
+{
+ "slug": "event-master-event-planning-web-app",
+ "date": "2026-12-20",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "Productivity",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Event Master: web app to plan events with guests, tasks and AI",
+ "dek": "Event Master is a new web app that walks you through planning an event, invites guests by email, link or QR code and keeps co-organizers' tasks next to the guest list. It costs 8 euros per event plus 1.20 euros per guest, or a monthly plan from 9 euros.",
+ "apps": [
+  "Event Master"
+ ],
+ "sources": [
+  {
+   "name": "Event Master",
+   "url": "https://eventmaster.events/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/event-master"
+  }
+ ],
+ "item": 331633,
+ "idea": "newcomer",
+ "traction": 0
+}

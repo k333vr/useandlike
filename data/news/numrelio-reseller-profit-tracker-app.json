@@ -1,0 +1,27 @@
+{
+ "slug": "numrelio-reseller-profit-tracker-app",
+ "date": "2026-12-20",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "Money",
+ "tag": "New app",
+ "head": "Numrelio: reseller profit tracker app checks a buy before you pay",
+ "dek": "Numrelio is a $1.99 iPhone and iPad app for resellers that estimates the total cost and possible profit of an item before you buy it, then tracks your stock and sales. It came out on 12 November and was #12 among paid Business apps on the US App Store on 20 December.",
+ "details": "The estimate counts the purchase price, taxes, marketplace fees and shipping, and you can import a listing from a shared link or scan a barcode. It also tracks inventory, sales, expenses and reports, with export. There's no account and the data stays on the device. Its release notes say it was renamed from FlipWise; it's made by Alaa Farhat.",
+ "where": "iPhone and iPad, App Store, $1.99",
+ "means": "If you flip items from thrift stores or garage sales, it puts fees and shipping into the math before you spend money on something.",
+ "todo": "Since your data stays on the phone, use the export now and then so you have a copy of your sales records.",
+ "apps": [
+  "Numrelio"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/numrelio/id6830334607"
+  }
+ ],
+ "thumb_words": "NUMRELIO: RESELLER PROFIT CHECK",
+ "item": 332897,
+ "idea": "newcomer",
+ "traction": 0
+}

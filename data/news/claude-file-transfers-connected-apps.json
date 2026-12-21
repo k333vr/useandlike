@@ -1,0 +1,23 @@
+{
+ "slug": "claude-file-transfers-connected-apps",
+ "date": "2026-12-19",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Claude can send files to connected apps and save files from them",
+ "dek": "On Pro, Max and Ultra plans, Claude can now send a file to an app you've connected and save files that app offers, asking you first for each app. On the Free plan it works in chats only and isn't on every account yet, Anthropic's help page says.",
+ "apps": [
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "Claude Help Center",
+   "url": "https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them"
+  }
+ ],
+ "item": 328690,
+ "idea": "news",
+ "traction": 59
+}

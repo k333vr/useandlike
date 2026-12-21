@@ -1,0 +1,110 @@
+{
+ "slug": "new-productivity-apps-2026-12-21",
+ "date": "2026-12-21",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "7 new productivity apps climbing the App Store this week",
+ "dek": "Seven productivity apps from the last nine weeks rose into the US App Store's Productivity charts this week, led by AutoReply Pro, which answers your texts while you're busy, and the writing journal Scripted. The rest are a screen-recording text reader, a reminder that keeps nagging, a Safari file saver, a notes app and an AI agent.",
+ "where": "iPhone and iPad (Kettle and ScrollOCR also Apple Watch; Notelo also Mac), US App Store Productivity charts (paid; superbot.gg in free) this week",
+ "means": "These are the new productivity apps people in the US picked up this week; six are one-time buys from 99 cents to $4.99, and superbot.gg is free with paid credits and a Plus plan.",
+ "todo": "AutoReply Pro only works after you set up a Messages automation in Apple Shortcuts, and superbot.gg needs its desktop app and your OK before it can use your computer, so read both listings first.",
+ "apps": [
+  "AutoReply Pro",
+  "Scripted: A Writing Journal",
+  "ScrollOCR: Video to Text",
+  "Kettle: Reminders with Alarm",
+  "FileBatch: Save Web Files",
+  "Notelo: Notes",
+  "superbot.gg: AI Chat & Agent"
+ ],
+ "list": [
+  {
+   "name": "AutoReply Pro",
+   "what": "Sends an automatic reply in Messages while you're busy, on vacation or after hours, through an automation you set up in Apple Shortcuts.",
+   "price": "$1.99",
+   "maker": "P.O.A. Gear LLC",
+   "url": "https://apps.apple.com/us/app/autoreply-pro/id6846774245"
+  },
+  {
+   "name": "Scripted: A Writing Journal",
+   "what": "A journal and notebook with titled entries, bold and highlight, photos and videos between paragraphs, tags and pins, and export to PDF or PNG.",
+   "price": "$4.99",
+   "maker": "Johnny Oberg",
+   "url": "https://apps.apple.com/us/app/scripted-a-writing-journal/id6840604052"
+  },
+  {
+   "name": "ScrollOCR: Video to Text",
+   "what": "Reads the text in a scrolling screen recording on your device and turns it into a page you can search, copy or export, with an Apple Watch companion.",
+   "price": "$4.99",
+   "maker": "Sean Lucas",
+   "url": "https://apps.apple.com/us/app/scrollocr-video-to-text/id6766269904"
+  },
+  {
+   "name": "Kettle: Reminders with Alarm",
+   "what": "Reminders that come back every few minutes until you tap Done, set by time or place, on iPhone, iPad and Apple Watch, with no in-app purchases.",
+   "price": "$0.99",
+   "maker": "Guntis Jakovins",
+   "url": "https://apps.apple.com/us/app/kettle-reminders-with-alarm/id6826871006"
+  },
+  {
+   "name": "FileBatch: Save Web Files",
+   "what": "A Safari extension that finds the PDF, Office, ZIP, image and audio links on a page so you can pick them and save them to Files in one batch.",
+   "price": "$2.49",
+   "maker": "Mikhail Andrewywvich Chekalin",
+   "url": "https://apps.apple.com/us/app/filebatch-save-web-files/id6823190085"
+  },
+  {
+   "name": "Notelo: Notes",
+   "what": "Notes with folders, tags, searchable Apple Pencil handwriting and Apple Intelligence tools, synced through iCloud with no account, on iPad, iPhone and Mac.",
+   "price": "$2.99",
+   "maker": "Robin Limprecht",
+   "url": "https://apps.apple.com/us/app/notelo-notes/id6824514957"
+  },
+  {
+   "name": "superbot.gg: AI Chat & Agent",
+   "what": "An AI agent that sets up recurring tasks on a schedule and, with its desktop app and your permission, can run your computer from your phone.",
+   "price": "Free, in-app purchases",
+   "maker": "EZO Labs Inc.",
+   "url": "https://apps.apple.com/us/app/superbot-gg-ai-chat-agent/id6812126412"
+  }
+ ],
+ "thumb_words": "7 NEW PRODUCTIVITY APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6007"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/autoreply-pro/id6846774245"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/scripted-a-writing-journal/id6840604052"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/scrollocr-video-to-text/id6766269904"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/kettle-reminders-with-alarm/id6826871006"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/filebatch-save-web-files/id6823190085"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/notelo-notes/id6824514957"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/superbot-gg-ai-chat-agent/id6812126412"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

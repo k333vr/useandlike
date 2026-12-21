@@ -1,0 +1,31 @@
+{
+ "slug": "rhemacut-edit-video-by-editing-transcript",
+ "date": "2026-12-20",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "Video",
+ "tag": "New app",
+ "head": "RhemaCut: edit video by editing the transcript on Windows and Mac",
+ "thumb_words": "RHEMACUT: DELETE TEXT, CUT THE VIDEO",
+ "dek": "RhemaCut is a new computer app that writes out what's said in your video, and when you delete words from that text, the matching part of the video is cut. A free 30-day beta is open now for Windows 10 and 11, with an early unsigned beta for Apple Silicon Macs.",
+ "details": "It transcribes in 14 languages on your own computer, so footage isn't uploaded, and it can remove pauses, spot repeated takes and make subtitles in 12 styles with guides for Reels, TikTok and Shorts. Edits can go to Premiere Pro, DaVinci Resolve or Final Cut Pro, and transcripts save as Word or text files. It isn't on sale yet: the listed release prices, before VAT, are 179 euros once with two years of upgrades or 19 euros a month, with 99 euros planned for early buyers until 1 April 2027. The maker, Tasos Fokas, says it doesn't replace a full editor and has only basic colour correction.",
+ "where": "Windows 10 (2004 or later) and 11, 64-bit; early beta for Apple Silicon Macs on macOS 13 or later; free 30-day beta",
+ "means": "If you cut talking videos, interviews or podcasts, you can trim them by deleting sentences in the text instead of hunting through the timeline.",
+ "todo": "To try it, sign up for the beta on the RhemaCut website with an email address; no payment card is needed, and the licence runs for 30 days from activation.",
+ "apps": [
+  "RhemaCut"
+ ],
+ "sources": [
+  {
+   "name": "RhemaCut",
+   "url": "https://rhemacut.com/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/rhemacut"
+  }
+ ],
+ "item": 330795,
+ "idea": "newcomer",
+ "traction": 0
+}

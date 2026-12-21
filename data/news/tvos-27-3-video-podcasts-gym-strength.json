@@ -2,15 +2,19 @@
  "slug": "tvos-27-3-video-podcasts-gym-strength",
  "date": "2026-12-02",
  "added": "2026-12-03",
- "checked": "2026-12-03",
+ "checked": "2026-12-21",
  "topic": "Apple",
  "tag": "Update",
  "head": "tvOS 27.3 new features: video podcasts and Gym Strength on Apple TV",
- "dek": "tvOS 27.3, the next update for Apple TV 4K, brings video podcasts into the TV app, Fitness+ Gym Strength plans and Siri AI in four more languages, 9to5Mac reports. Apple hasn't given a release date.",
+ "dek": "tvOS 27.3 is out for Apple TV 4K: it brings video podcasts into the Apple TV app and Siri AI in French, Japanese, Korean, Portuguese and Spanish, Apple's release notes say. 9to5Mac had also reported Fitness+ Gym Strength plans for this update.",
  "apps": [
   "Apple TV"
  ],
  "sources": [
+  {
+   "name": "Apple Support: What's new in tvOS",
+   "url": "https://support.apple.com/en-us/106336"
+  },
   {
    "name": "9to5Mac",
    "url": "https://9to5mac.com/2026/12/02/tvos-27-3-adds-three-new-features-to-your-apple-tv-4k/"
@@ -21,14 +25,16 @@
   222028,
   232776,
   294405,
-  292132
+  292132,
+  331340
  ],
  "idea": "request",
  "traction": 0,
  "details": "You can link your Apple Podcasts history to the TV app, and then video podcasts show up in its Continue Watching row; they stay in the Podcasts app too. Gym Strength builds a four-week strength plan from your goals and the equipment you have, aimed at the muscle groups you pick; it's also in iOS 27.3 and iPadOS 27.3. It needs Fitness+, on its own or through Apple One Premier. Siri AI adds Traditional Chinese, Norwegian, Turkish and Vietnamese on the Apple TV 4K (2nd, 3rd and 4th generation).",
  "where": "Apple TV 4K, coming with tvOS 27.3 (no date yet)",
  "means": "If you watch podcasts on your TV or pay for Fitness+, the update puts both in the TV app's queue and gives you a gym plan on the big screen.",
- "todo": "Nothing to do yet: install tvOS 27.3 when it arrives in Settings, then link your Podcasts history in the TV app if you want video podcasts in Continue Watching.",
+ "todo": "On Apple TV 4K open Settings, System, Software Updates and install tvOS 27.3, then link your Podcasts history in the TV app if you want video podcasts in Continue Watching.",
  "thumb_words": "TVOS 27.3: PODCASTS AND GYM PLANS",
- "video": "WSnAm9ZFd-c"
+ "video": "WSnAm9ZFd-c",
+ "updated": "2026-12-21"
 }

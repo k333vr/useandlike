@@ -1,0 +1,27 @@
+{
+ "slug": "notelo-notes-app-handwriting-icloud",
+ "date": "2026-12-20",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "Productivity",
+ "tag": "New app",
+ "head": "Notelo notes app: handwriting, tags and iCloud sync, no subscription",
+ "dek": "Notelo is a new $2.99 notes app for iPhone, iPad and Mac with folders, tags, photos, places and handwritten notes you can search. It came out on 29 October and was #95 among paid Productivity apps on the US App Store on 20 December.",
+ "details": "Notes sync through iCloud with no account and no subscription, and you can lock them with Face ID and export them as PDF or Markdown. It uses Apple Intelligence writing tools on the device and works in English and German. Its latest update added iPad support. It's made by Robin Limprecht and needs iOS 26.",
+ "where": "iPhone, iPad and Mac, App Store, $2.99 once; needs iOS 26",
+ "means": "If you want a notes app with handwriting and tags that you pay for once instead of every month, this is one more choice on Apple devices.",
+ "todo": "Check that iCloud is turned on for the app on each device, so your notes show up everywhere.",
+ "apps": [
+  "Notelo: Notes"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/notelo-notes/id6824514957"
+  }
+ ],
+ "thumb_words": "NOTELO: NOTES APP, NO SUBSCRIPTION",
+ "item": 332875,
+ "idea": "newcomer",
+ "traction": 3
+}

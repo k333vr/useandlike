@@ -1,0 +1,24 @@
+{
+ "slug": "chatgpt-persimmon-loyalty-bonus-credits-leak",
+ "date": "2026-12-20",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "ChatGPT may give Plus and Pro subscribers bonus credits for staying",
+ "dek": "TestingCatalog spotted a loyalty program called Persimmon in ChatGPT's cancel screen that would give Plus and Pro subscribers bonus credits at subscription milestones, lost if you cancel. OpenAI hasn't announced it, and the amounts and dates aren't known.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/openai-prepares-loyalty-rewards-for-chatgpt-plus-and-pro/"
+  }
+ ],
+ "item": 331727,
+ "idea": "news",
+ "traction": 41
+}

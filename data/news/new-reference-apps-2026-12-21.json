@@ -1,0 +1,86 @@
+{
+ "slug": "new-reference-apps-2026-12-21",
+ "date": "2026-12-21",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "5 new reference apps climbing the App Store this week",
+ "dek": "Five reference apps from the last seven weeks rose into the US App Store's Reference charts this week, led by Chapaa Time, a companion for the game Palia, and a King James Bible made for the foldable iPhone Duo. The others are an offline survival kit with on-device AI, an atlas of Kurdistan and a fan-made GTA 6 map.",
+ "where": "iPhone and iPad (Duo Holy Bible made for iPhone Duo), US App Store Reference charts (paid; Kurdistan Atlas and Leonida Map in free) this week",
+ "means": "These are the new reference apps people in the US picked up this week; three are paid, from $4.99 to $19.99, and two are free to download.",
+ "todo": "FieldKit downloads its AI model, maps and references while you're online, so set it up before you need it; its listing also says the AI can make mistakes.",
+ "apps": [
+  "Chapaa Time for Palia",
+  "Duo Holy Bible",
+  "FieldKit Offline Survival",
+  "Kurdistan Atlas",
+  "Leonida Map: GTA 6"
+ ],
+ "list": [
+  {
+   "name": "Chapaa Time for Palia",
+   "what": "A companion for the game Palia with the live in-game clock, every fish, bug and creature and when it leaves, villager gifts and a garden planner.",
+   "price": "$5.99, in-app purchases",
+   "maker": "WYLDR, LLC",
+   "url": "https://apps.apple.com/us/app/chapaa-time-for-palia/id6819462607"
+  },
+  {
+   "name": "Duo Holy Bible",
+   "what": "The King James Bible laid out as a two-page book for the foldable iPhone Duo, in seven languages, read aloud and offline; the NKJV is a $4.99 add-on.",
+   "price": "$4.99, in-app purchases",
+   "maker": "Michael Berk",
+   "url": "https://apps.apple.com/us/app/duo-holy-bible/id6832293325"
+  },
+  {
+   "name": "FieldKit Offline Survival",
+   "what": "On-device AI, 313 built-in references, saved maps and field tools for water, first aid, power and repair, for when there's no internet.",
+   "price": "$19.99",
+   "maker": "Zachary Alewel",
+   "url": "https://apps.apple.com/us/app/fieldkit-offline-survival/id6829081770"
+  },
+  {
+   "name": "Kurdistan Atlas",
+   "what": "A map of Kurdistan with over 40,000 villages and towns, heritage sites, rivers, mountains and dialects, in eight languages.",
+   "price": "Free",
+   "maker": "Arya JEMO",
+   "url": "https://apps.apple.com/us/app/kurdistan-atlas/id6819268643"
+  },
+  {
+   "name": "Leonida Map: GTA 6",
+   "what": "A fan-made offline map of Leonida, the setting of GTA 6, with pins for collectibles, vehicles and activities; not linked to Rockstar Games.",
+   "price": "Free, in-app purchases",
+   "maker": "Daniel Garduno",
+   "url": "https://apps.apple.com/us/app/leonida-map-gta-6/id6830907783"
+  }
+ ],
+ "thumb_words": "5 NEW REFERENCE APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6006"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/chapaa-time-for-palia/id6819462607"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/duo-holy-bible/id6832293325"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/fieldkit-offline-survival/id6829081770"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/kurdistan-atlas/id6819268643"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/leonida-map-gta-6/id6830907783"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

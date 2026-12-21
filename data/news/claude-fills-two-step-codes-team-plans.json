@@ -1,0 +1,23 @@
+{
+ "slug": "claude-fills-two-step-codes-team-plans",
+ "date": "2026-12-18",
+ "added": "2026-12-21",
+ "checked": "2026-12-21",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Claude can fill in two-step verification codes on Team plans",
+ "dek": "During a browser task, Claude can now find a two-step verification code in a connected app such as your email and fill it in after you approve; it's out on Team plans from 18 December and was already on Pro, Max and Ultra. Enterprise plans get it on 19 January.",
+ "apps": [
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "Claude changelog",
+   "url": "https://claude.com/changelog/claude-finds-verification-codes"
+  }
+ ],
+ "item": 328702,
+ "idea": "news",
+ "traction": 0
+}
