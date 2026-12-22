@@ -2,16 +2,20 @@
  "slug": "ios-27-3-1-bug-fix-update-expected",
  "date": "2026-12-17",
  "added": "2026-12-18",
- "checked": "2026-12-18",
+ "checked": "2026-12-22",
  "topic": "Apple",
  "tag": "Quick",
  "head": "iOS 27.3.1 may arrive soon as a bug-fix update for iPhone",
- "dek": "Devices running iOS 27.3.1 have shown up in MacRumors' visitor logs, 9to5Mac reports, days after iOS 27.3 came out. It could land within a week or, with Apple's holiday break, slip to early 2027; Apple hasn't confirmed it or said what it fixes.",
+ "dek": "Update, 22 December: Apple released iOS 27.3.1 on 21 December, with three security fixes, one for a flaw Apple says may have been used against specific people, and a fix for the iCloud Private Relay leak. Before that, devices running iOS 27.3.1 had shown up in MacRumors' visitor logs, 9to5Mac reported.",
  "apps": [
   "iOS",
   "iPhone"
  ],
  "sources": [
+  {
+   "name": "Apple security releases: iOS 27.3.1",
+   "url": "https://support.apple.com/en-us/150281"
+  },
   {
    "name": "9to5Mac",
    "url": "https://9to5mac.com/2026/12/17/ios-27-3-1-could-launch-soon-as-next-iphone-update/"
@@ -24,5 +28,5 @@
  "idea": "news",
  "traction": 0,
  "quick": true,
- "rumor": true
+ "updated": "2026-12-22"
 }

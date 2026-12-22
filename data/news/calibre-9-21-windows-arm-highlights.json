@@ -1,0 +1,23 @@
+{
+ "slug": "calibre-9-21-windows-arm-highlights",
+ "date": "2026-12-21",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
+ "topic": "Apps",
+ "tag": "Quick",
+ "head": "Calibre 9.21 runs natively on Windows on Arm laptops",
+ "dek": "The e-book manager's 9.21 release adds native builds for Arm-based Windows laptops and moves highlights back into place after a book is edited. On Mac it now needs macOS 15 Sequoia or newer.",
+ "quick": true,
+ "apps": [
+  "Calibre"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/calibre-9-21-released-with-native-builds-for-windows-on-arm64-and-smarter-highlights/"
+  }
+ ],
+ "item": 335808,
+ "idea": "newcomer",
+ "traction": 0
+}

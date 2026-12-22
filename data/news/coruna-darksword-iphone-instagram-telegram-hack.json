@@ -1,0 +1,29 @@
+{
+ "slug": "coruna-darksword-iphone-instagram-telegram-hack",
+ "date": "2026-12-21",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "iPhone hacked via a web page: Instagram and Telegram accounts taken",
+ "thumb_words": "OLD IPHONES: INSTAGRAM AND TELEGRAM HIJACKED",
+ "dek": "Kaspersky says criminals now use the Coruna and DarkSword exploit kits to take over Instagram and Telegram accounts and empty crypto wallets on iPhones that haven't been updated. Loading a booby-trapped web page can be enough, even inside the Instagram app.",
+ "details": "Coruna works against iOS 13 to 17 and DarkSword against iOS 18; Apple has already fixed the holes they use. Kaspersky's GReAT team says the kits were first built for spying and later reached criminals. Besides accounts they can take photos, files, the clipboard, recordings and Keychain data, and they target wallets such as Coinbase Wallet, MetaMask and Trust Wallet. They live only in the phone's memory, so a restart stops them until the next infection.",
+ "where": "iPhones on iOS 13 to 18 that haven't installed Apple's fixes",
+ "means": "If your iPhone is on an old iOS version, a single web page could hand your Instagram or Telegram account to someone else. An up-to-date iPhone isn't open to these two kits.",
+ "todo": "Install the latest iOS update in Settings, General, Software Update. Restart your iPhone often. In Instagram and Telegram, check your active sessions, end any you don't know and turn on two-step verification. If you hold crypto, set up new wallets on a clean device and move the money. People at higher risk can turn on Lockdown Mode.",
+ "apps": [
+  "Instagram",
+  "Telegram",
+  "iPhone"
+ ],
+ "item": 337851,
+ "idea": "news",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "Kaspersky",
+   "url": "https://www.kaspersky.com/blog/coruna-darksword-iphone-social-media-hijacking/58927/"
+  }
+ ]
+}

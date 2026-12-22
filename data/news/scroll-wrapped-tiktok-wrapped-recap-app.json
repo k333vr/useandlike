@@ -1,0 +1,28 @@
+{
+ "slug": "scroll-wrapped-tiktok-wrapped-recap-app",
+ "date": "2026-12-21",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
+ "topic": "Social",
+ "tag": "New app",
+ "head": "TikTok wrapped app: Scroll Wrapped turns your data into a recap",
+ "thumb_words": "YOUR TIKTOK YEAR AS A WRAPPED RECAP",
+ "dek": "Scroll Wrapped is a free iPhone app that turns the data file you download from TikTok into a Wrapped-style slideshow: videos watched, time spent scrolling, your peak hour and longest streak. Out since 17 December, it was #99 among free Entertainment apps on the US App Store on 21 December.",
+ "details": "It ends with shareable \"scroll personality\" cards you can compare with friends. The listing says your data stays on the phone, with no account, no upload, no ads and no tracking, and it works in airplane mode. It's made by Leo Glenister, an independent developer, and isn't connected to TikTok or ByteDance. It needs iOS 17 or later.",
+ "where": "iPhone and iPad (iOS 17 or later), free, US App Store",
+ "means": "If you want a TikTok year recap, this builds one from your own data export without sending it anywhere.",
+ "todo": "Request your data from TikTok in JSON format, save the file, then open it in Scroll Wrapped.",
+ "apps": [
+  "Scroll Wrapped",
+  "TikTok"
+ ],
+ "item": 339269,
+ "idea": "newcomer",
+ "traction": 8,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/scroll-wrapped/id6836153624"
+  }
+ ]
+}

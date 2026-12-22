@@ -1,0 +1,23 @@
+{
+ "slug": "zen-browser-integrations-site-search-tab-key",
+ "date": "2026-12-21",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
+ "topic": "Apps",
+ "tag": "Quick",
+ "head": "Zen browser previews Gmail and Calendar on pinned tabs and adds site search",
+ "dek": "Zen's new update, based on Firefox 162, shows what's new in Gmail, Google Calendar, Notion, Figma or GitHub when you hover a pinned tab, and pressing Tab after a site's name searches that site. Spaces can now be locked behind Touch ID or Windows Hello.",
+ "quick": true,
+ "apps": [
+  "Zen Browser"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/zen-web-browser-introduces-third-party-integrations-site-search-and-a-developer-mode/"
+  }
+ ],
+ "item": 334905,
+ "idea": "newcomer",
+ "traction": 0
+}

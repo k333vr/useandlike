@@ -1,0 +1,27 @@
+{
+ "slug": "youtube-shorts-zero-views-glitch-fix",
+ "date": "2026-12-21",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
+ "topic": "Video",
+ "tag": "Quick",
+ "quick": true,
+ "head": "YouTube Shorts showing zero views: YouTube is working on a fix",
+ "dek": "YouTube said on 21 December that some new Shorts show zero views and some creators see sudden drops in views and impressions in YouTube Studio. Delayed counts from earlier that day should catch up; it's still working on Shorts stuck at zero.",
+ "apps": [
+  "YouTube"
+ ],
+ "item": 338280,
+ "idea": "news",
+ "traction": 23,
+ "sources": [
+  {
+   "name": "ASCII.jp",
+   "url": "https://ascii.jp/en/elem/000/004/462/4462713/"
+  },
+  {
+   "name": "Storyboard18",
+   "url": "https://www.storyboard18.com/digital/youtube-investigating-technical-glitch-affecting-shorts-view-counts-ws-l-117167.htm"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "whatsapp-email-reminders-unread-chats-beta",
+ "date": "2026-12-21",
+ "topic": "Messaging",
+ "head": "WhatsApp tests email reminders for unread chats when your phone is off",
+ "dek": "Some WhatsApp beta testers on Android and iPhone can link an email address and get a summary of unread chats, missed calls and new groups when WhatsApp can't reach their phone, WABetaInfo reports. The emails don't show message text, names or photos, and the option is off unless you turn it on.",
+ "apps": [
+  "WhatsApp"
+ ],
+ "item": 336596,
+ "idea": "news",
+ "traction": 21,
+ "sources": [
+  {
+   "name": "The News International",
+   "url": "https://www.thenews.com.pk/latest/1428576-whatsapp-rolls-out-email-alerts-for-unread-messages-on-android-ios"
+  }
+ ],
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
+ "tag": "Quick",
+ "quick": true
+}

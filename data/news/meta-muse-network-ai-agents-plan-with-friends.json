@@ -1,0 +1,33 @@
+{
+ "slug": "meta-muse-network-ai-agents-plan-with-friends",
+ "date": "2026-12-21",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Meta Muse Network lets your AI agent plan dinners with friends' agents",
+ "thumb_words": "MUSE AGENTS NOW TALK TO EACH OTHER",
+ "dek": "Meta's Muse app now has Muse Network: your Muse AI agent can talk to a friend's Muse to sort out plans, such as finding an evening you're both free for dinner. It's opt-in and rolling out now wherever Muse is offered, alongside Shared Spaces for planning together.",
+ "details": "You pick what your Muse may share with each person and can watch the two agents talk as it happens; in Meta's example the friend never learns why you're busy on Wednesday. You both have to be Facebook friends or follow each other on Instagram, and both have to approve the link. On iPhone, Network is in the Muse app's side menu, or you can ask Muse to invite a friend. Shared Spaces lets friends work on a space Muse built, like a trip planner, also with people outside your network; Muse Network is coming to WhatsApp, with no date yet.",
+ "where": "Muse app (iPhone shown), wherever Muse is available; rolling out now; WhatsApp later",
+ "means": "If you use Muse, it can now set up plans with friends who use it too, sharing only what you allow.",
+ "todo": "Open Network in the Muse side menu and choose what Muse may share with each friend before you connect.",
+ "apps": [
+  "Muse",
+  "Meta AI",
+  "WhatsApp"
+ ],
+ "item": 337466,
+ "idea": "news",
+ "traction": 21,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"
+  },
+  {
+   "name": "Slashdot",
+   "url": "https://tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other"
+  }
+ ]
+}

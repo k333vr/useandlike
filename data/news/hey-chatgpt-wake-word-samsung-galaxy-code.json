@@ -1,0 +1,33 @@
+{
+ "slug": "hey-chatgpt-wake-word-samsung-galaxy-code",
+ "date": "2026-12-20",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
+ "topic": "AI",
+ "tag": "Rumor",
+ "rumor": true,
+ "head": "Hey ChatGPT wake word for Samsung Galaxy phones spotted in code",
+ "thumb_words": "HEY CHATGPT ON GALAXY PHONES?",
+ "dek": "A \"Hey ChatGPT\" wake word made for Samsung Galaxy phones sits in unfinished code in version 1.2026.349 of the ChatGPT Android app, Android Authority found. It isn't switched on, and neither OpenAI nor Samsung has confirmed it.",
+ "details": "The code checks whether a Galaxy phone supports the wake word, and it mentions enrolling your voice so ChatGPT can tell it's you, much like Google's Voice Match; some low-risk requests may work without that check. Other lines point to ChatGPT working with Samsung's Calendar, Clock, Gallery, Notes and Reminder apps, for example to add an event or a reminder. It's not known which Galaxy phones would get it, or whether it will ship at all. Galaxy S26 phones already have a \"Hey Plex\" phrase that opens Perplexity.",
+ "where": "Not live; spotted in the ChatGPT app for Android (version 1.2026.349), meant for Galaxy phones",
+ "means": "If you use ChatGPT on a Galaxy phone, you may one day call it by voice without opening the app, the way \"Hey Google\" works today.",
+ "todo": "Nothing to do yet. You can already set ChatGPT as Android's default assistant and open it with the side button, but not by voice.",
+ "apps": [
+  "ChatGPT",
+  "Samsung"
+ ],
+ "item": 333542,
+ "idea": "news",
+ "traction": 40,
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/open-ai-hey-chatgpt-wake-word-samsung-phones-3748523/"
+  },
+  {
+   "name": "Digital Trends",
+   "url": "https://www.digitaltrends.com/phones/hey-chatgpt-is-coming-for-geminis-spot-on-galaxy-phones/"
+  }
+ ]
+}

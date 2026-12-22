@@ -1,0 +1,28 @@
+{
+ "slug": "samsung-galaxy-phone-playing-music-by-itself",
+ "date": "2026-12-21",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
+ "topic": "Android",
+ "tag": "Heads-up",
+ "head": "Samsung phone playing music by itself: Galaxy owners report a bug",
+ "thumb_words": "GALAXY PHONES PLAY MUSIC ON THEIR OWN",
+ "dek": "Some Samsung Galaxy owners say their phone plays short music clips at random, with no app or alarm behind it, and a restart only stops it for a while. Reports on Reddit and Samsung's Community forum go back about a month and include the Galaxy S26 Ultra and S23 Plus.",
+ "details": "One S26 Ultra owner says the sound sometimes starts after a notification is dismissed and sounds like an alarm or ringtone. Closing every app, clearing notifications and checking Running Services in Developer options didn't show a cause. Some owners link it to the One UI 9.5 Beta 2, but the S23 series can't get that beta, so Android Authority thinks the beta isn't the only trigger. Samsung has asked affected users to send error logs through Samsung Members and hadn't explained the cause by 21 December.",
+ "where": "Some Galaxy phones, including the S26 Ultra and S23 Plus; cause not known yet",
+ "means": "If your Galaxy plays music by itself, you're not the only one, and a new app isn't necessarily to blame. Samsung hasn't said what causes it or when a fix comes.",
+ "todo": "Restart the phone to stop the sound for now. If it keeps happening, open Samsung Members and send an error report so Samsung gets your logs.",
+ "apps": [
+  "Samsung Galaxy",
+  "One UI"
+ ],
+ "item": 337185,
+ "idea": "news",
+ "traction": 56,
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-galaxy-random-music-playback-3748863/"
+  }
+ ]
+}

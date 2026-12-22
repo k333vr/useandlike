@@ -1,0 +1,23 @@
+{
+ "slug": "cryptomator-1-20-fskit-mac-windows-updater",
+ "date": "2026-12-17",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
+ "topic": "Security",
+ "tag": "Quick",
+ "head": "Cryptomator 1.20 can open vaults on Mac without macFUSE",
+ "dek": "Cryptomator 1.20 adds an opt-in FSKit option on macOS 27 with Apple silicon, so vaults open as drives without installing macFUSE or FUSE-T, plus a built-in updater on Windows. It also warns you instead of overwriting a file that was changed elsewhere, like by cloud sync.",
+ "quick": true,
+ "apps": [
+  "Cryptomator"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/cryptomator-1-20-brings-experimental-fskit-support-on-macos-and-a-built-in-windows-updater/"
+  }
+ ],
+ "item": 335357,
+ "idea": "newcomer",
+ "traction": 0
+}

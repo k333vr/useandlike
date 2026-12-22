@@ -1,0 +1,31 @@
+{
+ "slug": "claude-opus-5-6-sonnet-5-6-3d-builds",
+ "date": "2026-12-21",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
+ "topic": "AI",
+ "tag": "Big news",
+ "head": "Claude Opus 5.6 and Sonnet 5.6 out now, with new 3D Builds",
+ "thumb_words": "CLAUDE OPUS 5.6 IS OUT",
+ "dek": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 December, and Sonnet 5.6 is now the default model for free Claude users. A new 3D Builds feature lets you describe an object, refine the 3D model Claude makes and export it for 3D printing.",
+ "details": "Both new models are on all paid Claude plans. Anthropic says Opus 5.6 is better than Opus 5.5 at coding, checking its own work, reading dense charts and documents, and making 3D models. From 21 December to 3 January, eligible Pro, Max, Ultra, Team and seat-based Enterprise plans get up to twice the usual usage limits, and most of them also get one free limit reset to use by 24 December. Some questions on biology, cybersecurity and cryptography may be answered by older models for now, under new safeguards that Anthropic says it will narrow over time.",
+ "where": "Claude apps and web, worldwide: Sonnet 5.6 for free users, both models on paid plans",
+ "means": "If you use Claude for free, your chats now run on Sonnet 5.6. If you pay, you can pick Opus 5.6, and until 3 January your limits go up to double.",
+ "todo": "Open Claude and check the model picker. On a paid plan, use your extra reset by 24 December if you need it.",
+ "apps": [
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "Anthropic",
+   "url": "https://www.anthropic.com/news/claude-opus-5-6"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/"
+  }
+ ],
+ "item": 337374,
+ "idea": "news",
+ "traction": 77
+}

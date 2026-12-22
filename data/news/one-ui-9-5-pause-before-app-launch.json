@@ -1,0 +1,23 @@
+{
+ "slug": "one-ui-9-5-pause-before-app-launch",
+ "date": "2026-12-21",
+ "topic": "Android",
+ "head": "One UI 9.5 beta adds a 10-second pause before chosen apps open",
+ "dek": "Samsung's One UI 9.5 beta for the Galaxy S26 series has Pause Before App Launch, which makes apps or app categories you pick wait 10 seconds before they open; it doesn't block them. The beta may still change before the finished update.",
+ "apps": [
+  "Samsung"
+ ],
+ "item": 338224,
+ "idea": "news",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "Cashify",
+   "url": "https://www.cashify.in/samsung-one-ui-9-5-features-new-changes-coming-to-galaxy-phones"
+  }
+ ],
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
+ "tag": "Quick",
+ "quick": true
+}

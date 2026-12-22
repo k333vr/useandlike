@@ -1,0 +1,31 @@
+{
+ "slug": "descript-expand-frame-erase-replace",
+ "date": "2026-12-16",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
+ "topic": "Video",
+ "tag": "New feature",
+ "head": "Descript adds Expand the frame and Erase & replace for video",
+ "thumb_words": "DESCRIPT ERASES OBJECTS FROM VIDEO",
+ "dek": "Descript's video editor can now widen a shot with AI-made picture around it, so a horizontal clip becomes a vertical one without cropping heads. Its new Erase & replace tool removes an object from a clip, like a boom mic, or swaps it for something you describe.",
+ "details": "Expand the frame works on videos and images, in both directions. Erase & replace works on one clip at a time, on videos up to 30 minutes, only in the Descript app, and uses AI credits on current plans. Descript says Regenerate, which re-records chosen words in your own voice to fix a flubbed line, is coming soon. Descript hasn't said which plans include Expand the frame.",
+ "where": "Descript app, out now; Erase & replace uses AI credits",
+ "means": "If you film for YouTube and Shorts, you can turn one wide shot into a vertical clip and remove a stray object without filming again.",
+ "todo": "Update Descript, then try Erase & replace on one clip first, since each use takes AI credits.",
+ "apps": [
+  "Descript"
+ ],
+ "sources": [
+  {
+   "name": "Descript",
+   "url": "https://www.descript.com/blog/article/descript-updates-dec-2026"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/descript"
+  }
+ ],
+ "item": 334185,
+ "idea": "newcomer",
+ "traction": 15
+}
