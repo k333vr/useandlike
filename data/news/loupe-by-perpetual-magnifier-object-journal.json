@@ -4,13 +4,17 @@
  "added": "2026-12-22",
  "checked": "2026-12-22",
  "topic": "Apps",
- "tag": "Quick",
- "head": "Loupe by Perpetual turns the iPhone camera into a loupe for watches and art",
- "dek": "Loupe by Perpetual, a $2.99 iPhone app, magnifies details like a watch dial through the camera and keeps each object on a card with your notes and a daily wear log; it doesn't identify objects with AI. It was #83 among paid Photo & Video apps on the US App Store on 21 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "Loupe by Perpetual: magnifier app for iPhone to inspect watches and art",
+ "dek": "Loupe by Perpetual is a new $2.99 iPhone app that uses the camera as a magnifying loupe for details like a watch dial, and keeps each object on a card with your notes and a daily log. It was #83 among paid Photo & Video apps on the US App Store on 21 December.",
+ "details": "You can focus, zoom, adjust brightness and contrast, and pick the lenses your iPhone has. Each object card takes several photos and fields like maker, model and reference; a Wearing today button logs the days you wear a watch. The app doesn't identify objects with AI and isn't an appraisal service. It works without an account, ads or tracking, keeps everything on the phone, and has no in-app purchases. It came out on 25 November.",
+ "where": "iPhone (iOS 26 or later), $2.99 on the App Store",
+ "means": "If you collect watches, jewellery or art, this app gives you a close-up view and a private record of what you own and wear.",
+ "todo": "Pick Research or Journal as the opening view in Settings, depending on whether you mostly inspect or log.",
  "apps": [
   "Loupe by Perpetual"
  ],
+ "thumb_words": "IPHONE LOUPE FOR WATCH COLLECTORS",
  "sources": [
   {
    "name": "App Store",

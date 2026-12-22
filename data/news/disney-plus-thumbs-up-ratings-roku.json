@@ -4,13 +4,17 @@
  "added": "2026-12-22",
  "checked": "2026-12-22",
  "topic": "Streaming",
- "tag": "Quick",
- "head": "Disney+ asks for thumbs-up ratings to tune recommendations, first on Roku",
- "dek": "Some Disney+ users on Roku now see prompts to give titles a thumbs up so the app can tailor what it suggests, Cord Cutters News reports. It's rolling out gradually, and Disney hasn't announced it for other devices yet.",
- "quick": true,
+ "tag": "New feature",
+ "head": "Disney Plus thumbs up ratings arrive on Roku to tune recommendations",
+ "dek": "Some Disney+ subscribers on Roku now see prompts to give a title a thumbs up, so the app can suggest shows and movies that fit them, Cord Cutters News reports. It's rolling out gradually across devices and accounts.",
+ "details": "Until now Disney+ picked its home screen mostly from what you watch and your watchlist. Cord Cutters News expects the ratings on other TVs and phones later, but Disney hasn't confirmed that and has made no statement about the feature.",
+ "where": "Disney+ on Roku first, rolling out gradually",
+ "means": "If Disney+ keeps suggesting things you don't care about, a thumbs up on what you liked gives it something more to go on.",
+ "todo": "Update the Disney+ app on your Roku; if the prompt doesn't show yet, it may arrive in the coming weeks.",
  "apps": [
   "Disney+"
  ],
+ "thumb_words": "DISNEY+ ADDS THUMBS UP RATINGS",
  "sources": [
   {
    "name": "Cord Cutters News",

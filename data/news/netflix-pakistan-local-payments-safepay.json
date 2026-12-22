@@ -2,19 +2,27 @@
  "slug": "netflix-pakistan-local-payments-safepay",
  "date": "2026-12-20",
  "added": "2026-12-21",
- "checked": "2026-12-21",
+ "checked": "2026-12-22",
  "topic": "Streaming",
- "tag": "Quick",
- "quick": true,
- "head": "Netflix in Pakistan now charges in rupees through a local payment firm",
- "dek": "Netflix subscriptions in Pakistan are now paid in rupees through Karachi-based Safepay instead of as foreign payments, so some bank customers no longer pay extra fees, Dunya News reports; list prices stay the same. Charges may show as SFPY*Netflix Pakistan, Karachi.",
+ "tag": "Price change",
+ "head": "Netflix Pakistan payment now in rupees through Safepay",
+ "dek": "Netflix subscriptions in Pakistan are now processed locally in rupees through Karachi-based Safepay instead of through overseas merchants, Pakistani outlets report, so some bank customers no longer pay foreign transaction fees. The listed prices stay the same.",
+ "details": "Before, payments went through overseas merchants, often linked to Singapore. Some Premium subscribers had been charged about Rs1,197.15 a month because of bank fees; with local processing, some banks now take the listed Rs1,100. The monthly prices are Mobile Rs250, Basic Rs450, Standard Rs800 and Premium Rs1,100, plus Rs300 for an extra member on Standard or Premium. Debit cards and wallets that don't allow international payments may now work. Netflix hasn't made a statement about the change.",
+ "where": "Pakistan, for Netflix subscribers paying by card or digital wallet",
+ "means": "If you pay for Netflix in Pakistan, your monthly charge may drop to the listed price, and a local debit card or wallet may now be accepted.",
+ "todo": "Check your bank statement or wallet: local charges show as SFPY*Netflix Pakistan, Karachi. If you still see a foreign fee, ask your bank.",
  "apps": [
   "Netflix"
  ],
+ "thumb_words": "NETFLIX PAKISTAN: NO MORE BANK FEES",
  "sources": [
   {
    "name": "Dunya News",
    "url": "https://dunyanews.tv/en/Entertainment/989282-netflix-introduces-local-payment-system-to-make-subscriptions-cheaper-"
+  },
+  {
+   "name": "TechJuice",
+   "url": "https://www.techjuice.pk/netflix-payments-in-pakistan-get-cheaper-as-local-billing-begins/"
   }
  ],
  "item": 330170,

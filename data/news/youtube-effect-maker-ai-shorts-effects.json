@@ -4,14 +4,22 @@
  "added": "2026-12-22",
  "checked": "2026-12-22",
  "topic": "Video",
- "tag": "Quick",
- "head": "YouTube's Effect Maker can now build Shorts effects from a text prompt",
- "dek": "Creators can describe an effect in YouTube's Effect Maker app and AI builds it, then refine it in a chat and use or share it in Shorts. It's out in most regions, but not in the EU or the UK for now.",
- "quick": true,
+ "tag": "New feature",
+ "head": "YouTube Effect Maker can now build Shorts effects with AI from a prompt",
+ "dek": "In YouTube's Effect Maker, creators can now choose a build-with-AI option, describe the effect they want, and refine it in a chat before using it in Shorts or sharing it. The AI part isn't available in the EU or the UK for now.",
+ "details": "Social Media Today reports that it starts from basic templates and runs on Google's Nano Banana 2 model. Effect Maker works on a desktop computer with a YouTube account; you need YouTube's advanced features, must be an adult in a supported country, and may have to verify your age. Every effect, its name and its thumbnail are reviewed before it's published, and then eligible creators can use it when they record Shorts.",
+ "where": "Effect Maker on desktop, most regions; the AI option not in the EU or UK",
+ "means": "If you make Shorts, you can describe an effect in plain words instead of building it piece by piece, and other creators can use it once it passes review.",
+ "todo": "Open Effect Maker on a computer, pick the AI build option and describe your effect; check first that your channel has advanced features turned on.",
  "apps": [
   "YouTube"
  ],
+ "thumb_words": "YOUTUBE: AI BUILDS SHORTS EFFECTS",
  "sources": [
+  {
+   "name": "YouTube Help",
+   "url": "https://support.google.com/youtube/answer/16306496?hl=en"
+  },
   {
    "name": "Social Media Today",
    "url": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/"

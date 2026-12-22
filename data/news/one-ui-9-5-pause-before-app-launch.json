@@ -1,23 +1,36 @@
 {
  "slug": "one-ui-9-5-pause-before-app-launch",
  "date": "2026-12-21",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
  "topic": "Android",
- "head": "One UI 9.5 beta adds a 10-second pause before chosen apps open",
- "dek": "Samsung's One UI 9.5 beta for the Galaxy S26 series has Pause Before App Launch, which makes apps or app categories you pick wait 10 seconds before they open; it doesn't block them. The beta may still change before the finished update.",
+ "tag": "In testing",
+ "head": "One UI 9.5 beta: Pause before app launch adds a 10-second wait",
+ "dek": "Samsung's One UI 9.5 beta for the Galaxy S26 series adds Pause before app launch in Digital Wellbeing, a countdown of up to 10 seconds before apps or app categories you pick will open. It doesn't block the app, it only makes you wait.",
+ "details": "The beta opened on 18 November in Germany, India, Korea, Poland, the UK and the US, through the Samsung Members app. The same beta adds a built-in app lock with fingerprint, face or screen lock. Features in a beta can still change or be dropped before the finished update, and Samsung hasn't given a date for it.",
+ "where": "Galaxy S26 series, One UI 9.5 beta in six countries; the finished update has no date yet",
+ "means": "If you open social apps or games without thinking, a short forced wait gives you a moment to decide whether you really want to.",
+ "todo": "Nothing to do yet on most phones; Galaxy S26 owners in the beta countries can join through Samsung Members, but betas can have bugs.",
  "apps": [
   "Samsung"
  ],
- "item": 338224,
- "idea": "news",
- "traction": 15,
+ "thumb_words": "GALAXY: 10-SECOND WAIT BEFORE APPS",
+ "rumor": true,
  "sources": [
+  {
+   "name": "AndroidSage",
+   "url": "https://www.androidsage.com/2026/11/18/samsung-launches-one-ui-9-5-beta-program/"
+  },
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/?p=1325173"
+  },
   {
    "name": "Cashify",
    "url": "https://www.cashify.in/samsung-one-ui-9-5-features-new-changes-coming-to-galaxy-phones"
   }
  ],
- "added": "2026-12-22",
- "checked": "2026-12-22",
- "tag": "Quick",
- "quick": true
+ "item": 338224,
+ "idea": "news",
+ "traction": 15
 }

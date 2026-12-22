@@ -4,13 +4,17 @@
  "added": "2026-12-22",
  "checked": "2026-12-22",
  "topic": "Apps",
- "tag": "Quick",
- "head": "MyanSpeak: free app turns spoken Burmese into text, offline",
- "dek": "MyanSpeak is a free iPhone and iPad app that writes down spoken Burmese on the device without internet, and adds a Burmese keyboard and two-way translation. It came out on 6 December and was #99 among free Productivity apps on the US App Store on 21 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "MyanSpeak: free Burmese speech to text app works offline",
+ "dek": "MyanSpeak is a free iPhone and iPad app that turns spoken Burmese into text on the device, without internet, and adds a Burmese keyboard and face-to-face translation. It came out on 6 December and was #99 among free Productivity apps on the US App Store on 21 December.",
+ "details": "Version 1.7 adds Myanglish typing: type Burmese the way it sounds with English letters and it turns into Burmese script. The keyboard suggests words and lets you swipe the space bar to switch languages. In conversation mode each person sees the other's words translated, with English, Chinese, Thai, Japanese, Korean and more; that needs a downloadable model. The developer, Thet Naing Soe, reports collecting no data, and the listing shows no in-app purchases.",
+ "where": "iPhone and iPad (iOS 17 or later), free on the App Store",
+ "means": "If you write in Burmese, you can dictate or type it phonetically instead of hunting for letters, even with no connection.",
+ "todo": "After installing, turn on the MyanSpeak keyboard in your phone's keyboard settings to use it in other apps.",
  "apps": [
   "MyanSpeak"
  ],
+ "thumb_words": "FREE BURMESE VOICE TO TEXT APP",
  "sources": [
   {
    "name": "App Store",

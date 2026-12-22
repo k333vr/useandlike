@@ -4,14 +4,22 @@
  "added": "2026-12-22",
  "checked": "2026-12-22",
  "topic": "Apps",
- "tag": "Quick",
- "head": "Zen browser previews Gmail and Calendar on pinned tabs and adds site search",
- "dek": "Zen's new update, based on Firefox 162, shows what's new in Gmail, Google Calendar, Notion, Figma or GitHub when you hover a pinned tab, and pressing Tab after a site's name searches that site. Spaces can now be locked behind Touch ID or Windows Hello.",
- "quick": true,
+ "tag": "Update",
+ "head": "Zen browser update previews Gmail and Calendar on pinned tabs",
+ "dek": "Zen, a free browser built on Firefox, now shows unread Gmail, upcoming Google Calendar events and recent Notion pages or Figma files when you hover over a pinned tab, without switching to it. Typing a site's name and pressing Tab searches that site.",
+ "details": "The previews came in version 1.27b on 16 December, based on Firefox 162; they use the session you're already logged in with, and each can be turned off in the settings. Calendar tabs show a countdown and a join button for meetings. An update on 8 December added locked spaces, opened with Touch ID or a password on a Mac and Windows Hello or a PIN on Windows. Zen is open source and still labelled beta.",
+ "where": "Zen for Mac, Windows and Linux, version 1.27b and later",
+ "means": "If you keep Gmail or your calendar pinned, you can check what's new with a hover instead of opening the tab.",
+ "todo": "Update Zen, pin Gmail or Google Calendar and hover over it; switch off any preview you don't want in the settings.",
  "apps": [
   "Zen Browser"
  ],
+ "thumb_words": "ZEN BROWSER PREVIEWS GMAIL TABS",
  "sources": [
+  {
+   "name": "Zen release notes",
+   "url": "https://zen-browser.app/release-notes/"
+  },
   {
    "name": "AlternativeTo",
    "url": "https://alternativeto.net/news/2026/12/zen-web-browser-introduces-third-party-integrations-site-search-and-a-developer-mode/"

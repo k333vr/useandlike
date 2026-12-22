@@ -4,18 +4,26 @@
  "added": "2026-12-22",
  "checked": "2026-12-22",
  "topic": "Android",
- "tag": "Quick",
- "head": "YouTube on Android Auto: Nissan added to the list of cars",
- "dek": "Google's updated list of cars that can play YouTube videos in Android Auto names Genesis, Hyundai, Kia, Nissan, Renault and Alpine, and Volvo now, with BMW, Cupra and Škoda in 2027; Ford and Mercedes-Benz aren't on it, Android Authority reports. It needs a phone with Android 17 or later.",
- "quick": true,
+ "tag": "Update",
+ "head": "YouTube on Android Auto: updated car list adds Nissan, drops Ford",
+ "dek": "Google's updated list of cars that can play YouTube videos in Android Auto names Genesis, Hyundai, Kia, Nissan, Renault and Alpine, and Volvo now, with BMW, Cupra and Škoda in 2027, Android Authority reports. Ford, Mercedes-Benz, Mahindra and Tata, named in May, aren't on it.",
+ "details": "Videos play only while the car is parked, and you need a phone with Android 17 or later. Google's Mishaal Rahman shared the list on Reddit; Google says more video apps will follow. Digital Trends reported the YouTube app showing up on car screens in early December, starting with a Volvo, where it closed as soon as the car moved instead of switching to audio.",
+ "where": "Android Auto with a phone on Android 17 or later, in the listed cars, parked only",
+ "means": "If your car is on the list and your phone runs Android 17, you can watch YouTube on the car's screen while you wait parked; if you drive a Ford or Mercedes, it isn't coming for now.",
+ "todo": "Check your phone's Android version in Settings, keep Android Auto and YouTube updated, and expect video only with the car parked.",
  "apps": [
   "Android Auto",
   "YouTube"
  ],
+ "thumb_words": "YOUTUBE IN CARS: NISSAN IN, FORD OUT",
  "sources": [
   {
    "name": "Android Authority",
    "url": "https://www.androidauthority.com/android-auto-youtube-compatibility-3748794/"
+  },
+  {
+   "name": "Digital Trends",
+   "url": "https://digitaltrends.com/cars/android-auto-finally-gets-youtube-but-its-not-quite-what-google-promised"
   }
  ],
  "item": 336322,

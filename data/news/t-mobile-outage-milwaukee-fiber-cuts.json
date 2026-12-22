@@ -1,15 +1,20 @@
 {
  "slug": "t-mobile-outage-milwaukee-fiber-cuts",
  "date": "2026-12-21",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
  "topic": "Phones",
- "head": "T-Mobile outage in Milwaukee area fixed after fiber cuts",
- "dek": "T-Mobile customers around Milwaukee and southeastern Wisconsin lost calls and data from about 5:20 PM on Sunday, 20 December, after fiber cuts on another company's network. T-Mobile said on Monday that service was fully restored.",
+ "tag": "Heads-up",
+ "head": "T-Mobile outage in Milwaukee: calls and data back after fiber cuts",
+ "dek": "T-Mobile customers in the Milwaukee area lost voice and data service from about 5:20 PM on Sunday, 20 December, after fiber lines on another provider's network were cut. T-Mobile said on Monday that service was fully restored.",
+ "details": "Outage trackers showed the most reports from Milwaukee, Madison, Waukesha, Racine and Janesville, peaking around 8:15 PM, CBS 58 reports. T-Mobile said it was investigating the cause of the cuts and apologized for the disruption. It hasn't named the other provider or said anything about credits.",
+ "where": "Milwaukee area and southeastern Wisconsin, US; service restored on 21 December",
+ "means": "If your T-Mobile phone had no calls or data on Sunday evening around Milwaukee, the cause was outside T-Mobile's own network and the service is back.",
+ "todo": "If your phone still has no signal, turn airplane mode on and off or restart the phone. T-Mobile hasn't announced credits; ask its support if you want one.",
  "apps": [
   "T-Mobile"
  ],
- "item": 333476,
- "idea": "news",
- "traction": 0,
+ "thumb_words": "T-MOBILE OUTAGE: FIBER CUTS",
  "sources": [
   {
    "name": "WISN",
@@ -20,8 +25,7 @@
    "url": "https://www.cbs58.com/news/LVfWWPgUX2pdcU7Q"
   }
  ],
- "added": "2026-12-22",
- "checked": "2026-12-22",
- "tag": "Quick",
- "quick": true
+ "item": 333476,
+ "idea": "news",
+ "traction": 0
 }

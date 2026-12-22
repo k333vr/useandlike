@@ -4,14 +4,18 @@
  "added": "2026-12-22",
  "checked": "2026-12-22",
  "topic": "Music",
- "tag": "Quick",
- "head": "Apple Music controls grayed out on some Pixel Watches",
- "dek": "Some Pixel Watch owners say Apple Music's play and skip controls on the watch have been grayed out for about two weeks, while YouTube's still work, Android Authority reports. Until Apple or Google responds, control playback from the phone.",
- "quick": true,
+ "tag": "Heads-up",
+ "head": "Pixel Watch Apple Music controls grayed out for some owners",
+ "dek": "Some Pixel Watch owners say Apple Music's play and skip buttons on the watch have been grayed out for about two weeks, with only the audio output option still working, Android Authority reports. Media controls for other apps, like YouTube, still work.",
+ "details": "One owner reporting the problem uses a Pixel Watch 5 with a Pixel 9a; another, with a Pixel Watch 4, says the controls work for them on Apple Music 7.1.0. One user suspects a recent Apple Music update, which hasn't been confirmed. Android Authority asked Google and Apple, and neither had answered when it published on 21 December.",
+ "where": "Some Pixel Watch owners using Apple Music on an Android phone",
+ "means": "If you control Apple Music from your Pixel Watch during workouts, you may have to use the phone for now.",
+ "todo": "Update Apple Music on your phone and check whether the watch controls come back; until then, play and skip from the phone.",
  "apps": [
   "Pixel Watch",
   "Apple Music"
  ],
+ "thumb_words": "PIXEL WATCH: APPLE MUSIC CONTROLS BROKEN",
  "sources": [
   {
    "name": "Android Authority",

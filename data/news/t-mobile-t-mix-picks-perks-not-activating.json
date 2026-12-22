@@ -4,15 +4,19 @@
  "added": "2026-12-22",
  "checked": "2026-12-22",
  "topic": "Streaming",
- "tag": "Quick",
- "head": "T-Mobile T-Mix perks like Netflix and Hulu won't activate for some users",
- "dek": "Some T-Mobile customers on the new T-Mix plans say the emailed links to activate the perks they picked, such as Netflix, Hulu, Apple TV and Xbox Game Pass Ultimate, don't work, Android Authority reports. A support agent reportedly said T-Mobile is working on it; the company hasn't made a public statement.",
- "quick": true,
+ "tag": "Update",
+ "head": "T-Mobile Picks not activating on T-Mix: T-Mobile says it's fixed",
+ "dek": "T-Mobile says T-Mix customers can again activate the Picks they chose, such as Netflix, Hulu, Apple TV and Xbox Game Pass Ultimate, after emailed activation links stopped working for some on 21 December. It apologized for the trouble.",
+ "details": "Customers had reported links that did nothing, Picks they couldn't find in the T-Life app, and in one case a Netflix page asking for payment for a Pick already shown as added. Some spent hours in chats and calls with support. A T-Mobile spokesperson told Android Authority the evening of 21 December that Picks now work through the normal process and activation links. It's not known how many customers were affected.",
+ "where": "T-Mobile T-Mix customers in the US; fixed on 21 December, according to T-Mobile",
+ "means": "If a Pick you chose on your T-Mix plan wouldn't activate, it should work now without a new plan or extra payment.",
+ "todo": "Open the activation link again or activate the Pick the usual way; if a partner asks you to pay for a Pick, stop and contact T-Mobile support first.",
  "apps": [
   "T-Mobile",
   "Netflix",
   "Hulu"
  ],
+ "thumb_words": "T-MOBILE PICKS FIXED",
  "sources": [
   {
    "name": "Android Authority",

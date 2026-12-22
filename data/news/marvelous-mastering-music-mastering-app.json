@@ -4,13 +4,17 @@
  "added": "2026-12-22",
  "checked": "2026-12-22",
  "topic": "Music",
- "tag": "Quick",
- "head": "Marvelous Mastering app masters songs on iPhone and iPad",
- "dek": "Marvelous Mastering, a $14.99 app from producer Marv4MoBeats, imports a WAV mix, adds EQ, compression and limiting with loudness meters, and exports the master, all on the device; it also works as an AUv3 plugin. Out since 20 December, it was #71 among paid Music apps on the US App Store on 21 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "Marvelous Mastering: music mastering app for iPhone and iPad",
+ "dek": "Marvelous Mastering is a new $14.99 app that masters songs on an iPhone or iPad: import a WAV mix, shape it with EQ, compression and limiting, and export the master. It came out on 20 December and was #71 among paid Music apps on the US App Store on 21 December.",
+ "details": "It's made by producer and mixing engineer Marv4MoBeats (Marvin Glaspie), who cites more than two decades of experience, and also works as an AUv3 plugin inside a compatible music app. Tools include stereo width, saturation, de-essing, multiband balancing, loudness meters, an A/B switch against the original mix, and checks for phase and mono. All processing happens on the device without internet, and it's a one-time purchase with no subscription.",
+ "where": "iPhone and iPad (iOS 18 or later), $14.99 on the App Store",
+ "means": "If you make music on a phone or tablet, you can finish a track's master there without a subscription or uploading your audio.",
+ "todo": "Compare the master with your original mix using the A/B switch before you export.",
  "apps": [
   "Marvelous Mastering"
  ],
+ "thumb_words": "MASTER YOUR SONGS ON AN IPHONE",
  "sources": [
   {
    "name": "App Store",

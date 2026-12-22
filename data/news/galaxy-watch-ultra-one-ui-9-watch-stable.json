@@ -1,24 +1,36 @@
 {
  "slug": "galaxy-watch-ultra-one-ui-9-watch-stable",
  "date": "2026-12-21",
+ "added": "2026-12-22",
+ "checked": "2026-12-22",
  "topic": "Android",
- "head": "Galaxy Watch Ultra gets the stable One UI 9 Watch update",
- "dek": "The finished One UI 9 Watch update, about 1.9 GB, is reaching the Galaxy Watch Ultra in South Korea, India and several other countries at once, Android Headlines reports. Look for build L705xxxU3CZK2 in the watch's software update settings.",
+ "tag": "Update",
+ "head": "Galaxy Watch Ultra One UI 9 Watch stable update is rolling out",
+ "dek": "Samsung's finished One UI 9 Watch update, about 1.9 GB, is reaching the Galaxy Watch Ultra in South Korea, India and several other countries, ending its beta, Android Headlines reports. The US rollout hasn't been confirmed yet.",
+ "details": "The build is L705xxxU3CZK2. One UI 9 Watch is based on Wear OS 7 and brings health features such as Daily Cardio Load, Vitals, a Fitness Index and better sleep coaching, according to reports; Samsung hasn't published a full changelog. The Galaxy Watch 8 series got the update in November and the Galaxy Watch 7 from 15 December.",
+ "where": "Galaxy Watch Ultra, South Korea, India and other countries; US not confirmed",
+ "means": "If you own a Galaxy Watch Ultra, the One UI 9 Watch update may already be waiting, and it's a large download.",
+ "todo": "In the Galaxy Wearable app, go to Watch settings, then Watch software update, and choose Download and install. Charge the watch and use Wi-Fi first.",
  "apps": [
   "Galaxy Watch",
   "Samsung"
  ],
- "item": 333600,
- "idea": "news",
- "traction": 0,
+ "thumb_words": "GALAXY WATCH ULTRA GETS ONE UI 9",
  "sources": [
   {
    "name": "Android Headlines",
    "url": "https://www.androidheadlines.com/2026/12/samsungs-galaxy-watch-ultra-starts-getting-one-ui-9-watch.html"
+  },
+  {
+   "name": "Android Headlines (Galaxy Watch 7)",
+   "url": "https://www.androidheadlines.com/2026/12/samsungs-galaxy-watch-7-gets-bumped-to-one-ui-9-watch.html"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/galaxy-watch-7-one-ui-9-watch-stable-update-3746510/"
   }
  ],
- "added": "2026-12-22",
- "checked": "2026-12-22",
- "tag": "Quick",
- "quick": true
+ "item": 333600,
+ "idea": "news",
+ "traction": 0
 }
