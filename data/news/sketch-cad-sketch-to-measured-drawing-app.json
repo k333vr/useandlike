@@ -1,0 +1,27 @@
+{
+ "slug": "sketch-cad-sketch-to-measured-drawing-app",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Productivity",
+ "tag": "New app",
+ "head": "Sketch CAD app turns finger sketches into measured 2D drawings",
+ "thumb_words": "SKETCH CAD MEASURES YOUR DOODLES",
+ "dek": "Sketch CAD: Draw & Measure is a $3.99 iPhone and iPad app that straightens a shape you draw with a finger or Apple Pencil and adds its measurements. It came out on 9 December and was #58 among paid Productivity apps on the US App Store on 22 December.",
+ "details": "It recognises lines, rectangles, circles, triangles and shapes like L and T outlines. Tap a measurement and type a value, and the shape changes to match; units include millimetres, metres, inches and feet. You can trace over a photo scaled by a known length. Drawings export as PDF, 300 dpi PNG, DXF or SVG. PDFs come on an A4 page, scaled automatically.",
+ "where": "iPhone and iPad with iOS 17 or later, $3.99; made by Daniel Andre Olbrich",
+ "means": "If you plan shelves, rooms or garden beds on paper, this turns a rough sketch into a drawing with numbers you can share.",
+ "todo": "Use the photo tracing with a length you know, like a door's width, so the scale comes out right.",
+ "apps": [
+  "Sketch CAD"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/sketch-cad-draw-measure/id6842174369"
+  }
+ ],
+ "item": 346415,
+ "idea": "newcomer",
+ "traction": 0
+}

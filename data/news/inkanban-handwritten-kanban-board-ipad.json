@@ -1,0 +1,27 @@
+{
+ "slug": "inkanban-handwritten-kanban-board-ipad",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Productivity",
+ "tag": "New app",
+ "head": "Inkanban: handwritten kanban board app for iPad and Apple Pencil",
+ "thumb_words": "INKANBAN: TO-DO CARDS IN YOUR HANDWRITING",
+ "dek": "Inkanban is a new $7.99 kanban board app for iPad and iPhone where each task card stays in your own handwriting. It came out on 21 December and was #88 among paid Productivity apps on the US App Store on 22 December.",
+ "details": "You write a card with Apple Pencil or a finger and drag it from To-Do to In-Progress to Complete. One switch shows the board as typed text, and search finds both handwritten and typed words. Handwriting is recognised on the device and isn't sent anywhere. On iPhone you can look through boards, type cards, move them and search. If you type a title, Inkanban can write it out in one of three handwriting styles. End dates change colour as the day gets close and again once it has passed.",
+ "where": "iPad and iPhone with iOS 26 or later, $7.99; made by David Orellana",
+ "means": "If you'd rather scribble your tasks than type them, this keeps the board looking like your own sticky notes.",
+ "todo": "The iPad with Apple Pencil gets the full handwriting tools; on iPhone, expect typing and moving cards.",
+ "apps": [
+  "Inkanban"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/inkanban/id6846869050"
+  }
+ ],
+ "item": 346418,
+ "idea": "newcomer",
+ "traction": 0
+}

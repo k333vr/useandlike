@@ -1,0 +1,24 @@
+{
+ "slug": "android-usb-printing-integrated-print-service",
+ "date": "2026-12-21",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Android",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Android phones may get USB printing, code in a test build shows",
+ "dek": "Android Authority found an unfinished Integrated Print Service in Android Canary 2612 that would let a phone print over a USB cable or Wi-Fi Direct; Google hasn't announced it and it can't be used yet.",
+ "apps": [
+  "Android"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/android-usb-printing-integrated-print-service-apk-teardown-3748693/"
+  }
+ ],
+ "item": 335595,
+ "idea": "news",
+ "traction": 0,
+ "rumor": true
+}

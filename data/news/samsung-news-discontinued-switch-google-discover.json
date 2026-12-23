@@ -1,0 +1,32 @@
+{
+ "slug": "samsung-news-discontinued-switch-google-discover",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Samsung",
+ "tag": "Shutdown",
+ "head": "Samsung News discontinued: how to switch to Google Discover",
+ "dek": "Samsung News stopped on 21 December in South Korea and India, and the app and its widget now only show that the service has been discontinued. The app's pop-up suggests Google Discover instead for the page left of your Home screen.",
+ "details": "Android Authority confirmed it on a Galaxy S26 Ultra in India. In a One UI 9.5 hotfix it found a new screen that appears when you swipe right from the Home screen, with Turn on Discover or Not now, which turns the page off; Samsung hasn't announced it and it isn't in stable One UI 9. The app's code suggests it stops contacting Samsung's news servers on 22 March 2027. Samsung says personal information will be deleted without undue delay unless the law says otherwise.",
+ "where": "Galaxy phones in South Korea and India, from 21 December 2026",
+ "means": "If you used Samsung News on your Galaxy phone, your news page is empty now, and you can put Google Discover there or switch the page off.",
+ "todo": "Open Samsung News, tap Change media page service in the pop-up and choose Google Discover. On a One UI 9.5 build you may get a Turn on Discover button when you swipe right instead.",
+ "apps": [
+  "Samsung News",
+  "Google Discover"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-news-discontinued-one-ui-9-5-google-discover-apk-teardown-3749155/"
+  },
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/samsung-news-shuts-down-and-one-ui-9-5-may-offer-google-discover-as-an-alternative.html"
+  }
+ ],
+ "thumb_words": "SAMSUNG NEWS IS GONE: USE DISCOVER",
+ "item": 341742,
+ "idea": "news",
+ "traction": 23
+}

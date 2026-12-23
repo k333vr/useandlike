@@ -1,0 +1,29 @@
+{
+ "slug": "siri-ai-daily-limit-icloud-plus-plans",
+ "date": "2026-12-21",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Apple",
+ "tag": "Heads-up",
+ "head": "Siri AI daily limit: how iCloud+ plans raise it",
+ "thumb_words": "SIRI AI NOW HAS A DAILY LIMIT",
+ "dek": "Siri AI daily limit now applies to Apple's most advanced Siri and Apple Intelligence features on each device, and the 200GB and 12TB iCloud+ plans raise it. The Motley Fool, citing Apple's support page, says the 50GB plan adds nothing.",
+ "details": "The limit covers features that run on Apple's servers, such as multi-step Siri tasks and image editing. The 200GB plan, about 3 dollars a month according to the article, doubles the standard limit per device, and the 12TB plan raises it up to 20 times. Apple doesn't say how many requests the standard limit allows. CEO John Ternus said on an earnings call that limits were needed for these features. An example of such a task is having Siri read a web page and build a packing list from it; the article sees the limit as a push toward paid iCloud+ plans.",
+ "where": "iPhone, iPad and Mac with Apple Intelligence; higher limits on the 200GB and 12TB iCloud+ plans",
+ "means": "If you lean on Siri's new AI tasks every day, you may hit the daily cap, and the 50GB plan won't help.",
+ "todo": "If you keep hitting the limit, compare the iCloud+ plans in Settings before you upgrade; light users don't need to do anything.",
+ "apps": [
+  "Siri",
+  "iCloud"
+ ],
+ "sources": [
+  {
+   "name": "The Motley Fool on AOL",
+   "url": "https://www.aol.com/articles/services-growth-slowing-apple-capping-232002000.html"
+  }
+ ],
+ "item": 339732,
+ "idea": "news",
+ "traction": 15,
+ "category": "Cloud Storage"
+}

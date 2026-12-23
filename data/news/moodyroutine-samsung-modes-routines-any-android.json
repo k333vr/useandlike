@@ -1,0 +1,27 @@
+{
+ "slug": "moodyroutine-samsung-modes-routines-any-android",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Android",
+ "tag": "New feature",
+ "head": "Modes and Routines on any Android phone with the free MoodyRoutine app",
+ "thumb_words": "SAMSUNG ROUTINES ON ANY ANDROID",
+ "dek": "Modes and Routines, the automation feature of Samsung phones, now has a free open-source copy called MoodyRoutine for almost any Android phone with Android 8.0 or later, Android Police reports. It needs no root.",
+ "details": "Modes bundle settings for times like sleep, work or driving. Routines follow if-then rules, triggered by the time, location, battery level, Wi-Fi, Bluetooth, an app opening or headphones connecting; they can change volume, brightness or dark mode, turn on Do Not Disturb or open an app. It isn't on Google Play: you get it from F-Droid or as a download from its GitHub page. It asks for notification access, Do Not Disturb and system settings, and to be left out of battery saving. Android Police's examples: Spotify opens when headphones connect, and on weekdays from 9 to 5 the phone switches to vibrate; it can also turn on the flashlight. The author says it doesn't copy every part of Samsung's feature.",
+ "where": "Android 8.0 or later, free, through F-Droid or GitHub (not Google Play)",
+ "means": "If you liked Samsung's routines and switched phones, you can set up similar automations without paying for an app.",
+ "todo": "Install it through F-Droid, as the Android Police author suggests, and give it only the permissions the routines you set up need.",
+ "apps": [
+  "MoodyRoutine"
+ ],
+ "sources": [
+  {
+   "name": "Android Police",
+   "url": "https://www.androidpolice.com/closest-thing-samsung-modes-routines-for-other-android-phones/"
+  }
+ ],
+ "item": 339544,
+ "idea": "news",
+ "traction": 0
+}

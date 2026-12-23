@@ -1,0 +1,24 @@
+{
+ "slug": "spotify-actions-playlist-prompts-test",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Music",
+ "tag": "Quick",
+ "rumor": true,
+ "head": "Spotify is testing Actions, typed commands to sort your playlists",
+ "dek": "Some Spotify users found an Actions button on playlist pages that lets them type what to do, like sorting by date added or release date, Digital Trends reports from posts on Reddit. Spotify hasn't announced it, and testers say it pushes the playlist search bar aside and forgets the commands when the app closes.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Digital Trends",
+   "url": "https://www.digitaltrends.com/home-theater/spotify-is-testing-a-new-playlist-feature-and-people-dont-like-what-theyre-doing-with-the-search-bar/"
+  }
+ ],
+ "item": 341670,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

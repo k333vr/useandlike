@@ -1,0 +1,28 @@
+{
+ "slug": "solosplit-strava-splits-app-iphone",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "SoloSplit: Strava split app shows any stretch of a run or ride",
+ "dek": "SoloSplit, a $4.99 iPhone app by David Lee out since 21 December, connects to your Strava account so you can pick one stretch of a run or ride, like a climb or the last 5 km, and see pace, heart rate, cadence and power for just that part. It was #45 among paid Health and Fitness apps on the US App Store on 22 December.",
+ "details": "Moving and stopped time are split out, so a red light doesn't spoil your pace. You can add Oura or Garmin to see sleep, HRV and readiness from the nights before each effort, and keep a training journal of how you felt, what you ate and drank, and soreness or injuries, exported as CSV or PDF. The listing says there's no SoloSplit account, no ads and no tracking, the journal stays encrypted on your iPhone, and it only reads from your accounts. It needs a Strava account and iOS 27, and has demo data to try first.",
+ "where": "iPhone (iOS 27 or later), App Store, $4.99; needs Strava",
+ "means": "If you log runs or rides on Strava, you can look at the one hard part of a workout instead of only the whole thing.",
+ "todo": "Try it with the demo data before you connect Strava, and connect Oura or Garmin only if you want the sleep figures next to your runs.",
+ "apps": [
+  "SoloSplit",
+  "Strava"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/solosplit/id6840436014"
+  }
+ ],
+ "thumb_words": "SOLOSPLIT: ZOOM INTO STRAVA RUNS",
+ "item": 346431,
+ "idea": "newcomer",
+ "traction": 0
+}

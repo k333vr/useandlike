@@ -1,0 +1,31 @@
+{
+ "slug": "bionic-lm-studio-ai-app-iphone-ipad",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Bionic AI app from LM Studio arrives on iPhone and iPad",
+ "thumb_words": "LM STUDIO'S BIONIC LANDS ON IPHONE",
+ "dek": "Bionic, the AI agent app from LM Studio, is now out for iPhone and iPad. It can run AI models on the device without internet, or control the agents running on your Mac or PC from your phone.",
+ "details": "From the phone you can check file changes, preview documents and images the agent made, approve its steps and get a notification when a session finishes. The link to your computer is end-to-end encrypted, using Tailscale. GPT and Claude models in chat need a Bionic Pro subscription; LM Studio hasn't listed its price in the announcement. How fast local models run depends on your device. Web search is optional and needs an LM Studio account.",
+ "where": "iPhone, iPhone Duo and iPad; remote mode needs Bionic on a Mac or PC",
+ "means": "If you already use Bionic on a computer, you can now keep an eye on long tasks from your phone instead of sitting at the desk.",
+ "todo": "To use remote mode, turn on \"Allow remote agent control\" in Bionic on your computer and sign in on both devices.",
+ "apps": [
+  "Bionic"
+ ],
+ "sources": [
+  {
+   "name": "LM Studio",
+   "url": "https://lmstudio.ai/blog/bionic-features"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/"
+  }
+ ],
+ "item": 344796,
+ "idea": "news",
+ "traction": 21
+}

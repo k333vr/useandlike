@@ -1,0 +1,27 @@
+{
+ "slug": "nevar-observer-hunting-fishing-weather-app",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Weather",
+ "tag": "New app",
+ "head": "Nevar Observer: hunting and fishing weather app with NOAA forecasts",
+ "dek": "Nevar Observer, a $4.99 iPhone app from Adhereii LLC out since 21 December, puts NOAA and National Weather Service weather, sun and moon times and activity outlooks you can tune yourself on one timeline. It was #12 among paid Weather apps on the US App Store on 22 December.",
+ "details": "It's made for hunters, anglers and anyone who watches wildlife or the sky. You build activity profiles with your own weights and timing windows, share them by QR code, and log how active it was with notes, saved with that moment's conditions. It can make PDF reports of your logs, which needs a connection, shows up to 72 hours of downloaded history and has an Apple Watch companion. Precise location is off by default.",
+ "where": "iPhone (iOS 17 or later) with Apple Watch companion, App Store, $4.99; NOAA/NWS weather",
+ "means": "If you plan hunting, fishing or nature trips around the weather and the moon, you can see both on one screen and tune the outlook to your own notes.",
+ "todo": "Set up one activity profile and log a few trips before trusting its suggestions, since the app needs repeated observations to suggest changes.",
+ "apps": [
+  "Nevar Observer"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/nevar-observer/id6849858512"
+  }
+ ],
+ "thumb_words": "WEATHER APP FOR HUNTERS AND ANGLERS",
+ "item": 346449,
+ "idea": "newcomer",
+ "traction": 0
+}

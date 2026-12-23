@@ -1,0 +1,24 @@
+{
+ "slug": "spotify-artist-page-filters-make-playlist-code",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Music",
+ "tag": "Quick",
+ "rumor": true,
+ "head": "Spotify may add filters and a 'Make this a playlist' chip to artist pages",
+ "dek": "Code in Spotify 9.2.14 shows artist pages with filters for albums, singles and EPs, sort menus and a button that turns an artist's songs into a playlist, Android Authority found. Spotify hasn't announced it, and it may not ship.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-artist-discography-sort-filter-redesign-apk-teardown-3749205/"
+  }
+ ],
+ "item": 342783,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

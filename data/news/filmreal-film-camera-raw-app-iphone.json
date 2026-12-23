@@ -1,0 +1,28 @@
+{
+ "slug": "filmreal-film-camera-raw-app-iphone",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Photo",
+ "tag": "New app",
+ "head": "FilmReal: film camera app for iPhone with RAW and 18 film stocks",
+ "thumb_words": "FILMREAL: A FILM DARKROOM ON IPHONE",
+ "dek": "FilmReal is a new $2.99 film camera app for iPhone that shoots RAW and develops photos with 18 film looks, from colour negatives to black-and-white. It came out on 17 December and was #73 among paid Photo & Video apps on the US App Store on 22 December.",
+ "details": "You can preview a film look live in the viewfinder, use the volume button as a shutter, and also develop RAW photos and Live Photos from your library. Grain, halation and the print's exposure can be set by hand and saved as recipes. Everything is processed on the iPhone, with no account and, the listing says, no tracking. Exports come as HEIF, JPEG, PNG or TIFF. On supported iPhones it shoots Bayer RAW, Apple ProRAW or HEIF, and it can add background blur and refocus photos; you choose whether location data is kept.",
+ "where": "iPhone with iOS 17 or later, $2.99; made by Jiadeng Ruan",
+ "means": "If you like the look of film but not the cost of rolls, you can try it on photos you've already taken.",
+ "todo": "Start by developing a few old RAW photos from your library to find a film stock you like.",
+ "apps": [
+  "FilmReal"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/filmreal-physical-film-cam/id6841709075"
+  }
+ ],
+ "item": 346422,
+ "idea": "newcomer",
+ "traction": 0,
+ "category": "Video & Photo Editing"
+}

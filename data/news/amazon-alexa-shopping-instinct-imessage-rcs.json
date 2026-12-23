@@ -1,0 +1,24 @@
+{
+ "slug": "amazon-alexa-shopping-instinct-imessage-rcs",
+ "date": "2026-12-21",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Shopping",
+ "tag": "Quick",
+ "head": "Instinct AI assistant now suggests Amazon products over iMessage and RCS",
+ "dek": "Since 21 December, US users of the AI assistant Instinct can get Amazon product suggestions from Alexa for Shopping right in their text chat, with no Amazon account or setup needed, Amazon says. To buy, you follow a link to the Amazon app or website.",
+ "apps": [
+  "Instinct",
+  "Amazon"
+ ],
+ "sources": [
+  {
+   "name": "About Amazon",
+   "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+  }
+ ],
+ "item": 335405,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

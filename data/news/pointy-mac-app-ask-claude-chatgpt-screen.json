@@ -1,0 +1,31 @@
+{
+ "slug": "pointy-mac-app-ask-claude-chatgpt-screen",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Pointy Mac app: point at anything on screen and ask Claude or ChatGPT",
+ "thumb_words": "POINT AT YOUR MAC, ASK THE AI",
+ "dek": "Pointy is a new Mac app that lets you point at anything on your screen and ask Claude or ChatGPT about it, with the answer showing at your cursor. It runs on the Claude or ChatGPT plan you already have, so there's no API key and no second AI bill.",
+ "details": "You hold Control and Option, point and ask; Shift and Return sends a bigger question to background research. The maker, solo developer Nika Sakandelidze from Georgia, says screens go from your Mac to your own AI account, not to Pointy's servers. After a 7-day free trial with no card, it costs $4.99 a month, $39 a year or $99 once. It launched on Product Hunt on 22 December.",
+ "where": "Mac (macOS 14 or later, Apple silicon or Intel), 7-day free trial",
+ "means": "If you already pay for Claude or ChatGPT, you can ask about what's on your Mac's screen without copying and pasting it into a chat.",
+ "todo": "Try the 7-day trial first and check which AI account it sends your screen to.",
+ "apps": [
+  "Pointy"
+ ],
+ "sources": [
+  {
+   "name": "Pointy",
+   "url": "https://trypointy.online/"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/pointy-3"
+  }
+ ],
+ "item": 341646,
+ "idea": "newcomer",
+ "traction": 15
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "claude-saved-logins-sign-in-websites",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Claude saved logins: Claude can now sign in to websites for you",
+ "thumb_words": "CLAUDE CAN NOW LOG IN FOR YOU",
+ "dek": "Claude can now use a username and password you saved to sign in to a website when a task needs it, in a beta for Pro, Max and Ultra subscribers in the US. It works in Claude and Claude Duet on the web, on iPhone and on Mac.",
+ "details": "By default each saved password is locked with your passkey and you approve every sign-in; with Always allow, Claude signs in to that one site without asking, and Anthropic then holds the key to the password. Anthropic can see the site and your username in both modes, and passwords expire 90 days after you last saved them. Many banks and single sign-on providers can't be saved, and it doesn't work in Claude for Android, Windows or Chrome yet. Anthropic listed the feature in its changelog on 18 December.",
+ "where": "US, Pro, Max and Ultra plans, beta rolling out on web, iPhone and Mac",
+ "means": "If you let Claude do tasks on websites, it no longer has to stop and wait for you to type a password each time.",
+ "todo": "To save one, tick Save for next time on the sign-in card and pick Ask every time or Always allow. To check or remove logins, go to Settings, Capabilities, Saved logins. Use Always allow only for sites where you're fine with Claude acting without asking.",
+ "apps": [
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "Anthropic",
+   "url": "https://support.claude.com/en/articles/19073289"
+  },
+  {
+   "name": "Anthropic changelog",
+   "url": "https://claude.com/changelog/saved-logins-for-browser-tasks"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/"
+  }
+ ],
+ "item": 344795,
+ "idea": "news",
+ "traction": 64
+}

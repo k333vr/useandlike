@@ -1,0 +1,23 @@
+{
+ "slug": "boltdisplay-old-5k-imac-as-mac-monitor",
+ "date": "2026-12-21",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "BoltDisplay turns an old 5K iMac into a monitor for a newer Mac",
+ "dek": "BoltDisplay is a Mac app that makes a 2014-2020 5K iMac work as a 5K 60Hz screen for another Mac over one Thunderbolt or USB 3 cable, since those iMacs lack Target Display Mode. It costs $19.90 once, with a 24-hour free trial.",
+ "apps": [
+  "BoltDisplay"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/boltdisplay"
+  }
+ ],
+ "item": 340573,
+ "idea": "newcomer",
+ "traction": 0,
+ "quick": true
+}

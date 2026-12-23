@@ -1,0 +1,24 @@
+{
+ "slug": "chatgpt-office-shared-history-iphone-mac",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "ChatGPT for Microsoft Office now shares your chat history",
+ "dek": "Chats started in the ChatGPT app on iPhone can now continue in Word, Excel or PowerPoint on a Mac, and the other way round; the add-in works on every ChatGPT plan, including Free, and is rolling out gradually.",
+ "apps": [
+  "ChatGPT",
+  "Microsoft Word"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/"
+  }
+ ],
+ "item": 344792,
+ "idea": "news",
+ "traction": 18
+}

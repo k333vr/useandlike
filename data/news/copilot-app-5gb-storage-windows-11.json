@@ -1,0 +1,23 @@
+{
+ "slug": "copilot-app-5gb-storage-windows-11",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Windows",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Why Windows 11 says the Copilot app takes almost 5GB",
+ "dek": "Windows Latest found Settings counts the shared Edge engine against Copilot, which is why it shows about 4.76GB; Copilot's own files come to about 646MB, including Edge and Skype parts.",
+ "apps": [
+  "Copilot"
+ ],
+ "sources": [
+  {
+   "name": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/23/i-looked-inside-windows-11s-5gb-copilot-app-and-found-edges-internet-explorer-mode-files-and-skype-parts-though-its-far-smaller/"
+  }
+ ],
+ "item": 345182,
+ "idea": "news",
+ "traction": 0
+}

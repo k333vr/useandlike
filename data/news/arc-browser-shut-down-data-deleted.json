@@ -1,0 +1,32 @@
+{
+ "slug": "arc-browser-shut-down-data-deleted",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Apps",
+ "tag": "Shutdown",
+ "head": "Arc browser shut down: accounts closed, data deleted within 30 days",
+ "dek": "The Browser Company shut down its Arc browser for Mac and Windows on 22 December and deactivated every Arc account. Personal data tied to those accounts will be deleted within 30 days, and the company says it can't recover anyone's Arc data after the shutdown day.",
+ "details": "The company says it's putting its security work into Dia, its newer AI browser, because keeping a browser secure takes more work in the age of AI. Dia can bring over Arc's passwords, history, tabs, extensions and Spaces, which become Profiles there; the company says Dia's browser features are free and its AI is optional. Arc Search on iPhone keeps working as a basic browser, without AI, sign-in or tab syncing since 23 November, and Arc Search for Android was taken off Google Play on 22 December. Arc stopped taking new sign-ups in October 2025.",
+ "where": "Mac and Windows, everywhere, from 22 December 2026; Arc Search for iPhone keeps working",
+ "means": "If you still used Arc on a computer, it no longer works, and tabs you didn't export or move to Dia are gone.",
+ "todo": "Pick a new browser on your Mac or PC. If you want your Arc setup back, install Dia and look for its Arc import, and check Arc's farewell page at arc.net for what can still be saved.",
+ "apps": [
+  "Arc",
+  "Dia"
+ ],
+ "sources": [
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/arc-browser-shut-down-browser-company-dia-data-deleted"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/"
+  }
+ ],
+ "thumb_words": "ARC BROWSER SHUTS DOWN",
+ "item": 341363,
+ "idea": "news",
+ "traction": 26
+}

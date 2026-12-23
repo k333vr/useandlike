@@ -1,0 +1,27 @@
+{
+ "slug": "gate-stakes-oversold-flight-app",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "Gate Stakes: app estimates if your US flight is oversold",
+ "thumb_words": "IS YOUR FLIGHT OVERSOLD?",
+ "dek": "Gate Stakes is a new $0.99 iPhone app that estimates how likely a US flight is to be oversold, so you know when the gate might ask for volunteers to give up their seats. It came out on 17 December and was #55 among paid Travel apps on the US App Store on 22 December.",
+ "details": "You pick your airports, airline and date, and it shows a score marked as an estimate, compared with an average US flight, plus what moved it: the airline, how full the route is, the day, rebooking options and live weather from Apple Weather. It also lists 10 days on your route with a month chart. The maker, Marshall Tyler Frith, says every score is built from public data and isn't the chance that you personally get paid. It has no account, no ads and no tracking, and isn't linked to any airline.",
+ "where": "iPhone and iPad (iOS 17 or later), $0.99 on the US App Store",
+ "means": "If you fly in the US over the holidays and wouldn't mind giving up your seat for compensation, it gives you a rough idea of when that's more likely.",
+ "todo": "Treat the score as a guess, not a promise; the airline decides who it asks at the gate.",
+ "apps": [
+  "Gate Stakes"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/gate-stakes/id6848127548"
+  }
+ ],
+ "item": 346435,
+ "idea": "newcomer",
+ "traction": 0
+}

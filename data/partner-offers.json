@@ -1,6 +1,6 @@
 {
  "_about": "Written by scripts/partner-offers.py from the Studio's deal tracker (the brands' offer lists on our partner network, Yazing). Don't edit by hand: the next daily run rewrites it. Hand-checked deals live in data/deals.json.",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "offers": [
   {
    "slug": "tripo",
@@ -16,7 +16,7 @@
    "group": "AI Tools",
    "text": "New Customers Get 50% off Your First Month Subscription",
    "code": "NEW50",
-   "seen": "2026-12-21"
+   "seen": "2026-12-22"
   },
   {
    "slug": "openart",
@@ -24,7 +24,7 @@
    "group": "AI Tools",
    "text": "50% off Annual Subscription – High-quality Ai Art, Unlimited Generations",
    "code": null,
-   "seen": "2026-12-21"
+   "seen": "2026-12-22"
   },
   {
    "slug": "reccloud",
@@ -32,7 +32,7 @@
    "group": "AI Tools",
    "text": "15% off Basic & Pro Plans",
    "code": "reccloud10",
-   "seen": "2026-12-21"
+   "seen": "2026-12-22"
   },
   {
    "slug": "vistaprint",
@@ -185,7 +185,7 @@
    "group": "Learning",
    "text": "Up to 50% off Premium Memberships",
    "code": null,
-   "seen": "2026-12-22"
+   "seen": "2026-12-23"
   },
   {
    "slug": "udacity",
@@ -193,7 +193,7 @@
    "group": "Learning",
    "text": "Take 40% off Sitewide",
    "code": "UDACITY40",
-   "seen": "2026-12-22",
+   "seen": "2026-12-23",
    "where": "US only"
   },
   {
@@ -202,7 +202,7 @@
    "group": "Learning",
    "text": "20% off Your First Year",
    "code": null,
-   "seen": "2026-12-22"
+   "seen": "2026-12-23"
   },
   {
    "slug": "examedge",
@@ -210,7 +210,7 @@
    "group": "Learning",
    "text": "10% off Test Prep",
    "code": "SAVE-AWIN10",
-   "seen": "2026-12-22",
+   "seen": "2026-12-23",
    "where": "US only"
   },
   {
@@ -236,7 +236,7 @@
    "group": "Learning",
    "text": "Get a Free Trial and Get Access to Hundreds of Programming Courses",
    "code": null,
-   "seen": "2026-12-22"
+   "seen": "2026-12-23"
   },
   {
    "slug": "thegreatcourses",
@@ -244,7 +244,7 @@
    "group": "Learning",
    "text": "Start Your Free Trial",
    "code": null,
-   "seen": "2026-12-22"
+   "seen": "2026-12-23"
   },
   {
    "slug": "wyzant",
@@ -252,7 +252,7 @@
    "group": "Learning",
    "text": "$15 off Sitewide",
    "code": "SCHOLLY",
-   "seen": "2026-12-22"
+   "seen": "2026-12-23"
   },
   {
    "slug": "moneyspire",
@@ -260,7 +260,7 @@
    "group": "Money & Trading",
    "text": "Free Trial",
    "code": null,
-   "seen": "2026-12-22"
+   "seen": "2026-12-23"
   },
   {
    "slug": "onlinecheckwriter",
@@ -268,7 +268,7 @@
    "group": "Money & Trading",
    "text": "$500 off Premium Plan Was: $999.99 Now: $499.99",
    "code": null,
-   "seen": "2026-12-22",
+   "seen": "2026-12-23",
    "where": "US only"
   },
   {

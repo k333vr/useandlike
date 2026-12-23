@@ -2,16 +2,20 @@
  "slug": "naver-bird-ai-agent-app",
  "date": "2026-12-11",
  "added": "2026-12-13",
- "checked": "2026-12-13",
+ "checked": "2026-12-23",
  "topic": "AI",
  "tag": "Quick",
  "quick": true,
- "head": "Naver names its AI agent app Bird, due by the end of the year",
- "dek": "Naver, South Korea's search company, says its personal AI agent will be a separate app called Bird, meant to carry out tasks such as purchases and bookings; it plans to launch it this year but hasn't set a date.",
+ "head": "Naver's AI agent app Bird is out in South Korea",
+ "dek": "Update, 23 December: Naver released Bird on Google Play and the App Store on 16 December, for Naver members aged 19 or older with real-name and phone verification, added in stages through friend invitations. It works with Naver Shopping, Reservations, Maps, Calendar and Mail in one chat.",
  "apps": [
   "Naver Bird"
  ],
  "sources": [
+  {
+   "name": "Digital Today",
+   "url": "https://www.digitaltoday.co.kr/en/view/139809/naver-launches-bird-ai-agent-from-search-to-bookings-and-shopping"
+  },
   {
    "name": "Digital Today",
    "url": "https://www.digitaltoday.co.kr/en/view/138354/naver-to-launch-ai-agent-bird-by-year-end-competing-with-pickle-and-muse"
@@ -19,8 +23,10 @@
  ],
  "item": 279011,
  "items": [
-  283628
+  283628,
+  345780
  ],
  "idea": "news",
- "traction": 0
+ "traction": 0,
+ "updated": "2026-12-23"
 }

@@ -1,0 +1,31 @@
+{
+ "slug": "hmrc-data-breach-8-5-million-not-told",
+ "date": "2026-12-18",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "HMRC data breach: 8.5 million people's details taken in 2023 hack",
+ "thumb_words": "HMRC HACK: 8.5M DETAILS TAKEN",
+ "dek": "The UK's data regulator, the ICO, has reprimanded HMRC over a 2023 hack of its call records that took names, addresses and the dates people contacted HMRC for about 8.5 million people. HMRC says it won't contact those affected.",
+ "details": "Attackers got in through an old Oracle WebLogic flaw from 2017 that HMRC had been told about in March 2023, and stayed in until at least 25 October 2023; the National Cyber Security Centre alerted HMRC in January 2024. HMRC says no personal or business tax accounts were accessed and it has found no fraud linked to the hack. The ICO said the breach could have been avoided. HMRC published its response on 18 December.",
+ "where": "UK, people who contacted HMRC before late 2023",
+ "means": "If you've ever called HMRC, your name and address may be in the stolen records, so scam calls, emails or texts that use them could look more convincing.",
+ "todo": "You don't need to contact HMRC about this. Be careful with unexpected calls, emails and texts that say they're from HMRC: if you're not sure, don't reply, click links, open attachments or share personal details.",
+ "apps": [
+  "HMRC"
+ ],
+ "sources": [
+  {
+   "name": "HMRC (GOV.UK)",
+   "url": "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident"
+  },
+  {
+   "name": "The Record",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+  }
+ ],
+ "item": 340261,
+ "idea": "trend",
+ "traction": 31
+}

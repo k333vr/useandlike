@@ -1,0 +1,23 @@
+{
+ "slug": "google-home-gemini-automations-chat",
+ "date": "2026-12-21",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Google",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Google Home lets you build automations by chatting with Gemini",
+ "dek": "Help me create in the Google Home app's automation editor now opens Ask Home, so you can build and change routines in a back-and-forth chat. It needs a Google Home Premium plan and is rolling out on Android and iPhone over the next few weeks.",
+ "apps": [
+  "Google Home"
+ ],
+ "sources": [
+  {
+   "name": "Android Central",
+   "url": "https://www.androidcentral.com/accessories/smart-home/google-home-makes-smart-automations-easier-with-conversational-gemini-upgrade"
+  }
+ ],
+ "item": 339792,
+ "idea": "news",
+ "traction": 60
+}

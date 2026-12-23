@@ -1,0 +1,27 @@
+{
+ "slug": "higgsfield-anime-studio-scripts-manga",
+ "date": "2026-12-21",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "AI",
+ "tag": "New app",
+ "head": "Higgsfield Anime Studio turns scripts and manga into anime videos",
+ "thumb_words": "HIGGSFIELD TURNS SCRIPTS INTO ANIME",
+ "dek": "Higgsfield Anime Studio is a new AI tool on Higgsfield's website that turns a script, manga panels or an idea into anime episodes. It launched on Product Hunt this week.",
+ "details": "You can upload a script as a PDF, Word, Final Draft, Fountain or text file, and it splits it into episodes and scenes. You design the characters' look so they stay the same, and pick from more than 30 anime styles. Scenes run up to 45 seconds in 1080p, with Japanese or English dialogue. The listing mentions free options but no prices; it also works inside Claude and ChatGPT through Higgsfield's MCP. Each video can use up to 10 references.",
+ "where": "Web, on Higgsfield's site; also in Claude and ChatGPT through Higgsfield's MCP",
+ "means": "If you've written a story or drawn a manga, you can see it as short anime scenes without animating it yourself.",
+ "todo": "Check what the free option includes on Higgsfield's site before you upload a long script.",
+ "apps": [
+  "Higgsfield"
+ ],
+ "sources": [
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/higgsfield"
+  }
+ ],
+ "item": 341649,
+ "idea": "newcomer",
+ "traction": 0
+}

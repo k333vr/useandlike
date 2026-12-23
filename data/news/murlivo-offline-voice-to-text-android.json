@@ -1,0 +1,31 @@
+{
+ "slug": "murlivo-offline-voice-to-text-android",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Android",
+ "tag": "New app",
+ "head": "Murlivo: free offline voice to text app for Android and Wear OS",
+ "thumb_words": "FREE OFFLINE VOICE NOTES ON ANDROID",
+ "dek": "Murlivo is a free voice to text app for Android that turns recordings into notes offline once its speech model is downloaded. You can also start a recording from a tile on a Wear OS watch.",
+ "details": "It needs no account, shows no ads, has no subscription and doesn't upload your audio. The speech model is a one-time download of about 264 MB, or about 148 MB for a lighter, less accurate one; it transcribes 20 languages. You can trim, split and merge recordings, translate on the phone and export to TXT, Markdown, SRT, PDF or Word. It sends usage and crash data without audio or text unless you turn that off in About Murlivo.",
+ "where": "Android 11 or later on Google Play, Wear OS 3 or later watches optional",
+ "means": "If you record meetings or interviews on an Android phone, you can get a written transcript without sending your audio online.",
+ "todo": "Download the speech model on Wi-Fi first, and turn off usage data in About Murlivo if you don't want to share it.",
+ "apps": [
+  "Murlivo"
+ ],
+ "sources": [
+  {
+   "name": "Murlivo",
+   "url": "https://murlivo.com/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/murlivo"
+  }
+ ],
+ "item": 343859,
+ "idea": "newcomer",
+ "traction": 0
+}

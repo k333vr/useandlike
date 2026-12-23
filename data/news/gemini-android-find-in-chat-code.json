@@ -1,0 +1,24 @@
+{
+ "slug": "gemini-android-find-in-chat-code",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Gemini for Android may get search inside a chat and collapsible answers",
+ "dek": "Android Authority found a Find in chat search and a button to fold long answers in work-in-progress code of the Google app for Android; neither is live and Google hasn't announced them.",
+ "apps": [
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/gemini-find-in-chat-collapse-responses-3749134/"
+  }
+ ],
+ "item": 341743,
+ "idea": "news",
+ "traction": 0,
+ "rumor": true
+}

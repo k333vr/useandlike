@@ -1,0 +1,34 @@
+{
+ "slug": "things-3-chatgpt-claude-mcp-beta",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Things 3 ChatGPT and Claude integration: AI can now add your to-dos",
+ "thumb_words": "THINGS 3 NOW WORKS WITH CHATGPT",
+ "dek": "Things 3 ChatGPT and Claude integration arrived in version 3.26 of the to-do app on iPhone, iPad and Mac, as a public beta for all users. Both connections are off until you set them up.",
+ "details": "On a Mac, a local connection lets ChatGPT or Claude sort Inbox to-dos into projects, reschedule tasks, mark them done and change settings; Cultured Code warns this gives the AI app and its provider full access to your Things data. A second connection through Things Cloud works without a Mac: ChatGPT, Claude and Grok can create to-dos and projects, but can't read your existing lists. Every device needs Things 3.26 or later before you use the cloud connection. What the AI reads becomes part of the chat history on the provider's servers.",
+ "where": "Things 3.26 on iPhone, iPad and Mac, public beta, off by default",
+ "means": "If you plan your day in Things and already chat with an AI, you can now ask it to turn notes into tasks for you.",
+ "todo": "Update Things on every device to 3.26 first. Start with the cloud connection if you don't want the AI to read your whole list.",
+ "apps": [
+  "Things 3",
+  "ChatGPT",
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/22/things-3-adds-mcp-support-on-iphone-ipad-and-mac/"
+  },
+  {
+   "name": "iPhone in Canada",
+   "url": "https://www.iphoneincanada.ca/2026/12/22/things-3-adds-mcp-support-for-ai-assistants-on-iphone-ipad-and-mac/"
+  }
+ ],
+ "item": 343552,
+ "idea": "news",
+ "traction": 21,
+ "items": []
+}

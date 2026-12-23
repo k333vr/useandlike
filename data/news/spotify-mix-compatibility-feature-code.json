@@ -1,0 +1,24 @@
+{
+ "slug": "spotify-mix-compatibility-feature-code",
+ "date": "2026-12-22",
+ "added": "2026-12-23",
+ "checked": "2026-12-23",
+ "topic": "Music",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Spotify may highlight songs that mix well by key and tempo",
+ "dek": "Android Authority found a Mix compatibility setting in work-in-progress code of Spotify for Android that would mark tracks close in key and BPM; it isn't live and Spotify hasn't said if it will ship.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-mix-controls-feature-apk-teardown-3749242/"
+  }
+ ],
+ "item": 342380,
+ "idea": "news",
+ "traction": 0,
+ "rumor": true
+}
