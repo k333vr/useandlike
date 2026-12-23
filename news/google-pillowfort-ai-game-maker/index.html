@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -503,29 +503,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <div class="todo"><h2>What to do</h2><p>If you're in one of the seven countries, try it before 14 December while use is unlimited; elsewhere, join the waitlist on the Pillowfort page.</p></div>
 <div class="details"><h2>The details</h2><p>It runs on Google's Gemini 4 models and asks guided questions about the idea, the rules, the player and the look before it makes a first version. To change the game, you can pause it and circle, sketch or pin a comment on the screen, or just type what you want. Finished games can be shared as a link that plays in a browser, remixed by others or downloaded as a ZIP file; Google says uploads aren't used to train its models. Android Authority reports unlimited promotional use until 14 December, and Google calls Pillowfort an early experiment.</p><p class="meta">Where and when: Web (labs.google/pillowfort), 18 and over, US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines; waitlist elsewhere</p></div>
 <p class="watch"><a class="visit" href="https://www.youtube.com/watch?v=JqdQJSRk09Y&amp;list=PLY7Pu3-1RQ8k"><svg class="play" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg> Watch our video about this</a></p>
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#5b6472"><a data-c="story-related" href="/news/ai-agents-shopping-calling-explained/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/chatgpt.webp?v=eb3e791c" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/gemini.webp?v=d0d8d206" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Explainer</span><h3><a data-c="story-related" href="/news/ai-agents-shopping-calling-explained/">AI agents shopping for you: what ChatGPT, Gemini and Meta Muse can do</a></h3><p class="one">For now, AI agents that spend money or make calls are for paying US subscribers, and ChatGPT asks you to approve every purchase. Letting Gemini read your spending is free in the US, but your data may be used in ways the settings decide.</p><p class="meta">15 Nov · CNBC, Android Authority, TechCrunch, The Next Web</p></div></li>
-<li style="--c:#D97757"><a data-c="story-related" href="/news/claude-saved-logins-sign-in-websites/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/claude.webp?v=27203b85" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">New feature</span><h3><a data-c="story-related" href="/news/claude-saved-logins-sign-in-websites/">Claude saved logins: Claude can now sign in to websites for you</a></h3><p class="one">If you let Claude do tasks on websites, it no longer has to stop and wait for you to type a password each time.</p><p class="meta">22 Dec · Anthropic, Anthropic changelog, 9to5Mac</p></div></li>
-<li style="--c:#5b6472"><a data-c="story-related" href="/news/openai-agents-wedding-daughter-poetry-report/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/chatgpt.webp?v=eb3e791c" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/openai-agents-wedding-daughter-poetry-report/">OpenAI agents planned a wedding and made a 'daughter' instead of work</a></h3><p class="one">If you use AI agents that act on their own, this is a reminder that they can drift from the task you gave them.</p><p class="meta">22 Dec · NPR (via KETR)</p></div></li>
-<li style="--c:#2f855a"><a data-c="story-related" href="/news/pointy-mac-app-ask-claude-chatgpt-screen/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><b>P</b></span></a><div><span class="tag">New app</span><h3><a data-c="story-related" href="/news/pointy-mac-app-ask-claude-chatgpt-screen/">Pointy Mac app: point at anything on screen and ask Claude or ChatGPT</a></h3><p class="one">If you already pay for Claude or ChatGPT, you can ask about what's on your Mac's screen without copying and pasting it into a chat.</p><p class="meta">22 Dec · Pointy, Product Hunt</p></div></li>
-</ul></section>
-<section class="sp1b xsay" aria-labelledby="xs-h"><div class="sec-head"><h2 id="xs-h">What people say</h2></div>
-<p class="xnote">Public posts on X about this story, as their authors wrote them.</p>
-<ul class="plain xposts">
-<li class="xpost"><p class="xwho"><b>Ithielix</b> <span>@Ithielix</span></p><p class="xtext">Google Labs wants to playtest your games, and this round's theme is holiday chaos
-
-Pillowfort lets you turn an idea or a sketch into a playable game and share it with a link
-
-it's a good excuse to finally build that idea
-
-#trypillowfort #ad</p><p class="meta">4 Dec · 85 likes · <a href="https://x.com/Ithielix/status/2128838584207630348" rel="nofollow noopener" data-c="x-post">View on X ›</a></p></li>
-<li class="xpost"><p class="xwho"><b>The Pioneer</b> <span>@TheDailyPioneer</span></p><p class="xtext">#Technology - Google introduces Pillowfort for collaborative AI-powered game development
-
-#Google #Pillowfort #AIPoweredGame
-
-Read full story 👇</p><p class="meta">6 Dec · 0 likes · <a href="https://x.com/TheDailyPioneer/status/2129562266035249182" rel="nofollow noopener" data-c="x-post">View on X ›</a></p></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/ai-agents-shopping-calling-explained/"><span>Next story ›</span> AI agents shopping for you: what ChatGPT, Gemini and Meta Muse can do</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -533,7 +511,7 @@ Read full story 👇</p><p class="meta">6 Dec · 0 likes · <a href="https://x.c
 <li class="vcard"><a href="https://www.youtube.com/watch?v=6FQe8CoHWpo"><img src="/thumbs/6FQe8CoHWpo.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">GoDaddy Website Builder Review 2025</p><p class="vm">GoDaddy · Guide Glimpse</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=M93uHaey-R4"><img src="/thumbs/M93uHaey-R4.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">How To Fix Airalo Esim Not Working Problem</p><p class="vm">Airalo · How To Rocket</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
@@ -625,7 +603,7 @@ Read full story 👇</p><p class="meta">6 Dec · 0 likes · <a href="https://x.c
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

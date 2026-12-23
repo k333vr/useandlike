@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -499,13 +499,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <p class="dek">Disney+ in the US now streams creator videos inspired by Fortnite, Disney Dreamlight Valley and Marvel Rivals, from cake building to team competitions. Eligible US subscribers can also claim in-game cosmetic bundles for the three games until 7 January.</p>
 <p class="meta">Use &amp; Like · 8 December 2026 · Source: <a href="https://www.laughingplace.com/disney-entertainment/disney-plus-games-creator-collection-fortnite-dreamlight-valley-marvel-rivals/" rel="noopener">Laughing Place</a></p>
 <img class="hero" src="/img/stories/disney-plus-games-creator-collection-art.jpg?v=faf506bf" alt="" width="1200" height="600">
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#177f8f"><a data-c="story-related" href="/news/disney-plus-thumbs-up-ratings-roku/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/disney-plus.webp?v=e757768b" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">New feature</span><h3><a data-c="story-related" href="/news/disney-plus-thumbs-up-ratings-roku/">Disney Plus thumbs up ratings arrive on Roku to tune recommendations</a></h3><p class="one">If Disney+ keeps suggesting things you don't care about, a thumbs up on what you liked gives it something more to go on.</p><p class="meta">20 Dec · Cord Cutters News</p></div></li>
-<li style="--c:#177f8f"><a data-c="story-related" href="/news/disney-plus-hulu-merged-app-rolling-out/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/disney-plus.webp?v=e757768b" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/hulu.webp?v=32c13278" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Big news</span><h3><a data-c="story-related" href="/news/disney-plus-hulu-merged-app-rolling-out/">Disney Plus Hulu app merger is rolling out, with live TV and DVR</a></h3><p class="one">If you pay for Hulu + Live TV, you can now watch channels and manage recordings in the Disney+ app, and you don't have to give up the Hulu app yet.</p><p class="meta">1 Dec · 9to5Mac</p></div></li>
-<li style="--c:#E50914"><a data-c="story-related" href="/news/tv-licence-netflix-uk-rules-explained/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/netflix.webp?v=40949a03" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/disney-plus.webp?v=e757768b" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Explainer</span><h3><a data-c="story-related" href="/news/tv-licence-netflix-uk-rules-explained/">TV licence and Netflix: UK rules for streaming explained</a></h3><p class="one">If you only watch Netflix, Disney+ or Prime Video on demand, you don't need a TV licence today; the moment you watch live TV, a live event on a streaming service or anything on BBC iPlayer, you do.</p><p class="meta">1 Dec · GOV.UK: TV Licence, GOV.UK: BBC Charter Review consultation, GOV.UK press release, MoneySavingExpert, LBC</p></div></li>
-<li style="--c:#0866FF"><a data-c="story-related" href="/news/app-changes-december-2026-explained/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/facebook.webp?v=8cbb1dc1" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/disney-plus.webp?v=e757768b" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Explainer</span><h3><a data-c="story-related" href="/news/app-changes-december-2026-explained/">App changes in December 2026: what stops working and what's new</a></h3><p class="one">If you use an extra Facebook profile, Firefox's old look, Gmail to collect another email account, or the Nest app, December is your window to save data and set up the replacement before the switch happens for you.</p><p class="meta">30 Nov · Facebook Help Center, Gmail Help, Xfinity, AlternativeTo, BleepingComputer, Engadget, 9to5Mac, 9to5Google</p></div></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/disney-plus-thumbs-up-ratings-roku/"><span>Next story ›</span> Disney Plus thumbs up ratings arrive on Roku to tune recommendations</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -513,7 +507,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <li class="vcard"><a href="https://www.youtube.com/watch?v=6FQe8CoHWpo"><img src="/thumbs/6FQe8CoHWpo.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">GoDaddy Website Builder Review 2025</p><p class="vm">GoDaddy · Guide Glimpse</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=M93uHaey-R4"><img src="/thumbs/M93uHaey-R4.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">How To Fix Airalo Esim Not Working Problem</p><p class="vm">Airalo · How To Rocket</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
@@ -605,7 +599,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

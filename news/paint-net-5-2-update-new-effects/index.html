@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -502,13 +502,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <div class="callout"><h2>What it means for you</h2><p>If you edit pictures in Paint.NET, you get new effects and cleaner colours in layered images; on a Mac it's a test, not a finished app.</p></div>
 <div class="todo"><h2>What to do</h2><p>Update Paint.NET to 5.2. Try the Wine build on Linux or Mac only for testing, not for work you can't redo.</p></div>
 <div class="details"><h2>The details</h2><p>The new effects are Linocut, Mosaic, Pointillism, Stained Glass, Ordered Dither, Spherize, Waves and Halftone. Layers are now worked out with much finer colour steps, which cuts down banding when you stack many of them. HDR photos in PNG, JPEG XL, AVIF, HEIC and JPEG XR can be turned into normal ones, and the Move Pixels tool gets a smoother Nearest Neighbor option. The Wine builds may lack features, crash or run slowly. Layer folders and more blend modes are planned for version 6.0.</p><p class="meta">Where and when: Windows, free, out now; Linux and macOS only as experimental builds through Wine</p></div>
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#0179D5"><a data-c="story-related" href="/news/windows-11-update-error-0x800f081f-reinstall/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/windows-11.webp?v=6f39dfea" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/windows-11-update-error-0x800f081f-reinstall/">Windows 11 update error 0x800f081f: Microsoft's fix is a repair reinstall</a></h3><p class="one">If your PC keeps failing the December update, it's missing this month's security fixes. The repair reinstall puts the same Windows version back without wiping your PC.</p><p class="meta">18 Dec · Microsoft Windows release health, Windows Central</p></div></li>
-<li style="--c:#0179D5"><a data-c="story-related" href="/news/windows-11-no-tpm-freeze-november-updates/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/windows-11.webp?v=6f39dfea" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/windows-11-no-tpm-freeze-november-updates/">Windows 11 freezing after update on PCs without TPM 2.0, Microsoft says</a></h3><p class="one">If your PC runs Windows 11 with TPM 2.0 switched on, as Windows 11 normally requires, this alert isn't about your computer. If you work on a virtual desktop or your PC runs without a TPM, slowdowns since November may come from this.</p><p class="meta">14 Dec · Born City, TechBytes</p></div></li>
-<li style="--c:#0179D5"><a data-c="story-related" href="/news/windows-11-new-taskbar-search-december/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/windows-11.webp?v=6f39dfea" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">New feature</span><h3><a data-c="story-related" href="/news/windows-11-new-taskbar-search-december/">Windows 11 new search bar rolls out: how to enable it now</a></h3><p class="one">If Win + S still opens the old Search after the December update, the new one hasn't reached your PC yet. It will come over time, or you can turn it on yourself.</p><p class="meta">14 Dec · Windows Latest</p></div></li>
-<li style="--c:#0179D5"><a data-c="story-related" href="/news/windows-11-task-manager-wrong-cpu-speed/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/windows-11.webp?v=6f39dfea" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/windows-11-task-manager-wrong-cpu-speed/">Task Manager showing wrong CPU speed on Windows 11: Microsoft confirms bug</a></h3><p class="one">If Task Manager suddenly shows your processor at a low speed, it's a display bug: your PC isn't being throttled.</p><p class="meta">11 Dec · Microsoft, Windows Latest, XDA</p></div></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/windows-11-update-error-0x800f081f-reinstall/"><span>Next story ›</span> Windows 11 update error 0x800f081f: Microsoft's fix is a repair reinstall</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -516,7 +510,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <li class="vcard"><a href="https://www.youtube.com/watch?v=6FQe8CoHWpo"><img src="/thumbs/6FQe8CoHWpo.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">GoDaddy Website Builder Review 2025</p><p class="vm">GoDaddy · Guide Glimpse</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=M93uHaey-R4"><img src="/thumbs/M93uHaey-R4.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">How To Fix Airalo Esim Not Working Problem</p><p class="vm">Airalo · How To Rocket</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
@@ -608,7 +602,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

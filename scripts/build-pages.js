@@ -809,15 +809,12 @@ for (const s of NEWS) {
     s.details && !s.details_in_todo ? `<div class="details"><h2>The details</h2><p>${esc(s.details)}</p>` +
       (s.where ? `<p class="meta">Where and when: ${esc(s.where)}</p>` : "") + "</div>" : (s.where ? `<p class="meta">Where and when: ${esc(s.where)}</p>` : ""),
     s.video ? `<p class="watch"><a class="visit" href="https://www.youtube.com/watch?v=${esc(s.video)}&amp;list=${s.tag === "New app" ? NEWS_PLAYLISTS.newApps : NEWS_PLAYLISTS.latest}"${newTab}>${PLAY} Watch our video about this</a></p>` : "",
-    // sp1 version b: related stories right after the story, then what people say on X
-    related.length >= 2 ? `<section class="sp1b like-this" aria-labelledby="lt-h">${secHead("lt-h", "More stories like this")}\n` +
-      storyRows(related).replace(/<a href="\/news\//g, '<a data-c="story-related" href="/news/') + "</section>" : "",
-    xPosts(s),
+    // Site test st2 (21 Dec 2026): version b shows one big "Next story" link right after the text (same app, topic or
+    // tag first, else the newest top story); hidden unless html[data-test="st2-b"].
+    (related[0] || others[0]) ? `<p class="st2-next"><a data-c="story-next" href="/news/${esc((related[0] || others[0]).slug)}/"><span>Next story ›</span> ${esc((related[0] || others[0]).head)}</a></p>` : "",
     newsletterBox(),
     `<section aria-labelledby="ht-h">${secHead("ht-h", "How-tos from our channels", '<a href="/how-tos/">Search all how-tos ›</a>')}\n${grid(howtosFor(s, 3))}</section>`,
-    // version a: the checked deals as before; version b: only offers we earn from for this story (earnBox), or none
-    DEALS.length ? `<section class="sp1a" aria-labelledby="dl-h">${secHead("dl-h", "Deals we checked", `<a href="/deals/">All ${DEALS.length} ›</a>`)}\n${dealMinis(DEALS.slice(0, 4))}</section>` : "",
-    earnBox(s),
+    DEALS.length ? `<section aria-labelledby="dl-h">${secHead("dl-h", "Deals we checked", `<a href="/deals/">All ${DEALS.length} ›</a>`)}\n${dealMinis(DEALS.slice(0, 4))}</section>` : "",
     others.length ? `<section aria-labelledby="mn-h">${secHead("mn-h", "More app news", '<a href="/news/">All app news ›</a>')}\n${storyRows(others)}</section>` : "",
     `<p class="src">We write every story in our own words from its source and check the facts before it goes up. Source: ${sourcesLine(s)}.</p>`,
     "</article>"

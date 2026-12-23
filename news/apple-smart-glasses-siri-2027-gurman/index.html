@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -504,13 +504,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <div class="todo"><h2>What to do</h2><p>Nothing to do yet. It's a report, not an announcement, and the timing could still slip.</p></div>
 <div class="details"><h2>The details</h2><p>The prototypes, code-named N50, reportedly run on a paired recent iPhone, which does the processing, and there are no separate glasses apps; Android isn't supported in current plans. Siri would answer questions about what the cameras see, give directions, translate signs and conversations, and handle calls, messages, notifications, music and smart home controls. App makers would have to let Siri control features of their iPhone apps, such as booking a table, ordering a ride or buying movie tickets; those Siri controls first appeared in the iOS 27.3 beta. A front light shows when the glasses are in use, and late software and AI work could delay the 2027 plan.</p><p class="meta">Where and when: Not announced; reportedly WWDC in June 2027, shipping later that year, iPhone only</p></div>
 <p class="watch"><a class="visit" href="https://www.youtube.com/watch?v=2DZX8OsbBd8&amp;list=PLVxOMA7Cb888"><svg class="play" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg> Watch our video about this</a></p>
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#4a99cf"><a data-c="story-related" href="/news/siri-ai-daily-limit-icloud-plus-plans/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/siri.webp?v=3d2bab87" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/siri-ai-daily-limit-icloud-plus-plans/">Siri AI daily limit: how iCloud+ plans raise it</a></h3><p class="one">If you lean on Siri's new AI tasks every day, you may hit the daily cap, and the 50GB plan won't help.</p><p class="meta">21 Dec · The Motley Fool on AOL</p></div></li>
-<li style="--c:#5b6472"><a data-c="story-related" href="/news/homepod-software-27-3-siri-ai-homepod-mini-2/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/homepod.webp?v=c4e27bb9" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/siri.webp?v=3d2bab87" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Update</span><h3><a data-c="story-related" href="/news/homepod-software-27-3-siri-ai-homepod-mini-2/">HomePod mini 2 Siri AI update: HomePod Software 27.3 is out</a></h3><p class="one">If you have a HomePod mini 2 and an iPhone with Apple Intelligence, the speaker's Siri can now handle longer questions and personal requests. Older HomePods keep the current Siri.</p><p class="meta">14 Dec · MacRumors</p></div></li>
-<li style="--c:#5b6472"><a data-c="story-related" href="/news/ios-27-3-out-now-new-features/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/ios.webp?v=c4e27bb9" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/siri.webp?v=3d2bab87" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Update</span><h3><a data-c="story-related" href="/news/ios-27-3-out-now-new-features/">iOS 27.3 is out: new features in Health, Siri AI, Safari and iPhone Duo</a></h3><p class="one">If you have a recent iPhone, you get a new Health app and a Siri that can do more, but heavy Siri AI use can now hit a daily limit.</p><p class="meta">14 Dec · Apple Newsroom, MacRumors</p></div></li>
-<li style="--c:#482294"><a data-c="story-related" href="/news/ios-27-3-shortcuts-describe-to-siri/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/shortcuts.webp?v=78257821" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/siri.webp?v=3d2bab87" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">New feature</span><h3><a data-c="story-related" href="/news/ios-27-3-shortcuts-describe-to-siri/">iOS 27.3 Shortcuts: create a shortcut by describing it to Siri</a></h3><p class="one">If you never built a shortcut because the editor looked hard, you can now describe the routine in plain words and let Siri set it up.</p><p class="meta">14 Dec · 9to5Mac</p></div></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/siri-ai-daily-limit-icloud-plus-plans/"><span>Next story ›</span> Siri AI daily limit: how iCloud+ plans raise it</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -518,7 +512,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <li class="vcard"><a href="https://www.youtube.com/watch?v=2zePVNJBj6A"><img src="/thumbs/2zePVNJBj6A.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">ProtonMail vs Apple Mail in 2026 — Why Privacy Wins Over Convenience Here 1</p><p class="vm">Proton Mail · Guide Glimpse</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=C9nhgqTwAsM"><img src="/thumbs/C9nhgqTwAsM.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">Apple Password Manager vs Proton Pass — 5 Reasons to Stop Trusting iCloud With Passwords</p><p class="vm">Proton Pass · How To Rocket</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
@@ -610,7 +604,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

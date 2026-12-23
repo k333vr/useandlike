@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -503,13 +503,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <div class="todo"><h2>What to do</h2><p>Try the free version first; the yearly plan renews unless you cancel it.</p></div>
 <div class="details"><h2>The details</h2><p>The free version has 8 sounds, a 30-minute wind-up, one saved mix and one voice recording. The full version costs $9.99 a year, with a 7-day free trial, or $24.99 once. A night lamp mode dims the screen, and swipes and double-taps control it in the dark. The listing says it has no account, no ads and collects no data; it's made by Recep Gur.</p><p class="meta">Where and when: App Store, iPhone and iPad (iOS 18 or later), out since 6 November</p></div>
 <p class="watch"><a class="visit" href="https://www.youtube.com/watch?v=HQvT-H-FtPU&amp;list=PLY7Pu3-1RQ8k"><svg class="play" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg> Watch our video about this</a></p>
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#c53030"><a data-c="story-related" href="/news/meet-hadar-40-day-prayer-app-women/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><b>M</b></span></a><div><span class="tag">New app</span><h3><a data-c="story-related" href="/news/meet-hadar-40-day-prayer-app-women/">Prayer app for women Meet Hadar offers 40 days of Bible readings</a></h3><p class="one">If you want a short daily Bible routine with quiet time instead of reading plans and streaks, this is built around that.</p><p class="meta">22 Dec · App Store</p></div></li>
-<li style="--c:#7e1b30"><a data-c="story-related" href="/news/lacre-new-year-goals-time-capsule-app/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/lacre-seal-your-goals.webp?v=e73f1edb" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">New app</span><h3><a data-c="story-related" href="/news/lacre-new-year-goals-time-capsule-app/">New Year's resolution app Lacre seals your goals until December 31</a></h3><p class="one">If your resolutions usually fade by February, this hides them until the year is over and then makes you look at each one.</p><p class="meta">18 Dec · App Store</p></div></li>
-<li style="--c:#2c7a7b"><a data-c="story-related" href="/news/fighting-couples-argument-review-app/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><b>F</b></span></a><div><span class="tag">New app</span><h3><a data-c="story-related" href="/news/fighting-couples-argument-review-app/">Fighting? app records a couple's argument and gives an AI review</a></h3><p class="one">If you and your partner keep having the same fight, this gives you a written replay of it, but the audio leaves your phone.</p><p class="meta">11 Dec · App Store</p></div></li>
-<li style="--c:#0b8e33"><a data-c="story-related" href="/news/nightly-elf-planner-app-iphone/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/nightly-elf.webp?v=9d7019fb" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">New app</span><h3><a data-c="story-related" href="/news/nightly-elf-planner-app-iphone/">Nightly Elf app plans 400+ elf ideas night by night on iPhone</a></h3><p class="one">If the elf has run out of ideas by mid-December, this gives you a plan for every remaining night for under a dollar.</p><p class="meta">11 Dec · App Store</p></div></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/meet-hadar-40-day-prayer-app-women/"><span>Next story ›</span> Prayer app for women Meet Hadar offers 40 days of Bible readings</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -517,7 +511,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <li class="vcard"><a href="https://www.youtube.com/watch?v=6FQe8CoHWpo"><img src="/thumbs/6FQe8CoHWpo.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">GoDaddy Website Builder Review 2025</p><p class="vm">GoDaddy · Guide Glimpse</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=M93uHaey-R4"><img src="/thumbs/M93uHaey-R4.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">How To Fix Airalo Esim Not Working Problem</p><p class="vm">Airalo · How To Rocket</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
@@ -609,7 +603,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -503,13 +503,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <div class="todo"><h2>What to do</h2><p>Update Norton VPN. On a Windows PC or Mac, turn on Content Anywhere in the VPN settings; on a phone it's already on.</p></div>
 <div class="details"><h2>The details</h2><p>It's switched on by default on Android and iPhone; on Windows and Mac you turn it on in the VPN settings. Norton hasn't named the supported sites, says it will add more over time and lets you suggest sites in the app. Norton says the routing is decided on your device and traffic stays encrypted. Norton 360 gets the feature in the coming weeks.</p><p class="meta">Where and when: Norton VPN on Android, iPhone, Windows and Mac, out now; Norton 360 in the coming weeks</p></div>
 <p class="watch"><a class="visit" href="https://www.youtube.com/watch?v=pPVXK97UV7g&amp;list=PLVxOMA7Cb888"><svg class="play" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg> Watch our video about this</a></p>
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#e4124b"><a data-c="story-related" href="/news/lastpass-phishing-email-limolane-master-password/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/lastpass.webp?v=b9ec1f00" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Safety</span><h3><a data-c="story-related" href="/news/lastpass-phishing-email-limolane-master-password/">LastPass phishing email: fake security alerts steal master passwords</a></h3><p class="one">If you use LastPass, an alert email that asks you to log in through a link is the trap, even when it names a real setting.</p><p class="meta">21 Dec · LastPass, TechRadar</p></div></li>
-<li style="--c:#4d16aa"><a data-c="story-related" href="/news/purevpn-mac-flaw-root-access-no-fix-confirmed/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/purevpn.webp?v=cead973d" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Safety</span><h3><a data-c="story-related" href="/news/purevpn-mac-flaw-root-access-no-fix-confirmed/">PureVPN Mac app flaw could give malware root access, researcher says</a></h3><p class="one">If you use PureVPN on a Mac and haven't updated it in years, a bad app on your Mac could gain full control of the system.</p><p class="meta">15 Dec · TechRadar</p></div></li>
-<li style="--c:#2f855a"><a data-c="story-related" href="/news/firefox-free-vpn-iphone-no-account/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><b>F</b></span></a><div><span class="tag">New feature</span><h3><a data-c="story-related" href="/news/firefox-free-vpn-iphone-no-account/">Firefox VPN on iPhone: free built-in VPN with 5GB a month, no account</a></h3><p class="one">If you browse on public Wi-Fi in Firefox, you can hide your IP address from websites for free, up to 5GB a month, without signing up. It covers Firefox only, not your other apps.</p><p class="meta">8 Dec · Mozilla (Firefox blog), 9to5Mac</p></div></li>
-<li style="--c:#4687FF"><a data-c="story-related" href="/news/nordvpn-post-quantum-encryption-default/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/nordvpn.webp?v=49dde124" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Update</span><h3><a data-c="story-related" href="/news/nordvpn-post-quantum-encryption-default/">NordVPN post-quantum encryption to be on by default in all apps</a></h3><p class="one">If you use NordVPN, the stronger encryption will come on by itself after the update, so the traffic it protects today is harder to decrypt later.</p><p class="meta">3 Dec · NordVPN Support, TechRadar</p></div></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/lastpass-phishing-email-limolane-master-password/"><span>Next story ›</span> LastPass phishing email: fake security alerts steal master passwords</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -517,25 +511,13 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <li class="vcard"><a href="https://www.youtube.com/watch?v=OmH-jQUWO1U"><img src="/thumbs/OmH-jQUWO1U.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">How to Use Malwarebytes Free Version in 2026 — 5 Things the Free Version Still Does Well</p><p class="vm">Malwarebytes · How To Rocket</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=ub1v4rAxieM"><img src="/thumbs/ub1v4rAxieM.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">How to Use Proton VPN iOS in 2026 — The Kill Switch Setting You Must Turn On</p><p class="vm">Proton VPN · How To Rocket</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/nordvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/nordvpn.webp" alt="" width="30" height="30" loading="lazy">NordVPN</span><span class="big">−78%</span><span class="offer">78% off + 3 extra months</span><span class="chk">Checked on NordVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/fastestvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/fastestvpn.webp" alt="" width="30" height="30" loading="lazy">FastestVPN</span><span class="big">$40</span><span class="offer">Lifetime plan for $40 (93% off)</span><span class="chk">Checked on FastestVPN's site, 23 Dec</span></a></li>
 </ul></section>
-<section class="sp1b earn" aria-labelledby="er-h"><div class="sec-head"><h2 id="er-h">Deals we checked</h2><a href="/deals/">All deals ›</a></div>
-<ul class="plain dminis">
-<li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
-<li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
-<li class="dmini"><a href="/nordvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/nordvpn.webp" alt="" width="30" height="30" loading="lazy">NordVPN</span><span class="big">−78%</span><span class="offer">78% off + 3 extra months</span><span class="chk">Checked on NordVPN's site, 23 Dec</span></a></li>
-<li class="dmini"><a href="/protonvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/protonvpn.webp" alt="" width="30" height="30" loading="lazy">Proton VPN</span><span class="big">−70%</span><span class="offer">70% off VPN Plus for 2 years</span><span class="chk">Checked on Proton VPN's site, 23 Dec</span></a></li>
-</ul>
-<ul class="plain rows">
-<li class="row"><div class="main"><a class="name" href="/protonpass" rel="sponsored">Proton Pass</a><p class="desc">Password manager from Proton</p><p class="tool-more"><a href="/tool/protonpass/">54 videos and more about Proton Pass ›</a></p></div><a class="visit" href="/protonpass" rel="sponsored" aria-label="Visit Proton Pass">Visit</a></li>
-<li class="row"><div class="main"><a class="name" href="/malwarebytes" rel="sponsored">Malwarebytes</a><p class="desc">Malware and virus protection</p><p class="tool-more"><a href="/tool/malwarebytes/">126 videos and more about Malwarebytes ›</a></p></div><a class="visit" href="/malwarebytes" rel="sponsored" aria-label="Visit Malwarebytes">Visit</a></li>
-</ul>
-<p class="note">Partner links: if you sign up or buy through one, we may earn a commission at no extra cost to you.</p></section>
 <section aria-labelledby="mn-h"><div class="sec-head"><h2 id="mn-h">More app news</h2><a href="/news/">All app news ›</a></div>
 <ul class="plain srows">
 <li style="--c:#2badee"><a href="/news/copilot-sign-in-by-december-31-keep-chats/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/copilot.webp?v=f5edd83c" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a href="/news/copilot-sign-in-by-december-31-keep-chats/">Copilot chat history: sign in to the new app by December 31 to keep it</a></h3><p class="one">If you've used Copilot with a personal account and want your old chats, you have about a week left to sign in to the new app.</p><p class="meta">22 Dec · Microsoft Support</p></div></li>
@@ -621,7 +603,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -503,13 +503,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <div class="todo"><h2>What to do</h2><p>If the sign-in prompts still come back, close and reopen the Office apps. Until then you can use the web versions in your browser. Ignore emails that ask you to &quot;sign in again&quot; after the outage; open Office yourself instead.</p></div>
 <div class="details"><h2>The details</h2><p>Microsoft said it was investigating sign-in errors with Microsoft 365 desktop clients and tracked the problem as incident OP1589375 in the Microsoft 365 admin center. Some users also saw an &quot;Unlicensed Product&quot; banner although their plan was active. According to the email site SMTPedia, Microsoft posted its first update at 15:14 UTC, saw recovery at 17:26 UTC and declared the impact resolved at 18:12 UTC. Microsoft hasn't said what caused it or how many people were hit.</p><p class="meta">Where and when: Microsoft 365 desktop apps (Word, Excel, PowerPoint, Outlook), 12 December; web apps not affected</p></div>
 <p class="watch"><a class="visit" href="https://www.youtube.com/watch?v=9XE2B73Zpak&amp;list=PLVxOMA7Cb888"><svg class="play" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg> Watch our video about this</a></p>
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#2badee"><a data-c="story-related" href="/news/microsoft-365-outage-december-17-login-503/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/microsoft-365.webp?v=f5edd83c" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/outlook.webp?v=3ccbc522" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/microsoft-365-outage-december-17-login-503/">Microsoft 365 login problems on December 17: sign-in loops, 503 errors</a></h3><p class="one">If Microsoft 365 kept asking you to sign in on Thursday or showed a 503 error, the fault was on Microsoft's side, not your password or your computer.</p><p class="meta">17 Dec · IBTimes India, Oneindia, The Morung Express</p></div></li>
-<li style="--c:#2ba8ee"><a data-c="story-related" href="/news/new-outlook-inbox-ads-microsoft-365-basic/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/outlook.webp?v=3ccbc522" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/new-outlook-inbox-ads-microsoft-365-basic/">New Outlook ads in your inbox: removing them costs $1.99 a month</a></h3><p class="one">If you moved from Windows Mail to the new Outlook with a free account, some rows in your inbox are ads, not emails, so look for the &quot;Ad&quot; label before you click.</p><p class="meta">15 Dec · Windows Latest</p></div></li>
-<li style="--c:#2badee"><a data-c="story-related" href="/news/microsoft-365-outage-december-14/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/microsoft-365.webp?v=f5edd83c" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/microsoft-teams.webp?v=9d0f7d9b" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/microsoft-365-outage-december-14/">Microsoft 365 outage December 14: Teams and OneDrive hit</a></h3><p class="one">If Teams, OneDrive or other Microsoft 365 apps failed for you on Monday, the problem was on Microsoft's side, not your computer.</p><p class="meta">14 Dec · IBTimes India, Social News XYZ, azureblog.co.uk</p></div></li>
-<li style="--c:#EA4335"><a data-c="story-related" href="/news/weaver-ai-email-assistant-beta/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/gmail.webp?v=3f83e082" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/outlook.webp?v=3ccbc522" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">New app</span><h3><a data-c="story-related" href="/news/weaver-ai-email-assistant-beta/">Weaver AI email assistant sorts Gmail and Outlook into to-dos</a></h3><p class="one">If your inbox is full of threads you keep losing track of, Weaver tries to pull the next steps out for you, but it needs to read your email to do it.</p><p class="meta">12 Dec · Weaver, Product Hunt</p></div></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/microsoft-365-outage-december-17-login-503/"><span>Next story ›</span> Microsoft 365 login problems on December 17: sign-in loops, 503 errors</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -517,21 +511,13 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <li class="vcard"><a href="https://www.youtube.com/watch?v=BDjcENnMtDo"><img src="/thumbs/BDjcENnMtDo.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">ProtonMail Aliases – Manage Your Inbox and Use Extra Email Addresses (Hide-My-Email)</p><p class="vm">Proton Mail · Guide Glimpse</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=-YVZimS70y0"><img src="/thumbs/-YVZimS70y0.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">ProtonMail vs Thunderbird: Email Security, Features, and Ease of Use Compared</p><p class="vm">Proton Mail · Guide Glimpse</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/nordvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/nordvpn.webp" alt="" width="30" height="30" loading="lazy">NordVPN</span><span class="big">−78%</span><span class="offer">78% off + 3 extra months</span><span class="chk">Checked on NordVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/fastestvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/fastestvpn.webp" alt="" width="30" height="30" loading="lazy">FastestVPN</span><span class="big">$40</span><span class="offer">Lifetime plan for $40 (93% off)</span><span class="chk">Checked on FastestVPN's site, 23 Dec</span></a></li>
 </ul></section>
-<section class="sp1b earn" aria-labelledby="er-h"><div class="sec-head"><h2 id="er-h">Deals we checked</h2><a href="/deals/">All deals ›</a></div>
-<ul class="plain dminis">
-<li class="dmini"><a href="/protonmail" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/protonmail.webp" alt="" width="30" height="30" loading="lazy">Proton Mail</span><span class="big">−40%</span><span class="offer">40% off Mail Plus for a year</span><span class="chk">Checked on Proton Mail's site, 23 Dec</span></a></li>
-</ul>
-<ul class="plain rows">
-<li class="row"><div class="main"><a class="name" href="/startmail" rel="sponsored">StartMail</a><p class="desc">Private email service</p><p class="tool-more"><a href="/tool/startmail/">2 videos and more about StartMail ›</a></p></div><a class="visit" href="/startmail" rel="sponsored" aria-label="Visit StartMail">Visit</a></li>
-</ul>
-<p class="note">Partner links: if you sign up or buy through one, we may earn a commission at no extra cost to you.</p></section>
 <section aria-labelledby="mn-h"><div class="sec-head"><h2 id="mn-h">More app news</h2><a href="/news/">All app news ›</a></div>
 <ul class="plain srows">
 <li style="--c:#2badee"><a href="/news/copilot-sign-in-by-december-31-keep-chats/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/copilot.webp?v=f5edd83c" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a href="/news/copilot-sign-in-by-december-31-keep-chats/">Copilot chat history: sign in to the new app by December 31 to keep it</a></h3><p class="one">If you've used Copilot with a personal account and want your old chats, you have about a week left to sign in to the new app.</p><p class="meta">22 Dec · Microsoft Support</p></div></li>
@@ -617,7 +603,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

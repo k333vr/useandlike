@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -499,13 +499,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <p class="dek">Some YouTube Music users on iPhone, among them people in the US and South Africa, now have an &quot;Enable crossfade&quot; switch with a slider under Settings &gt; Playback &amp; restrictions, Android Authority reports. Google hasn't announced it, and it's unclear whether it will need Premium.</p>
 <p class="meta">Use &amp; Like · 16 December 2026 · Source: <a href="https://www.androidauthority.com/youtube-music-crossfade-3747001/" rel="noopener">Android Authority</a></p>
 <img class="hero" src="/img/stories/youtube-music-crossfade-rolling-out-iphone-art.jpg?v=8269051d" alt="" width="1200" height="600">
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#1DB954"><a data-c="story-related" href="/news/spotify-wrapped-alternatives-year-recaps-2026/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/spotify.webp?v=2f55fc5f" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/amazon-music.webp?v=5475a866" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Update</span><h3><a data-c="story-related" href="/news/spotify-wrapped-alternatives-year-recaps-2026/">Spotify Wrapped alternatives: 2026 year recaps in other apps</a></h3><p class="one">If you enjoyed Wrapped, the other apps you used this year may already have a recap waiting. The ones for Netflix and TikTok are not made by those companies.</p><p class="meta">12 Dec · TechCrunch</p></div></li>
-<li style="--c:#ee2b50"><a data-c="story-related" href="/news/youtube-music-lyrics-split-view-android/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/youtube-music.webp?v=9f5a37c8" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">New feature</span><h3><a data-c="story-related" href="/news/youtube-music-lyrics-split-view-android/">YouTube Music lyrics now open in a split view on Android</a></h3><p class="one">If you read lyrics while a song plays, you can now pause or skip without closing them.</p><p class="meta">11 Dec · 9to5Google</p></div></li>
-<li style="--c:#ed254c"><a data-c="story-related" href="/news/youtube-premium-refund-poland-33-million/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/youtube-premium.webp?v=584ec778" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/youtube-music.webp?v=9f5a37c8" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/youtube-premium-refund-poland-33-million/">YouTube Premium refund in Poland: Google returns about 33 million zloty</a></h3><p class="one">If you paid for YouTube Premium or YouTube Music Premium in Poland since November 2023, part of what you paid is coming back to you.</p><p class="meta">9 Dec · RMF24, Wirtualnemedia.pl</p></div></li>
-<li style="--c:#1DB954"><a data-c="story-related" href="/news/ai-music-unlabeled-spotify-apple-music/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/spotify.webp?v=2f55fc5f" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/apple-music.webp?v=e0f7ebac" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/ai-music-unlabeled-spotify-apple-music/">AI music on Spotify and Apple Music still often has no AI label</a></h3><p class="one">If you want to know whether a song was made by a person, a missing AI label on a streaming app doesn't settle it.</p><p class="meta">7 Dec · Digital Trends</p></div></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/spotify-wrapped-alternatives-year-recaps-2026/"><span>Next story ›</span> Spotify Wrapped alternatives: 2026 year recaps in other apps</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -513,7 +507,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <li class="vcard"><a href="https://www.youtube.com/watch?v=6FQe8CoHWpo"><img src="/thumbs/6FQe8CoHWpo.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">GoDaddy Website Builder Review 2025</p><p class="vm">GoDaddy · Guide Glimpse</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=M93uHaey-R4"><img src="/thumbs/M93uHaey-R4.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">How To Fix Airalo Esim Not Working Problem</p><p class="vm">Airalo · How To Rocket</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
@@ -605,7 +599,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

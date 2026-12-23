@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -499,13 +499,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <p class="dek">Red Eye Remover &amp; Corrector, a 1.99 dollar iPhone app, fixes red eyes automatically with manual touch-ups and never uploads your photos; it was #67 among paid Photo &amp; Video apps on the US App Store on 14 November.</p>
 <p class="meta">Use &amp; Like · 14 November 2026 · Source: <a href="https://apps.apple.com/us/app/red-eye-remover-corrector/id6825742080" rel="noopener">App Store</a></p>
 <img class="hero" src="/img/stories/red-eye-remover-app-art.jpg?v=970aaf9d" alt="" width="1200" height="600">
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#b7791f"><a data-c="story-related" href="/news/filmreal-film-camera-raw-app-iphone/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><b>F</b></span></a><div><span class="tag">New app</span><h3><a data-c="story-related" href="/news/filmreal-film-camera-raw-app-iphone/">FilmReal: film camera app for iPhone with RAW and 18 film stocks</a></h3><p class="one">If you like the look of film but not the cost of rolls, you can try it on photos you've already taken.</p><p class="meta">22 Dec · App Store</p></div></li>
-<li style="--c:#d741c5"><a data-c="story-related" href="/news/darkroom-7-8-split-compare-quick-save/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/darkroom.webp?v=87b4b09b" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Update</span><h3><a data-c="story-related" href="/news/darkroom-7-8-split-compare-quick-save/">Darkroom update 7.8: before and after Split Compare and Quick Save</a></h3><p class="one">If you edit photos in Darkroom, you can see what each slider does to the original without flipping back and forth.</p><p class="meta">21 Dec · 9to5Mac</p></div></li>
-<li style="--c:#5b6472"><a data-c="story-related" href="/news/haunted-copier-photocopy-filter-app/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/haunted-copier.webp?v=b093abbf" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">New app</span><h3><a data-c="story-related" href="/news/haunted-copier-photocopy-filter-app/">Haunted Copier: photocopy filter app turns photos into eerie copies</a></h3><p class="one">If you want an old-photocopy or zine look for a poster, cover or post, this gives you that from a phone photo, with the settings to make it as clean or as broken as you like.</p><p class="meta">20 Dec · App Store</p></div></li>
-<li style="--c:#7f641a"><a data-c="story-related" href="/news/box-frame-camera-app-object-boxes/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/box-frame.webp?v=bc1ebf03" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">New app</span><h3><a data-c="story-related" href="/news/box-frame-camera-app-object-boxes/">Box Frame: iPhone camera app draws boxes around objects it spots</a></h3><p class="one">For 99 cents you can see what a phone's object recognition picks up around you, and cut one thing out of a picture with a tap.</p><p class="meta">17 Dec · App Store</p></div></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/filmreal-film-camera-raw-app-iphone/"><span>Next story ›</span> FilmReal: film camera app for iPhone with RAW and 18 film stocks</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -513,7 +507,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <li class="vcard"><a href="https://www.youtube.com/watch?v=6FQe8CoHWpo"><img src="/thumbs/6FQe8CoHWpo.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">GoDaddy Website Builder Review 2025</p><p class="vm">GoDaddy · Guide Glimpse</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=M93uHaey-R4"><img src="/thumbs/M93uHaey-R4.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">How To Fix Airalo Esim Not Working Problem</p><p class="vm">Airalo · How To Rocket</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
@@ -605,7 +599,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

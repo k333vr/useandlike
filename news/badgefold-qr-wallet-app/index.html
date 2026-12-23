@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -502,13 +502,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <div class="callout"><h2>What it means for you</h2><p>If you hand out your contact details at events, you can show a code from your phone or wrist instead of carrying printed cards.</p></div>
 <div class="todo"><h2>What to do</h2><p>Check the App Store listing first: it's a one-time $4.99 and has no reviews yet. Website panels and YouTube previews need internet; local videos work offline.</p></div>
 <div class="details"><h2>The details</h2><p>You can make a code from a link or a contact, or scan one you already use, and give each card a name and colours. A favourite code can sit on the Home Screen as a widget, and on a paired Apple Watch the Digital Crown switches between cards. For trade shows a code can sit next to a message, website or a looping video from Files; on iPad a second panel can show a schedule. It was #32 among paid Business apps on the US App Store on 6 December.</p><p class="meta">Where and when: iPhone, iPad and Apple Watch, App Store, $4.99 (iOS 17 or later)</p></div>
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#0b8e78"><a data-c="story-related" href="/news/paperpair-label-maker-app-hang-tags/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/paperpair-product-label-maker.webp?v=8f211e39" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">New app</span><h3><a data-c="story-related" href="/news/paperpair-label-maker-app-hang-tags/">PaperPair label maker app prints two-sided tags on iPhone and iPad</a></h3><p class="one">If you sell candles, soaps or other handmade goods, you can make matching front-and-back tags on your phone and print them at home.</p><p class="meta">19 Dec · App Store (PaperPair)</p></div></li>
-<li style="--c:#2badee"><a data-c="story-related" href="/news/microsoft-365-outage-december-17-login-503/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/microsoft-365.webp?v=f5edd83c" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/outlook.webp?v=3ccbc522" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/microsoft-365-outage-december-17-login-503/">Microsoft 365 login problems on December 17: sign-in loops, 503 errors</a></h3><p class="one">If Microsoft 365 kept asking you to sign in on Thursday or showed a 503 error, the fault was on Microsoft's side, not your password or your computer.</p><p class="meta">17 Dec · IBTimes India, Oneindia, The Morung Express</p></div></li>
-<li style="--c:#352bee"><a data-c="story-related" href="/news/mercor-work-app-paid-ai-projects/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/mercor-work.webp?v=914f400a" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">New app</span><h3><a data-c="story-related" href="/news/mercor-work-app-paid-ai-projects/">Mercor Work app: apply for paid AI training projects from an iPhone</a></h3><p class="one">If you already do Mercor projects or want to try paid AI training work, you can now apply and follow your payouts from your phone.</p><p class="meta">15 Dec · App Store</p></div></li>
-<li style="--c:#2badee"><a data-c="story-related" href="/news/microsoft-365-outage-december-14/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/microsoft-365.webp?v=f5edd83c" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/microsoft-teams.webp?v=9d0f7d9b" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/microsoft-365-outage-december-14/">Microsoft 365 outage December 14: Teams and OneDrive hit</a></h3><p class="one">If Teams, OneDrive or other Microsoft 365 apps failed for you on Monday, the problem was on Microsoft's side, not your computer.</p><p class="meta">14 Dec · IBTimes India, Social News XYZ, azureblog.co.uk</p></div></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/paperpair-label-maker-app-hang-tags/"><span>Next story ›</span> PaperPair label maker app prints two-sided tags on iPhone and iPad</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -516,23 +510,13 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <li class="vcard"><a href="https://www.youtube.com/watch?v=2UUdnNhx9vw"><img src="/thumbs/2UUdnNhx9vw.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">Browse AI Tutorial | Learn How to Scrape Websites &amp; Navigate Faster with AI — Full Guide (Updated)</p><p class="vm">Browse AI · Guide Glimpse</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=Dw7WnIMDKPg"><img src="/thumbs/Dw7WnIMDKPg.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">Browse AI Tutorial – Automate Web Scraping Easily</p><p class="vm">Browse AI · How To Rocket</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/nordvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/nordvpn.webp" alt="" width="30" height="30" loading="lazy">NordVPN</span><span class="big">−78%</span><span class="offer">78% off + 3 extra months</span><span class="chk">Checked on NordVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/fastestvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/fastestvpn.webp" alt="" width="30" height="30" loading="lazy">FastestVPN</span><span class="big">$40</span><span class="offer">Lifetime plan for $40 (93% off)</span><span class="chk">Checked on FastestVPN's site, 23 Dec</span></a></li>
 </ul></section>
-<section class="sp1b earn" aria-labelledby="er-h"><div class="sec-head"><h2 id="er-h">Deals we checked</h2><a href="/deals/">All deals ›</a></div>
-<ul class="plain dminis">
-<li class="dmini"><a href="/scrupp" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/scrupp.webp" alt="" width="30" height="30" loading="lazy">Scrupp</span><span class="big">−50%</span><span class="offer">Christmas: 50% off your first month or first year</span><span class="chk">Checked on Scrupp's site, 23 Dec</span></a></li>
-</ul>
-<ul class="plain rows">
-<li class="row"><div class="main"><a class="name" href="/firstbase" rel="sponsored">Firstbase</a><p class="desc">Start and run a US company</p><p class="tool-more"><a href="/tool/firstbase/">1 video and more about Firstbase ›</a></p></div><a class="visit" href="/firstbase" rel="sponsored" aria-label="Visit Firstbase">Visit</a></li>
-<li class="row"><div class="main"><a class="name" href="/signnow" rel="sponsored">signNow</a><p class="desc">Electronic signatures</p><p class="tool-more"><a href="/tool/signnow/">13 videos and more about signNow ›</a></p></div><a class="visit" href="/signnow" rel="sponsored" aria-label="Visit signNow">Visit</a></li>
-<li class="row"><div class="main"><a class="name" href="/nolo" rel="sponsored">Nolo</a><p class="desc">Legal forms and information</p><p class="tool-more"><a href="/tool/nolo/">More about Nolo ›</a></p></div><a class="visit" href="/nolo" rel="sponsored" aria-label="Visit Nolo">Visit</a></li>
-</ul>
-<p class="note">Partner links: if you sign up or buy through one, we may earn a commission at no extra cost to you.</p></section>
 <section aria-labelledby="mn-h"><div class="sec-head"><h2 id="mn-h">More app news</h2><a href="/news/">All app news ›</a></div>
 <ul class="plain srows">
 <li style="--c:#2badee"><a href="/news/copilot-sign-in-by-december-31-keep-chats/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/copilot.webp?v=f5edd83c" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a href="/news/copilot-sign-in-by-december-31-keep-chats/">Copilot chat history: sign in to the new app by December 31 to keep it</a></h3><p class="one">If you've used Copilot with a personal account and want your old chats, you have about a week left to sign in to the new app.</p><p class="meta">22 Dec · Microsoft Support</p></div></li>
@@ -618,7 +602,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

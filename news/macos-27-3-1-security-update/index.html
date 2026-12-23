@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -499,13 +499,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <p class="dek">Apple released macOS 27.3.1 on 21 December, fixing a flaw that could let someone on your network intercept traffic and one that let websites see your IP address with Private Relay on. Older Macs got macOS 26.7.5, 15.8.5 and 14.8.10.</p>
 <p class="meta">Use &amp; Like · 21 December 2026 · Source: <a href="https://support.apple.com/en-us/150285" rel="noopener">Apple</a>, <a href="https://www.macrumors.com/2026/12/21/apple-releases-macos-golden-gate-27-3-1/" rel="noopener">MacRumors</a></p>
 <img class="hero" src="/img/stories/macos-27-3-1-security-update-art.jpg?v=00c682d7" alt="" width="1200" height="600">
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#5b6472"><a data-c="story-related" href="/news/macos-27-3-golden-gate-new-features/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/macos.webp?v=c4e27bb9" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/safari.webp?v=a2a5eea4" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Update</span><h3><a data-c="story-related" href="/news/macos-27-3-golden-gate-new-features/">macOS 27.3 Golden Gate out: new features and AI privacy controls</a></h3><p class="one">If you use automation tools or apps with Full Disk Access, expect new permission prompts and a privacy indicator after updating; the apps you already allowed keep working.</p><p class="meta">14 Dec · Apple Newsroom, 9to5Mac</p></div></li>
-<li style="--c:#5b6472"><a data-c="story-related" href="/news/macos-27-3-three-features-december/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/macos.webp?v=c4e27bb9" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/safari.webp?v=a2a5eea4" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Update</span><h3><a data-c="story-related" href="/news/macos-27-3-three-features-december/">macOS 27.3 features: Live Activities, Safari vertical tabs in December</a></h3><p class="one">If you keep dozens of tabs open or dislike bright websites at night, Safari gets two settings for that next month.</p><p class="meta">27 Nov · 9to5Mac</p></div></li>
-<li style="--c:#5b6472"><a data-c="story-related" href="/news/ipad-macos-internal-foldable-ipad-gurman/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/ipad.webp?v=c4e27bb9" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/macos.webp?v=c4e27bb9" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag rumor">Rumor</span><h3><a data-c="story-related" href="/news/ipad-macos-internal-foldable-ipad-gurman/">iPad with macOS: Apple tests it internally, no release planned, Gurman says</a></h3><p class="one">If you've been waiting to run Mac apps on an iPad, this report says it won't happen soon; the iPad you can buy now is the one to judge.</p><p class="meta">25 Nov · 9to5Mac, MacRumors</p></div></li>
-<li style="--c:#0179D5"><a data-c="story-related" href="/news/monitor-refresh-rate-60hz-explained/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/windows-11.webp?v=6f39dfea" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/macos.webp?v=c4e27bb9" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Explainer</span><h3><a data-c="story-related" href="/news/monitor-refresh-rate-60hz-explained/">Monitor refresh rate stuck at 60Hz: how to check it on Windows and Mac</a></h3><p class="one">If you paid for a 120Hz or 144Hz monitor or laptop, it may still be showing 60 pictures a second until the setting, cable or driver allows more. Checking takes a minute and costs nothing.</p><p class="meta">25 Nov · Microsoft Support, Apple Support: MacBook Pro and Apple displays, Apple Support: Adaptive Sync displays, Intel Support, Help Desk Geek</p></div></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/macos-27-3-golden-gate-new-features/"><span>Next story ›</span> macOS 27.3 Golden Gate out: new features and AI privacy controls</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -513,7 +507,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <li class="vcard"><a href="https://www.youtube.com/watch?v=6FQe8CoHWpo"><img src="/thumbs/6FQe8CoHWpo.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">GoDaddy Website Builder Review 2025</p><p class="vm">GoDaddy · Guide Glimpse</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=M93uHaey-R4"><img src="/thumbs/M93uHaey-R4.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">How To Fix Airalo Esim Not Working Problem</p><p class="vm">Airalo · How To Rocket</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
@@ -605,7 +599,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

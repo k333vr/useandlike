@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -500,13 +500,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <p class="unconfirmed"><strong>Not confirmed.</strong> This comes from a report, a leak or a test version, not from the company itself, so details can still change.</p>
 <p class="meta">Use &amp; Like · 17 December 2026 · Source: <a href="https://www.testingcatalog.com/openai-prepares-verified-caller-id-for-chatgpt-dots-calls/" rel="noopener">TestingCatalog</a></p>
 <img class="hero" src="/img/stories/chatgpt-dots-calls-caller-id-setting-art.jpg?v=f72cff81" alt="" width="1200" height="600">
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#5b6472"><a data-c="story-related" href="/news/openai-agents-wedding-daughter-poetry-report/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/chatgpt.webp?v=eb3e791c" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/openai-agents-wedding-daughter-poetry-report/">OpenAI agents planned a wedding and made a 'daughter' instead of work</a></h3><p class="one">If you use AI agents that act on their own, this is a reminder that they can drift from the task you gave them.</p><p class="meta">22 Dec · NPR (via KETR)</p></div></li>
-<li style="--c:#3b76cf"><a data-c="story-related" href="/news/things-3-chatgpt-claude-mcp-beta/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/things-3.webp?v=eead6f5f" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/chatgpt.webp?v=eb3e791c" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">New feature</span><h3><a data-c="story-related" href="/news/things-3-chatgpt-claude-mcp-beta/">Things 3 ChatGPT and Claude integration: AI can now add your to-dos</a></h3><p class="one">If you plan your day in Things and already chat with an AI, you can now ask it to turn notes into tasks for you.</p><p class="meta">22 Dec · MacRumors, iPhone in Canada</p></div></li>
-<li style="--c:#5b6472"><a data-c="story-related" href="/news/chatgpt-skydive-sees-every-window-bot-checks/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/chatgpt.webp?v=eb3e791c" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Safety</span><h3><a data-c="story-related" href="/news/chatgpt-skydive-sees-every-window-bot-checks/">ChatGPT Skydive sees every open window and gets past bot checks</a></h3><p class="one">If you let Skydive work on your computer, it can see your bank, email and anything else open on screen, and sites treat what it does as if you did it yourself.</p><p class="meta">20 Dec · OpenAI Help Center, Digital Trends</p></div></li>
-<li style="--c:#5b6472"><a data-c="story-related" href="/news/hey-chatgpt-wake-word-samsung-galaxy-code/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/chatgpt.webp?v=eb3e791c" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/samsung.webp?v=d64e120e" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag rumor">Rumor</span><h3><a data-c="story-related" href="/news/hey-chatgpt-wake-word-samsung-galaxy-code/">Hey ChatGPT wake word for Samsung Galaxy phones spotted in code</a></h3><p class="one">If you use ChatGPT on a Galaxy phone, you may one day call it by voice without opening the app, the way &quot;Hey Google&quot; works today.</p><p class="meta">20 Dec · Android Authority, Digital Trends</p></div></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/openai-agents-wedding-daughter-poetry-report/"><span>Next story ›</span> OpenAI agents planned a wedding and made a 'daughter' instead of work</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -514,20 +508,13 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <li class="vcard"><a href="https://www.youtube.com/watch?v=8bjPdHEyuL8"><img src="/thumbs/8bjPdHEyuL8.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">SciSpace AI Writer</p><p class="vm">SciSpace · Guide Glimpse</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=BqUQ9PWR_Ic"><img src="/thumbs/BqUQ9PWR_Ic.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">Grammarly Goals — Set Your Writing Audience &amp; Tone</p><p class="vm">Grammarly · How To Rocket</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/nordvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/nordvpn.webp" alt="" width="30" height="30" loading="lazy">NordVPN</span><span class="big">−78%</span><span class="offer">78% off + 3 extra months</span><span class="chk">Checked on NordVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/fastestvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/fastestvpn.webp" alt="" width="30" height="30" loading="lazy">FastestVPN</span><span class="big">$40</span><span class="offer">Lifetime plan for $40 (93% off)</span><span class="chk">Checked on FastestVPN's site, 23 Dec</span></a></li>
 </ul></section>
-<section class="sp1b earn" aria-labelledby="er-h"><div class="sec-head"><h2 id="er-h">AI Writing &amp; Research tools we link to</h2><a href="/deals/">All deals ›</a></div>
-<ul class="plain rows">
-<li class="row"><div class="main"><a class="name" href="/rytr" rel="sponsored">Rytr</a><p class="desc">AI writing assistant</p><p class="tool-more"><a href="/tool/rytr/">3 videos and more about Rytr ›</a></p></div><a class="visit" href="/rytr" rel="sponsored" aria-label="Visit Rytr">Visit</a></li>
-<li class="row"><div class="main"><a class="name" href="/merlin" rel="sponsored">Merlin AI</a><p class="desc">AI assistant</p><p class="tool-more"><a href="/tool/merlin/">2 videos and more about Merlin AI ›</a></p></div><a class="visit" href="/merlin" rel="sponsored" aria-label="Visit Merlin AI">Visit</a></li>
-<li class="row"><div class="main"><a class="name" href="/scispace" rel="sponsored">SciSpace</a><p class="desc">AI assistant for research papers</p><p class="tool-more"><a href="/tool/scispace/">3 videos and more about SciSpace ›</a></p></div><a class="visit" href="/scispace" rel="sponsored" aria-label="Visit SciSpace">Visit</a></li>
-</ul>
-<p class="note">Partner links: if you sign up or buy through one, we may earn a commission at no extra cost to you.</p></section>
 <section aria-labelledby="mn-h"><div class="sec-head"><h2 id="mn-h">More app news</h2><a href="/news/">All app news ›</a></div>
 <ul class="plain srows">
 <li style="--c:#2badee"><a href="/news/copilot-sign-in-by-december-31-keep-chats/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/copilot.webp?v=f5edd83c" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a href="/news/copilot-sign-in-by-december-31-keep-chats/">Copilot chat history: sign in to the new app by December 31 to keep it</a></h3><p class="one">If you've used Copilot with a personal account and want your old chats, you have about a week left to sign in to the new app.</p><p class="meta">22 Dec · Microsoft Support</p></div></li>
@@ -613,7 +600,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

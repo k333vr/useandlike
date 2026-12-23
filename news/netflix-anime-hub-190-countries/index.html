@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -503,13 +503,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <div class="todo"><h2>What to do</h2><p>From 1 December, open netflix.com/animehome in a browser or look for the anime row on your TV's Netflix home page.</p></div>
 <div class="details"><h2>The details</h2><p>On the web the hub is at netflix.com/animehome; on TV it can show as a special row on the home page. It had 17 rows when What's on Netflix looked, such as Anime Essentials, For the Whole Family and Watch in One Weekend, with picks shaped by what you watch and lineups that vary by region. The global version adds a row of local-language dubs, a row of anime based on video games outside Japan and a watch-together row in the US, Canada, Southeast Asia and Latin America. The first monthly Top 10 covers October, with Cyberpunk: Edgerunners 2 first among series and Demon Slayer: Kimetsu no Yaiba Infinity Castle first among movies.</p><p class="meta">Where and when: More than 190 countries and regions from 1 December; web and TV</p></div>
 <p class="watch"><a class="visit" href="https://www.youtube.com/watch?v=ro0QEl7cuSs&amp;list=PLVxOMA7Cb888"><svg class="play" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg> Watch our video about this</a></p>
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#d61176"><a data-c="story-related" href="/news/t-mobile-t-mix-picks-perks-not-activating/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/t-mobile.webp?v=812fd49b" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/netflix.webp?v=40949a03" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Update</span><h3><a data-c="story-related" href="/news/t-mobile-t-mix-picks-perks-not-activating/">T-Mobile Picks not activating on T-Mix: T-Mobile says it's fixed</a></h3><p class="one">If a Pick you chose on your T-Mix plan wouldn't activate, it should work now without a new plan or extra payment.</p><p class="meta">21 Dec · Android Authority</p></div></li>
-<li style="--c:#E50914"><a data-c="story-related" href="/news/netflix-pakistan-local-payments-safepay/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/netflix.webp?v=40949a03" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Price change</span><h3><a data-c="story-related" href="/news/netflix-pakistan-local-payments-safepay/">Netflix Pakistan payment now in rupees through Safepay</a></h3><p class="one">If you pay for Netflix in Pakistan, your monthly charge may drop to the listed price, and a local debit card or wallet may now be accepted.</p><p class="meta">20 Dec · Dunya News, TechJuice</p></div></li>
-<li style="--c:#E50914"><a data-c="story-related" href="/news/hdcp-hdmi-keys-monitor-firmware-ai-agent/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/netflix.webp?v=40949a03" alt="" width="256" height="256" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/hdcp-hdmi-keys-monitor-firmware-ai-agent/">HDCP keys found in monitor firmware: 303 models could be cut off</a></h3><p class="one">If a leaked key in your monitor gets blocked one day, it could stop playing Netflix and other protected video, and stop working with Macs, the researcher writes.</p><p class="meta">12 Dec · Binary Ninja, Tom's Hardware, Korben</p></div></li>
-<li style="--c:#E50914"><a data-c="story-related" href="/news/tv-licence-netflix-only-viewers-convicted/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/netflix.webp?v=40949a03" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/youtube.webp?v=724e2b7a" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/tv-licence-netflix-only-viewers-convicted/">TV licence prosecutions: Netflix-only viewers still convicted in UK</a></h3><p class="one">If you only stream on demand you don't need a licence, but live TV on any channel or app, or BBC iPlayer, even once, does need one.</p><p class="meta">11 Dec · GOV.UK, Derby Telegraph (Press Association)</p></div></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/t-mobile-t-mix-picks-perks-not-activating/"><span>Next story ›</span> T-Mobile Picks not activating on T-Mix: T-Mobile says it's fixed</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -517,7 +511,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <li class="vcard"><a href="https://www.youtube.com/watch?v=6FQe8CoHWpo"><img src="/thumbs/6FQe8CoHWpo.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">GoDaddy Website Builder Review 2025</p><p class="vm">GoDaddy · Guide Glimpse</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=M93uHaey-R4"><img src="/thumbs/M93uHaey-R4.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">How To Fix Airalo Esim Not Working Problem</p><p class="vm">Airalo · How To Rocket</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
@@ -609,7 +603,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as

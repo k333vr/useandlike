@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Site test sp1: this tab's version (a or b), kept for the tab only */
+<script>/* Site test st2: this tab's version (a or b), kept for the tab only */
 (function () {
-  var T = "sp1", t = "";
+  var T = "st2", t = "";
   try { t = sessionStorage.getItem("ul-t") || ""; } catch (e) {}
   if (t.indexOf(T + "-") !== 0) {
     t = T + "-" + (Math.random() < 0.5 ? "a" : "b");
@@ -433,11 +433,11 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 .sbox { position: relative; width: 100%; max-width: 680px; }
 .sbox input { width: 100%; padding: 15px 18px 15px 48px; border: 2px solid var(--brand); border-radius: 999px; background: var(--surface); color: var(--text); font: 1.05rem var(--sans); }
 .sbox svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: var(--brand); }
-/* Site test sp1 (SITE_TEST) on story pages: version b's parts (.sp1b) show and version a's (.sp1a) hide under
-   html[data-test="sp1-b"]; both are in the HTML, so nothing jumps. fp1 (the front page's search bar) ended 30 Nov. */
-.sp1b { display: none; }
-html[data-test="sp1-b"] .sp1b { display: block; }
-html[data-test="sp1-b"] .sp1a { display: none; }
+/* Site test st2 (SITE_TEST) on story pages: version b shows one "Next story" link right after the text. */
+.st2-next { display: none; margin: 22px 0 6px; }
+html[data-test="st2-b"] .st2-next { display: block; }
+.st2-next a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; line-height: 1.35; }
+.st2-next a span { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
 .like-this .srows { margin-top: 0; }
 .xnote { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
 .xposts { display: grid; gap: 12px; }
@@ -503,13 +503,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <div class="todo"><h2>What to do</h2><p>Save your work and close every Office app. Open Command Prompt as administrator and run the update command from Microsoft's support page, which installs version 16.0.20625.20142. Then open the app again and check the build under File &gt; Account.</p></div>
 <div class="details"><h2>The details</h2><p>Microsoft's support page, updated on 23 November, marks the problem as fixed but doesn't say which versions had it or what caused it. Because the empty window can keep you from reaching the update menu, Microsoft gives a command that installs the fixed build. The Register reports that some users also tried an Office repair, rolling Office back or signing in through another app such as Edge; after an Online Repair, some reported sign-in and activation trouble.</p><p class="meta">Where and when: Microsoft 365 apps installed on Windows computers; fix out now</p></div>
 <p class="watch"><a class="visit" href="https://www.youtube.com/watch?v=aCH5JNbD-Jk&amp;list=PLVxOMA7Cb888"><svg class="play" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg> Watch our video about this</a></p>
-<section class="sp1b like-this" aria-labelledby="lt-h"><div class="sec-head"><h2 id="lt-h">More stories like this</h2></div>
-<ul class="plain srows">
-<li style="--c:#2badee"><a data-c="story-related" href="/news/microsoft-365-outage-december-17-login-503/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/microsoft-365.webp?v=f5edd83c" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/outlook.webp?v=3ccbc522" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/microsoft-365-outage-december-17-login-503/">Microsoft 365 login problems on December 17: sign-in loops, 503 errors</a></h3><p class="one">If Microsoft 365 kept asking you to sign in on Thursday or showed a 503 error, the fault was on Microsoft's side, not your password or your computer.</p><p class="meta">17 Dec · IBTimes India, Oneindia, The Morung Express</p></div></li>
-<li style="--c:#2badee"><a data-c="story-related" href="/news/microsoft-365-outage-december-14/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/microsoft-365.webp?v=f5edd83c" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/microsoft-teams.webp?v=9d0f7d9b" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/microsoft-365-outage-december-14/">Microsoft 365 outage December 14: Teams and OneDrive hit</a></h3><p class="one">If Teams, OneDrive or other Microsoft 365 apps failed for you on Monday, the problem was on Microsoft's side, not your computer.</p><p class="meta">14 Dec · IBTimes India, Social News XYZ, azureblog.co.uk</p></div></li>
-<li style="--c:#2badee"><a data-c="story-related" href="/news/microsoft-365-sign-in-script-error-december-12/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/microsoft-365.webp?v=f5edd83c" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/outlook.webp?v=3ccbc522" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/microsoft-365-sign-in-script-error-december-12/">Microsoft 365 sign-in script error hit desktop apps on December 12</a></h3><p class="one">If Office kept asking you to sign in on Saturday or said your copy was unlicensed, the problem was on Microsoft's side, and your subscription wasn't cancelled.</p><p class="meta">12 Dec · The News International, SMTPedia, Seeking Alpha</p></div></li>
-<li style="--c:#2badee"><a data-c="story-related" href="/news/microsoft-365-windows-10-rolled-back-2608/" tabindex="-1" aria-hidden="true"><span class="appmark sm" aria-hidden="true"><img src="/img/apps/microsoft-365.webp?v=f5edd83c" alt="" width="256" height="256" loading="lazy"><img src="/img/apps/microsoft-word.webp?v=458d34fe" alt="" width="256" height="256" class="b" loading="lazy"></span></a><div><span class="tag">Heads-up</span><h3><a data-c="story-related" href="/news/microsoft-365-windows-10-rolled-back-2608/">Microsoft 365 on Windows 10: Office apps rolled back to version 2608</a></h3><p class="one">If you use Word or Excel on a Windows 10 PC, you won't get new Office features or Copilot changes any more, only security fixes until October 2028.</p><p class="meta">9 Dec · Microsoft 365 message center (MC1585908), Microsoft Learn</p></div></li>
-</ul></section>
+<p class="st2-next"><a data-c="story-next" href="/news/microsoft-365-outage-december-17-login-503/"><span>Next story ›</span> Microsoft 365 login problems on December 17: sign-in loops, 503 errors</a></p>
 <section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
@@ -517,7 +511,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
 <li class="vcard"><a href="https://www.youtube.com/watch?v=6FQe8CoHWpo"><img src="/thumbs/6FQe8CoHWpo.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">GoDaddy Website Builder Review 2025</p><p class="vm">GoDaddy · Guide Glimpse</p></a></li>
 <li class="vcard"><a href="https://www.youtube.com/watch?v=M93uHaey-R4"><img src="/thumbs/M93uHaey-R4.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">How To Fix Airalo Esim Not Working Problem</p><p class="vm">Airalo · How To Rocket</p></a></li>
 </ul></section>
-<section class="sp1a" aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
+<section aria-labelledby="dl-h"><div class="sec-head"><h2 id="dl-h">Deals we checked</h2><a href="/deals/">All 15 ›</a></div>
 <ul class="plain dminis">
 <li class="dmini"><a href="/expressvpn" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/expressvpn.webp" alt="" width="30" height="30" loading="lazy">ExpressVPN</span><span class="big">−80%</span><span class="offer">80% off 2 years + 4 extra months</span><span class="chk">Checked on ExpressVPN's site, 23 Dec</span></a></li>
 <li class="dmini"><a href="/surfshark" rel="sponsored" data-c="deal"><span class="top"><img src="/img/deals/surfshark.webp" alt="" width="30" height="30" loading="lazy">Surfshark</span><span class="big">−88%</span><span class="offer">88% off Surfshark One + 3 extra months</span><span class="chk">Checked on Surfshark's site, 23 Dec</span></a></li>
@@ -609,7 +603,7 @@ html[data-test="sp1-b"] .sp1a { display: none; }
     confirmStep(SU ? SU.slice(-1) : "a");
   });
 
-  var SITE_T = "sp1";
+  var SITE_T = "st2";
   // >>> visit-count (scripts/build-pages.js copies this block into every generated page; it needs SITE_T)
   // Our own counting (Kevin, 9 Nov 2026: "everything to track them even more if possible to make the best tests every
   // week"): no cookies, no outside scripts, nothing personal. The page asks this site for a tiny address such as
