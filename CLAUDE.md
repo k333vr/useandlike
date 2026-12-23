@@ -162,10 +162,11 @@ The owner is a beginner. Explain things in plain language and do as much as poss
   `python3 ../useandlike-ops/analysis/site-events.py 7` (and `--test`); the rule, the running test and the next ones:
   useandlike-ops/plans/site-tests.md. Since 30 Nov 2026 a subscriber's browser (Beehiiv's cookie or "ul-subscribed")
   sends its step as `1s`/`2s`/`3s`, so tests can be read for non-subscribers only (site-events.py splits them).
-  Running: sp1 (since 30 Nov; story pages: version b shows "More stories like this" right after the story, "What people
-  say" with up to 3 public X posts as text, and the offer box only where we have our own link for the story's app or
-  category; version a = the page as before; CSS `.sp1b`/`.sp1a` under `html[data-test="sp1-b"]`; main number: story
-  arrivals of non-subscribers that went on to a 2nd page). fp1 (front-page search bar, 9-30 Nov) ended without a clear
+  Running: st2 (since 23 Dec 2026; story pages: version b shows one big "Next story" link right after the text,
+  `.st2-next` under `html[data-test="st2-b"]`, counted as `click-story-next`; main number: story arrivals of
+  non-subscribers that went on to a 2nd page). sp1 (30 Nov-21 Dec: related stories, X posts as text and fewer offer boxes
+  after the story) ended without a clear difference (2nd page 1% vs 1%); the page stayed as before and its sections were
+  removed (x-posts-export.py still writes data/x-posts.json, unused for now). fp1 (front-page search bar, 9-30 Nov) ended without a clear
   difference (front-page arrivals 22 vs 27, went on 0% vs 7%, z 1.3; sign-ups 14 vs 7): the front page stays without the
   search bar; /how-tos/ still fills its search from `?q=`. The privacy page describes all of it; update it with any change.
 - X posts on story pages: `python3 scripts/x-posts-export.py` (daily news run, before build-pages.js) writes
