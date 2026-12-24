@@ -1,0 +1,27 @@
+{
+ "slug": "nyc-public-restrooms-app-open-now",
+ "date": "2026-12-22",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "NYC public restrooms app shows the nearest toilets open right now",
+ "dek": "NYC Public Restrooms, a new 1.99 dollar iPhone app, lists 1,095 public restrooms from New York City's own list and shows which ones should be open right now, nearest first. It came out on 22 December and was #17 among paid Navigation apps on the US App Store on 23 December.",
+ "details": "The restrooms cover all five boroughs, in parks, libraries, plazas and transit hubs. You can filter by open now, accessible, changing table or all-gender, and one tap opens walking directions in Apple Maps. The list is stored on the phone, so it works offline, and the app comes in 13 languages. Opening hours come from NYC Open Data and aren't checked in person, so the listing says to confirm before you rely on them.",
+ "where": "iPhone (iOS 26 or later), also on Apple silicon Macs and Vision Pro; 1.99 dollars, made by bravo zayas",
+ "means": "If you live in or visit New York, you can find a public toilet nearby without searching map listings one by one.",
+ "todo": "Treat the open or closed status as a guide: the hours come from the city's data and can be wrong, so allow for a backup option.",
+ "apps": [
+  "NYC Public Restrooms"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/nyc-public-restrooms/id6849960336"
+  }
+ ],
+ "thumb_words": "NYC TOILET FINDER APP",
+ "item": 352032,
+ "idea": "newcomer",
+ "traction": 0
+}

@@ -2,28 +2,35 @@
  "slug": "youtube-music-pin-to-library-code",
  "date": "2026-11-24",
  "added": "2026-11-25",
- "checked": "2026-11-26",
+ "checked": "2026-12-24",
  "topic": "Music",
- "tag": "In testing",
- "head": "YouTube Music pin to Library spotted for playlists and albums",
- "dek": "YouTube Music for Android may let you pin songs, albums, playlists and artists to the top of your Library, according to code Android Authority found in version 9.46.55. Google hasn't announced it or a date.",
+ "tag": "Update",
+ "head": "YouTube Music pin to Library rolls out, plus fullscreen cover art",
+ "dek": "YouTube Music is rolling out pinning in the Library tab on Android and iPhone, so the albums, artists, playlists and podcasts you pick stay at the top. Now Playing also gets cover art that fills the whole screen.",
  "apps": [
   "YouTube Music"
  ],
  "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/"
+  },
   {
    "name": "Android Authority",
    "url": "https://www.androidauthority.com/youtube-music-library-pinning-3737993/"
   }
  ],
  "item": 164453,
+ "items": [
+  349847
+ ],
  "idea": "request",
  "traction": 0,
- "rumor": true,
- "details": "The code has \"Pin to Library\" and \"Unpin from Library\" menu lines, and pinned albums and playlists would get a small pushpin \"Pinned\" badge. Today's \"Pin to Speed dial\", added in October 2024, only puts shortcuts on the Home tab. Spotify already lets you pin playlists, albums and artists in its library.",
- "where": "Not available: found in code of YouTube Music 9.46.55 for Android; no date",
- "means": "If your Library is long, you may soon keep the playlists you play most at the top. It's work-in-progress code, so it may change or never ship.",
- "todo": "Nothing to do yet. For quick access today, use \"Pin to Speed dial\" on the Home tab.",
- "thumb_words": "YOUTUBE MUSIC: PIN TO LIBRARY?",
- "video": "BbNsgl6oNSo"
+ "details": "To pin, open an item's three-dot menu and choose \"Pin to Library\" at the bottom; \"Pin to Speed dial\" on the Home tab still works. The fullscreen art reaches the screen's edges and runs behind the status bar and controls; tap it to go back to the smaller layout, and the app remembers your choice. 9to5Google saw the art only with Premium, not on the free tier. Both arrive through a server-side change for version 9.51; the search button also moved next to the grid and list switch. Android Authority first found pinning in the code of version 9.46.55 in November.",
+ "where": "Android and iPhone, YouTube Music 9.51, rolling out; fullscreen art seen with Premium",
+ "means": "If your Library is long, you can keep the playlists and albums you play most at the top instead of scrolling for them.",
+ "todo": "Update YouTube Music, then open the three-dot menu of a playlist or album and tap \"Pin to Library\". If it isn't there yet, it may take a few days to reach you.",
+ "thumb_words": "YOUTUBE MUSIC: PIN TO LIBRARY",
+ "video": "BbNsgl6oNSo",
+ "updated": "2026-12-24"
 }

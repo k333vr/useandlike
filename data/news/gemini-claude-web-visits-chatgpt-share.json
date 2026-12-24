@@ -1,0 +1,25 @@
+{
+ "slug": "gemini-claude-web-visits-chatgpt-share",
+ "date": "2026-12-23",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Gemini and Claude gain web visits as ChatGPT's share drops to 64%",
+ "dek": "In Onelittleweb's count of AI sites from November 2025 to October 2026, ChatGPT still had the most visits but its share of chatbot traffic fell from 77% to about 64%, while Gemini's visits rose about 350% and Claude's about 500%. The study counts website visits only, not apps.",
+ "apps": [
+  "ChatGPT",
+  "Gemini",
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/"
+  }
+ ],
+ "item": 350012,
+ "idea": "news",
+ "traction": 0,
+ "quick": true
+}

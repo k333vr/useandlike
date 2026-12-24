@@ -1,0 +1,24 @@
+{
+ "slug": "brave-android-custom-app-icons-nightly",
+ "date": "2026-12-23",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Brave for Android tests custom app icons in its Nightly version",
+ "dek": "Brave's Nightly test version for Android (1.104.17) lets you pick one of 13 app icons, such as Aqua, Neon or Terminal, under Settings, Display, Change app icon; the iPhone app already has this. Brave hasn't said when it reaches the regular app.",
+ "apps": [
+  "Brave"
+ ],
+ "sources": [
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/23/brave-android-nightly-custom-app-icons/"
+  }
+ ],
+ "item": 348204,
+ "idea": "news",
+ "traction": 0,
+ "quick": true,
+ "rumor": true
+}

@@ -1,0 +1,26 @@
+{
+ "slug": "demon-cookies-phishing-microsoft-365-mfa",
+ "date": "2026-12-22",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "Security",
+ "tag": "Quick",
+ "head": "Demon Cookies phishing kit takes over Microsoft 365 accounts despite MFA",
+ "dek": "Researchers at ZeroBEC found a phishing kit called Demon Cookies that poses as an Adobe Sign request, shows a fake verification code and then a lookalike Microsoft 365 login page that hands the account to the attackers, even with two-step login on. The campaign was spotted on 11 December.",
+ "apps": [
+  "Microsoft 365"
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+  }
+ ],
+ "item": 344446,
+ "items": [
+  347253
+ ],
+ "idea": "news",
+ "traction": 18,
+ "quick": true
+}

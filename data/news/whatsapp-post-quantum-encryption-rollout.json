@@ -1,0 +1,23 @@
+{
+ "slug": "whatsapp-post-quantum-encryption-rollout",
+ "date": "2026-12-22",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "Privacy",
+ "tag": "Quick",
+ "head": "WhatsApp starts post-quantum encryption for one-on-one chats",
+ "dek": "Meta has begun adding protection against future quantum computers to WhatsApp's end-to-end encryption, starting with one-on-one chats on phones and the web; there's nothing to switch on. More of the app follows in the first half of 2027.",
+ "apps": [
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+  }
+ ],
+ "item": 345324,
+ "idea": "news",
+ "traction": 40,
+ "quick": true
+}

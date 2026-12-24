@@ -1,0 +1,24 @@
+{
+ "slug": "spotify-song-clips-share-code",
+ "date": "2026-12-23",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "Music",
+ "tag": "Quick",
+ "head": "Spotify may let you clip and share part of a song",
+ "dek": "Code in Spotify for Android version 9.2.14 shows a Clip option in a track's menu: pick lyric lines of a song, or the start and end of a music video, save it under Your Clips and share it, Android Authority found. Spotify hasn't announced it and it may not ship.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-song-music-video-clipping-apk-teardown-3749627/"
+  }
+ ],
+ "item": 348548,
+ "idea": "news",
+ "traction": 0,
+ "quick": true,
+ "rumor": true
+}

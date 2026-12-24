@@ -1,0 +1,24 @@
+{
+ "slug": "spotify-library-doctor-playlist-cleanup-code",
+ "date": "2026-12-23",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "Music",
+ "tag": "Quick",
+ "rumor": true,
+ "head": "Spotify Library Doctor may help you delete old playlists",
+ "dek": "Spotify is working on Library Doctor, a tool that finds playlists you haven't played in three years and lets you delete them or move them to a folder in one go, Android Authority found in the code of the Android app (version 9.2.14.1973). Spotify hasn't announced it, and it may never come out.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/spotify-library-doctor-playlist-cleanup-apk-teardown-3749667/"
+  }
+ ],
+ "item": 349153,
+ "idea": "news",
+ "traction": 18,
+ "quick": true
+}

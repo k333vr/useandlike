@@ -21,6 +21,9 @@
   }
  ],
  "item": 218537,
+ "items": [
+  351142
+ ],
  "idea": "request",
  "traction": 0,
  "details": "It needs a Mac with Apple silicon and macOS 14 or later. You connect it to Telegram, pick a model (a key from an AI provider, a ChatGPT plan, Claude, OpenRouter, or a model on the Mac through Ollama or LM Studio) and chat in an AI Assistant tab. Templates include Call Notes, Translator, Writing Editor and Researcher, and routines run tasks on a schedule. The agent runs in an isolated Linux virtual machine, and Telegram says the model key never enters it; TestingCatalog found it limited in reading channel data.",

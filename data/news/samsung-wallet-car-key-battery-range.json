@@ -1,0 +1,24 @@
+{
+ "slug": "samsung-wallet-car-key-battery-range",
+ "date": "2026-12-22",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "Samsung",
+ "tag": "Quick",
+ "head": "Samsung Wallet car key may show your car's battery, range and odometer",
+ "dek": "Code in Samsung Wallet's Digital Key app, found by SammyGuru, shows a Vehicle Status section with range, odometer and, for electric cars, battery level, once the key is linked to the car in SmartThings. Samsung hasn't announced it and there's no date.",
+ "apps": [
+  "Samsung Wallet"
+ ],
+ "sources": [
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-wallet-car-key-vehicle-status-3749320/"
+  }
+ ],
+ "item": 344120,
+ "idea": "news",
+ "traction": 0,
+ "quick": true,
+ "rumor": true
+}

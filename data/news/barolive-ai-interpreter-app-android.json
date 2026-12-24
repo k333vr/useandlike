@@ -1,0 +1,32 @@
+{
+ "slug": "barolive-ai-interpreter-app-android",
+ "date": "2026-12-23",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "BaroLive translator app for Android: live AI interpreter in 30 languages",
+ "thumb_words": "LIVE TRANSLATOR APP FOR ANDROID",
+ "dek": "BaroLive, a live AI interpreter that shows translated captions as people speak, now has an Android app on Google Play after starting on the web. It works between any two of its 30 languages and gives new users 30 free minutes.",
+ "details": "The maker says captions appear in about half a second. A face-to-face mode splits one phone screen so the other person doesn't need the app; it can also caption Zoom, Teams and Google Meet calls without a bot joining, and translate videos or lectures without subtitles. There's no subscription: you top up time, for example 6,900 won for 150 minutes of conversation that last 30 days. Its site names Seoul-based TokenPost for sales in Korea and mentions no iPhone app.",
+ "where": "Android (Google Play), web in Chrome and a Windows app; 30 free minutes, then pay as you go",
+ "means": "If you travel, you can hold a phone between you and a waiter or hotel clerk and both read the conversation in your own language.",
+ "todo": "Try the free minutes at home with a friend before your trip, so you know how the split-screen mode works.",
+ "apps": [
+  "BaroLive"
+ ],
+ "sources": [
+  {
+   "name": "BaroLive",
+   "url": "https://barolive.ai/"
+  },
+  {
+   "name": "EconoTimes",
+   "url": "https://econotimes.com/BaroLive-Launches-AI-Interpreter-App-on-Google-Play-With-0-5-Second-Captions-1789125"
+  }
+ ],
+ "item": 347780,
+ "idea": "newcomer",
+ "traction": 11,
+ "category": "Travel"
+}

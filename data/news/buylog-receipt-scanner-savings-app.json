@@ -1,0 +1,27 @@
+{
+ "slug": "buylog-receipt-scanner-savings-app",
+ "date": "2026-12-22",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "Money",
+ "tag": "New app",
+ "head": "Buylog: receipt scanner app that shows where you can save each week",
+ "thumb_words": "RECEIPT APP FINDS YOUR SAVINGS",
+ "dek": "Buylog is a new free spending tracker for iPhone and the web: you take a photo of a receipt or forward a receipt email, and it adds every item without typing. Once a week it sends a Savings Review in plain words.",
+ "details": "The weekly review points out subscriptions you may have forgotten, stores that sell the same things for less, and how much each tip could save you in a year. You can also set a budget and see what you spend each month. It's made by Karan Sharma and was featured on BetaList on 22 December; the listing names no paid plan.",
+ "where": "iPhone and web, free",
+ "means": "If you lose track of small purchases and subscriptions, it gives you an item-by-item list without typing anything in.",
+ "todo": "Forward one recent receipt email first and check that the items came through correctly before you rely on its tips.",
+ "apps": [
+  "Buylog"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/buylog"
+  }
+ ],
+ "item": 346559,
+ "idea": "newcomer",
+ "traction": 15
+}

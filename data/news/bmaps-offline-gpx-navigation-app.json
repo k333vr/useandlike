@@ -1,0 +1,27 @@
+{
+ "slug": "bmaps-offline-gpx-navigation-app",
+ "date": "2026-12-23",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "BMaps offline GPS app follows GPX routes for car, motorbike and hiking",
+ "thumb_words": "BMAPS: OFFLINE GPS, NO SUBSCRIPTION",
+ "dek": "BMaps Navigation is a new iPhone app that gives turn-by-turn directions along any GPX track or your own route, with maps that work offline worldwide. It costs $14.99 once and was #60 among paid Navigation apps on the US App Store on 23 December.",
+ "details": "It has profiles for car, motorcycle, bicycle and walking, voice guidance, lane assist and a curvy-roads setting for motorcycle rides. You can plan routes with several stops, save favourite places and use a handlebar remote or a keyboard. Version 2.0 from 21 December added CarPlay changes, such as an online street map until you download maps. The listing says there are no ads, subscriptions or in-app purchases. It's made by Benjamin Boon and came out on 27 October.",
+ "where": "iPhone and iPad (iOS 17.6 or later), with CarPlay, $14.99 on the App Store",
+ "means": "If you ride or hike where there's no signal, or follow GPX routes from friends or clubs, BMaps keeps the directions going without mobile data for one payment.",
+ "todo": "Download the maps for your area before a trip; the app is new and has no ratings yet.",
+ "apps": [
+  "BMaps Navigation"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/bmaps-navigation/id6823728804"
+  }
+ ],
+ "item": 352034,
+ "idea": "newcomer",
+ "traction": 0
+}

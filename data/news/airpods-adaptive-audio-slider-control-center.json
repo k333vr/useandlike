@@ -1,0 +1,23 @@
+{
+ "slug": "airpods-adaptive-audio-slider-control-center",
+ "date": "2026-12-23",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "AirPods Adaptive Audio gets a slider in iPhone Control Center",
+ "dek": "Since iOS 27, AirPods with Adaptive Audio have a slider in Control Center that sets how much outside sound comes through: tap the volume slider while wearing them, then Listening Mode, then Adaptive. Left lets in more sound, right blocks more.",
+ "apps": [
+  "AirPods Pro"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it/"
+  }
+ ],
+ "item": 350233,
+ "idea": "news",
+ "traction": 18,
+ "quick": true
+}

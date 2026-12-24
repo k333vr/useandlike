@@ -1,0 +1,24 @@
+{
+ "slug": "pixel-now-playing-song-pages-listening-stats",
+ "date": "2026-12-22",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Pixel Now Playing tests song pages, concert dates and play counts",
+ "dek": "Tapping a recognised song in Now Playing's History can open a page with artist info, upcoming shows and how often your Pixel heard it. It's in version 2026.12.10 but switched on for only a few phones so far; Google hasn't announced it.",
+ "apps": [
+  "Now Playing",
+  "Pixel"
+ ],
+ "sources": [
+  {
+   "name": "Android Central",
+   "url": "https://www.androidcentral.com/apps-software/pixel-now-playing-gets-a-spotify-like-upgrade-that-tells-you-what-you-keep-listening-to"
+  }
+ ],
+ "item": 350627,
+ "idea": "news",
+ "traction": 15,
+ "quick": true
+}

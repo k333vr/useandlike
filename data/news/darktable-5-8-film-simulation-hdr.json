@@ -1,0 +1,23 @@
+{
+ "slug": "darktable-5-8-film-simulation-hdr",
+ "date": "2026-12-23",
+ "added": "2026-12-24",
+ "checked": "2026-12-24",
+ "topic": "Photo",
+ "tag": "Quick",
+ "head": "darktable 5.8 adds analog film looks to the free photo editor",
+ "dek": "The free, open-source raw photo editor darktable 5.8 adds a film simulation that copies the grain and colour shifts of analog film, new saturation and contrast tools, and HDR display output on Mac and Linux. It's out for Windows, Mac and Linux, and Windows gets printing.",
+ "apps": [
+  "darktable"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/darktable-5-8-brings-analog-film-simulation-hdr-display-on-wayland-and-mac-and-mcp-server/"
+  }
+ ],
+ "item": 348301,
+ "idea": "newcomer",
+ "traction": 0,
+ "quick": true
+}
