@@ -1,0 +1,28 @@
+{
+ "slug": "allow-copy-paste-safari-copy-blocked-text",
+ "date": "2026-12-24",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "Allow Copy & Paste: copy text from sites that don't allow it",
+ "thumb_words": "COPY TEXT ON BLOCKED SITES IN SAFARI",
+ "dek": "Allow Copy & Paste for Safari is a $1.99 Safari extension that lets you select and copy text on web pages that block it, and paste into boxes that refuse pasting. It came out on 30 November and was #92 among paid Productivity apps on the US App Store on 24 December.",
+ "details": "On a page with copy blocks, a corner button copies the whole page or only the article, without menus, ads or comments, and shows how many characters it copied. It also brings back long-press menus for images on iPhone and iPad and right-click menus on a Mac. You can turn it off for one tab or set it per site, and web apps with their own menus, such as online document editors, are left alone by default. It doesn't get around paywalls, sign-ins or DRM; the developer, Seiya Kawano, says nothing you browse or copy is collected.",
+ "where": "iPhone, iPad and Mac (iOS 16.4 or later), $1.99 on the App Store",
+ "means": "If a recipe, a form or an article won't let you copy a line in Safari, this one-time purchase unlocks it on most pages.",
+ "todo": "After installing, turn on Allow Copy under Settings, Apps, Safari, Extensions and allow it on all websites. Some sites can still block it, so check the listing's notes first.",
+ "apps": [
+  "Allow Copy & Paste for Safari",
+  "Safari"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/allow-copy-paste-for-safari/id6833907070"
+  }
+ ],
+ "item": 356416,
+ "idea": "newcomer",
+ "traction": 0
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "windows-11-smb-signing-flaw-unpatched",
+ "date": "2026-12-23",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "Security",
+ "tag": "Quick",
+ "head": "Windows 11 SMB file sharing flaw has no fix yet, Microsoft warns",
+ "dek": "Microsoft warned on 23 December of a flaw in SMB signing on Windows 11 (23H2 to 26H2) and Windows Server 2022 and 2025 that could let someone on the network change or read shared files; it isn't known to be used in attacks, and a fix is in the works with no date.",
+ "quick": true,
+ "apps": [
+  "Windows 11"
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+  }
+ ],
+ "item": 352910,
+ "idea": "news",
+ "traction": 0
+}

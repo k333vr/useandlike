@@ -1,0 +1,23 @@
+{
+ "slug": "zotero-11-multiple-windows-smarter-search",
+ "date": "2026-12-24",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "Apps",
+ "tag": "Quick",
+ "head": "Zotero 11 adds multiple windows, tabs and a smarter search bar",
+ "dek": "Zotero 11, the open-source reference manager, lets you open several windows and library tabs, type searches like by:, after: or tag: in the search bar, and cite the page open in the reader; big libraries load faster and use less memory.",
+ "quick": true,
+ "apps": [
+  "Zotero"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/zotero-11-launches-with-multi-window-workflows-smarter-search-and-faster-performance/"
+  }
+ ],
+ "item": 353802,
+ "idea": "newcomer",
+ "traction": 0
+}

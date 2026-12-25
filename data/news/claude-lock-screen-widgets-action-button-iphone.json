@@ -1,0 +1,31 @@
+{
+ "slug": "claude-lock-screen-widgets-action-button-iphone",
+ "date": "2026-12-24",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Claude Lock Screen widgets and Action button controls on iPhone",
+ "dek": "Claude's custom widgets on iPhone can now go on the Lock Screen, in Control Center and on the Action button, not only the Home Screen. Anthropic announced the change on X about a week after the widgets came out in beta.",
+ "details": "You describe a widget in a chat and Claude builds it; you can change settings later, such as the city or Celsius or Fahrenheit. A Widget action control in Control Center can run a widget's main action, such as logging a glass of water, and works on the Action button and as a Lock Screen button. If a widget has no Lock Screen version, you can ask Claude to add one. Each widget can ask Claude for updates up to 30 times a day on each device, and making or changing one counts toward your plan's usage.",
+ "where": "iPhone with iOS 26.4 or later, latest Claude app; beta for Pro, Max and Ultra plans",
+ "means": "If you pay for Claude and use its widgets, you can now check one or trigger it without unlocking your phone or opening the app.",
+ "todo": "For the Lock Screen: touch and hold it, tap Customize, tap the space above or below the clock, pick Claude and add the widget. For the Action button: open Control Center, tap the plus button and add Widget action under Claude.",
+ "apps": [
+  "Claude"
+ ],
+ "thumb_words": "CLAUDE WIDGETS HIT THE LOCK SCREEN",
+ "sources": [
+  {
+   "name": "iPhone in Canada",
+   "url": "https://www.iphoneincanada.ca/2026/12/24/claude-iphone-app-custom-lock-screen-widgets/"
+  },
+  {
+   "name": "Claude",
+   "url": "https://claude.com/resources/articles/make-widgets"
+  }
+ ],
+ "item": 354374,
+ "idea": "news",
+ "traction": 48
+}

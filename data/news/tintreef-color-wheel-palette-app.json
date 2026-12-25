@@ -1,0 +1,23 @@
+{
+ "slug": "tintreef-color-wheel-palette-app",
+ "date": "2026-12-24",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "Design",
+ "tag": "Quick",
+ "head": "TintReef: iPhone color wheel app for readable five-color palettes",
+ "dek": "TintReef is a $3.69 iPhone and iPad app that builds five-color palettes on a wheel, checks black and white text against each color and copies the HEX values or CSS, without an account. It came out on 19 December and was #34 among paid Graphics & Design apps on the US App Store on 24 December.",
+ "quick": true,
+ "apps": [
+  "TintReef"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/tintreef-color-wheel/id6848231060"
+  }
+ ],
+ "item": 356421,
+ "idea": "newcomer",
+ "traction": 0
+}

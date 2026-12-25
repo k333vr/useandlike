@@ -1,0 +1,27 @@
+{
+ "slug": "chatgpt-search-ranking-memory-explained",
+ "date": "2026-12-23",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "OpenAI explains how ChatGPT search ranks results and uses memory",
+ "dek": "A new OpenAI help page says ChatGPT search can use Memory, such as past chats, saved memories and custom instructions, to pick what to search and how to answer; Memory can be switched off in Settings.",
+ "quick": true,
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+  },
+  {
+   "name": "Search Engine Roundtable",
+   "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html"
+  }
+ ],
+ "item": 353943,
+ "idea": "news",
+ "traction": 0
+}

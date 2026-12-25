@@ -1,0 +1,28 @@
+{
+ "slug": "chatgpt-codex-sound-effect-generator",
+ "date": "2026-12-24",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "ChatGPT sound effect generator: paid plans can now make audio",
+ "dek": "ChatGPT and Codex can now turn a text prompt into stereo sound effects, background ambience, instrumental music or speech. It's on every paid ChatGPT plan, from Go to Pro, Business, Enterprise and Edu, on the web and desktop apps; free users don't get it.",
+ "details": "You describe the sounds and when each should play, then change them with follow-up messages; each revision replaces the last one. It runs in Work mode, not Instant, and OpenAI says it works with GPT-6.3 Astra, which can match sounds to what happens on screen. It can't make songs with lyrics or singing, copy a named artist's style, clone a voice or take an audio file as input, and there's no API yet. Every clip carries a hidden SynthID watermark, and OpenAI hasn't published clip lengths, file formats or usage limits.",
+ "where": "Paid ChatGPT plans (Go and up), web and desktop apps; not in the mobile apps yet",
+ "means": "If you make videos, games or animations, you can get sound effects and background music from a prompt in ChatGPT instead of hunting through sound libraries.",
+ "todo": "On a paid plan, open ChatGPT on the web or desktop in Work mode, describe the sound and when it should play, then refine it with follow-up messages.",
+ "apps": [
+  "ChatGPT",
+  "Codex"
+ ],
+ "thumb_words": "CHATGPT NOW MAKES SOUND EFFECTS",
+ "sources": [
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/chatgpt-codex-sound-generation-paid-plans.html"
+  }
+ ],
+ "item": 353270,
+ "idea": "news",
+ "traction": 52
+}

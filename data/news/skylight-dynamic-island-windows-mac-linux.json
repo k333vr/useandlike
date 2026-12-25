@@ -1,0 +1,23 @@
+{
+ "slug": "skylight-dynamic-island-windows-mac-linux",
+ "date": "2026-12-24",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "Apps",
+ "tag": "Quick",
+ "head": "Skylight: free dynamic island for Windows, Mac and Linux desktops",
+ "dek": "Skylight is a free, open-source bar at the top of the screen that opens when you point at it, with music controls and lyrics, battery, Bluetooth, a to-do list and a focus timer, for Windows 11, macOS 13 or later and Ubuntu. Its apps aren't signed yet, so your computer may warn you on first launch.",
+ "quick": true,
+ "apps": [
+  "Skylight"
+ ],
+ "sources": [
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/skylight-5"
+  }
+ ],
+ "item": 353277,
+ "idea": "newcomer",
+ "traction": 0
+}

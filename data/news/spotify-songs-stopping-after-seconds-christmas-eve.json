@@ -1,0 +1,35 @@
+{
+ "slug": "spotify-songs-stopping-after-seconds-christmas-eve",
+ "date": "2026-12-24",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "Music",
+ "tag": "Heads-up",
+ "head": "Spotify songs stopping after 10 seconds: Christmas Eve outage fixed",
+ "dek": "On 24 December, Spotify songs cut out after about eight to ten seconds for users in the US, UK, India, Spain, Germany and other countries, on phones, computers, the web player and speakers. Spotify confirmed playback issues across several platforms and has since marked the problem fixed.",
+ "details": "Reports started around 11:26am UK time, and Mashable counted about 6,500 Downdetector reports, most about audio streaming. Spotify's status account said it was aware of issues at 12:05pm UK time, and the all clear came around 12:35pm. Users on Spotify's forum also reported it on PS5, Sonos and Alexa speakers, and one Premium user said downloaded songs failed too. Spotify hasn't said what caused it; it was the second disruption in a week after trouble on 18 December.",
+ "where": "Worldwide, 24 December; fixed the same day",
+ "means": "If your songs kept stopping on Christmas Eve, it wasn't your phone or your account: the problem was on Spotify's side and is fixed.",
+ "todo": "If songs still stop, Spotify's support account suggested logging out and back in, updating the app, clearing the cache or trying another network or device. If you rely on downloads, don't log out or reinstall during an outage, since that can remove them.",
+ "apps": [
+  "Spotify"
+ ],
+ "thumb_words": "SPOTIFY SONGS STOPPED AFTER 10 SECONDS",
+ "sources": [
+  {
+   "name": "Spotify Community",
+   "url": "https://community.spotify.com/forum/en/discussion/7566485/downtime-dec-24th-2026-playback-issues-across-multiple-platforms"
+  },
+  {
+   "name": "Startup Fortune",
+   "url": "https://startupfortune.com/spotify-outage-cut-songs-off-after-seconds-on-christmas-eve/"
+  },
+  {
+   "name": "Digital Trends",
+   "url": "https://www.digitaltrends.com/movies/spotify-is-down-on-christmas-eve/"
+  }
+ ],
+ "item": 355943,
+ "idea": "news",
+ "traction": 26
+}

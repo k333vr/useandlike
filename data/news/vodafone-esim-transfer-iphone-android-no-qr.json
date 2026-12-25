@@ -1,0 +1,31 @@
+{
+ "slug": "vodafone-esim-transfer-iphone-android-no-qr",
+ "date": "2026-12-23",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "Android",
+ "tag": "New feature",
+ "head": "Vodafone eSIM transfer between iPhone and Android, no QR code needed",
+ "dek": "Vodafone in Germany now lets contract customers move their eSIM from an iPhone to an Android phone, or the other way, while setting up the new phone, with no QR code or paperwork. It works with many Google Pixel models and iPhones on iOS 27.3 or later.",
+ "details": "You put both phones side by side and start the transfer with one tap during setup; Vodafone says it takes seconds. The new phone takes over the existing eSIM profile, and the old phone's profile is switched off and deleted. A physical SIM can be turned into an eSIM during the transfer or later in settings. Samsung phones are to follow, with no date yet, and prepaid customers can't use it for now.",
+ "where": "Germany, Vodafone contract customers, Pixel phones and iPhones on iOS 27.3 or later",
+ "means": "If you're a Vodafone customer in Germany switching between an iPhone and a Pixel, you can bring your number across during setup instead of ordering a new eSIM.",
+ "todo": "Update the iPhone to iOS 27.3 or later, keep both phones next to each other, and pick the eSIM transfer while setting up the new phone.",
+ "apps": [
+  "Vodafone"
+ ],
+ "thumb_words": "VODAFONE ESIM: IPHONE TO ANDROID",
+ "sources": [
+  {
+   "name": "Vodafone",
+   "url": "https://unternehmen.vodafone.de/newsroom/vodafone-vereinfacht-die-esim-uebertragung-zwischen-ios-und-android-smartphones"
+  },
+  {
+   "name": "heise online",
+   "url": "https://www.heise.de/en/news/Vodafone-now-supports-eSIM-transfers-between-Android-and-iOS-11567975.html"
+  }
+ ],
+ "item": 355341,
+ "idea": "news",
+ "traction": 0
+}

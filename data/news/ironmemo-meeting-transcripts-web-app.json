@@ -1,0 +1,23 @@
+{
+ "slug": "ironmemo-meeting-transcripts-web-app",
+ "date": "2026-12-23",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "IronMemo turns meeting and lecture recordings into transcripts",
+ "dek": "IronMemo is a new web app that turns recordings of meetings, calls, interviews and lectures into transcripts with speaker labels and summaries. You upload a file or record a call with its Chrome extension, and no bot joins the call.",
+ "quick": true,
+ "apps": [
+  "IronMemo"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/ironmemo"
+  }
+ ],
+ "item": 348282,
+ "idea": "newcomer",
+ "traction": 0
+}

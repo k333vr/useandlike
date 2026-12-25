@@ -1,0 +1,27 @@
+{
+ "slug": "orion-browser-iphone-dark-mode-compatibility-mode",
+ "date": "2026-12-24",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "Apps",
+ "tag": "Quick",
+ "head": "Orion browser for iPhone adds Dark Mode and a Compatibility Mode",
+ "dek": "Orion 1.5.9 for iPhone and iPad, out since 14 December, adds a built-in Dark Mode and a Compatibility Mode that loads a site with its extensions turned off; on the Mac, its picture-in-picture player now has a timeline and skip buttons.",
+ "quick": true,
+ "apps": [
+  "Orion"
+ ],
+ "sources": [
+  {
+   "name": "Orion release notes",
+   "url": "https://orionbrowser.com/updates/orion-iOS-release-notes.html"
+  },
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/25/orion-browser-update-adds-dark-mode-on-ios-and-smarter-pip-on-macos/"
+  }
+ ],
+ "item": 355018,
+ "idea": "news",
+ "traction": 18
+}

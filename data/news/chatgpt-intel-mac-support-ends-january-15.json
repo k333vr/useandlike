@@ -1,0 +1,37 @@
+{
+ "slug": "chatgpt-intel-mac-support-ends-january-15",
+ "date": "2026-12-23",
+ "rank": 1,
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "AI",
+ "tag": "Heads-up",
+ "head": "ChatGPT Intel Mac app: OpenAI ends support on January 15",
+ "dek": "OpenAI will stop officially supporting the ChatGPT desktop app on Intel Macs on January 15, 2027, along with its Codex command-line tool and Codex editor extension. Apps already installed won't be switched off, but OpenAI no longer promises they'll keep working or get fixes.",
+ "details": "After the cutoff OpenAI may still put out new builds for Intel Macs, without a guarantee of compatibility. Owners of an Apple silicon Mac who run the Intel build can install the native Apple silicon version on the same Mac. ChatGPT on the web stays available for regular chats. OpenAI's older desktop app, ChatGPT Classic, has its own retirement date: January 30, 2027, MacRumors reports.",
+ "where": "Mac owners with an Intel processor, from January 15, 2027",
+ "means": "If your Mac has an Intel chip, the ChatGPT app may stop working properly after mid-January, and you'll need the website or an Apple silicon Mac to stay on a supported version.",
+ "todo": "Check your Mac under Apple menu, About This Mac: \"Chip\" with an Apple name means Apple silicon, \"Processor\" with an Intel name means Intel. On Apple silicon, select ChatGPT in Finder, choose File, Get Info, and if Kind says Application (Intel), install the Apple silicon version from the ChatGPT download page. On an Intel Mac, use ChatGPT in your browser.",
+ "apps": [
+  "ChatGPT",
+  "Codex"
+ ],
+ "thumb_words": "CHATGPT DROPS INTEL MACS JAN 15",
+ "sources": [
+  {
+   "name": "OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/"
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/"
+  }
+ ],
+ "item": 352106,
+ "idea": "news",
+ "traction": 49
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "ios-27-icloud-photos-sync-immediately-today",
+ "date": "2026-12-24",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "iOS 27 Photos: Sync Immediately uploads new pictures to iCloud first",
+ "dek": "In Photos on iOS 27, tap your profile picture in Collections and choose Sync Immediately, For Today: new photos and videos then upload to iCloud ahead of other tasks until the option turns itself off after a day. It can use more battery and mobile data.",
+ "quick": true,
+ "apps": [
+  "iCloud Photos",
+  "Photos",
+  "iOS 27"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/"
+  }
+ ],
+ "item": 355149,
+ "idea": "news",
+ "traction": 18
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "aliasvault-0-33-wifi-identity-autofill",
+ "date": "2026-12-21",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "Security",
+ "tag": "Quick",
+ "head": "AliasVault 0.33 adds Wi-Fi passwords and card autofill",
+ "dek": "The free, open-source password manager AliasVault can now store Wi-Fi networks with a QR code for guests and identity details, and its browser extension can fill in cards and addresses on checkout forms. Version 0.33 came out on 21 December.",
+ "quick": true,
+ "apps": [
+  "AliasVault"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/aliasvault-0-33-adds-new-identity-and-wi-fi-types-and-card-and-identity-autofill-in-extension/"
+  }
+ ],
+ "item": 353401,
+ "idea": "newcomer",
+ "traction": 0
+}

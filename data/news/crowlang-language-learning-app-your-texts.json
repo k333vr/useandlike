@@ -1,0 +1,31 @@
+{
+ "slug": "crowlang-language-learning-app-your-texts",
+ "date": "2026-12-23",
+ "added": "2026-12-25",
+ "checked": "2026-12-25",
+ "topic": "Education",
+ "tag": "New app",
+ "head": "Crowlang: language learning app that teaches from your own texts",
+ "dek": "Crowlang is a new language learning app that turns an article, a message or a work document you add into a lesson: it translates it sentence by sentence, explains each word as used there and quizzes you with spaced repetition. It's in open beta and covers 29 languages.",
+ "details": "You can learn any of the 29 languages, among them Spanish, French, German, Japanese and Portuguese, from any other language you know. The free plan includes the translator, example texts and a numbers course, and the open beta gives a free month on your own texts with no card needed. Paid plans are planned at 15 dollars a month or 150 a year, but Crowlang isn't taking payments yet. It runs in the browser; on Android you can share text to it after installing it from the browser, and on iPhone you paste text or use a screenshot or photo.",
+ "where": "Web browser, open beta, free plan available",
+ "means": "If you're learning a language, you can practise on the emails and messages you actually read instead of a set course.",
+ "todo": "Sign up on Crowlang's website, add a short text in the language you're learning and work through its quiz.",
+ "apps": [
+  "Crowlang"
+ ],
+ "thumb_words": "LEARN A LANGUAGE FROM YOUR TEXTS",
+ "sources": [
+  {
+   "name": "Crowlang",
+   "url": "https://crowlang.com/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/crowlang"
+  }
+ ],
+ "item": 352828,
+ "idea": "newcomer",
+ "traction": 0
+}
