@@ -532,7 +532,9 @@ html[data-test="st2-b"] .st2-next { display: block; }
   // Beehiiv keeps the version with the sign-up as its UTM campaign ("su2-b": written into the attribution cookie its
   // loader reads, before the loader runs); the page counts sign-ups per version (/c-su2-a, /c-su2-b) and taps on the
   // box's tracker button (/c-su2-a-ok, /c-su2-b-ok), as totals.
-  var SU = "";
+  var SU = "", SL = 0;
+  var SL_LINES = ["Get our free 30-second app newsletter", "The newest app news in 30 seconds. Free.",
+                  "App deals we checked ourselves, in your inbox", "New app features worth knowing, in 30 seconds"];
   (function () {
     var sub = /(^|; )bhv_[^=]+_subscribed=/.test(document.cookie);
     try { sub = sub || localStorage.getItem("ul-subscribed") === "1"; } catch (e) {}
@@ -540,10 +542,22 @@ html[data-test="st2-b"] .st2-next { display: block; }
     SU = SU_TEST + "-" + (Math.random() < 0.5 ? "a" : "b");
     var m = document.cookie.match(/(?:^|; )bhv_attribution=([^;]*)/), data = {};
     try { if (m) data = JSON.parse(decodeURIComponent(m[1])) || {}; } catch (e) { data = {}; }
-    data.campaign = SU;
+    // Promise lines (test "sl1", 26 Dec 2026, Kevin: "rotate these until we see what helps"): the headline above the
+    // sign-up field is one of SL_LINES per page view (1 = the line as it was); sign-ups are counted per line (/c-sl1-1..4)
+    // and Beehiiv gets the line with the campaign ("su2-b-p3"). Only what the newsletter really delivers.
+    SL = 1 + Math.floor(Math.random() * SL_LINES.length);
+    data.campaign = SU + "-p" + SL;
     document.cookie = "bhv_attribution=" + encodeURIComponent(JSON.stringify(data)) + "; expires=" +
       new Date(Date.now() + 2592e6).toUTCString() + "; path=/";
   })();
+  if (SL > 1) {
+    if (typeof NEWSLETTER === "object" && NEWSLETTER) NEWSLETTER.perkTitle = SL_LINES[SL - 1];   // index.html draws it later
+    var slSet = function () {
+      var t = document.querySelectorAll(".perk-title");
+      for (var i = 0; i < t.length; i++) t[i].textContent = SL_LINES[SL - 1];
+    };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", slSet); else slSet();
+  }
   function suCount(path) {
     try { fetch(path, { method: "HEAD", redirect: "manual", cache: "no-store", keepalive: true }).catch(function () {}); } catch (e) {}
   }
@@ -580,6 +594,7 @@ html[data-test="st2-b"] .st2-next { display: block; }
     if (SU && !suCounted) {
       suCounted = true;
       suCount("/" + ["c", SU].join("-"));   // built in parts: Google tried "/c-" as a page (404 in Search Console, 9 Nov)
+      if (SL) suCount("/" + ["c", "sl1", SL].join("-"));
     }
     try { localStorage.setItem("ul-subscribed", "1"); } catch (err) {}   // no confirmation step any more: subscribed now
     if (window.ulCount) window.ulCount("signup");   // also in the visit counting: how the visit started, its site test version

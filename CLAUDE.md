@@ -46,6 +46,10 @@ The owner is a beginner. Explain things in plain language and do as much as poss
   (subscriptionchef.app; the welcome email has it too), the browser is marked subscribed at once, and the running
   sign-up test is su2 (/c-su2-a|b = sign-ups, -ok = taps on the box's tracker button). What follows about confirming
   is the history before that.
+  Promise lines (test sl1, 26 Dec 2026, Kevin: "rotate these until we see what helps"): for visitors who haven't
+  subscribed, the headline above the sign-up field (`.perk-title`) is one of `SL_LINES` in the signup-step block per page
+  view (line 1 = the old headline); sign-ups per line are /c-sl1-1..4 and Beehiiv's campaign reads e.g. `su2-b-p3`. Lines
+  may only promise what the issues deliver (no sending rhythm until Kevin fixes one). Read: clicks.py.
   "One more step" box (3 Nov 2026, Kevin: 8 sign-ups in a row never confirmed): Beehiiv's form only flashes "check your
   email" for 5 seconds, so when its frame posts `beehiiv:submitted` (origin subscribe-forms.beehiiv.com; the same message
   Beehiiv's loader uses to set its subscribed cookie) the page shows a box until "Got it": confirm in the email to get the
