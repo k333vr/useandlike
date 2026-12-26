@@ -1,0 +1,32 @@
+{
+ "slug": "i4c-warning-iphone-fake-loan-gaming-apps",
+ "date": "2026-12-24",
+ "added": "2026-12-26",
+ "checked": "2026-12-26",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Fake loan apps on iPhone: India warns of App Store apps that change",
+ "thumb_words": "INDIA WARNS OF FAKE IPHONE APPS",
+ "dek": "India's cyber crime centre says some App Store apps look like calculators, recipe or lifestyle tools, then offer loans, one-to-one video chats or real-money gaming once they're installed. It hasn't named the apps.",
+ "details": "The warning comes from the Indian Cyber Crime Coordination Centre (I4C) of the Home Ministry, through its National Cybercrime Threat Analytics Unit, and was shared on the government's CyberDost account on X. The Tech Outlook says the advisory is dated 8 December. The apps are pushed through social media ads, forwarded messages and promotional links. Complaints about fraudulent digital lending apps in India reached 66,772 in 2026 up to 31 October, according to a reply in Parliament reported by The Hans India.",
+ "where": "iPhone users in India; apps on Apple's App Store",
+ "means": "If you installed a calculator or recipe app from an ad and it suddenly offers loans, chats or games for money, it isn't what its listing says, and it may be after your bank details.",
+ "todo": "Don't install apps only because an ad, message or link pushed them. Check an app's name, description and features before you install it. If an app offers something other than its listing, stop using it: don't register, pay or share ID, bank details, OTPs or your UPI PIN. Check a loan app in the Reserve Bank of India's Digital Lending Apps directory first. If you lost money, call your bank, then report it at 1930 or cybercrime.gov.in.",
+ "apps": [
+  "App Store",
+  "iPhone"
+ ],
+ "item": 353961,
+ "idea": "news",
+ "traction": 66,
+ "sources": [
+  {
+   "name": "The Tech Outlook",
+   "url": "https://www.thetechoutlook.com/news/security/i4c-issues-advisory-over-dual-identity-ios-apps-on-apples-app-store-offering-loan-services-video-chats-and-more/"
+  },
+  {
+   "name": "The Hans India",
+   "url": "https://www.thehansindia.com/tech/iphone-users-alert-government-warns-about-fake-loan-and-gaming-apps-1155681"
+  }
+ ]
+}

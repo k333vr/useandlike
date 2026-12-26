@@ -1,0 +1,27 @@
+{
+ "slug": "breathetap-haptic-breathing-apple-watch",
+ "date": "2026-12-25",
+ "added": "2026-12-26",
+ "checked": "2026-12-26",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "Breathing app for Apple Watch BreatheTap guides you with taps",
+ "thumb_words": "BREATHETAP: BREATHE BY FEEL",
+ "dek": "BreatheTap is a new $2.99 breathing app for Apple Watch and iPhone that counts each breath with vibrations, so you can keep your eyes closed. It was #71 among paid Health and Fitness apps on the US App Store on 25 December.",
+ "details": "A strong tap tells you to switch between breathing in, holding and breathing out, and light taps count the seconds. It includes 4-7-8, box breathing, 4-2-6 and resonance breathing, or your own timing. The watch app works without the iPhone, and sessions can be saved to Apple Health as Mindful Minutes. One purchase covers both devices, with no subscription or in-app purchases. The maker, Musab Sengul, says it's a relaxation aid, not a medical device. Taps land as the seconds tick over on the watch face, and a session starts only after you tap I'm ready and breathe out fully. Custom timings go in half-second steps, the watch app can start from a complication, and the iPhone's haptics are silent.",
+ "where": "Apple Watch and iPhone, $2.99 on the App Store, no in-app purchases",
+ "means": "If you use breathing exercises to calm down or fall asleep, this lets you follow them without looking at a screen.",
+ "todo": "Turn on Silent Mode on the watch if you want vibrations only, since watchOS adds a soft tone apps can't turn off.",
+ "apps": [
+  "BreatheTap: Haptic Breathing"
+ ],
+ "item": 360159,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/breathetap-haptic-breathing/id6842061178"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "grok-bot-imessage-group-chats",
+ "date": "2026-12-22",
+ "added": "2026-12-26",
+ "checked": "2026-12-26",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Grok Bot can now join iMessage group chats",
+ "dek": "xAI's Grok Bot for iPhone can now be texted in Messages or added to a group chat, where it can, for example, suggest restaurants in an iMessage poll. It needs the latest Grok Bot app, a separate download from the regular Grok app.",
+ "apps": [
+  "Grok"
+ ],
+ "item": 359588,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "dotweather-minimal-weather-app-iphone",
+ "date": "2026-12-25",
+ "added": "2026-12-26",
+ "checked": "2026-12-26",
+ "topic": "Weather",
+ "tag": "New app",
+ "head": "dotWeather: a minimal weather app for iPhone drawn in dots",
+ "dek": "dotWeather is a free, ad-free weather app for iPhone and iPad that draws the forecast in dots, shows when rain starts and stops, and lets you spin an hour dial through the day. It came out on 20 December and was #85 among free Weather apps on the US App Store on 25 December.",
+ "details": "You can also drag along the chart to move through time. It has a seven-day forecast with a hint of how reliable each day is, sunrise, sunset and moon phase, a Live Activity on the Lock Screen and in the Dynamic Island, and widgets in three sizes. Small animations play with the weather, like a snowman that grows when it snows. There's no account and no tracking, and the data comes from Open-Meteo. It's made by Francesco Evangelisti; version 1.4 added a layout for the iPhone Duo.",
+ "where": "iPhone and iPad (iOS 18 or later), free on the App Store",
+ "means": "If your weather app feels crowded with ads and news, this one shows only the forecast, without ads or an account.",
+ "todo": "Add your cities in the order you want them, then put a widget or the Live Activity on your Lock Screen for the next hours.",
+ "apps": [
+  "dotWeather"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/dotweather-minimal-forecast/id6849236936"
+  }
+ ],
+ "thumb_words": "WEATHER APP DRAWN IN DOTS",
+ "item": 360178,
+ "idea": "newcomer",
+ "traction": 0
+}

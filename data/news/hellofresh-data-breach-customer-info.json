@@ -1,0 +1,27 @@
+{
+ "slug": "hellofresh-data-breach-customer-info",
+ "date": "2026-12-24",
+ "added": "2026-12-26",
+ "checked": "2026-12-26",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "HelloFresh data breach: names, emails and addresses accessed",
+ "dek": "HelloFresh Group says attackers got into customer information across all its brands, using what it calls AI-powered methods, and that it found out on 21 December. Names, order details, email and mailing addresses, phone numbers and billing addresses may be affected, but full payment details and passwords were not exposed, the company says.",
+ "details": "HelloFresh says it secured its systems straight away and is investigating with outside cybersecurity experts; the investigation is still going on. It is emailing affected customers directly about next steps. Deliveries and the rest of the business keep running as normal. The company hasn't said how many customers or which countries are affected.",
+ "where": "HelloFresh Group customers, all brands; affected people get an email from the company",
+ "means": "If you order from HelloFresh, someone may now know your name, address, phone number and what you order. That's the kind of detail scammers use to write emails and texts that look real.",
+ "todo": "Read the email HelloFresh sends you, but don't click links in messages about the breach or a refund; open the app or website yourself instead. Be wary of calls or texts that mention your recent orders.",
+ "apps": [
+  "HelloFresh"
+ ],
+ "sources": [
+  {
+   "name": "Global News",
+   "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/"
+  }
+ ],
+ "thumb_words": "HELLOFRESH CUSTOMER DATA ACCESSED",
+ "item": 354428,
+ "idea": "news",
+ "traction": 18
+}

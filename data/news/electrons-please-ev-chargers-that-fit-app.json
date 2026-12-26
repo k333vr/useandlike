@@ -1,0 +1,27 @@
+{
+ "slug": "electrons-please-ev-chargers-that-fit-app",
+ "date": "2026-12-25",
+ "added": "2026-12-26",
+ "checked": "2026-12-26",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "EV charger app Electrons Please shows only chargers that fit your car",
+ "thumb_words": "APP SHOWS EV CHARGERS THAT FIT YOUR CAR",
+ "dek": "Electrons Please is a new $1.99 iPhone app: pick your car's make, model and year, and its map leaves out the public chargers your car can't use. It was #83 among paid Navigation apps on the US App Store on 25 December, a day after it came out.",
+ "details": "It covers more than 90,000 public charging stations in the US and Canada and electric cars and plug-in hybrids from more than 40 makes. Tell it about an adapter and the chargers it opens up appear too. It shows charging speed, plug types, hours and the price where listed, works offline for the list and sends you to Apple Maps for directions. It doesn't show whether a charger is free or out of order right now. It comes from hot-n-GUI, LLC, with no subscription, ads or account. If your car isn't listed you can pick its charging port, and filters show only fast chargers or the networks you use.",
+ "where": "US and Canada, iPhone (iOS 27.2 or later), $1.99 on the App Store",
+ "means": "If you drive an electric car or plug-in hybrid, you don't need to know your plug type to find a charger that works with it.",
+ "todo": "Add your car, and any adapter you carry, then check a station's details before you drive there, since the app can't see if a charger is in use or broken.",
+ "apps": [
+  "Electrons Please"
+ ],
+ "item": 360177,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/electrons-please/id6848790951"
+  }
+ ]
+}

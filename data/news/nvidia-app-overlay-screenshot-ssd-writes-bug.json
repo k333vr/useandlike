@@ -1,0 +1,23 @@
+{
+ "slug": "nvidia-app-overlay-screenshot-ssd-writes-bug",
+ "date": "2026-12-22",
+ "added": "2026-12-26",
+ "checked": "2026-12-26",
+ "topic": "Windows",
+ "tag": "Quick",
+ "quick": true,
+ "head": "NVIDIA App bug: one screenshot can trigger heavy SSD writes",
+ "dek": "A user on NVIDIA's forums found that a screenshot taken with the NVIDIA App's overlay can make it re-index the whole gallery at the next start, with high CPU use and about 7 TB written in under two months on one PC. NVIDIA hasn't fixed it yet; turning off the overlay stops the writes.",
+ "apps": [
+  "NVIDIA App"
+ ],
+ "item": 355920,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Wccftech",
+   "url": "https://wccftech.com/nvidia-overlay-screenshot-bug-triggers-full-gallery-reindex/"
+  }
+ ]
+}

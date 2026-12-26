@@ -1,0 +1,27 @@
+{
+ "slug": "vadimus-works-office-app-word-excel",
+ "date": "2026-12-25",
+ "added": "2026-12-26",
+ "checked": "2026-12-26",
+ "topic": "Productivity",
+ "tag": "New app",
+ "head": "Vadimus Works office app edits Word and Excel files on iPhone and Mac",
+ "dek": "Vadimus Works is a new $19.99 office app for iPhone, iPad and Mac that opens and edits Word, Excel and OpenDocument files and saves them back in the same format, with no account or subscription. It came out on 21 December and was #84 among paid Productivity apps on the US App Store on 25 December.",
+ "details": "It also opens rich text, plain text, Markdown and CSV. Documents show as printed pages with headers, footers, tables, pictures and equations, and you can export a PDF. Spreadsheets get formulas, charts, pivot tables and several sheets per workbook. The maker says files keep the parts you didn't touch, so a document from someone else goes back intact. It works offline, and one purchase covers iPhone, iPad and Mac.",
+ "where": "iPhone, iPad and Mac, $19.99 one-time on the App Store",
+ "means": "If you only need to open and fix the odd Word or Excel file and don't want a Microsoft 365 subscription, this is a one-time purchase that works offline.",
+ "todo": "Check that it opens the files you use most before relying on it; older .doc and .xls files open too and save as .docx or .xlsx.",
+ "apps": [
+  "Vadimus Works"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/vadimus-works/id6758543662"
+  }
+ ],
+ "thumb_words": "WORD AND EXCEL, NO SUBSCRIPTION",
+ "item": 360139,
+ "idea": "newcomer",
+ "traction": 0
+}

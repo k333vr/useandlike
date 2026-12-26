@@ -1,0 +1,25 @@
+{
+ "slug": "google-ai-mode-intentional-discovery-ads-test",
+ "date": "2026-12-25",
+ "added": "2026-12-26",
+ "checked": "2026-12-26",
+ "topic": "Google",
+ "tag": "Quick",
+ "head": "Google plans to test ads that Gemini explains in AI Mode answers",
+ "dek": "Google plans to test an ad format called Intentional Discovery, where Gemini explains in a Sponsored block in AI Overviews and AI Mode why a product suits you, The Wall Street Journal reports from a Google slide deck. Google hasn't said when or where the test starts.",
+ "quick": true,
+ "rumor": true,
+ "apps": [
+  "Google Search",
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Ghanamma.com",
+   "url": "https://www.ghanamma.com/2026/12/25/google-to-test-gemini-ad-pitches-inside-ai-search-answers-2/"
+  }
+ ],
+ "item": 358869,
+ "idea": "news",
+ "traction": 0
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "shovel-today-snow-shoveling-app",
+ "date": "2026-12-25",
+ "added": "2026-12-26",
+ "checked": "2026-12-26",
+ "topic": "Weather",
+ "tag": "New app",
+ "head": "Shovel Today snow app tells you whether to shovel or wait",
+ "dek": "Shovel Today? is a $2.99 iPhone app that gives a yes or no on whether the snow at your home is worth shoveling today, with a one-line reason and a tip on when to go out. It came out on 30 November and was #31 among paid Weather apps on the US App Store on 25 December.",
+ "details": "You set your home location once; the app estimates from weather data whether the snow will melt on its own or the slush could freeze overnight. You can mark that you've shoveled, and it takes that into account. It works in a widget, on Apple Watch and through Siri, with optional reminders between 7 a.m. and 8 p.m. In close calls it says Unclear, and ice warnings show separately. It's made by Manuel Raimund.",
+ "where": "iPhone and Apple Watch (iOS 26 or later), $2.99 on the App Store",
+ "means": "If you clear a driveway or path every winter, this app tries to tell you when it's worth the effort and when the snow will go by itself.",
+ "todo": "Set your home location and turn on reminders; the app itself says to follow local snow-clearing rules and check official ice warnings.",
+ "apps": [
+  "Shovel Today?"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/shovel-today-snow-forecast/id6840141952"
+  }
+ ],
+ "thumb_words": "SHOVEL TODAY OR WAIT?",
+ "item": 360180,
+ "idea": "newcomer",
+ "traction": 0
+}

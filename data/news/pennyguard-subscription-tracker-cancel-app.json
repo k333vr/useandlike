@@ -1,0 +1,27 @@
+{
+ "slug": "pennyguard-subscription-tracker-cancel-app",
+ "date": "2026-12-25",
+ "added": "2026-12-26",
+ "checked": "2026-12-26",
+ "topic": "Money",
+ "tag": "New app",
+ "head": "PennyGuard subscription tracker app finds and cancels subscriptions",
+ "thumb_words": "PENNYGUARD HUNTS FORGOTTEN SUBSCRIPTIONS",
+ "dek": "PennyGuard is a new subscription tracker for iPhone and iPad that reads your email, and in the US your bank account, to list what you pay for regularly and when the next charge comes. It was #99 among free Finance apps on the US App Store on 25 December.",
+ "details": "You can ask PennyGuard to cancel a subscription for you; the listing says it handles cancellations for more than 300 services, and you can follow each request in the app. It reminds you before a free trial turns paid and before a plan renews, and lets you set a monthly budget per category. US bank accounts connect through Plaid, so the app never sees your bank login. The download is free; full access is a subscription whose price shows in the app. It comes from Pennyguard Ltd and came out on 29 October. New finds land in a short review list where you keep or dismiss them.",
+ "where": "iPhone and iPad, free on the App Store with a subscription for full access; bank connection in the US only",
+ "means": "If you're not sure what you're paying for every month, this app gathers the subscriptions and bills into one list and warns you before trials and renewals charge you.",
+ "todo": "Start by adding subscriptions by hand or connecting only your email, check the review list it builds, and look at the subscription price in the app before you pay.",
+ "apps": [
+  "PennyGuard: Subscriptions"
+ ],
+ "item": 360161,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pennyguard-subscriptions/id6818531544"
+  }
+ ]
+}

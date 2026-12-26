@@ -1,0 +1,27 @@
+{
+ "slug": "deskfold-iphone-duo-safari-desktop-mode",
+ "date": "2026-12-25",
+ "added": "2026-12-26",
+ "checked": "2026-12-26",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "iPhone Duo Safari desktop mode: Deskfold switches when you unfold",
+ "thumb_words": "DESKFOLD: DESKTOP SAFARI ON IPHONE DUO",
+ "dek": "Deskfold is a new $1.99 Safari extension that shows websites in their desktop layout when you open an iPhone Duo and goes back to the mobile layout when you fold it. It was #90 among paid Utilities apps on the US App Store on 25 December.",
+ "details": "Most sites change layout in place without reloading; sites that send phones a different page reload and return you to the paragraph you were reading. You can set single sites to Always Mobile or Always Desktop and pick a zoom level for folded and unfolded. Version 1.1 adds a Reader that shows two facing pages on an open iPhone Duo. Automatic switching needs an iPhone Duo; site rules and zoom work on any iPhone with iOS 26.2 or later. It comes from Nhat Dinh, with no account, ads or tracking.",
+ "where": "iPhone Duo (automatic switching) and other iPhones with iOS 26.2 or later, $1.99 on the App Store",
+ "means": "If you use an iPhone Duo, you no longer need to tap Request Desktop Website each time you open it up.",
+ "todo": "After installing it, turn on the Deskfold extension in Safari's settings; the app shows whether it's on and when it last worked.",
+ "apps": [
+  "Deskfold: Desktop Mode for Duo"
+ ],
+ "item": 360146,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/deskfold-desktop-mode-for-duo/id6838991213"
+  }
+ ]
+}
