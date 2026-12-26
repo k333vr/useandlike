@@ -816,5 +816,9 @@
 # descriptions and pinned comments say useandlike.com/email, so its clicks (Cloudflare) and sign-ups (Beehiiv: UTM medium
 # "news") show apart from the tutorial channels' /join. Keep the tags when changing it.
 /email             https://useandlike.com/?utm_source=youtube&utm_medium=news#join  302
+# Diurna AI's own sign-up link (26 Dec 2026, Kevin: "/join for the first link then /email for another ... maybe we use
+# again another ending to see where subs come from"): the channel is on Rumble, so source "rumble", medium "diurna".
+# Its descriptions, pinned comments and banner say useandlike.com/ainews. Keep the tags when changing it.
+/ainews            https://useandlike.com/?utm_source=rumble&utm_medium=diurna#join  302
 /welcome           https://useandlike.com/#welcome          302
 /privacy           https://useandlike.com/#privacy          302
