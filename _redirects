@@ -789,6 +789,18 @@
 /n12-deals         https://useandlike.com/deals/  302
 /n12-yes           https://useandlike.com/#thanks  302
 /n12-no            https://useandlike.com/#thanks  302
+/n13-cost          https://subscriptionchef.app/?utm_source=newsletter  302
+/n13-remind        https://subscriptionchef.app/?utm_source=newsletter&utm_content=remind  302
+/n13-cut           https://subscriptionchef.app/?utm_source=newsletter&utm_content=cut  302
+/n13-guides        https://subscriptionchef.app/cancel/?utm_source=newsletter  302
+/n13-money         https://subscriptionchef.app/?utm_source=newsletter&utm_content=currency  302
+/n13-backup        https://subscriptionchef.app/?utm_source=newsletter&utm_content=backup  302
+/n13-deal-nordvpn  https://useandlike.com/tool/nordvpn/  302
+/n13-deal-protonvpn https://useandlike.com/tool/protonvpn/  302
+/n13-deal-malwarebytes https://useandlike.com/tool/malwarebytes/  302
+/n13-deals         https://useandlike.com/deals/  302
+/n13-yes           https://useandlike.com/#thanks  302
+/n13-no            https://useandlike.com/#thanks  302
 # <<< newsletter-links
 
 # Newsletter signup (Beehiiv). /join is the link in our YouTube descriptions and pinned comments: its UTM tags let
