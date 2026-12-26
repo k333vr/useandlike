@@ -234,7 +234,7 @@ const channelLinks = urlFor => '<span class="channels">' +
 function joinForm(withPerk) {
   const perk = withPerk ? `<p class="perk"><b class="perk-title">${esc(NEWSLETTER.perkTitle)}</b><span class="perk-gift">${esc(NEWSLETTER.perkGift)}</span></p>` : "";
   // Under the field (not in the header): a confirmation email follows, and Beehiiv's own page as a backup (as on index.html).
-  const note = withPerk ? "" : '<p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish ' +
+  const note = withPerk ? "" : '<p class="bh-note">You get your free tracker right away, here and by email ' +
     '(check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p>';
   // The button after the slot shows only if Beehiiv's field is still missing after 5 seconds (CSS + SCRIPT below).
   const fallback = '<p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p>';

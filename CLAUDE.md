@@ -41,6 +41,11 @@ The owner is a beginner. Explain things in plain language and do as much as poss
   set on #welcome / #thanks / #tracker or by the box's "Already subscribed? Hide this" (index.html and build-pages.js'
   SCRIPT + beehiivHead; the privacy page says so). The #join page keeps its field. The front page's story list ends
   with a "More stories" button to /news/.
+  Since 26 Dec 2026 double opt-in is OFF in Beehiiv (Kevin: "let all sign ins get all the mails ... including directly
+  our free tracker"): the box after signing up says "You're in" with an "Open the free tracker" button
+  (subscriptionchef.app; the welcome email has it too), the browser is marked subscribed at once, and the running
+  sign-up test is su2 (/c-su2-a|b = sign-ups, -ok = taps on the box's tracker button). What follows about confirming
+  is the history before that.
   "One more step" box (3 Nov 2026, Kevin: 8 sign-ups in a row never confirmed): Beehiiv's form only flashes "check your
   email" for 5 seconds, so when its frame posts `beehiiv:submitted` (origin subscribe-forms.beehiiv.com; the same message
   Beehiiv's loader uses to set its subscribed cookie) the page shows a box until "Got it": confirm in the email to get the

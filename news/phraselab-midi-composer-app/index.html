@@ -149,6 +149,7 @@ header { padding: 22px 0 0; }
 @media (max-height: 700px) { .cs-pic { max-height: 130px; } }
 .cs-card .cs-small { font-size: .9rem; color: var(--muted); }
 .cs-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.cs-btns a.cs-go { padding: 12px 20px; background: var(--brand); color: var(--brand-text); border-color: var(--brand); font-size: 1rem; }
 .cs-btns a { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--link); font-size: .92rem; font-weight: 700; text-decoration: none; }
 .cs-close { width: 100%; margin-top: 6px; padding: 12px 18px; border: 0; border-radius: 10px; background: var(--brand); color: var(--brand-text); font: 700 1rem var(--sans); cursor: pointer; }
 @media (min-width: 700px) { .confirm-step { align-items: center; } }
@@ -504,7 +505,7 @@ html[data-test="st2-b"] .st2-next { display: block; }
 <div class="details"><h2>The details</h2><p>It writes MIDI rather than making its own sounds, so you hear it through AUv3 instruments, on its own or loaded as an Audio Unit in another music app. You can lock the parts you like, regenerate the rest and edit chords by hand from over 30 chord types. Ideas can be kept as scenes such as verse and chorus and arranged into a song. It's a one-time purchase with no subscription, ads or account, from Higher Plane Software.</p><p class="meta">Where and when: iPhone and iPad, $14.99 one-time</p></div>
 <p class="watch"><a class="visit" href="https://www.youtube.com/watch?v=x5SatT7OAPQ&amp;list=PLY7Pu3-1RQ8k"><svg class="play" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg> Watch our video about this</a></p>
 <p class="st2-next"><a data-c="story-next" href="/news/new-music-apps-2026-11-30/"><span>Next story ›</span> 9 new music apps for iPhone climbing the App Store this week</a></p>
-<section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">Next: we email you a link. Open your email app and tap Confirm to finish (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
+<section class="newsletter"><div class="nl-text"><h2>App news and deals in 30 seconds</h2><p>The big app news, new features worth knowing and deals we've checked, in a 30-second newsletter. Only when we have something worth your time. Free, and you can unsubscribe anytime.</p><p class="nl-perk"><span class="perk-gift">+ get our Free Subscription Tracker</span></p></div><div class="join-form"><div class="bh-slot"></div><p class="bh-fallback"><a href="/newsletter">Open the sign-up page ›</a></p><p class="bh-note">You get your free tracker right away, here and by email (check Promotions or Spam too). Field not showing? <a href="/newsletter">Sign up here</a>.</p></div><button type="button" class="nl-hide">Already subscribed? Hide this</button></section>
 <section aria-labelledby="ht-h"><div class="sec-head"><h2 id="ht-h">How-tos from our channels</h2><a href="/how-tos/">Search all how-tos ›</a></div>
 <ul class="plain vgrid">
 <li class="vcard"><a href="https://www.youtube.com/watch?v=0YRH_LQd3wM"><img src="/thumbs/0YRH_LQd3wM.jpg" alt="" loading="lazy" width="320" height="180"><p class="vt">How to Order from Temu Cash on Delivery 2025</p><p class="vm">Temu · How To Rocket</p></a></li>
@@ -538,16 +539,16 @@ html[data-test="st2-b"] .st2-next { display: block; }
 <script>
 (function () {
   var FORM = "2e365ed3-e1eb-488c-bd24-fb8f0709b3a4";
-  var SU_TEST = "su1", SU_FORM = FORM;
+  var SU_TEST = "su2", SU_FORM = FORM;
   // >>> signup-step (scripts/build-pages.js copies this block into every generated page; it needs SU_TEST and SU_FORM)
-  // "One more step" (Kevin, 3 Nov 2026: 8 sign-ups in a row never confirmed): Beehiiv's form only flashes "check your
-  // email" for 5 seconds. When its frame reports a sign-up (beehiiv:submitted, the message Beehiiv's own loader uses to
-  // set its "subscribed" cookie), a box stays on screen until it is closed, with links that open the email (Gmail: the
-  // search also looks in Promotions and Spam).
+  // "You're in" box (26 Dec 2026, Kevin switched Beehiiv's double opt-in off: "let all sign ins get all the mails ...
+  // including directly our free tracker"; before: a "confirm your email" box, 3 Nov). When Beehiiv's frame reports a
+  // sign-up (beehiiv:submitted, the message its own loader uses to set its "subscribed" cookie), a box gives the
+  // tracker at once and says the welcome email has it too.
   // A/B test (NEWSLETTER.signupTest): a visitor who hasn't subscribed gets version a or b per page view, at random.
-  // Beehiiv keeps the version with the sign-up as its UTM campaign ("su1-b": written into the attribution cookie its
-  // loader reads, before the loader runs); the page counts sign-ups per version (/c-su1-a, /c-su1-b) and, when the
-  // confirmation lands in the same browser, confirmations (/c-su1-a-ok, /c-su1-b-ok on #welcome), as totals.
+  // Beehiiv keeps the version with the sign-up as its UTM campaign ("su2-b": written into the attribution cookie its
+  // loader reads, before the loader runs); the page counts sign-ups per version (/c-su2-a, /c-su2-b) and taps on the
+  // box's tracker button (/c-su2-a-ok, /c-su2-b-ok), as totals.
   var SU = "";
   (function () {
     var sub = /(^|; )bhv_[^=]+_subscribed=/.test(document.cookie);
@@ -564,10 +565,10 @@ html[data-test="st2-b"] .st2-next { display: block; }
     try { fetch(path, { method: "HEAD", redirect: "manual", cache: "no-store", keepalive: true }).catch(function () {}); } catch (e) {}
   }
   var SU_BOX = {
-    a: ['<p class="cs-icon" aria-hidden="true">✉️</p>', "One more step: confirm your email",
-        "We just sent you an email. Open it and tap the Confirm button. Then you get your free Subscription Tracker.", "Got it"],
-    b: ['<img class="cs-pic" src="/img/welcome.webp" alt="" width="800" height="480">', "Your free tracker is waiting in your inbox",
-        "We just emailed you a link. Tap Confirm in that email to get your free Subscription Tracker.", "OK, I’ll check my email"]
+    a: ['<p class="cs-icon" aria-hidden="true">🎉</p>', "You’re in! Here’s your free tracker",
+        "Your free Subscription Tracker is ready: see what all your subscriptions cost and get a reminder before each renewal.", "Close"],
+    b: ['<img class="cs-pic" src="/img/welcome.webp" alt="" width="800" height="480">', "Welcome! Your free tracker is ready",
+        "Open your free Subscription Tracker now. No account needed.", "Maybe later"]
   };
   function confirmStep(v) {
     if (document.getElementById("confirm-step")) return;
@@ -578,18 +579,17 @@ html[data-test="st2-b"] .st2-next { display: block; }
     box.setAttribute("aria-modal", "true");
     box.setAttribute("aria-labelledby", "cs-h");
     box.innerHTML = '<div class="cs-card">' + c[0] + '<h2 id="cs-h">' + c[1] + '</h2><p>' + c[2] + '</p>' +
-      '<p class="cs-small">Not in your inbox? Look in Promotions or Spam. It comes from Use &amp; Like.</p>' +
-      '<p class="cs-btns"><a href="https://mail.google.com/mail/u/0/#search/useandlike+in%3Aanywhere" target="_blank" rel="noopener">Open Gmail</a>' +
-      '<a href="https://outlook.live.com/mail/0/" target="_blank" rel="noopener">Outlook</a>' +
-      '<a href="https://mail.yahoo.com/" target="_blank" rel="noopener">Yahoo Mail</a></p>' +
+      '<p class="cs-btns"><a class="cs-go" href="https://subscriptionchef.app/" target="_blank" rel="noopener">Open the free tracker</a></p>' +
+      '<p class="cs-small">We also emailed you the link. Not in your inbox? Look in Promotions or Spam. It comes from Use &amp; Like.</p>' +
       '<button type="button" class="cs-close">' + c[3] + '</button></div>';
     document.body.appendChild(box);
-    var ok = box.querySelector(".cs-close");
+    var ok = box.querySelector(".cs-close"), go = box.querySelector(".cs-go");
     function onKey(e) { if (e.key === "Escape") close(); }
     function close() { box.remove(); document.removeEventListener("keydown", onKey); }
     ok.addEventListener("click", close);
+    go.addEventListener("click", function () { if (SU) suCount("/" + ["c", SU, "ok"].join("-")); });
     document.addEventListener("keydown", onKey);
-    ok.focus();
+    go.focus();
   }
   var suCounted = false;
   window.addEventListener("message", function (e) {
@@ -597,8 +597,8 @@ html[data-test="st2-b"] .st2-next { display: block; }
     if (SU && !suCounted) {
       suCounted = true;
       suCount("/" + ["c", SU].join("-"));   // built in parts: Google tried "/c-" as a page (404 in Search Console, 9 Nov)
-      try { localStorage.setItem("ul-su", SU); } catch (err) {}
     }
+    try { localStorage.setItem("ul-subscribed", "1"); } catch (err) {}   // no confirmation step any more: subscribed now
     if (window.ulCount) window.ulCount("signup");   // also in the visit counting: how the visit started, its site test version
     confirmStep(SU ? SU.slice(-1) : "a");
   });
