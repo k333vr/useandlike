@@ -1,0 +1,23 @@
+{
+ "slug": "gimgplay-gemini-gpt-image-editor-browser",
+ "date": "2026-12-25",
+ "added": "2026-12-27",
+ "checked": "2026-12-27",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "GImgPlay runs Gemini and GPT image models side by side in your browser",
+ "dek": "GImgPlay is a new web tool that makes and edits pictures from plain-language prompts with Google's Gemini and OpenAI's GPT image models, with 20-plus templates that show their credit cost. New accounts get 70 free credits.",
+ "quick": true,
+ "apps": [
+  "GImgPlay"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/gimgplay"
+  }
+ ],
+ "item": 360337,
+ "idea": "newcomer",
+ "traction": 22
+}

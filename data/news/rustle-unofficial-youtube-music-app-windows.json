@@ -1,0 +1,24 @@
+{
+ "slug": "rustle-unofficial-youtube-music-app-windows",
+ "date": "2026-12-26",
+ "added": "2026-12-27",
+ "checked": "2026-12-27",
+ "topic": "Music",
+ "tag": "Quick",
+ "head": "Rustle: a free, unofficial YouTube Music player for Windows",
+ "dek": "There's still no official YouTube Music app for Windows; Rustle is a free, open-source player for Windows 10 and 11, not made by Google, with synced lyrics, a mini player and an equalizer, and an optional sign-in to sync your playlists.",
+ "quick": true,
+ "apps": [
+  "YouTube Music",
+  "Rustle"
+ ],
+ "sources": [
+  {
+   "name": "MakeUseOf",
+   "url": "https://www.makeuseof.com/youtube-music-finally-feels-like-a-proper-windows-desktop-app/"
+  }
+ ],
+ "item": 363221,
+ "idea": "news",
+ "traction": 0
+}

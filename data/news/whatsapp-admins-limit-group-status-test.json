@@ -1,0 +1,24 @@
+{
+ "slug": "whatsapp-admins-limit-group-status-test",
+ "date": "2026-12-26",
+ "added": "2026-12-27",
+ "checked": "2026-12-27",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "head": "WhatsApp is working on letting admins limit group status posts",
+ "dek": "WhatsApp is developing a group setting on Android that lets admins choose whether everyone or only admins can post group status updates, Sammy Fans reports; it isn't out to testers yet and WhatsApp hasn't announced it.",
+ "quick": true,
+ "apps": [
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "Sammy Fans",
+   "url": "https://www.sammyfans.com/2026/12/26/whatsapp-could-soon-stop-members-from-sharing-group-status-updates/"
+  }
+ ],
+ "item": 360741,
+ "idea": "news",
+ "traction": 0,
+ "rumor": true
+}

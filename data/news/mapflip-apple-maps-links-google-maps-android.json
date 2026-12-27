@@ -1,0 +1,29 @@
+{
+ "slug": "mapflip-apple-maps-links-google-maps-android",
+ "date": "2026-12-26",
+ "added": "2026-12-27",
+ "checked": "2026-12-27",
+ "topic": "Android",
+ "tag": "New app",
+ "head": "Apple Maps link on Android: MapFlip opens it in Google Maps",
+ "thumb_words": "APPLE MAPS LINKS FIXED ON ANDROID",
+ "dek": "MapFlip is a free, open-source Android app that turns map links into a form your own navigation app can open, so an Apple Maps link from an iPhone friend opens in Google Maps. How-To Geek tried it on 26 December.",
+ "details": "It works in the background when you tap a supported link in apps like Google Messages, WhatsApp, Signal or Instagram. It supports more than 15 navigation apps, including Sygic, TomTom, OsmAnd, Organic Maps and Magic Earth. You switch on the link types you want one by one; for Apple Maps, turn on both maps.apple and maps.apple.com. A link it doesn't know can still be sent to it from the share menu.",
+ "where": "Android, free on F-Droid",
+ "means": "If iPhone friends send you Apple Maps links that open a dead web page, this app sends them to the map app you use.",
+ "todo": "Install MapFlip from F-Droid, give it permission to open map links, then turn on both Apple Maps link types in its list.",
+ "apps": [
+  "MapFlip",
+  "Apple Maps",
+  "Google Maps"
+ ],
+ "sources": [
+  {
+   "name": "How-To Geek",
+   "url": "https://www.howtogeek.com/apple-maps-links-open-google-maps/"
+  }
+ ],
+ "item": 361993,
+ "idea": "news",
+ "traction": 0
+}

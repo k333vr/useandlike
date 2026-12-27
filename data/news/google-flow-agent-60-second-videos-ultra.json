@@ -1,0 +1,23 @@
+{
+ "slug": "google-flow-agent-60-second-videos-ultra",
+ "date": "2026-12-26",
+ "added": "2026-12-27",
+ "checked": "2026-12-27",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Google Flow agent makes 60-second videos with voice and music",
+ "dek": "A new agent in Google Flow plans, makes and edits videos of up to 60 seconds with narration and a soundtrack in one chat; it's in early access for Google AI Ultra subscribers on desktop web, with a wider rollout planned for early 2027.",
+ "quick": true,
+ "apps": [
+  "Google Flow"
+ ],
+ "sources": [
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/google-flow"
+  }
+ ],
+ "item": 361246,
+ "idea": "newcomer",
+ "traction": 0
+}

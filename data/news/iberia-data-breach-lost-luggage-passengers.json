@@ -1,0 +1,32 @@
+{
+ "slug": "iberia-data-breach-lost-luggage-passengers",
+ "date": "2026-12-25",
+ "added": "2026-12-27",
+ "checked": "2026-12-27",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Iberia data breach: lost luggage system exposes passenger data",
+ "thumb_words": "IBERIA LOST LUGGAGE DATA BREACH",
+ "dek": "Iberia says someone broke into the system it uses for lost luggage and took passengers' names, emails, phone numbers, ticket numbers, routes, bag tags and delivery addresses. It began emailing customers who may be affected on 24 December.",
+ "details": "The break-in happened on 19 December, The Next Web reports. Iberia says logins, passwords and card details were not reached, and that only a very limited number of people are affected, without giving a figure. It has told Spain's data protection authority, is tightening access to the luggage system and is watching for suspicious activity. Iberia says the incident wasn't large scale. It updates passengers about found bags by email or text, so a fake message, such as a bogus delivery fee, can look real.",
+ "where": "Iberia passengers who reported lost luggage; affected people get an email from Iberia",
+ "means": "If you've reported a lost bag to Iberia, scammers may know your flight, ticket number and bag tag, which makes fake messages about your bag look real.",
+ "todo": "Be careful with any email or text about your luggage, such as a request for a delivery fee: check the sender and contact Iberia through its own app or website instead of the link.",
+ "apps": [
+  "Iberia"
+ ],
+ "item": 358317,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Euronews",
+   "url": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach"
+  },
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/iberia-data-breach-lost-luggage-system"
+  }
+ ],
+ "category": "Travel"
+}

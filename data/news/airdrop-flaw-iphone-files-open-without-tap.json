@@ -1,0 +1,30 @@
+{
+ "slug": "airdrop-flaw-iphone-files-open-without-tap",
+ "date": "2026-12-25",
+ "rank": 1,
+ "added": "2026-12-27",
+ "checked": "2026-12-27",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "AirDrop security flaw let files open on iPhones without a tap",
+ "thumb_words": "AIRDROP FLAW: FILES OPENED WITHOUT A TAP",
+ "dek": "Security firm Calif says a certificate bug let someone nearby pose as an iPhone's owner over AirDrop and send a PDF that opened without a tap, even with AirDrop set to Contacts Only. Apple fixed the bug (CVE-2026-114015) in iOS 27.3.1 on 21 December, though its notes only mention a risk of traffic interception.",
+ "details": "The attacker had to be close by, with AirDrop on, and needed two records tied to the owner's Apple Account, but not the owner's private key. Fixes also came in iOS and iPadOS 18.7.13, iPadOS 26.7.5 and 17.7.12, and macOS, watchOS, visionOS and tvOS updates. Researcher Stefan Esser says a separate bug still lets a nearby stranger trigger no-tap delivery on iOS 27.3.1 and is holding back the details until it's fixed. No attacks using the method have been reported, and Apple hasn't commented on the AirDrop findings.",
+ "where": "Every iPhone, iPad and Mac; fixed in iOS 27.3.1 and the 21 December updates",
+ "means": "If any device on your Apple Account is behind on updates, someone nearby could have pushed a file to it that opens by itself.",
+ "todo": "Update every device signed in to your Apple Account, not just your phone. On a device you can't update, set AirDrop to Receiving Off, and decline AirDrop requests you didn't expect, even from names you know.",
+ "apps": [
+  "AirDrop",
+  "iPhone",
+  "iOS"
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+  }
+ ],
+ "item": 357341,
+ "idea": "news",
+ "traction": 21
+}

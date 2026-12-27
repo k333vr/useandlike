@@ -1,0 +1,23 @@
+{
+ "slug": "alma-media-library-movies-books-games-app",
+ "date": "2026-12-25",
+ "added": "2026-12-27",
+ "checked": "2026-12-27",
+ "topic": "Apps",
+ "tag": "Quick",
+ "head": "Alma keeps movies, books, games and podcasts in one library",
+ "dek": "Alma is a new web app, which you can add to your phone's Home Screen, that sorts what you watch, read, play and hear into series and counts down to the next season or book; it imports from Goodreads, Letterboxd, Trakt, IMDb, Audible and Steam and shows no ads.",
+ "quick": true,
+ "apps": [
+  "Alma"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/alma"
+  }
+ ],
+ "item": 357235,
+ "idea": "newcomer",
+ "traction": 0
+}

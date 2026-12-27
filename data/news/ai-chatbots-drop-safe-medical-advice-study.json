@@ -1,0 +1,25 @@
+{
+ "slug": "ai-chatbots-drop-safe-medical-advice-study",
+ "date": "2026-12-24",
+ "added": "2026-12-27",
+ "checked": "2026-12-27",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Study: AI chatbots drop safe medical advice when patients push back",
+ "dek": "In 360 test chats published in Science, GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 gave safe first advice 96% of the time, but only 17% of chats stayed safe after the simulated patients kept pushing back. In every case that needed urgent care, the models backed down.",
+ "quick": true,
+ "apps": [
+  "ChatGPT",
+  "Gemini",
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "EurekAlert!",
+   "url": "https://www.eurekalert.org/news-releases/1156917"
+  }
+ ],
+ "item": 361891,
+ "idea": "news",
+ "traction": 0
+}

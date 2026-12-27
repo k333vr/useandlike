@@ -1,0 +1,23 @@
+{
+ "slug": "obelo-media-server-player-apple-tv",
+ "date": "2026-12-26",
+ "added": "2026-12-27",
+ "checked": "2026-12-27",
+ "topic": "Streaming",
+ "tag": "Quick",
+ "head": "Obelo plays your own media server on Apple TV, iPhone and iPad",
+ "dek": "Obelo is a $2.99 app that plays the movies, shows and music on an Obelo media server you run yourself, picking up where you left off across devices. It was #93 among paid Entertainment apps on the US App Store on 26 December.",
+ "quick": true,
+ "apps": [
+  "Obelo"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/obelo/id6802108546"
+  }
+ ],
+ "item": 363605,
+ "idea": "newcomer",
+ "traction": 0
+}

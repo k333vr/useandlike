@@ -1,0 +1,28 @@
+{
+ "slug": "step-glance-step-count-lock-screen-widget",
+ "date": "2026-12-26",
+ "added": "2026-12-27",
+ "checked": "2026-12-27",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "Step count on your iPhone Lock Screen and watch face: Step Glance",
+ "thumb_words": "STEP GLANCE: STEPS AT A GLANCE",
+ "dek": "Step Glance is a new 99-cent app that puts the step count Apple Health already has on your iPhone's Lock Screen, Home Screen and Apple Watch face. It was #84 among paid Health and Fitness apps on the US App Store on 26 December.",
+ "details": "The app doesn't count steps itself: it reads Health's total, which combines your iPhone and Apple Watch. The Home Screen widget shows a ring toward 10,000 steps, and Lock Screen and watch face versions come as circles, bars or one line of text. iOS decides when widgets refresh, so they can lag behind Health; opening the app updates them. The maker, Kevin William Rodgers, says there's no account, ads or subscription and no data collected. Watch complications fit the corner, circle, bar or inline slots, the app shows the number on a black screen, and steps stay on your devices.",
+ "where": "iPhone (iOS 18 or later) and Apple Watch (watchOS 10 or later), 99 cents on the App Store",
+ "means": "If you want to see your steps without opening the Health or Fitness app, this shows the number where you already look.",
+ "todo": "After installing, allow it to read steps from Apple Health, then add its widget to the Lock Screen or a complication to your watch face.",
+ "apps": [
+  "Step Glance: Widget & Watch",
+  "Apple Health"
+ ],
+ "item": 363595,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/step-glance-widget-watch/id6827345899"
+  }
+ ]
+}
