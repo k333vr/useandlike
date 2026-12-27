@@ -2,12 +2,16 @@
  "slug": "skylight-dynamic-island-windows-mac-linux",
  "date": "2026-12-24",
  "added": "2026-12-25",
- "checked": "2026-12-25",
+ "checked": "2026-12-27",
  "topic": "Apps",
- "tag": "Quick",
- "head": "Skylight: free dynamic island for Windows, Mac and Linux desktops",
- "dek": "Skylight is a free, open-source bar at the top of the screen that opens when you point at it, with music controls and lyrics, battery, Bluetooth, a to-do list and a focus timer, for Windows 11, macOS 13 or later and Ubuntu. Its apps aren't signed yet, so your computer may warn you on first launch.",
- "quick": true,
+ "tag": "New app",
+ "head": "Skylight: free dynamic island for Windows 11, Mac and Linux",
+ "thumb_words": "SKYLIGHT: DYNAMIC ISLAND FOR PCS",
+ "dek": "Skylight is a free, open-source bar at the top of your computer screen that opens when you point at it, with music controls and lyrics, calls, alerts, battery and Bluetooth devices.",
+ "details": "It runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or newer, and adds a to-do list, a focus timer and ten themes. For people who use AI coding tools, it shows Claude Code and Codex limits and lets you allow their commands with a click. Synced lyrics look up the song online, which you can turn off in settings. It's made by Prom Sereyreaksa.",
+ "where": "Free for Windows 11, macOS 13 or later and Ubuntu 22.04 or newer",
+ "means": "If you like the iPhone's Dynamic Island, you can get a similar bar for music, battery and alerts on your computer at no cost.",
+ "todo": "Download it from the project's GitHub page. Its apps aren't signed yet: Windows may warn you, and on a Mac you allow the first launch with Open Anyway in System Settings, Privacy & Security.",
  "apps": [
   "Skylight"
  ],
@@ -15,6 +19,10 @@
   {
    "name": "Product Hunt",
    "url": "https://www.producthunt.com/products/skylight-5"
+  },
+  {
+   "name": "GitHub",
+   "url": "https://github.com/COPPSARY/skylight"
   }
  ],
  "item": 353277,

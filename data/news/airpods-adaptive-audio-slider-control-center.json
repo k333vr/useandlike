@@ -2,11 +2,16 @@
  "slug": "airpods-adaptive-audio-slider-control-center",
  "date": "2026-12-23",
  "added": "2026-12-24",
- "checked": "2026-12-24",
+ "checked": "2026-12-27",
  "topic": "Apple",
- "tag": "Quick",
- "head": "AirPods Adaptive Audio gets a slider in iPhone Control Center",
- "dek": "Since iOS 27, AirPods with Adaptive Audio have a slider in Control Center that sets how much outside sound comes through: tap the volume slider while wearing them, then Listening Mode, then Adaptive. Left lets in more sound, right blocks more.",
+ "tag": "New feature",
+ "head": "AirPods Adaptive Audio slider: how to find it in Control Center",
+ "thumb_words": "AIRPODS GET AN ADAPTIVE AUDIO SLIDER",
+ "dek": "Since iOS 27, AirPods that support Adaptive Audio have a slider that sets how much outside sound the mode lets in, instead of one fixed level. Slide left for something closer to Transparency, right for more noise cancelling.",
+ "details": "To find it, wear your AirPods, open Control Center on your iPhone, tap the volume slider, tap Listening Mode at the bottom left and choose Adaptive. The slider moves in small steps rather than a few presets. 9to5Mac first spotted the change in the iOS 27 beta in July.",
+ "where": "iPhone with iOS 27, AirPods models with Adaptive Audio",
+ "means": "If Adaptive mode lets in too much street noise, or too little of the world around you, you can now set it somewhere in between.",
+ "todo": "With iOS 27 on your iPhone: Control Center, tap the volume slider, Listening Mode, Adaptive, then move the slider.",
  "apps": [
   "AirPods Pro"
  ],
@@ -18,6 +23,5 @@
  ],
  "item": 350233,
  "idea": "news",
- "traction": 18,
- "quick": true
+ "traction": 18
 }

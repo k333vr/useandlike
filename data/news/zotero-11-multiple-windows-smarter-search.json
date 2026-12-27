@@ -2,16 +2,24 @@
  "slug": "zotero-11-multiple-windows-smarter-search",
  "date": "2026-12-24",
  "added": "2026-12-25",
- "checked": "2026-12-25",
+ "checked": "2026-12-27",
  "topic": "Apps",
- "tag": "Quick",
- "head": "Zotero 11 adds multiple windows, tabs and a smarter search bar",
- "dek": "Zotero 11, the open-source reference manager, lets you open several windows and library tabs, type searches like by:, after: or tag: in the search bar, and cite the page open in the reader; big libraries load faster and use less memory.",
- "quick": true,
+ "tag": "Update",
+ "head": "Zotero 11 release: multiple windows, tabs and a smarter search bar",
+ "thumb_words": "ZOTERO 11: WINDOWS, TABS, SEARCH",
+ "dek": "Zotero 11, the free open-source reference manager, came out on 21 December with several main windows, library tabs and a quick search bar that understands conditions like by:, after: and tag:.",
+ "details": "When you cite from the reader, Zotero now suggests the page you're on. It can cite date ranges, approximate dates and BCE dates. A 50,000-item library loads twice as fast and startup memory drops by up to 30%. In Word for Mac, adding a citation to a document with hundreds of citations takes about a second instead of 15 to 30.",
+ "where": "Zotero desktop app, out now since 21 December",
+ "means": "If you collect sources for school or research, you can keep several libraries and searches open side by side and find items without the advanced search.",
+ "todo": "In Zotero, choose Help, then Check for Updates, or download Zotero 11 from the Zotero website.",
  "apps": [
   "Zotero"
  ],
  "sources": [
+  {
+   "name": "Zotero",
+   "url": "https://www.zotero.org/blog/zotero-11/"
+  },
   {
    "name": "AlternativeTo",
    "url": "https://alternativeto.net/news/2026/12/zotero-11-launches-with-multi-window-workflows-smarter-search-and-faster-performance/"

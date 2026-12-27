@@ -2,15 +2,24 @@
  "slug": "darktable-5-8-film-simulation-hdr",
  "date": "2026-12-23",
  "added": "2026-12-24",
- "checked": "2026-12-24",
+ "checked": "2026-12-27",
  "topic": "Photo",
- "tag": "Quick",
- "head": "darktable 5.8 adds analog film looks to the free photo editor",
- "dek": "The free, open-source raw photo editor darktable 5.8 adds a film simulation that copies the grain and colour shifts of analog film, new saturation and contrast tools, and HDR display output on Mac and Linux. It's out for Windows, Mac and Linux, and Windows gets printing.",
+ "tag": "Update",
+ "head": "darktable 5.8 release: free photo editor adds film simulation and HDR",
+ "thumb_words": "DARKTABLE 5.8 ADDS FILM LOOKS",
+ "dek": "darktable 5.8, the free, open-source raw photo editor for Windows, Mac and Linux, came out on 21 December with a film simulation that copies how analog film handles light, colour and grain. It also adds new saturation and contrast tools, and printing on Windows.",
+ "details": "HDR and wide-colour display now works on Macs with EDR screens and on Linux with colour-managed Wayland. Masks sit in one redesigned panel, exposure brackets line up by themselves when merging to HDR, and a new add-on lets AI agents edit raw files through the Model Context Protocol. Intel Macs, and Apple Silicon Macs older than macOS 15, are no longer supported. Darktable 5.6 and older can't read the new library or masks, so the project asks you to back up first.",
+ "where": "Free for Windows, Linux and macOS 15 or later on Apple Silicon",
+ "means": "If you edit raw photos in darktable, you get film-style looks built in, but once you update, going back to an older version loses your masks.",
+ "todo": "Back up your darktable library before you update, as the project advises. On an Intel Mac, stay on the version you have.",
  "apps": [
   "darktable"
  ],
  "sources": [
+  {
+   "name": "darktable",
+   "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/"
+  },
   {
    "name": "AlternativeTo",
    "url": "https://alternativeto.net/news/2026/12/darktable-5-8-brings-analog-film-simulation-hdr-display-on-wayland-and-mac-and-mcp-server/"
@@ -18,6 +27,5 @@
  ],
  "item": 348301,
  "idea": "newcomer",
- "traction": 0,
- "quick": true
+ "traction": 0
 }

@@ -4,10 +4,14 @@
  "added": "2026-12-27",
  "checked": "2026-12-27",
  "topic": "Privacy",
- "tag": "Quick",
- "head": "The Browser for iPhone blocks ads and locks private tabs",
- "dek": "The Browser: Fast and private, a new $4.99 one-time iPhone and iPad browser, blocks ads and trackers, locks private tabs with Face ID or a passcode and keeps work and home in separate Spaces; it was #43 among paid Utilities apps on the US App Store on 26 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "The Browser: new iPhone ad blocker browser with locked private tabs",
+ "thumb_words": "NEW IPHONE BROWSER BLOCKS ADS",
+ "dek": "The Browser: Fast and private is a new $4.99 one-time browser for iPhone and iPad that blocks ads and trackers from the start and locks private tabs with Face ID, Touch ID or your passcode. It came out on 25 December and was #43 among paid Utilities apps on the US App Store the next day.",
+ "details": "Spaces keep work and home apart, and with separate sign-ins you can be logged in to the same site twice. Page summaries are made on the device, by Apple Intelligence where it's supported. There's no subscription, no in-app purchase and no account; iCloud Sync is optional. It needs iOS 26 or later and comes from developer Mario Santamaria Osorio; the Mac version is sold separately for $9.99 with a 14-day trial.",
+ "where": "App Store, $4.99 once for iPhone and iPad, iOS 26 or later",
+ "means": "If ads and cookie pop-ups get in your way in Safari, this is a paid browser that blocks them without a subscription.",
+ "todo": "Check that your iPhone runs iOS 26 or later before you buy; one purchase covers iPhone and iPad.",
  "apps": [
   "The Browser"
  ],
@@ -15,6 +19,10 @@
   {
    "name": "App Store",
    "url": "https://apps.apple.com/us/app/the-browser-fast-and-private/id6851170597"
+  },
+  {
+   "name": "The Browser",
+   "url": "https://thebrowser.app/ios/"
   }
  ],
  "item": 363587,

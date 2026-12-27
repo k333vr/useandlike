@@ -2,11 +2,16 @@
  "slug": "gemini-claude-web-visits-chatgpt-share",
  "date": "2026-12-23",
  "added": "2026-12-24",
- "checked": "2026-12-24",
+ "checked": "2026-12-27",
  "topic": "AI",
- "tag": "Quick",
- "head": "Gemini and Claude gain web visits as ChatGPT's share drops to 64%",
- "dek": "In Onelittleweb's count of AI sites from November 2025 to October 2026, ChatGPT still had the most visits but its share of chatbot traffic fell from 77% to about 64%, while Gemini's visits rose about 350% and Claude's about 500%. The study counts website visits only, not apps.",
+ "tag": "Update",
+ "head": "ChatGPT vs Gemini vs Claude: ChatGPT's share of web visits falls to 64%",
+ "thumb_words": "CHATGPT LOSES GROUND TO GEMINI, CLAUDE",
+ "dek": "ChatGPT still got the most visits among AI chatbot websites from November 2025 to October 2026, but its share fell from 77% to about 64%, a OneLittleWeb study finds. Gemini's web visits rose 353% and Claude's 508%.",
+ "details": "ChatGPT had 51.55 billion web visits in that year, up 36.9%; Gemini had 11.68 billion and Claude 7.09 billion. By October, Claude's monthly visits (1.14 billion) were close to Gemini's (1.18 billion). Together, Gemini and Claude went from 7.7% to 23.2% of chatbot visits. The study counts visits to websites only, not app use or unique users, and October's numbers may still be revised.",
+ "where": "Worldwide, websites only, November 2025 to October 2026",
+ "means": "If you only use ChatGPT, many more people now also open Gemini and Claude in the browser; the study counts visits and says nothing about which assistant answers better.",
+ "todo": "Nothing to do: it's a count of website visits, not a test of the assistants.",
  "apps": [
   "ChatGPT",
   "Gemini",
@@ -14,12 +19,19 @@
  ],
  "sources": [
   {
+   "name": "OneLittleWeb",
+   "url": "https://onelittleweb.com/data-studies/ai-tools-ranking-index/"
+  },
+  {
+   "name": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/"
+  },
+  {
    "name": "Android Authority",
    "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/"
   }
  ],
  "item": 350012,
  "idea": "news",
- "traction": 0,
- "quick": true
+ "traction": 0
 }

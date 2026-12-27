@@ -2,18 +2,26 @@
  "slug": "windows-11-photos-gallery-web-app-ai-written",
  "date": "2026-12-23",
  "added": "2026-12-25",
- "checked": "2026-12-25",
+ "checked": "2026-12-27",
  "topic": "Windows",
- "tag": "Quick",
- "head": "Windows 11 Photos gallery is now a web app written mostly by AI",
- "dek": "Microsoft says the new front end of the Photos app's Gallery on Windows 11 was written mainly by AI agents, starting in Claude Code; Windows Latest found it runs as a web app in Edge WebView2, with code named VibePhotos, and looks like OneDrive's web gallery.",
- "quick": true,
+ "tag": "Update",
+ "head": "Windows 11 Photos app gallery was written mostly by AI, Microsoft says",
+ "thumb_words": "WINDOWS PHOTOS GALLERY BUILT BY AI",
+ "dek": "Microsoft's Photos team says the front end of the new Gallery in the Windows 11 Photos app was written mainly by AI agents, first in Claude Code and later in GitHub Copilot. That Gallery became the default Photos view on Windows 11 on 16 November.",
+ "details": "In a 22 December post on Microsoft's Command Line blog, the team says it kept the existing data system and rebuilt only the part people see, with 1,021 commits in the first five weeks. Windows Latest found that the Gallery, Albums and People views run as web pages inside Edge WebView2, with code files named VibePhotos, and look much like OneDrive's web gallery; the photo viewer and the editor are still native. Microsoft says it removed some features for a while to focus on speed, and has since added Open with, date sorting and in-app Settings; importing from a phone or camera, dragging photos into other apps and searching by date are planned next.",
+ "where": "Windows 11, Photos app (the default view since 16 November)",
+ "means": "If you open Photos from the Start menu, the Gallery you see is this rebuilt version, with photos from the PC, OneDrive and iCloud in one view.",
+ "todo": "Keep Photos updated to get the fixes as they come. If something you used is missing, send feedback in the app: the team says it has received about 3,700 pieces since October.",
  "apps": [
   "Windows 11",
   "Photos",
   "OneDrive"
  ],
  "sources": [
+  {
+   "name": "Microsoft Command Line",
+   "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
+  },
   {
    "name": "Windows Latest",
    "url": "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/"

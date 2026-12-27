@@ -2,11 +2,17 @@
  "slug": "ios-27-4-release-date-late-january",
  "date": "2026-12-23",
  "added": "2026-12-24",
- "checked": "2026-12-24",
+ "checked": "2026-12-27",
  "topic": "Apple",
- "tag": "Quick",
- "head": "iOS 27.4 release date: late January or early February expected",
- "dek": "9to5Mac expects iOS 27.4 in late January or early February, going by when Apple released the same update in past years; a revised first beta came out on 22 December. So far it adds Image Search in Safari when Google is the search engine, a Dynamic wallpaper for the iPhone Duo and Siri Recap.",
+ "tag": "In testing",
+ "rumor": true,
+ "head": "iOS 27.4 release date: expected late January, what's new so far",
+ "thumb_words": "IOS 27.4 EXPECTED LATE JANUARY?",
+ "dek": "9to5Mac expects iOS 27.4 in late January or early February, going by when Apple shipped the same winter update in past years, with Monday 25 January as a likely day. Apple hasn't given a date; a revised first beta came out on 22 December.",
+ "details": "The same update came on 23 January (iOS 16.3), 22 January (17.3), 27 January (18.3) and 11 February (26.3); this year it's numbered 27.4 because iOS 27.1 was only for the iPhone Duo. The beta so far adds Image Search in Safari when Google is the search engine, a Dynamic wallpaper for the iPhone Duo, AI search in Apple Music and the App Store for some users, Siri's expressive voices in three more languages, and Siri Recap. More may come with beta 2 after the holidays.",
+ "where": "iPhone; in beta now, expected late January or early February (not confirmed)",
+ "means": "If you're waiting for Safari Image Search or Siri Recap, they're likely about a month away; until then they're only in the beta.",
+ "todo": "Nothing to do yet. Update when Apple releases iOS 27.4; until then the features are beta only.",
  "apps": [
   "iOS"
  ],
@@ -21,6 +27,5 @@
   355688
  ],
  "idea": "news",
- "traction": 47,
- "quick": true
+ "traction": 47
 }

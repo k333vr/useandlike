@@ -4,14 +4,22 @@
  "added": "2026-12-27",
  "checked": "2026-12-27",
  "topic": "AI",
- "tag": "Quick",
+ "tag": "New app",
  "head": "GImgPlay runs Gemini and GPT image models side by side in your browser",
- "dek": "GImgPlay is a new web tool that makes and edits pictures from plain-language prompts with Google's Gemini and OpenAI's GPT image models, with 20-plus templates that show their credit cost. New accounts get 70 free credits.",
- "quick": true,
+ "thumb_words": "GIMGPLAY: GEMINI AND GPT IMAGES IN ONE",
+ "dek": "GImgPlay is a new web tool that makes pictures from text and edits your photos from plain-language instructions, with a choice of Google's Nano Banana models or OpenAI's GPT image models.",
+ "details": "New accounts get 70 free credits that last 30 days; a standard Nano Banana Pro picture starts at 10 credits, and each run shows its cost first. Its 20-plus templates show their credit cost too, and credits come back if a generation fails. Credit packs start at $9 and monthly plans at $9.99. The site says it's an independent product, not tied to Google or OpenAI; BetaList lists it from Hong Kong.",
+ "where": "Web browser; 70 free credits for new accounts, paid packs from $9",
+ "means": "If you want to try Google's and OpenAI's image models in one place, you can compare them here, paying per picture in credits.",
+ "todo": "Try it with the free credits before you buy a pack. The site says it uses uploads and prompts to run and improve its service, so leave out private photos.",
  "apps": [
   "GImgPlay"
  ],
  "sources": [
+  {
+   "name": "GImgPlay",
+   "url": "https://gimgplay.com/"
+  },
   {
    "name": "BetaList",
    "url": "https://betalist.com/startups/gimgplay"

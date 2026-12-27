@@ -4,10 +4,14 @@
  "added": "2026-12-27",
  "checked": "2026-12-27",
  "topic": "Streaming",
- "tag": "Quick",
- "head": "Obelo plays your own media server on Apple TV, iPhone and iPad",
- "dek": "Obelo is a $2.99 app that plays the movies, shows and music on an Obelo media server you run yourself, picking up where you left off across devices. It was #93 among paid Entertainment apps on the US App Store on 26 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "Obelo media server app plays your own movies on Apple TV and iPhone",
+ "thumb_words": "OBELO PLAYS YOUR OWN MOVIE FILES",
+ "dek": "Obelo is a $2.99 app for Apple TV, iPhone and iPad that plays the movies, shows and music on an Obelo server you run on your own computer, and picks up where you left off on the next device. It was #93 among paid Entertainment apps on the US App Store on 26 December.",
+ "details": "The server is free and open source and runs on Windows, Macs with Apple Silicon, Linux and Docker; there's also a web app and Android apps. The player handles MKV, HEVC 10-bit, 4K and HDR files, gapless music, subtitles, Picture in Picture and AirPlay. The listing says the app talks only to your server: no Obelo account, no analytics, no crash reports. Goozak LLC released it on 12 November; it needs iOS 17 or later.",
+ "where": "App Store, $2.99 once; Apple TV, iPhone and iPad",
+ "means": "If you keep movie files on a computer at home, Obelo is a way to watch them on the TV or phone without a cloud service in between.",
+ "todo": "Set up the free Obelo server on your computer first: the app has nothing to play without it.",
  "apps": [
   "Obelo"
  ],
@@ -15,6 +19,10 @@
   {
    "name": "App Store",
    "url": "https://apps.apple.com/us/app/obelo/id6802108546"
+  },
+  {
+   "name": "Obelo",
+   "url": "https://obelo.tv/"
   }
  ],
  "item": 363605,

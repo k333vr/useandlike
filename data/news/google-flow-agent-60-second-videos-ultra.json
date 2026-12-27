@@ -4,14 +4,22 @@
  "added": "2026-12-27",
  "checked": "2026-12-27",
  "topic": "AI",
- "tag": "Quick",
+ "tag": "New feature",
  "head": "Google Flow agent makes 60-second videos with voice and music",
- "dek": "A new agent in Google Flow plans, makes and edits videos of up to 60 seconds with narration and a soundtrack in one chat; it's in early access for Google AI Ultra subscribers on desktop web, with a wider rollout planned for early 2027.",
- "quick": true,
+ "thumb_words": "GOOGLE FLOW AGENT MAKES 60-SEC VIDEOS",
+ "dek": "A redesigned agent in Google Flow plans, makes and edits videos of up to 60 seconds in one chat, with a voice-over and a soundtrack made with Lyria. It's in early access for Google AI Ultra subscribers on desktop web since 15 December.",
+ "details": "It builds a shot list, can use images and a logo you upload, and lets you swap one shot or change a title without redoing the whole video. Finished videos export as 16:9, 9:16 or 1:1. Planning is free during the preview, but the pictures and videos it makes use standard Flow credits. Google plans a wider rollout in early 2027.",
+ "where": "Google AI Ultra subscribers aged 18 and up, desktop web, early access; wider rollout planned for early 2027",
+ "means": "If you pay for Google AI Ultra, Flow can put together a short video with narration and music from one chat instead of clip by clip.",
+ "todo": "Open Flow on a computer: eligible Ultra accounts get the agent automatically and can go back to classic Flow in Settings. Everyone else: nothing to do yet.",
  "apps": [
   "Google Flow"
  ],
  "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  },
   {
    "name": "Product Hunt",
    "url": "https://www.producthunt.com/products/google-flow"

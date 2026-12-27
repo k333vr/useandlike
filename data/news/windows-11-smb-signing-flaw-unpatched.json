@@ -2,16 +2,24 @@
  "slug": "windows-11-smb-signing-flaw-unpatched",
  "date": "2026-12-23",
  "added": "2026-12-25",
- "checked": "2026-12-25",
+ "checked": "2026-12-27",
  "topic": "Security",
- "tag": "Quick",
- "head": "Windows 11 SMB file sharing flaw has no fix yet, Microsoft warns",
- "dek": "Microsoft warned on 23 December of a flaw in SMB signing on Windows 11 (23H2 to 26H2) and Windows Server 2022 and 2025 that could let someone on the network change or read shared files; it isn't known to be used in attacks, and a fix is in the works with no date.",
- "quick": true,
+ "tag": "Safety",
+ "head": "Windows 11 SMB vulnerability: no fix yet, Microsoft shares workarounds",
+ "thumb_words": "WINDOWS 11 FILE SHARING FLAW: NO FIX YET",
+ "dek": "Microsoft warned on 23 December that a flaw in SMB file sharing on Windows 11 and Windows Server could let someone who can intercept the network traffic read, change or delete shared files. A fix is being made, with no date, and the flaw isn't known to be used in attacks.",
+ "details": "It's tracked as CVE-2026-126983, rated 7.4 out of 10, and affects Windows 11 versions 23H2 to 26H2 and Windows Server 2022 and 2025, only on connections that use the AES-GMAC signing method. Until the update comes, Microsoft gives administrators three workarounds: require SMB encryption, take AES-GMAC out of the signing order, or turn off SMB Multichannel; each costs some speed or features. Samba, the open-source file sharing software, fixed the same flaw on 10 December. As of 27 December, Microsoft's advisory still lists no Windows update.",
+ "where": "Windows 11 23H2 to 26H2, Windows Server 2022 and 2025; no fix yet on 27 December",
+ "means": "If you share folders between PCs, the attack needs someone who can already intercept your network traffic, and Microsoft rates exploitation as less likely.",
+ "todo": "Keep installing Windows updates and get the SMB fix once Microsoft releases it. If you look after office PCs or servers, apply one of Microsoft's three workarounds, or limit port 445 to trusted networks until then.",
  "apps": [
   "Windows 11"
  ],
  "sources": [
+  {
+   "name": "Microsoft Security Response Center",
+   "url": "https://msrc.microsoft.com/update-guide/advisory/ADV260003"
+  },
   {
    "name": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
