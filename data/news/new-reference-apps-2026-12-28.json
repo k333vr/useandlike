@@ -1,0 +1,98 @@
+{
+ "slug": "new-reference-apps-2026-12-28",
+ "date": "2026-12-28",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "6 new reference apps climbing the App Store this week",
+ "dek": "Six reference apps released in the last eight weeks rose into the US App Store's Reference charts this week, led by Feather Note, which names birds from your photos on the phone, and heymandy, a free map of the GTA 6 setting. The others are a narrated Catholic app, a King James Bible study app, a Pokémon card scanner and an English and Haitian Kreyòl translator.",
+ "where": "iPhone and iPad, US App Store Reference charts (paid; heymandy and evolens in free) this week",
+ "means": "These are the new reference apps people in the US picked up this week; four cost from $2.99 to $5.99, heymandy is free with no in-app purchases, and evolens is free with a Pro plan.",
+ "todo": "Pa'M naN translates offline only after its language model is installed, and evolens shows market prices for cards, so treat them as a guide before you sell.",
+ "apps": [
+  "Feather Note: Bird Dex",
+  "heymandy: Map for GTA 6",
+  "Wandering Home - Catholic App",
+  "The Living Word: KJV Bible",
+  "evolens: TCG Card Scanner",
+  "Pa’M naN"
+ ],
+ "list": [
+  {
+   "name": "Feather Note: Bird Dex",
+   "what": "Names the bird in a photo with an on-device model and fills a slot in your own bird dex, with no account and nothing leaving the phone.",
+   "price": "$2.99",
+   "maker": "HAEUN LEE",
+   "url": "https://apps.apple.com/us/app/feather-note-bird-dex/id6822205220"
+  },
+  {
+   "name": "heymandy: Map for GTA 6",
+   "what": "A free offline map of Leonida, the GTA 6 setting, with more than 5,000 pins for cars, weapons, safes and collectibles.",
+   "price": "Free",
+   "maker": "Samuel Benitah",
+   "url": "https://apps.apple.com/us/app/heymandy-map-for-gta-6/id6841636399"
+  },
+  {
+   "name": "Wandering Home - Catholic App",
+   "what": "A Catholic app for adults with ten saints' stories told in short narrated chapters with painted scenes, plus prayer and an explanation of the Mass.",
+   "price": "$5.99",
+   "maker": "Kevin Mays",
+   "url": "https://apps.apple.com/us/app/wandering-home-catholic-app/id6846606423"
+  },
+  {
+   "name": "The Living Word: KJV Bible",
+   "what": "The King James Version with study tools, original-language definitions, audio narration and verse sharing.",
+   "price": "$5.99",
+   "maker": "BILLY LEE MCCALIP",
+   "url": "https://apps.apple.com/us/app/the-living-word-kjv-bible/id6834816725"
+  },
+  {
+   "name": "evolens: TCG Card Scanner",
+   "what": "Scans Pokémon cards, one at a time or a whole binder page, shows market prices with price history and keeps your collection.",
+   "price": "Free, in-app purchases",
+   "maker": "David Oluwajana",
+   "url": "https://apps.apple.com/us/app/evolens-tcg-card-scanner/id6827268329"
+  },
+  {
+   "name": "Pa’M naN",
+   "what": "Translates between English and Haitian Kreyòl by voice or text, offline once the model is installed, for one purchase.",
+   "price": "$4.99",
+   "maker": "MARTIN MATHELIER",
+   "url": "https://apps.apple.com/us/app/pam-nan/id6846093242"
+  }
+ ],
+ "thumb_words": "6 NEW REFERENCE APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6006"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/feather-note-bird-dex/id6822205220"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/heymandy-map-for-gta-6/id6841636399"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/wandering-home-catholic-app/id6846606423"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/the-living-word-kjv-bible/id6834816725"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/evolens-tcg-card-scanner/id6827268329"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/pam-nan/id6846093242"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

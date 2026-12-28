@@ -1,0 +1,31 @@
+{
+ "slug": "ai-svg-converter-png-to-svg-free",
+ "date": "2026-12-27",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Design",
+ "tag": "New app",
+ "head": "PNG to SVG converter free: AI SVG Converter traces logos in the browser",
+ "thumb_words": "PNG TO SVG, FREE IN YOUR BROWSER",
+ "dek": "AI SVG Converter is a new web tool that turns PNG, JPG and WebP images into editable SVG files, with a free Quick Trace mode that runs in your browser without uploading the picture. It was featured on BetaList on 27 December.",
+ "details": "Quick Trace is free and unlimited with no account, and suits logos, icons and flat line art. A paid AI Rebuild mode redraws shapes, colors and text; it costs 10 to 80 credits an image, with one-time packs from 500 credits for $9.99, and sends a copy of the image to an outside AI provider, keeping results for 30 days. Files can be up to 10 MB, and the site warns that AI results can change or drop details, so compare them with the original.",
+ "where": "Web, any browser; Quick Trace free, AI Rebuild from $9.99 for 500 credits",
+ "means": "If you need a logo or icon as an SVG for a cutting machine or a website, the free mode does it without sending your image anywhere.",
+ "todo": "Try Quick Trace first; only buy credits if the free result isn't clean enough.",
+ "apps": [
+  "AI SVG Converter"
+ ],
+ "item": 364315,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "AI SVG Converter",
+   "url": "https://aisvgconverter.com/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/ai-svg-converter"
+  }
+ ]
+}

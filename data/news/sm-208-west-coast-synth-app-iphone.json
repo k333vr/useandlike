@@ -1,0 +1,27 @@
+{
+ "slug": "sm-208-west-coast-synth-app-iphone",
+ "date": "2026-12-27",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "West Coast synth app SM-208 brings a 1970s synthesizer to iPhone",
+ "thumb_words": "SM-208: A 1970S SYNTH ON IPHONE",
+ "dek": "SM-208 is a new $4.99 semi-modular synthesizer app for iPhone and iPad from Dubspot, modeled on a 1970s West Coast synth with a five-step sequencer and touch keyboards. It was #41 among paid Music apps on the US App Store on 27 December.",
+ "details": "It has two oscillators, two low-pass gates that work as a filter, a volume control or both, and a sequencer of three to five steps with an optional pitch quantizer. Two touch keyboards are included, one with 29 touch plates and one based on a rare 16-strip controller. Patch cables connect the modules, and a mixer adds spring reverb. It runs on its own or as an AUv3 instrument inside a music app, with MIDI Learn and MIDI output.",
+ "where": "iPhone and iPad, $4.99 on the App Store",
+ "means": "If you're curious about patching a synth by hand, this gives you a model of a rare one for the price of a lunch.",
+ "todo": "Open it inside your music app as an AUv3 instrument if you want to record what you play.",
+ "apps": [
+  "SM-208 Semi-Modular Synth"
+ ],
+ "item": 367376,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/sm-208-semi-modular-synth/id6850873762"
+  }
+ ]
+}

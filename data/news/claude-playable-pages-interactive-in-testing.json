@@ -1,0 +1,28 @@
+{
+ "slug": "claude-playable-pages-interactive-in-testing",
+ "date": "2026-12-26",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "AI",
+ "tag": "In testing",
+ "rumor": true,
+ "head": "Claude Playable pages: interactive step-by-step pages spotted",
+ "thumb_words": "CLAUDE PLAYABLE PAGES COMING?",
+ "dek": "Anthropic is working on Playable pages for Claude, step-by-step pages that open from a card in the chat and can send your answers back to Claude, according to TestingCatalog. Anthropic hasn't announced the feature or a date.",
+ "details": "The card would show a title, a subtitle and a small preview picture. It would open in a side panel on the web and desktop apps, or full screen in the mobile app. A page keeps track of the step you're on and what you tapped, can ask questions or suggest replies, and stays pinned after a reload. TestingCatalog's example is a four-step explorer of planet orbits with a Quiz me on Step 2 prompt.",
+ "where": "Not out; spotted in development, no date",
+ "means": "If you learn with Claude, answers may one day come as short interactive lessons you click through instead of long text.",
+ "todo": "Nothing to do yet; it isn't available.",
+ "apps": [
+  "Claude"
+ ],
+ "item": 361568,
+ "idea": "news",
+ "traction": 54,
+ "sources": [
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/anthropic-is-developing-playable-pages-for-claude/"
+  }
+ ]
+}

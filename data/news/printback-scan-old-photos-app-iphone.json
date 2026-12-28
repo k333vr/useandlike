@@ -1,0 +1,27 @@
+{
+ "slug": "printback-scan-old-photos-app-iphone",
+ "date": "2026-12-27",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Photos",
+ "tag": "New app",
+ "head": "Scan old photos app Printback files prints under the year taken",
+ "thumb_words": "PRINTBACK SCANS OLD PRINTS",
+ "dek": "Printback is a new $3.99 iPhone app that scans printed photos into Apple Photos and dates them to when they were taken, not the day you scanned them. It was #89 among paid Photo and Video apps on the US App Store on 27 December.",
+ "details": "It scans one print at a time or several in one shot, then crops and straightens each one, and the shutter fires by itself when everything is still and sharp. You pick a date for a batch, from a day to a decade or something like Summer 1985, and it's saved in Apple Photos and in the file. It warns about glare, blur and duplicates, can bring back faded colours while keeping the original, and can read a date written or stamped on the back. Pay once, no subscription, account or ads.",
+ "where": "iPhone, $3.99 on the App Store",
+ "means": "If you have boxes of family prints, the scans land in the right years of your photo library instead of all on today's date.",
+ "todo": "Scan the back of prints that have a handwritten date or lab stamp, so the app can offer that date.",
+ "apps": [
+  "Printback. Scan old photos"
+ ],
+ "item": 367363,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/printback-scan-old-photos/id6844950059"
+  }
+ ]
+}

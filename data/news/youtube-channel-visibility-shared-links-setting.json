@@ -1,0 +1,27 @@
+{
+ "slug": "youtube-channel-visibility-shared-links-setting",
+ "date": "2026-12-27", "rank": 1,
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Privacy",
+ "tag": "Privacy",
+ "head": "YouTube channel visibility for shared links: how to turn it off",
+ "thumb_words": "YOUTUBE SHARES SHOW YOUR CHANNEL",
+ "dek": "When you share a video from the YouTube app, the person who opens your link in their app can see your channel and an option to message you. It's on by default, and one switch under Privacy turns it off.",
+ "details": "It comes with YouTube's messaging, which returned earlier this year; a similar feature ran from 2017 to 2019. Your channel shows under the video's title, and YouTube uses your name on your channel by default, Engadget notes. Both people need accounts for adults 18 and over, the link has to come from the share button in the iPhone or Android app, and the other person has to open it in the app. Links shared from a computer don't carry this.",
+ "where": "YouTube app on iPhone and Android, accounts 18 and over; on by default",
+ "means": "If you share YouTube links with people you don't know well, they may see your name and channel and be able to start a chat with you.",
+ "todo": "In the YouTube app, tap your profile picture, then the gear icon at the top right, then Privacy, and turn off Channel visibility for shared links.",
+ "apps": [
+  "YouTube"
+ ],
+ "item": 365558,
+ "idea": "news",
+ "traction": 23,
+ "sources": [
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting/"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "only-hue-selective-color-photo-app",
+ "date": "2026-12-27",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Photo",
+ "tag": "New app",
+ "head": "Selective color photo app Only:Hue keeps one color, the rest gray",
+ "thumb_words": "ONLY:HUE: ONE COLOR, REST GRAY",
+ "dek": "Only:Hue is a 29-cent selective color photo app for iPhone and iPad that turns a picture black and white and leaves only the colors you pick. It was #91 among paid Graphics and Design apps on the US App Store on 27 December.",
+ "details": "You can choose from 13 colors, mix several, or tap the photo to pick the shade under your finger, and a Range slider sets how many similar shades stay. On iOS 17 or later you can tap a person, pet or object to keep only that in color, or fill one connected area so a single red umbrella stays while others turn gray. Brushes, an eraser and shapes such as hearts and stars mark the area by hand. Photos are saved as JPEGs up to 4096 pixels on the long side, and the maker, URAM Han, says they're processed on the device with no account, ads or in-app purchases.",
+ "where": "iPhone and iPad, $0.29 on the App Store, no in-app purchases",
+ "means": "If you like the look of one bright color in a gray photo, this does it on your phone without a desktop editor.",
+ "todo": "Try the Subject tap first on a photo with a clear person or pet; the listing says some photos have no subject it can find.",
+ "apps": [
+  "Only:Hue - Selective Color"
+ ],
+ "item": 367367,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/only-hue-selective-color/id6845141555"
+  }
+ ]
+}

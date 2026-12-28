@@ -1,0 +1,27 @@
+{
+ "slug": "bent-toy-circuit-bending-music-app",
+ "date": "2026-12-27",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "Circuit bending app Bent Toy lets you rewire 80s toys for odd sounds",
+ "thumb_words": "BENT TOY: BREAK 80S TOYS FOR SOUND",
+ "dek": "Bent Toy is a new $8 iPhone and iPad app where you open four simulated 1980s toys and join points on their circuit boards to make them glitch, a practice known as circuit bending. It was #79 among paid Music apps on the US App Store on 27 December.",
+ "details": "The toys are a 13-key keyboard, a talking toy with twelve words, a 16-step drum machine and a two-screen handheld game. You unscrew the case, then use up to six clip leads and your fingers; the maker says the sound follows from the simulated circuit, not a list of effects. Each toy hides twelve named bends, and a notebook saves the ones you find. You can play three of the toys from a MIDI keyboard, and the listing says there's no microphone, account, ads or in-app purchases.",
+ "where": "iPhone and iPad, $8 on the App Store, no in-app purchases",
+ "means": "If you've seen circuit-bent toys and wanted to try it without a soldering iron or a broken toy, this is the screen version.",
+ "todo": "Start with the drum machine or keyboard if you want to record the sounds with a MIDI keyboard.",
+ "apps": [
+  "Bent Toy: Circuit Bending"
+ ],
+ "item": 367380,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/bent-toy-circuit-bending/id6851763748"
+  }
+ ]
+}

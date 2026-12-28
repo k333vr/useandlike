@@ -1,0 +1,146 @@
+{
+ "slug": "new-weather-apps-2026-12-28",
+ "date": "2026-12-28",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "10 new weather apps climbing the App Store this week",
+ "dek": "Ten weather apps released in the last eight weeks rose into the US App Store's Weather charts this week, led by Nevar Observer, which tunes NOAA weather and Sun and Moon times into outlooks for hunters and anglers, and Lighter Days, which shows how much daylight you gained since yesterday. Several are built for winter: snow reports, a shovel-or-not answer and mountain pass timing.",
+ "where": "iPhone and iPad (Nevar Observer, Shovel Today and dotWeather also Apple Watch), US App Store Weather charts (paid and free) this week; FullSky, Snowcast and Storm Gap cover parts of the US only",
+ "means": "These are the new weather apps people in the US picked up this week; six cost from 99 cents to $4.99 once, and four are free, three of them with in-app purchases.",
+ "todo": "Check the area each app covers before you pay: FullSky uses US NEXRAD radar, Exact Weather Now is for Connecticut towns, Storm Gap covers set mountain passes, and Kashta is for the Gulf and Arab countries.",
+ "apps": [
+  "Nevar Observer",
+  "Lighter Days - Daylight Hours",
+  "FullSky - 3D Weather Radar",
+  "Shovel Today? Snow Forecast",
+  "Snowcast - Snow Reports",
+  "Kashta: Desert Camping Weather",
+  "Sondewatch: Balloon Tracker",
+  "Exact Weather Now",
+  "dotWeather – minimal forecast",
+  "Storm Gap"
+ ],
+ "list": [
+  {
+   "name": "Nevar Observer",
+   "what": "NOAA and National Weather Service weather plus Sun and Moon timing, turned into activity outlooks you tune yourself, for hunters, anglers and anyone outdoors.",
+   "price": "$4.99",
+   "maker": "Adhereii LLC",
+   "url": "https://apps.apple.com/us/app/nevar-observer/id6849858512"
+  },
+  {
+   "name": "Lighter Days - Daylight Hours",
+   "what": "Shows how much more or less daylight today has than yesterday, how far sunrise and sunset moved, and a year-long curve of day length.",
+   "price": "$1.99",
+   "maker": "Kevin Stauss",
+   "url": "https://apps.apple.com/us/app/lighter-days-daylight-hours/id6833718756"
+  },
+  {
+   "name": "FullSky - 3D Weather Radar",
+   "what": "US weather radar in 3D from National Weather Service NEXRAD stations, live and from the NOAA archive, that you can orbit and slice through.",
+   "price": "$4.99",
+   "maker": "CREATE MODERN LLC",
+   "url": "https://apps.apple.com/us/app/fullsky-3d-weather-radar/id6821435812"
+  },
+  {
+   "name": "Shovel Today? Snow Forecast",
+   "what": "Gives a yes or no on whether it's worth shoveling snow today, with a one-line reason and the time to go out, also on Apple Watch.",
+   "price": "$2.99",
+   "maker": "Manuel Raimund",
+   "url": "https://apps.apple.com/us/app/shovel-today-snow-forecast/id6840141952"
+  },
+  {
+   "name": "Snowcast - Snow Reports",
+   "what": "A map of how much snow actually fell, from National Weather Service spotter reports, with winter storm alerts for your saved places.",
+   "price": "$0.99",
+   "maker": "EMKAY VENTURES LLC",
+   "url": "https://apps.apple.com/us/app/snowcast-snow-reports/id6829315151"
+  },
+  {
+   "name": "Kashta: Desert Camping Weather",
+   "what": "Scores desert and beach camping weather out of 10 for the hours you pick, weighing heat, wind, dust and rain, with places across the Gulf and Arab countries.",
+   "price": "Free, in-app purchases",
+   "maker": "Mahmoud Alyousef",
+   "url": "https://apps.apple.com/us/app/kashta-desert-camping-weather/id6825843786"
+  },
+  {
+   "name": "Sondewatch: Balloon Tracker",
+   "what": "Tracks weather balloons launched around the world, live, and shows the predicted path and where each one will land near you.",
+   "price": "$0.99",
+   "maker": "Stuart Woolley",
+   "url": "https://apps.apple.com/us/app/sondewatch-balloon-tracker/id6826229725"
+  },
+  {
+   "name": "Exact Weather Now",
+   "what": "Connecticut weather from meteorologist Kevin Arnone for your town, with a heads-up about 30 minutes before rain or snow arrives.",
+   "price": "Free, in-app purchases",
+   "maker": "Kevin Arnone",
+   "url": "https://apps.apple.com/us/app/exact-weather-now/id6840816854"
+  },
+  {
+   "name": "dotWeather – minimal forecast",
+   "what": "A minimal forecast drawn in dots: temperature, the next hours, rain start and stop, seven days, widgets and an Apple Watch app.",
+   "price": "Free, in-app purchases",
+   "maker": "Francesco Evangelisti",
+   "url": "https://apps.apple.com/us/app/dotweather-minimal-forecast/id6849236936"
+  },
+  {
+   "name": "Storm Gap",
+   "what": "Shows the window to cross mountain passes like I-80 Donner around a storm, hour by hour, with chain and closure risk and leave times.",
+   "price": "Free",
+   "maker": "GABRIEL BROWN",
+   "url": "https://apps.apple.com/us/app/storm-gap/id6838091886"
+  }
+ ],
+ "thumb_words": "10 NEW WEATHER APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6001"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/nevar-observer/id6849858512"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/lighter-days-daylight-hours/id6833718756"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/fullsky-3d-weather-radar/id6821435812"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/shovel-today-snow-forecast/id6840141952"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/snowcast-snow-reports/id6829315151"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/kashta-desert-camping-weather/id6825843786"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/sondewatch-balloon-tracker/id6826229725"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/exact-weather-now/id6840816854"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/dotweather-minimal-forecast/id6849236936"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/storm-gap/id6838091886"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "traversal-remote-desktop-mac-from-iphone-ipad",
+ "date": "2026-12-26",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "Remote desktop for Mac from iPhone: Traversal app streams your Mac",
+ "thumb_words": "CONTROL YOUR MAC FROM IPHONE",
+ "dek": "Traversal is a new app that lets you see and control your Mac from an iPhone or iPad, at up to 120 frames a second on your home network. It's free to download, with plans of $7.99 a month, $29.99 a year or $49.99 once.",
+ "details": "The Mac needs macOS 14 or later and the free Traversal Host helper; the iPhone or iPad needs iOS or iPadOS 17. You pair with a six-digit PIN on the same network; away from home it uses Tailscale on both devices, at up to 60 frames a second, and the Mac has to stay awake. Sessions are end-to-end encrypted and no Traversal account is needed. It can also browse Mac folders in the Files app, show two Mac monitors on an iPad and unlock the Mac with Face ID. It launched on Product Hunt this week.",
+ "where": "iPhone and iPad with a Mac (Intel or Apple silicon); App Store, monthly and yearly plans renew until cancelled",
+ "means": "If you need something on your Mac while you're on the couch or away, you can reach it from your phone.",
+ "todo": "Install Traversal Host on the Mac first, then pair the app with the PIN while both are on the same Wi-Fi.",
+ "apps": [
+  "Traversal: Remote Desktop"
+ ],
+ "item": 364389,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Traversal",
+   "url": "https://usetraversal.app/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/traversal-remote-desktop/id6841458541"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/traversal-remote-desktop"
+  }
+ ]
+}

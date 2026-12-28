@@ -1,0 +1,27 @@
+{
+ "slug": "flightscore-duck-hunting-forecast-app",
+ "date": "2026-12-27",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Weather",
+ "tag": "New app",
+ "head": "Duck hunting forecast app FlightScore rates mornings 1 to 100",
+ "thumb_words": "FLIGHTSCORE: DUCK FORECAST SCORE",
+ "dek": "FlightScore is a free iPhone app that gives each morning and evening a 1 to 100 score for duck and goose hunting in the habitat you hunt, and shows how fronts, wind, cold, tides and migration timing add or take away points. It was #99 among free Weather apps on the US App Store on 27 December.",
+ "details": "The free version covers today and tomorrow for every area it scores, with the reasons, saved spots and a hunt log. FlightScore Pro, a yearly subscription with a 7-day free trial, adds the week ahead, alerts the night before a spot looks good, and a decoy spread for the wind. The map covers 21 states; the latest update added Texas, Oklahoma and California with each zone's season dates. There's also a legal-light countdown and an ice check for shallow water.",
+ "where": "21 US states, iPhone, free on the App Store; Pro by yearly subscription",
+ "means": "If you hunt waterfowl, this shows which mornings look worth the early alarm and why.",
+ "todo": "Use the free two-day scores first; if you start the Pro trial, cancel at least 24 hours before it ends if you don't want to pay.",
+ "apps": [
+  "FlightScore: Duck Forecast"
+ ],
+ "item": 367390,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/flightscore-duck-forecast/id6847442247"
+  }
+ ]
+}

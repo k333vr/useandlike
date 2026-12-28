@@ -1,0 +1,27 @@
+{
+ "slug": "stack-minimalist-habit-tracker-app-iphone",
+ "date": "2026-12-27",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Productivity",
+ "tag": "New app",
+ "head": "Habit tracker app for iPhone Stack: one tap a day, no account",
+ "thumb_words": "STACK: HABITS IN ONE TAP",
+ "dek": "Stack is a new $4.99 habit tracker for iPhone where you mark each habit done with one tap and set weekly, monthly or yearly goals. It was #27 among paid Productivity apps on the US App Store on 27 December.",
+ "details": "Each habit gets a row of ten squares, one per day, and a streak of ten days in a row shows brighter. A Scoreboard shows the goals you've reached, and a calendar shows your streaks and lets you fix a missed check-in from this year. It works offline and keeps your data on the phone with no cloud sync; you move it to another device with a CSV file. One purchase includes every feature, with no ads or notifications. The maker is Kyle Westaway, and the app came out on 26 December.",
+ "where": "iPhone, $4.99 on the App Store",
+ "means": "If you're setting New Year habits and want a tracker without accounts, streak badges or a subscription, this is a one-time purchase.",
+ "todo": "Keep an exported CSV file somewhere private if you move your history, since anyone with the file can read it.",
+ "apps": [
+  "Stack Minimalist Habit Tracker"
+ ],
+ "item": 367356,
+ "idea": "newcomer",
+ "traction": 15,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/stack-minimalist-habit-tracker/id6850389254"
+  }
+ ]
+}

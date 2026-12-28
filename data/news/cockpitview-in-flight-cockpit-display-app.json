@@ -1,0 +1,28 @@
+{
+ "slug": "cockpitview-in-flight-cockpit-display-app",
+ "date": "2026-12-27",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "In-flight app CockpitView shows a pilot's display without Wi-Fi",
+ "thumb_words": "COCKPITVIEW: COCKPIT SCREENS IN FLIGHT",
+ "dek": "CockpitView is a new 99-cent iPhone and iPad app that follows your flight on airliner-style cockpit screens, using GPS in airplane mode with no Wi-Fi. It was #77 among paid Travel apps on the US App Store on 27 December.",
+ "details": "Before boarding you enter a flight number or two airports and download the route, airports and terrain. In the air it shows a flight display with speed, altitude and heading, a moving map with the flight plan and time to go, and a side view of the ground below. You can pick between two classic cockpits and type into a flight computer like the crew does. GPS needs an iPhone or a cellular iPad, a window seat helps, and the maker, Benedikt Lezius, says it's for entertainment, not navigation.",
+ "where": "iPhone and iPad (iPad with cellular for GPS), $0.99 on the App Store",
+ "means": "If you like watching the flight map on long trips, this gives you a cockpit-style view even on planes without Wi-Fi or seat screens.",
+ "todo": "Download your flight before you board, and follow the crew's rules on using devices.",
+ "apps": [
+  "CockpitView: In Flight PFD"
+ ],
+ "category": "Travel",
+ "item": 367374,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/cockpitview-in-flight-pfd/id6838249482"
+  }
+ ]
+}

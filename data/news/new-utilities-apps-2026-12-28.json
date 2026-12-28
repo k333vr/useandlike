@@ -1,0 +1,110 @@
+{
+ "slug": "new-utilities-apps-2026-12-28",
+ "date": "2026-12-28",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "7 new utilities apps climbing the App Store this week",
+ "dek": "Seven utility apps released in the last six weeks rose into the US App Store's Utilities paid chart this week, led by Dial Studio, twelve sci-fi console clock faces for Apple Watch, and File 5 Radio, recorded fire and EMS dispatch audio from New York's Finger Lakes region. The others are a browser with locked private tabs, a Safari highlighter, a clock, Subaru gauges and a desktop mode for the iPhone Duo.",
+ "where": "iPhone and iPad (Dial Studio on Apple Watch), US App Store Utilities paid chart this week; File 5 Radio covers counties in New York's Finger Lakes region",
+ "means": "These are the new utility apps people in the US picked up this week; six cost from 99 cents to $4.99, and File 5 Radio is free to download with a monthly or yearly plan after a 3-day trial.",
+ "todo": "VB Mafia Gauges needs a compatible Bluetooth OBD-II adapter and a Subaru, Deskfold is for the iPhone Duo, and The Browser's Mac connection is a $4.99 add-on.",
+ "apps": [
+  "Dial Studio: SciFi Watch Faces",
+  "File 5 Radio",
+  "The Browser: Fast and private",
+  "vHighlightShare",
+  "Hygge Clock",
+  "VB Mafia Gauges",
+  "Deskfold: Desktop Mode for Duo"
+ ],
+ "list": [
+  {
+   "name": "Dial Studio: SciFi Watch Faces",
+   "what": "Twelve sci-fi console clock designs for Apple Watch, as full-screen clocks or Photos faces, with steps, battery and weather.",
+   "price": "$2.99",
+   "maker": "Jim McKinstry",
+   "url": "https://apps.apple.com/us/app/dial-studio-scifi-watch-faces/id6851308491"
+  },
+  {
+   "name": "File 5 Radio",
+   "what": "Recorded police, fire and EMS dispatch audio from counties in the Finger Lakes region of New York.",
+   "price": "Free, in-app purchases",
+   "maker": "Sebastiano Gentile",
+   "url": "https://apps.apple.com/us/app/file-5-radio/id6850908960"
+  },
+  {
+   "name": "The Browser: Fast and private",
+   "what": "A browser with fewer ads and trackers, locked private tabs and Spaces that keep two sign-ins to the same site apart.",
+   "price": "$4.99, in-app purchases",
+   "maker": "Mario Santamaria Osorio",
+   "url": "https://apps.apple.com/us/app/the-browser-fast-and-private/id6851170597"
+  },
+  {
+   "name": "vHighlightShare",
+   "what": "Highlights text on web pages in Safari in six colours, saves it and shares the passages you pick.",
+   "price": "$0.99",
+   "maker": "AMY NICOLE ANTOLINE",
+   "url": "https://apps.apple.com/us/app/yellow-highlight-share/id6849134898"
+  },
+  {
+   "name": "Hygge Clock",
+   "what": "A clock with an analog and a digital face, gentle alarms and a dozen colour palettes, made for iPhone Duo and any iPhone.",
+   "price": "$4.99",
+   "maker": "Brian Beaver",
+   "url": "https://apps.apple.com/us/app/hygge-clock/id6835027390"
+  },
+  {
+   "name": "VB Mafia Gauges",
+   "what": "Shows live engine data from your Subaru, like boost and coolant temperature, through a Bluetooth OBD-II adapter, and reads trouble codes.",
+   "price": "$4.99",
+   "maker": "Tarik Mazahreh",
+   "url": "https://apps.apple.com/us/app/vb-mafia-gauges/id6837076125"
+  },
+  {
+   "name": "Deskfold: Desktop Mode for Duo",
+   "what": "Switches websites in Safari to their desktop layout when you open the iPhone Duo and back to mobile when you fold it.",
+   "price": "$1.99",
+   "maker": "Nhat Dinh",
+   "url": "https://apps.apple.com/us/app/deskfold-desktop-mode-for-duo/id6838991213"
+  }
+ ],
+ "thumb_words": "7 NEW UTILITIES APPS",
+ "sources": [
+  {
+   "name": "App Store chart",
+   "url": "https://apps.apple.com/us/iphone/charts/6002"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/dial-studio-scifi-watch-faces/id6851308491"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/file-5-radio/id6850908960"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/the-browser-fast-and-private/id6851170597"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/yellow-highlight-share/id6849134898"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/hygge-clock/id6835027390"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/vb-mafia-gauges/id6837076125"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/deskfold-desktop-mode-for-duo/id6838991213"
+  }
+ ],
+ "idea": "newcomer",
+ "traction": 0
+}

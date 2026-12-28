@@ -1,0 +1,23 @@
+{
+ "slug": "world-sigmets-aviation-weather-warnings-app",
+ "date": "2026-12-27",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Weather",
+ "tag": "Quick",
+ "head": "World SIGMETs app maps aviation weather warnings worldwide",
+ "dek": "World SIGMETs, a 99-cent app, draws every official SIGMET warning for aircraft, such as thunderstorms, turbulence, icing and volcanic ash, on a live map with pilots' reports; it was #34 among paid Weather apps on the US App Store on 27 December.",
+ "apps": [
+  "World SIGMETs"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/world-sigmets/id6841873034"
+  }
+ ],
+ "item": 367391,
+ "idea": "newcomer",
+ "traction": 0,
+ "quick": true
+}

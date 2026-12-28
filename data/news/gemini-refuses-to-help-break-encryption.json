@@ -1,0 +1,27 @@
+{
+ "slug": "gemini-refuses-to-help-break-encryption",
+ "date": "2026-12-27",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Gemini will now refuse requests to help break encryption",
+ "dek": "Google DeepMind has started rolling out safeguards on its newest Gemini models, Carbon and Neon, that refuse help with breaking widely used encryption. Defensive security work, studying cryptography and maths questions stay allowed, and Google says a few harmless requests may be refused by mistake while it fine-tunes them.",
+ "quick": true,
+ "apps": [
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Google DeepMind",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  },
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini/"
+  }
+ ],
+ "item": 365313,
+ "idea": "news",
+ "traction": 0
+}

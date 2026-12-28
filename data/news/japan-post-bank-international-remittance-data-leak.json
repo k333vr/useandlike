@@ -1,0 +1,27 @@
+{
+ "slug": "japan-post-bank-international-remittance-data-leak",
+ "date": "2026-12-25",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Security",
+ "tag": "Quick",
+ "head": "Japan Post Bank international remittance site hacked, data leaked",
+ "dek": "Japan Post Bank says attackers got into its web-based international money transfer service on 20-21 December, leaking names, addresses, account and phone numbers of 379 senders and details of 360 recipients; no unauthorised transfers were found and the service is paused. The bank will contact those affected by post and warns of fake emails and texts, saying it never asks for account details that way.",
+ "quick": true,
+ "apps": [
+  "Japan Post Bank"
+ ],
+ "sources": [
+  {
+   "name": "Japan Post Bank",
+   "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
+  },
+  {
+   "name": "SmartScope",
+   "url": "https://smartscope.blog/en/blog/japan-post-bank-international-remittance-data-breach-379-2026/"
+  }
+ ],
+ "item": 363136,
+ "idea": "news",
+ "traction": 0
+}

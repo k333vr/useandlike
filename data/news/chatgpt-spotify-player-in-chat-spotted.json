@@ -1,0 +1,25 @@
+{
+ "slug": "chatgpt-spotify-player-in-chat-spotted",
+ "date": "2026-12-27",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "AI",
+ "tag": "Quick",
+ "rumor": true,
+ "quick": true,
+ "head": "ChatGPT may get a Spotify player that plays full songs in the chat",
+ "dek": "A screenshot shared by app researcher Nima Owji shows a Spotify player bar inside ChatGPT on the web, with options to link Spotify for full songs and save Liked Songs, TestingCatalog reports. OpenAI and Spotify haven't announced it.",
+ "apps": [
+  "ChatGPT",
+  "Spotify"
+ ],
+ "item": 367432,
+ "idea": "news",
+ "traction": 18,
+ "sources": [
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "aesop-free-novel-writing-software",
+ "date": "2026-12-27",
+ "added": "2026-12-28",
+ "checked": "2026-12-28",
+ "topic": "Productivity",
+ "tag": "New app",
+ "head": "Free novel writing software Aesop plans books on boards and cards",
+ "thumb_words": "AESOP: FREE APP FOR WRITING NOVELS",
+ "dek": "Aesop is free novel writing software for Windows, macOS and Linux that lays out a book or screenplay as scene cards on boards, then lets you write each scene or read it all as one manuscript. It was featured on BetaList on 27 December.",
+ "details": "Characters, settings, notes, research and tasks sit on their own boards in the same project, and every change is kept in its history. Finished work exports to EPUB, DOCX, HTML or PDF. AI is optional: you set up a provider or skip it, and the makers say it answers questions about your draft, spots continuity problems and sorts cards, but can't write or rewrite your prose. You need a free account to get the free license; the site lists no subscription.",
+ "where": "Windows, macOS and Linux, free with a free account",
+ "means": "If you're writing a novel or script and lose track of scenes in one long document, this keeps the plan and the text in one place for free.",
+ "todo": "Create the free account on the Aesop site or in the app to get your license, and leave AI off if you don't want it.",
+ "apps": [
+  "Aesop"
+ ],
+ "item": 364316,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Aesop",
+   "url": "https://aesop.ink/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/aesop"
+  }
+ ]
+}
