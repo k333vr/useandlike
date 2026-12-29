@@ -1,0 +1,24 @@
+{
+ "slug": "samsung-gallery-ai-photo-history-one-ui-9-5",
+ "date": "2026-12-28",
+ "added": "2026-12-29",
+ "checked": "2026-12-29",
+ "topic": "Samsung",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "Samsung Gallery may show if AI made a photo in One UI 9.5",
+ "dek": "A new Gallery section in the One UI 9.5 beta shows a photo's Content Credentials history: the device it was taken on, when it was edited and whether AI created it, SamMobile found, 9to5Google reports. Samsung hasn't announced it, and Galaxy phones don't add this data to their own photos yet.",
+ "apps": [
+  "Samsung Gallery"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/"
+  }
+ ],
+ "item": 371663,
+ "idea": "news",
+ "traction": 0
+}

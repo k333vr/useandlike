@@ -1,0 +1,23 @@
+{
+ "slug": "whatsapp-recent-media-hub-android-beta",
+ "date": "2026-12-28",
+ "added": "2026-12-29",
+ "checked": "2026-12-29",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "head": "WhatsApp tests a hub for recent photos, videos and links on Android",
+ "dek": "Some testers of WhatsApp beta 2.27.2.1 for Android see a new page with the photos, videos and links they've recently received in chats, groups and communities, each with its chat and time; it's in the Chats tab's menu and for some in Settings. WABetaInfo says more accounts get it over the coming weeks; there's no date for everyone.",
+ "quick": true,
+ "apps": [
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "WABetaInfo",
+   "url": "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/"
+  }
+ ],
+ "item": 368818,
+ "idea": "news",
+ "traction": 29
+}

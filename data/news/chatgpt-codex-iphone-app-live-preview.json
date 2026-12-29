@@ -1,0 +1,28 @@
+{
+ "slug": "chatgpt-codex-iphone-app-live-preview",
+ "date": "2026-12-28",
+ "added": "2026-12-29",
+ "checked": "2026-12-29",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "ChatGPT's Codex can now preview iPhone apps you describe in the chat",
+ "dek": "Codex Cloud in ChatGPT now shows a live preview of an iPhone or iPad app beside the chat, and you can ask for changes as you try it, for Plus, Pro and Business users with Codex Cloud access. The preview runs in the browser; installing the app on a phone still needs a Mac with Xcode.",
+ "quick": true,
+ "apps": [
+  "ChatGPT",
+  "Codex"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+  },
+  {
+   "name": "Digital Trends",
+   "url": "https://www.digitaltrends.com/computing/openai-codex-build-iphone-apps-on-iphone/"
+  }
+ ],
+ "item": 372029,
+ "idea": "news",
+ "traction": 21
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "gemini-4-neon-2-hydrogen-fast-spotted",
+ "date": "2026-12-27",
+ "added": "2026-12-29",
+ "checked": "2026-12-29",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Gemini 4 Neon 2 and Hydrogen Fast spotted in Google's quota records",
+ "dek": "TestingCatalog reports that names like gemini-4-neon-2 and gemini-4-hydrogen-fast showed up in Google Cloud quota records in mid-December, and testers say Gemini 4 Neon seems to route to a newer model in Google's Antigravity tool. Google hasn't announced or confirmed any of it.",
+ "quick": true,
+ "apps": [
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/"
+  }
+ ],
+ "item": 363776,
+ "idea": "news",
+ "traction": 21,
+ "rumor": true
+}

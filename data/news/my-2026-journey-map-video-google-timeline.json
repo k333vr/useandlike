@@ -1,0 +1,28 @@
+{
+ "slug": "my-2026-journey-map-video-google-timeline",
+ "date": "2026-12-28",
+ "added": "2026-12-29",
+ "checked": "2026-12-29",
+ "topic": "Travel",
+ "tag": "Heads-up",
+ "head": "My 2026 Journey map video: how to make it from Google Maps Timeline",
+ "thumb_words": "YOUR 2026 TRIPS AS A MAP VIDEO",
+ "dek": "Instagram Reels are filling up with animated maps that draw a line between every place someone visited in 2026. Google Maps doesn't make them itself: you export your Timeline and a free web tool turns it into a video.",
+ "details": "On Android the export is in the phone's Settings under Location, Location services, Timeline; on iPhone it's in Google Maps under Settings, Location & Privacy. Gizbot used MahlerLab's free Timeline Visualizer web app, which needs no account. If Timeline was off, AnimateMyTravel builds the video from cities you type in. Timeline is off by default, so many people will find it empty.",
+ "where": "Instagram Reels, worldwide; Google Maps Timeline on Android and iPhone",
+ "means": "If you post one, the map can show where you sleep every night, your office or your child's school, because Timeline records the routes you repeat.",
+ "todo": "Watch the whole preview before you post and pick dates that leave out home, or type your cities into AnimateMyTravel instead. Don't post while you're still away, and delete the exported Timeline file when you're done.",
+ "apps": [
+  "Google Maps",
+  "Instagram"
+ ],
+ "sources": [
+  {
+   "name": "Gizbot",
+   "url": "https://www.gizbot.com/how-to/tips-tricks/my-2026-journey-map-animation-instagram-trend-google-maps-timeline-export-130697.html"
+  }
+ ],
+ "item": 368863,
+ "idea": "news",
+ "traction": 15
+}

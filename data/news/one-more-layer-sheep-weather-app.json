@@ -1,0 +1,27 @@
+{
+ "slug": "one-more-layer-sheep-weather-app",
+ "date": "2026-12-28",
+ "added": "2026-12-29",
+ "checked": "2026-12-29",
+ "topic": "Weather",
+ "tag": "New app",
+ "head": "One More Layer weather app: a sheep shows if it's colder than yesterday",
+ "thumb_words": "A SHEEP TELLS YOU WHAT TO WEAR",
+ "dek": "One More Layer compares today's weather with yesterday's and dresses a small round sheep for it, from bare wool to scarf and down jacket. It costs $0.99 and came out on 26 December for iPhone, iPad and Apple Watch.",
+ "details": "You log what you wore and whether you felt too cold, right or too warm, and its suggestions adjust over time. A chart compares two days hour by hour, and you can set when you leave and come back. It covers over 30,000 cities with Apple Weather data, keeps everything on the phone, and has no account or ads. It was #40 in paid Weather on the US App Store on 28 December; the maker is Xiaojue Zhang.",
+ "where": "App Store, iPhone and iPad (iOS 17+) and Apple Watch, $0.99",
+ "means": "If a number like 8 degrees tells you little about what to wear, this app answers that one question by comparing with the day before.",
+ "todo": "It's a one-time $0.99 on the App Store; the sheep's outfit gets closer to yours after a few days of logging what you wore.",
+ "apps": [
+  "One More Layer: Sheep Weather"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/one-more-layer-sheep-weather/id6852102137"
+  }
+ ],
+ "item": 374527,
+ "idea": "newcomer",
+ "traction": 29
+}

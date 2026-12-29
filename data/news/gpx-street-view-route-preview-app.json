@@ -1,0 +1,29 @@
+{
+ "slug": "gpx-street-view-route-preview-app",
+ "date": "2026-12-28",
+ "added": "2026-12-29",
+ "checked": "2026-12-29",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "GPX Street View app plays your ride or hike route in Street View",
+ "thumb_words": "PREVIEW YOUR ROUTE IN STREET VIEW",
+ "dek": "GPX Street View opens a GPX route file from Strava, Komoot, RideWithGPS, Garmin or another planner and plays it back in Street View, point by point, facing the way you'll go. The $4.99 app came out on 5 November and was #60 among paid Navigation apps on the US App Store on 28 December.",
+ "details": "Jump mode steps through the route at a pace you choose, and Smooth drive glides from point to point; a live map shows where you are, and you can tap the route to jump anywhere. Points without Street View are marked and skipped. A sample route lets you try it without a file. The listing says there's no account, no ads and no tracking; it's by Bruno Goossens.",
+ "where": "iPhone and iPad (iOS 16.4 or later), $4.99 once",
+ "means": "If you plan bike rides, runs or hikes, you can see the road surface, traffic and climbs before you go instead of guessing from a flat map.",
+ "todo": "Export your route as a GPX file from your planning app, then open it in GPX Street View from Files or Mail. Try the sample route first to see how it works.",
+ "apps": [
+  "GPX Street View",
+  "Strava",
+  "Komoot"
+ ],
+ "item": 374525,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/gpx-street-view/id6827893421"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "breez-wifi-air-conditioner-control-app",
+ "date": "2026-12-28",
+ "added": "2026-12-29",
+ "checked": "2026-12-29",
+ "topic": "Home",
+ "tag": "Quick",
+ "head": "Breez app controls Wi-Fi air conditioners from over 90 brands",
+ "dek": "Breez is a new app that puts Wi-Fi air conditioners, mini-splits and heat pumps from brands such as Daikin, LG, Samsung and Mitsubishi Electric into one app by room. It works over your home Wi-Fi without a hub or account, even when the internet is down, and can share control with family by QR code.",
+ "quick": true,
+ "apps": [
+  "Breez"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/breez"
+  }
+ ],
+ "item": 372777,
+ "idea": "newcomer",
+ "traction": 0
+}

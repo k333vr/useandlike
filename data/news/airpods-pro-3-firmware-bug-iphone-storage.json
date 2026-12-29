@@ -1,0 +1,28 @@
+{
+ "slug": "airpods-pro-3-firmware-bug-iphone-storage",
+ "date": "2026-12-28", "rank": 1,
+ "added": "2026-12-29",
+ "checked": "2026-12-29",
+ "topic": "Apple",
+ "tag": "Heads-up",
+ "head": "AirPods Pro 3 bug fills iPhone System Data with firmware copies",
+ "thumb_words": "AIRPODS PRO 3 BUG EATS IPHONE STORAGE",
+ "dek": "A wrong entry in Apple's firmware list makes some iPhones download the AirPods Pro 3 firmware they already have, about 18MB each time, and keep the copies. On some phones System Data has grown past 130GB.",
+ "details": "The AirPods already run firmware 9B47, so they reject the file, and the iPhone tries again on its next check while the AirPods are connected. iOS removes the copies more slowly than they pile up, because the cleanup pauses while the AirPods are connected. MacRumors saw storage drop by 300MB after one reconnect on the iOS 27.4 beta. Not every iPhone is affected, and Apple hasn't said anything about a fix yet.",
+ "where": "iPhones paired with AirPods Pro 3 on firmware 9B47; not all are affected",
+ "means": "If your iPhone keeps running out of space and you use AirPods Pro 3, the cause may be in System Data, not your photos or apps.",
+ "todo": "Open Settings, General, iPhone Storage and note the System Data number, then connect your AirPods Pro 3 and see if it grows. If it does, forget the AirPods under Settings, Bluetooth until Apple fixes it; connecting them again starts the downloads again.",
+ "apps": [
+  "AirPods Pro 3",
+  "iPhone"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+  }
+ ],
+ "item": 373185,
+ "idea": "news",
+ "traction": 29
+}

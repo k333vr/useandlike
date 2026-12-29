@@ -1,0 +1,23 @@
+{
+ "slug": "powertoys-0-103-command-palette-tray-jpg-paste",
+ "date": "2026-12-28",
+ "added": "2026-12-29",
+ "checked": "2026-12-29",
+ "topic": "Windows",
+ "tag": "Quick",
+ "quick": true,
+ "head": "PowerToys 0.103 adds a Command Palette tray menu and Paste as JPG",
+ "dek": "Microsoft's free PowerToys for Windows now lets you pin commands to the system tray, shows live charts in a redesigned Performance Monitor and pastes clipboard images as JPEG files; it also loads only the tools you turned on.",
+ "apps": [
+  "PowerToys"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/powertoys-adds-command-palette-tray-menu-live-performance-charts-and-paste-as-jpg-support/"
+  }
+ ],
+ "item": 368034,
+ "idea": "news",
+ "traction": 0
+}
