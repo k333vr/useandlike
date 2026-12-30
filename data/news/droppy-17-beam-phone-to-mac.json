@@ -4,10 +4,13 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "Apple",
- "tag": "Quick",
- "head": "Droppy 17 for Mac adds Beam to send photos from your phone",
- "dek": "Mac utility Droppy 17 is out with Beam: swipe a photo, file or link off an iPhone or Android phone and it shows up on the Mac's screen, with files going back the other way too. Droppy costs $9.99 once with a free 3-day trial, needs macOS 14 or later, and its phone apps are free with a Mac license.",
- "quick": true,
+ "tag": "Update",
+ "head": "Droppy Mac app 17 adds Beam: swipe photos from your phone to your Mac",
+ "dek": "Droppy 17 for Mac is out with Beam: swipe a photo, file, text or link off your iPhone or Android phone and it slides onto the Mac's screen. Files dropped on Beam's spot on the Mac go back to the phone.",
+ "details": "Beam transfers are end-to-end encrypted, and the phone apps pair once by QR code. Version 17 also adds a Command Center in the menu bar, replies to iMessage, WhatsApp and Telegram messages from the notch, and an encrypted clipboard history; going back to an older version starts that history empty. Droppy costs $9.99 once, with a free 3-day trial and no card needed, needs macOS 14 or later, and the iPhone and Android apps are free with a Mac license.",
+ "where": "Mac (macOS 14 or later) with the free Droppy app on iPhone or Android; out now",
+ "means": "If you often move photos or files between your phone and your Mac, including from an Android phone, Beam turns it into one swipe.",
+ "todo": "Already have Droppy? Update it, install the phone app and pair it by QR code. New to it? Try the 3-day trial first.",
  "apps": [
   "Droppy"
  ],
@@ -23,5 +26,6 @@
  ],
  "item": 375937,
  "idea": "newcomer",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "DROPPY: SWIPE PHONE PHOTOS TO MAC"
 }

@@ -4,21 +4,29 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "Google",
- "tag": "Quick",
- "quick": true,
- "head": "Google Play lets you buy Google One storage from the storage-full alert",
- "dek": "Google Play services 26.52 lets Android users upgrade Google One storage straight from the storage notification, and Play Store 54.7 shows subscription offers on app pages, even for apps you haven't installed, Android Central reports from Google's December release notes. They can take time to reach every phone.",
+ "tag": "Update",
+ "head": "Google One storage upgrade now right from Android's storage-full alert",
+ "dek": "With Google Play services 26.52, Android users can buy more Google One storage straight from the storage notification, paid through Google Play billing, instead of going through account settings. Play Store 54.7 also shows offer ribbons for subscriptions on app pages, even for apps you haven't installed.",
+ "details": "Both are in Google's December 2026 system release notes. Play Store 54.7 also fixes visual problems with the navigation chips. An earlier update, Play services 26.51 from 21 December, lets cars with Google built-in sign into a Google account with your phone's passkey, even with Advanced Protection turned on. Google says system update features can take time to reach every phone.",
+ "where": "Android phones with Google Play, rolling out over the past week",
+ "means": "If your Google storage is full, the alert itself can now sell you more space in a couple of taps, so it's easier to upgrade, and easier to do it by accident.",
+ "todo": "Before you pay, check what's taking up your Google storage and delete what you don't need. Buy more only if you still need it.",
  "apps": [
   "Google Play",
   "Google One"
  ],
- "item": 375129,
- "idea": "news",
- "traction": 26,
  "sources": [
+  {
+   "name": "Google",
+   "url": "https://support.google.com/product-documentation/answer/14343500"
+  },
   {
    "name": "Android Central",
    "url": "https://www.androidcentral.com/apps-software/google-pay/googles-latest-play-update-makes-storage-upgrades-and-app-deals-easier-to-find"
   }
- ]
+ ],
+ "thumb_words": "GOOGLE ONE UPGRADE FROM STORAGE ALERT",
+ "item": 375129,
+ "idea": "news",
+ "traction": 26
 }

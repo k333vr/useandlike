@@ -4,20 +4,25 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "Streaming",
- "tag": "Quick",
- "quick": true,
- "head": "Times Square ball drop streams free and without ads on iPhone and Apple TV",
- "dek": "The official webcast runs from 6 p.m. ET on 31 December to 12:15 a.m. ET on 1 January at BallDropsHere.com in Safari, or on the Times Square NYC channel in the YouTube app on Apple TV, 9to5Mac says. A separate stream has captions and sign language.",
+ "tag": "Heads-up",
+ "head": "Ball drop live stream: watch Times Square free on iPhone and Apple TV",
+ "dek": "The official Times Square ball drop live stream is free and has no ads: it runs from 6 p.m. ET on 31 December to 12:15 a.m. ET on 1 January. On iPhone or iPad open BallDropsHere.com in Safari; on Apple TV, search @TimesSquareTSq in the YouTube app.",
+ "details": "The ball drops at 11:59 p.m. Eastern, which is 10:59 p.m. Central, 9:59 p.m. Mountain and 8:59 p.m. Pacific. One Times Square and the Times Square Alliance make the webcast; a separate YouTube stream has open captions and American Sign Language. You can also send the video from an iPhone or iPad to an Apple TV with AirPlay when the player supports it. ABC and CNN show their own New Year's Eve specials.",
+ "where": "Free on the web and on YouTube, 31 December from 6 p.m. ET",
+ "means": "If you want to watch the countdown without cable or a streaming plan, the official webcast costs nothing and needs no account.",
+ "todo": "On iPhone or iPad, open BallDropsHere.com in Safari. On Apple TV, open YouTube, search @TimesSquareTSq and pick the live video on the Times Square NYC channel. To use AirPlay, put the phone on the same Wi-Fi as the Apple TV, tap the AirPlay button in the player and choose the Apple TV.",
  "apps": [
-  "Apple TV"
+  "Apple TV",
+  "YouTube"
  ],
- "item": 379414,
- "idea": "news",
- "traction": 0,
  "sources": [
   {
    "name": "9to5Mac",
    "url": "https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad/"
   }
- ]
+ ],
+ "thumb_words": "BALL DROP STREAMS FREE, NO ADS",
+ "item": 379414,
+ "idea": "news",
+ "traction": 0
 }

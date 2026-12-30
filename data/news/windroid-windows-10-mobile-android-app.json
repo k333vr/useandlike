@@ -4,14 +4,25 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "Android",
- "tag": "Quick",
- "head": "WinDroid runs Windows 10 Mobile inside an Android app",
- "dek": "A new project called WinDroid brings back the Windows 10 Mobile look, with Live Tiles, Cortana and Office apps, inside an ordinary app on ARM64 Android phones. It needs no root access and no virtual machine.",
- "quick": true,
+ "tag": "New app",
+ "head": "Windows 10 Mobile on Android: WinDroid app runs it without root",
+ "dek": "WinDroid is a free, open-source Android app that runs Windows 10 Mobile, with its Live Tiles, Cortana and Office apps, on an ordinary Android phone. It needs no root access and no virtual machine.",
+ "details": "It needs an ARM64 phone with Android 12 or later, about 4 to 5 GB of free space and 4 KB memory pages; the app says at start-up if a phone can't run it. Microsoft account sign-in, new Store downloads, OneDrive, calls, texts, Bluetooth and NFC don't work. Windows 10 Mobile hasn't had security fixes for years, so the project warns against using it for accounts, passwords or untrusted websites. It isn't made or endorsed by Microsoft or Google; the app comes from the project's GitHub page, not Google Play.",
+ "where": "ARM64 Android phones with Android 12 or later, free download from GitHub",
+ "means": "If you miss Windows Phone, you can try its Start screen and apps again on your current phone, but treat it as a curiosity, not a second phone system.",
+ "todo": "Only install it from the project's own GitHub page, and don't sign in to anything or enter passwords inside it.",
  "apps": [
   "WinDroid"
  ],
  "sources": [
+  {
+   "name": "WinDroid on GitHub",
+   "url": "https://github.com/WindySha/WinDroid"
+  },
+  {
+   "name": "Windows Forum",
+   "url": "https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/"
+  },
   {
    "name": "Windows Central",
    "url": "https://www.windowscentral.com/hardware/windows-phone/windows-phone-is-back-from-the-dead-and-you-can-now-run-it-directly-on-your-android-phone"
@@ -19,5 +30,6 @@
  ],
  "item": 377715,
  "idea": "news",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "WINDROID: WINDOWS PHONE ON ANDROID"
 }

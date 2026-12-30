@@ -2,12 +2,15 @@
  "slug": "gemini-refuses-to-help-break-encryption",
  "date": "2026-12-27",
  "added": "2026-12-28",
- "checked": "2026-12-28",
+ "checked": "2026-12-30",
  "topic": "AI",
- "tag": "Quick",
- "head": "Gemini will now refuse requests to help break encryption",
- "dek": "Google DeepMind has started rolling out safeguards on its newest Gemini models, Carbon and Neon, that refuse help with breaking widely used encryption. Defensive security work, studying cryptography and maths questions stay allowed, and Google says a few harmless requests may be refused by mistake while it fine-tunes them.",
- "quick": true,
+ "tag": "Update",
+ "head": "Google Gemini encryption safeguards: AI now refuses to help break codes",
+ "dek": "Google DeepMind has started rolling out safeguards on its newest Gemini models, Carbon and Neon, so they refuse to help break widely used encryption. Google is also updating its rules to say plainly that using its models to weaken that encryption isn't allowed.",
+ "details": "Blocked: breaking widely used encryption schemes and weakening the maths it rests on. Still allowed: defensive security work such as moving code to post-quantum encryption, security reviews, studying cryptography from textbooks, and checking maths proofs. Google says only a small number of very specific requests should be affected, but a few harmless ones may be refused by mistake while it fine-tunes the filters. It follows a December 2 advisory from US security agencies urging a faster move to post-quantum encryption.",
+ "where": "Rolling out now on the Gemini Carbon and Neon models",
+ "means": "For most people nothing changes. If you study security or maths with Gemini, a question could now and then be refused even when it's harmless.",
+ "todo": "If Gemini refuses a harmless security or maths question, rephrase it to make the defensive or learning goal clear.",
  "apps": [
   "Gemini"
  ],
@@ -23,5 +26,6 @@
  ],
  "item": 365313,
  "idea": "news",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "GEMINI WON'T HELP BREAK ENCRYPTION"
 }

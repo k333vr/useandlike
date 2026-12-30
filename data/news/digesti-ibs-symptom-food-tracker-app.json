@@ -2,12 +2,15 @@
  "slug": "digesti-ibs-symptom-food-tracker-app",
  "date": "2026-12-28",
  "added": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "topic": "Health",
- "tag": "Quick",
- "head": "Digesti: an IBS symptom and food diary for iPhone, $1.99",
- "dek": "Digesti logs IBS symptoms (onset, intensity, bloating, stress, bowel movements) next to your meals and Apple Health data, so you can look for patterns over time. It came out on 26 December and was #87 among paid Health & Fitness apps on the US App Store on 28 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "IBS tracker app Digesti logs symptoms next to meals on iPhone",
+ "dek": "Digesti is a new $1.99 iPhone app for people with IBS: you log symptoms such as their start, intensity, bloating and stress, plus bowel movements and meals, and it puts them next to Apple Health data like sleep and heart rate variability so you can look for patterns. It came out on December 26 and was #87 among paid Health & Fitness apps on the US App Store on December 28.",
+ "details": "An update on December 27 added custom time frames for insights, CSV import and export, and separate deleting of meals and episodes. The developer, Franklin Rigoutsos, says the app collects no data. The listing says it isn't a medical device, gives no medical advice, and that patterns it shows don't prove a cause.",
+ "where": "iPhone with iOS 18 or later, $1.99 once, US App Store",
+ "means": "If you keep a food and symptom diary for IBS, Digesti puts it in one place next to your sleep and stress data.",
+ "todo": "Log meals and symptoms for a few weeks before reading the patterns, export them as a CSV file if you want a copy, and talk to a doctor before changing your diet.",
  "apps": [
   "Digesti"
  ],
@@ -19,5 +22,6 @@
  ],
  "item": 374514,
  "idea": "newcomer",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "DIGESTI: IBS DIARY FOR IPHONE"
 }

@@ -4,20 +4,28 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "Security",
- "tag": "Quick",
- "quick": true,
- "head": "Google says an attacker copied Gemini 4 Hydrogen and Carbon code",
- "dek": "An attacker used a flaw involving an employee credential to copy the two models' code from a separate cloud testing environment on 24 and 25 December, Google says. It found no sign that customer, user or training data was accessed, and Gemini keeps working as normal.",
+ "tag": "Safety",
+ "head": "Gemini breach: Google says an attacker copied Gemini 4 model code",
+ "dek": "Google says an attacker copied code from versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models on 24 and 25 December, after getting into a separate cloud testing environment through a flaw involving an employee credential. It found no sign that customer, user or training data was accessed.",
+ "details": "Google's security teams blocked the attacker and the company is working with law enforcement to find them, its security leaders Heather Adkins and Chris Betz wrote on 29 December. Google found no sign that the models were tampered with or that an insider was involved, and no sign the attacker reached its other models, including unreleased ones. Gemini and Google's other products keep working as normal. Google hasn't said how the credential was misused or when it noticed the break-in.",
+ "where": "Google's own testing environment; the Gemini app keeps working as normal",
+ "means": "If you use Gemini, Google says it found no sign that user data was reached: what was copied is code of two models, and the app keeps working as before.",
+ "todo": "Google hasn't asked users to do anything. Be wary of emails or texts that use this news to ask you to sign in or 'secure' your Google account; open the app yourself instead.",
  "apps": [
   "Gemini"
  ],
- "item": 377572,
- "idea": "news",
- "traction": 0,
  "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  },
   {
    "name": "9to5Google",
    "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
   }
- ]
+ ],
+ "thumb_words": "GEMINI 4 CODE COPIED IN BREACH",
+ "item": 377572,
+ "idea": "news",
+ "traction": 0
 }

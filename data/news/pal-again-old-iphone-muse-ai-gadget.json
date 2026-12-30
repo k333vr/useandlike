@@ -2,11 +2,15 @@
  "slug": "pal-again-old-iphone-muse-ai-gadget",
  "date": "2026-12-27",
  "added": "2026-12-28",
- "checked": "2026-12-28",
+ "checked": "2026-12-30",
  "topic": "AI",
- "tag": "Quick",
- "head": "Pal Again turns an old iPhone into a gadget for Muse AI",
- "dek": "Pal Again, a 99-cent independent app, lets an old iPhone, iPad or iPod touch act as a screen, speaker and camera gadget for Muse AI; it needs a second phone with the Muse app in Developer Mode and your own SDK token. It was #60 among paid Productivity apps on the US App Store on 27 December.",
+ "tag": "New app",
+ "head": "Pal Again app turns an old iPhone into a Muse AI gadget for 99 cents",
+ "dek": "Pal Again is a 99-cent app that uses an old iPhone, iPad or iPod touch as a gadget for the Muse AI assistant: its screen, microphone, speaker and camera. It needs iOS 15 or later and was #60 among paid Productivity apps on the US App Store on December 27.",
+ "details": "It offers voice and video calls with Muse, a 'Hey Muse' wake word on the device, and links to Apple Health, Apple Home, Calendar and Reminders. You need a second phone with the Muse app in Developer Mode and your own SDK token, and the app has to stay open on screen. It's an independent app by Andrei Kondratev, with no subscription, ads or sign-up, and its code is open source.",
+ "where": "iPhone, iPad and iPod touch with iOS 15 or later, US App Store, $0.99 once",
+ "means": "If an old iPhone or iPad sits in a drawer and you use Muse, this gives it a job as a smart speaker and screen for your assistant.",
+ "todo": "Check the setup first: you need Developer Mode in the Muse app and an SDK token before the 99 cents is worth it.",
  "apps": [
   "Pal Again"
  ],
@@ -19,5 +23,5 @@
  "item": 367357,
  "idea": "newcomer",
  "traction": 0,
- "quick": true
+ "thumb_words": "OLD IPHONE BECOMES MUSE AI GADGET"
 }

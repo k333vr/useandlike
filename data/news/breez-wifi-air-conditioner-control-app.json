@@ -2,16 +2,27 @@
  "slug": "breez-wifi-air-conditioner-control-app",
  "date": "2026-12-28",
  "added": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "topic": "Home",
- "tag": "Quick",
- "head": "Breez app controls Wi-Fi air conditioners from over 90 brands",
- "dek": "Breez is a new app that puts Wi-Fi air conditioners, mini-splits and heat pumps from brands such as Daikin, LG, Samsung and Mitsubishi Electric into one app by room. It works over your home Wi-Fi without a hub or account, even when the internet is down, and can share control with family by QR code.",
- "quick": true,
+ "tag": "New app",
+ "head": "Breez AC app controls Wi-Fi air conditioners from over 90 brands",
+ "dek": "Breez is a new app that puts Wi-Fi air conditioners, mini-splits and heat pumps from brands such as Daikin, LG, Samsung and Mitsubishi Electric into one list, grouped by room. It talks to the units over your home Wi-Fi, so it keeps working when the internet is down, with no hub and no Breez account.",
+ "details": "Breez is free for one home and up to two air conditioners. Paid plans, by subscription or one-time purchase, add more homes and units, schedules, widgets, sharing with family and, for rentals, printed Guest Pass cards with stay dates and temperature limits. It's made by Embedded Tech Consulting, came to the App Store on December 14 and needs iOS 17; there's an Android version on Google Play too.",
+ "where": "iPhone, iPad and Mac (App Store), Android (Google Play); free for 1 home and 2 units",
+ "means": "If your home has air conditioners from different brands, each with its own app, Breez can put them in one place and still work when your internet is out.",
+ "todo": "Check that your brand is on Breez's list before you rely on it, and try the free plan with up to two units.",
  "apps": [
   "Breez"
  ],
  "sources": [
+  {
+   "name": "Breez",
+   "url": "https://breez.ac/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/id6823691411"
+  },
   {
    "name": "BetaList",
    "url": "https://betalist.com/startups/breez"
@@ -19,5 +30,6 @@
  ],
  "item": 372777,
  "idea": "newcomer",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "BREEZ: ONE APP FOR WI-FI ACS"
 }

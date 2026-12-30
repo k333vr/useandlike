@@ -2,12 +2,16 @@
  "slug": "whatsapp-recent-media-hub-android-beta",
  "date": "2026-12-28",
  "added": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "topic": "Messaging",
- "tag": "Quick",
- "head": "WhatsApp tests a hub for recent photos, videos and links on Android",
- "dek": "Some testers of WhatsApp beta 2.27.2.1 for Android see a new page with the photos, videos and links they've recently received in chats, groups and communities, each with its chat and time; it's in the Chats tab's menu and for some in Settings. WABetaInfo says more accounts get it over the coming weeks; there's no date for everyone.",
- "quick": true,
+ "tag": "In testing",
+ "rumor": true,
+ "head": "WhatsApp tests a recent media page for photos, videos and links",
+ "dek": "Some testers of WhatsApp beta 2.27.2.1 for Android can open a page that gathers the photos, videos and links they've recently received in chats, groups and communities, with each item's chat and time. WABetaInfo spotted it; WhatsApp hasn't said when everyone gets it.",
+ "details": "The page opens from the menu in the Chats tab, and some testers also see a section in Settings that counts new items. Each item has a menu to jump to its chat or report it, and you can react or reply from the page. Only media you received is shown: not what you sent, disappearing media or older files. WABetaInfo says more testers get it over the coming weeks; a similar page showed up earlier in the iPhone beta.",
+ "where": "Android beta testers only, rolling out over the coming weeks; no date for everyone",
+ "means": "If you lose track of a photo or link someone sent you, this page could save you scrolling through every chat once it reaches the regular app.",
+ "todo": "Nothing to do yet. Beta testers on Android can look in the Chats tab's menu.",
  "apps": [
   "WhatsApp"
  ],
@@ -22,5 +26,6 @@
   373343
  ],
  "idea": "news",
- "traction": 29
+ "traction": 29,
+ "thumb_words": "WHATSAPP TESTS RECENT MEDIA HUB"
 }

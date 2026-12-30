@@ -2,12 +2,15 @@
  "slug": "powertoys-0-103-command-palette-tray-jpg-paste",
  "date": "2026-12-28",
  "added": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "topic": "Windows",
- "tag": "Quick",
- "quick": true,
- "head": "PowerToys 0.103 adds a Command Palette tray menu and Paste as JPG",
- "dek": "Microsoft's free PowerToys for Windows now lets you pin commands to the system tray, shows live charts in a redesigned Performance Monitor and pastes clipboard images as JPEG files; it also loads only the tools you turned on.",
+ "tag": "Update",
+ "head": "Microsoft PowerToys 0.103: Command Palette tray menu and Paste as JPG",
+ "dek": "Microsoft's free PowerToys toolkit for Windows has a new version: clicking the Command Palette icon in the system tray now opens a small menu of shortcuts you pin yourself, and Advanced Paste can save a copied image as a JPG file. PowerToys also now loads only the tools you've switched on.",
+ "details": "Version 0.103 came out on December 22 with fixes for more than two dozen crashes and hangs. The Performance Monitor was redesigned with live charts for CPU, memory, GPU, disk, network and battery. Awake can keep the screen on while Windows is locked, and Workspaces has a new editor. Mouse Without Borders now needs the same PowerToys version on every connected PC; existing pairing keys still work.",
+ "where": "Windows 11 and Windows 10 (version 2004 or later), free; through the built-in updater, the release page or winget; the Microsoft Store may be later",
+ "means": "If you use PowerToys, the update should start lighter and adds handy shortcuts. If you share a mouse across PCs, update all of them together or they won't connect.",
+ "todo": "Update from PowerToys' settings. To pin a shortcut, use Pin to, then Tray menu, in Command Palette. Want the old click? Set Tray icon click action to Open command palette.",
  "apps": [
   "PowerToys"
  ],
@@ -15,9 +18,14 @@
   {
    "name": "AlternativeTo",
    "url": "https://alternativeto.net/news/2026/12/powertoys-adds-command-palette-tray-menu-live-performance-charts-and-paste-as-jpg-support/"
+  },
+  {
+   "name": "Windows Forum",
+   "url": "https://windowsforum.com/news/powertoys-0-103-improves-startup-and-file-explorer-requires-mouse-without-borders-updates-on-all-pcs.457992/"
   }
  ],
  "item": 368034,
  "idea": "news",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "POWERTOYS ADDS PASTE AS JPG"
 }

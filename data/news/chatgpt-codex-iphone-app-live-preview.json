@@ -2,12 +2,15 @@
  "slug": "chatgpt-codex-iphone-app-live-preview",
  "date": "2026-12-28",
  "added": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "topic": "AI",
- "tag": "Quick",
- "head": "ChatGPT's Codex can now preview iPhone apps you describe in the chat",
- "dek": "Codex Cloud in ChatGPT now shows a live preview of an iPhone or iPad app beside the chat, and you can ask for changes as you try it, for Plus, Pro and Business users with Codex Cloud access. The preview runs in the browser; installing the app on a phone still needs a Mac with Xcode.",
- "quick": true,
+ "tag": "New feature",
+ "head": "Codex iOS app builder: ChatGPT now previews iPhone apps you describe",
+ "dek": "Codex Cloud in ChatGPT now shows a live preview of an iPhone or iPad app next to the chat, so you can describe an app, try it and ask for changes as Codex makes them, from your iPhone, without a Mac. It's for ChatGPT Plus, Pro and Business users with Codex Cloud access.",
+ "details": "The preview runs in the browser and supports part of Apple's SwiftUI, OpenAI's support page says. Opening the private preview link doesn't install the app: building, signing and installing it on a phone still needs a Mac with the latest Xcode. In OpenAI's demo, Codex added a Flip button to a snowboarding game called Powderline. Projects can start from a GitHub repository or from scratch.",
+ "where": "ChatGPT app on iPhone; Plus, Pro and Business plans with Codex Cloud access",
+ "means": "If you've wanted to make a small app of your own, you can now see it work on your phone while you describe it, but getting it onto your iPhone for real still takes a Mac.",
+ "todo": "In the ChatGPT app on iPhone, open Codex, pick a cloud environment, describe the app you want and ask Codex to show you a preview.",
  "apps": [
   "ChatGPT",
   "Codex"
@@ -22,6 +25,7 @@
    "url": "https://www.digitaltrends.com/computing/openai-codex-build-iphone-apps-on-iphone/"
   }
  ],
+ "thumb_words": "CODEX PREVIEWS IPHONE APPS IN CHATGPT",
  "item": 372029,
  "items": [
   375222

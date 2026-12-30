@@ -2,16 +2,23 @@
  "slug": "dubmeet-video-calls-live-voice-translation",
  "date": "2026-12-28",
  "added": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "topic": "AI",
- "tag": "Quick",
- "head": "Dubmeet video calls translate your voice live into 41 languages",
- "dek": "Dubmeet is a new browser video call service where each person speaks their own language and hears the others translated, and guests join by link with nothing to install. Hosts pay with prepaid credits instead of a subscription, with one credit included at sign-up.",
- "quick": true,
+ "tag": "New app",
+ "head": "Live translation video call app Dubmeet dubs voices into 42 languages",
+ "dek": "Dubmeet is a new video call service that runs in the browser: each person speaks their own language and hears the others in an AI voice in theirs, with captions on screen. Guests join by link, type a name, pick a language and need no account or app.",
+ "details": "One credit covers an hour of a meeting in two languages, each extra language adds one credit an hour, and credits cost $4.25 to $5 each and never expire. New hosts get one free credit, and one-language meetings are free for up to 4 people and 10 hours a month. Dubmeet says the delay is a second or two, meetings can have up to 101 people, and audio and video aren't stored; transcripts and recordings are off unless the host turns them on. It was featured on BetaList on December 28.",
+ "where": "Any browser on a computer or phone, pay as you go, no subscription",
+ "means": "If you talk with family, clients or teammates who speak another language, you can try a translated call without installing anything, and the first hour is free.",
+ "todo": "Try it with the free credit first, and note that a meeting ends for everyone when the host's credits run out.",
  "apps": [
   "Dubmeet"
  ],
  "sources": [
+  {
+   "name": "Dubmeet",
+   "url": "https://dubmeet.com/"
+  },
   {
    "name": "BetaList",
    "url": "https://betalist.com/startups/dubmeet"
@@ -19,5 +26,6 @@
  ],
  "item": 368759,
  "idea": "newcomer",
- "traction": 15
+ "traction": 15,
+ "thumb_words": "DUBMEET TRANSLATES CALLS LIVE"
 }
