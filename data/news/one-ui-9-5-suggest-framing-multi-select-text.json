@@ -4,13 +4,18 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "Samsung",
- "tag": "Quick",
- "quick": true,
+ "tag": "In testing",
  "rumor": true,
- "head": "One UI 9.5 may add Suggest framing and copying several texts from a photo",
- "dek": "Samsung's Tips app (version 9.5.00.35) describes a camera hint that previews a better composition and a way to copy several pieces of text from one photo at once, SamMobile found, GSMArena reports. The features don't work yet, and Samsung hasn't confirmed them.",
+ "head": "One UI 9.5 camera may add Suggest framing and multi-text copy",
+ "thumb_words": "GALAXY CAMERA MAY FRAME YOUR SHOT",
+ "dek": "Samsung's Tips app, version 9.5.00.35, describes two features for One UI 9.5 that aren't switched on yet: a camera hint that suggests a better framing, and copying several pieces of text from one photo at once, SamMobile found, GSMArena reports. Samsung hasn't announced either one.",
+ "details": "Suggest framing builds on Shot suggestions, which Galaxy phones have had since the S10: when the camera finds a better composition, a small preview appears, and a tap uses it. The text feature extends copying text from a photo, which today lets you select only one block, so you could take text from two pages in one picture. Neither works in the current beta. One UI 9.5 is in its third beta on the Galaxy S26 series, and GSMArena expects the release with the Galaxy S27 early next year.",
+ "where": "Described in the Tips app; not working in the One UI 9.5 beta yet",
+ "means": "If you often copy text from photos of documents or want help lining up shots, these could save you a few steps once One UI 9.5 arrives, if Samsung keeps them.",
+ "todo": "Nothing to do yet. Until then, copying text from a photo still works one block at a time.",
  "apps": [
-  "Samsung Camera"
+  "Samsung Camera",
+  "Samsung Gallery"
  ],
  "item": 378236,
  "idea": "news",

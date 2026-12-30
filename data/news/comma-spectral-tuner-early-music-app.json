@@ -2,11 +2,16 @@
  "slug": "comma-spectral-tuner-early-music-app",
  "date": "2026-12-27",
  "added": "2026-12-28",
- "checked": "2026-12-28",
+ "checked": "2026-12-30",
  "topic": "Music",
- "tag": "Quick",
- "head": "Comma tuner app supports historical temperaments for early music",
- "dek": "Comma: Spectral Tuner, a new $3.99 iPhone and iPad tuner for early music, shows every note on a one-octave spectrogram and supports meantone, Werckmeister III and other historical temperaments; it was #54 among paid Music apps on the US App Store on 27 December, the day it came out.",
+ "tag": "New app",
+ "head": "Comma tuner app for early music and meantone temperaments",
+ "dek": "Comma: Spectral Tuner is a new $3.99 iPhone and iPad tuner built for early music, showing what you play on a spectrogram folded into one octave so each note gets its own line. It came out on December 27 and was #54 among paid Music apps on the US App Store that day.",
+ "details": "It includes quarter-comma and other meantone tunings, Pythagorean, Werckmeister III, Kirnberger III, Vallotti, just intonation and 19- and 31-tone equal, with up to 19 notes per octave so D sharp and E flat stay apart. You can set any concert pitch, such as 415 Hz, save profiles and build your own temperaments in cents or ratios, with Scala and Ableton Live file import. Several notes can be read at once, such as chords, open strings and drones, and a tap on a note name plays a reference tone. Sound is analysed on the device; the listing says it collects no data and has no ads or subscription.",
+ "where": "iPhone and iPad (iOS 17 or later), $3.99, English and French; by Francois Dambois",
+ "means": "If you play a lute, harpsichord, viol or another instrument tuned to a historical temperament, a standard tuner can't show you those pitches; this one is made for them.",
+ "todo": "Pick your temperament and concert pitch first and save them as a profile, so each practice starts in the right tuning.",
+ "thumb_words": "A TUNER FOR EARLY MUSIC",
  "apps": [
   "Comma: Spectral Tuner"
  ],
@@ -18,6 +23,5 @@
  ],
  "item": 367377,
  "idea": "newcomer",
- "traction": 0,
- "quick": true
+ "traction": 0
 }

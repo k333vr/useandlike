@@ -2,23 +2,32 @@
  "slug": "galaxy-book-7-ultra-certification-leak",
  "date": "2026-12-28",
  "added": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "topic": "Samsung",
- "tag": "Quick",
- "quick": true,
+ "tag": "Leak",
  "rumor": true,
- "head": "Galaxy Book 7 may come in an Ultra model, a certification suggests",
- "dek": "A laptop in China's MIIT certification database points to a Galaxy Book 7 lineup of base, Pro and Ultra models, SammyGuru reports via Android Headlines; the Ultra could have a 16-inch screen. Samsung hasn't announced the Galaxy Book 7.",
+ "head": "Galaxy Book 7 Ultra leak: 16-inch model spotted in a certification",
+ "thumb_words": "GALAXY BOOK 7 ULTRA COMING?",
+ "dek": "A Samsung laptop with the model number NP960UKB has shown up in China's MIIT certification database, and SammyGuru believes it's the Galaxy Book 7 Ultra, Android Headlines reports. The listing doesn't name the laptop, and Samsung hasn't announced a Galaxy Book 7.",
+ "details": "The number follows the Galaxy Book 6 Ultra's NP960UJG and NP960UJH, which is why SammyGuru reads it as a 16-inch Ultra. The listing shows a BE211D2W wireless module, the same as in the Galaxy Book 7 Pro models, with Wi-Fi on 2.4, 5.1 and 5.8GHz and Bluetooth. Two Pro models, NP940XKA (14-inch) and NP960XKA (16-inch), were certified in China earlier. There's no word on the chip, memory, price or picture; the Galaxy Book 6 series was shown at CES 2026, and CES 2027 starts next week.",
+ "where": "Not announced; certified in China, no date or price",
+ "means": "If you're thinking about a new Samsung Windows laptop, a Galaxy Book 7 lineup with Pro and Ultra models looks to be on its way, but nothing about it is official.",
+ "todo": "Nothing to do yet. If you're about to buy a Galaxy Book 6, it may be worth waiting to see whether Samsung shows the new models at CES.",
  "apps": [
-  "Samsung"
+  "Samsung",
+  "Galaxy Book"
  ],
+ "item": 372156,
+ "idea": "news",
+ "traction": 0,
  "sources": [
+  {
+   "name": "SammyGuru",
+   "url": "https://sammyguru.com/samsung-galaxy-book-7-ultra-china-miit/"
+  },
   {
    "name": "Android Headlines",
    "url": "https://www.androidheadlines.com/2026/12/samsung-will-reportedly-launch-an-ultra-model-for-the-galaxy-book-7.html"
   }
- ],
- "item": 372156,
- "idea": "news",
- "traction": 0
+ ]
 }

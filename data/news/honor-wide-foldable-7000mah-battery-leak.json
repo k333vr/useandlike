@@ -2,23 +2,31 @@
  "slug": "honor-wide-foldable-7000mah-battery-leak",
  "date": "2026-12-28",
  "added": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "topic": "Android",
- "tag": "Quick",
- "head": "Leak: Honor's wide foldable may have a 7,000mAh battery",
- "dek": "Leaker Digital Chat Station, citing a regulatory filing, says Honor's upcoming wide foldable has a 7,000mAh battery in two cells, against 4,883mAh in the iPhone Duo, 9to5Google reports. Honor hasn't confirmed it; earlier leaks point to a launch in February or March.",
- "quick": true,
+ "tag": "Leak",
+ "rumor": true,
+ "head": "Honor wide foldable battery leak: about 7,000mAh, more than iPhone Duo",
+ "thumb_words": "HONOR FOLDABLE: 7,000MAH BATTERY?",
+ "dek": "Leaker Digital Chat Station has posted a battery certificate for Honor's upcoming wide foldable showing two cells of 4,790mAh and 2,150mAh, close to 7,000mAh in all, 9to5Google and Gizchina report. Honor hasn't named the phone or given its specs.",
+ "details": "The certificate, dated 18 December, lists rated capacities that add up to 6,940mAh; Digital Chat Station expects the advertised figure to be over 7,000mAh. That's about 42% more than the iPhone Duo's 4,883mAh, and the Galaxy Z Fold 8 has 4,800mAh. Earlier leaks point to a 200MP main camera, a periscope zoom camera and a launch in February or March; Honor's CEO promised March back in November. Global versions of Honor's foldables have had smaller batteries than the Chinese ones before, so the number may differ outside China.",
+ "where": "Not announced; expected first in China in February or March 2027",
+ "means": "If you're waiting for a wide foldable like the iPhone Duo but battery life matters most, Honor's may hold a lot more charge, though the final figures aren't official.",
+ "todo": "Nothing to do yet. Check the battery size for your country once Honor announces the phone.",
  "apps": [
   "Honor"
- ],
- "sources": [
-  {
-   "name": "9to5Google",
-   "url": "https://9to5google.com/2026/12/28/honors-upcoming-wide-foldable-reportedly-has-a-50-larger-battery-than-the-iphone-duo/"
-  }
  ],
  "item": 371020,
  "idea": "news",
  "traction": 0,
- "rumor": true
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/28/honors-upcoming-wide-foldable-reportedly-has-a-50-larger-battery-than-the-iphone-duo/"
+  },
+  {
+   "name": "Gizchina",
+   "url": "https://www.gizchina.com/honor/honors-wide-foldable-is-certified-with-42-more-battery-than-the-iphone-duo-and-shipping-rules-cant-be-blamed-if-the-global-model-gets-less"
+  }
+ ]
 }
