@@ -1,0 +1,23 @@
+{
+ "slug": "kilogrid-offline-mgrs-grid-map-app",
+ "date": "2026-11-19",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Travel",
+ "tag": "Quick",
+ "head": "Kilogrid offline MGRS grid map app for iPhone and Apple Watch",
+ "dek": "Kilogrid is a $12.90 land-navigation app that shows your position in MGRS, UTM and other grids with no signal, imports your own maps and guides routes on iPhone and Apple Watch. It has no subscription and was #62 among paid Navigation apps on the US App Store on 29 December.",
+ "quick": true,
+ "apps": [
+  "Kilogrid"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/kilogrid-military-gps-mgrs/id6836591063"
+  }
+ ],
+ "item": 381167,
+ "idea": "newcomer",
+ "traction": 0
+}

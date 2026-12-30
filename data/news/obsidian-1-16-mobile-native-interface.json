@@ -1,0 +1,31 @@
+{
+ "slug": "obsidian-1-16-mobile-native-interface",
+ "date": "2026-12-22",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Productivity",
+ "tag": "Update",
+ "head": "Obsidian 1.16 mobile update: native look, scanning and voice capture",
+ "thumb_words": "OBSIDIAN 1.16 REBUILDS ITS PHONE APP",
+ "dek": "Obsidian 1.16 is out for everyone on iPhone and Android, and its phone apps now use the system's own buttons, menus, alerts and sheets, which the team says start faster. It also adds a formatting keyboard, page scanning to PDF and sketching inside notes.",
+ "details": "The native interface is on by default on iOS and Android 12 and later and can be turned off in Settings, Interface. The formatting keyboard has a Markdown gamepad for moving the cursor and editing tables. Android gets a Quick Capture home screen widget and live voice transcription on Android 13 and later; iOS gets new voice capture widgets, and transcription covers 22 more languages. The update also supports the iPhone Duo folded and unfolded.",
+ "where": "iPhone, iPad and Android phones, public release since 22 December 2026",
+ "means": "If you keep notes in Obsidian on your phone, the app looks and feels like your other apps now, and you can scan paper or dictate straight into a note.",
+ "todo": "Update Obsidian from the App Store or Google Play. If you prefer the old look, switch the native interface off in Settings, Interface.",
+ "apps": [
+  "Obsidian"
+ ],
+ "sources": [
+  {
+   "name": "Obsidian",
+   "url": "https://obsidian.md/changelog/2026-12-22-mobile-v1.16.2/"
+  },
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/obsidian-1-16-brings-native-mobile-interface-date-pickers-formatting-keyboard-and-more/"
+  }
+ ],
+ "item": 378235,
+ "idea": "newcomer",
+ "traction": 5
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "chrome-iphone-live-activity-finish-setup",
+ "date": "2026-12-29",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Google",
+ "tag": "Quick",
+ "head": "Chrome for iPhone may remind you on the Lock Screen to finish setup",
+ "dek": "Code merged into Chromium on 28 December prepares a Live Activity that would show on the Lock Screen and in the Dynamic Island if you leave Chrome's first setup halfway, PiunikaWeb found. It's behind switched-off test flags, and Google hasn't announced it.",
+ "quick": true,
+ "apps": [
+  "Chrome"
+ ],
+ "sources": [
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/29/chrome-iphone-live-activity-finish-setup/"
+  }
+ ],
+ "item": 375783,
+ "idea": "news",
+ "traction": 0,
+ "rumor": true
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "outlook-mobile-calendar-long-press-quick-actions",
+ "date": "2026-12-09",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Email",
+ "tag": "Quick",
+ "head": "Outlook mobile gets long-press actions for calendar events in January",
+ "dek": "From early January, a long press on an event in Outlook's calendar on phones opens a menu to edit, duplicate, RSVP to or manage it without opening the event. Microsoft expects the rollout to finish by late January, with nothing for admins to switch on.",
+ "quick": true,
+ "apps": [
+  "Outlook"
+ ],
+ "sources": [
+  {
+   "name": "Microsoft 365 Message Center (MC1585917)",
+   "url": "https://mc.merill.net/message/MC1585917"
+  }
+ ],
+ "item": 380452,
+ "idea": "news",
+ "traction": 0
+}

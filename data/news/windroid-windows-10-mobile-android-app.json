@@ -1,0 +1,23 @@
+{
+ "slug": "windroid-windows-10-mobile-android-app",
+ "date": "2026-12-29",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "WinDroid runs Windows 10 Mobile inside an Android app",
+ "dek": "A new project called WinDroid brings back the Windows 10 Mobile look, with Live Tiles, Cortana and Office apps, inside an ordinary app on ARM64 Android phones. It needs no root access and no virtual machine.",
+ "quick": true,
+ "apps": [
+  "WinDroid"
+ ],
+ "sources": [
+  {
+   "name": "Windows Central",
+   "url": "https://www.windowscentral.com/hardware/windows-phone/windows-phone-is-back-from-the-dead-and-you-can-now-run-it-directly-on-your-android-phone"
+  }
+ ],
+ "item": 377715,
+ "idea": "news",
+ "traction": 0
+}

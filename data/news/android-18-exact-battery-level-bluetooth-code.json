@@ -1,0 +1,24 @@
+{
+ "slug": "android-18-exact-battery-level-bluetooth-code",
+ "date": "2026-12-29",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "Android 18 may share your phone's exact battery level with watches and cars",
+ "dek": "Code in Android 18 Beta 2, found by Android Authority, points to phones sending their exact battery percentage, charging type and low-battery warnings to paired Bluetooth devices; today they report only five levels. Google hasn't confirmed it, and the feature couldn't be switched on yet.",
+ "quick": true,
+ "apps": [
+  "Android"
+ ],
+ "sources": [
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/android-18-could-make-it-easier-to-check-your-phone-battery-level-from-a-car-or-watch.html"
+  }
+ ],
+ "item": 376875,
+ "idea": "news",
+ "traction": 0,
+ "rumor": true
+}

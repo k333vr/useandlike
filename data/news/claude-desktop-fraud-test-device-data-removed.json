@@ -1,0 +1,31 @@
+{
+ "slug": "claude-desktop-fraud-test-device-data-removed",
+ "date": "2026-12-28", "rank": 1,
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Privacy",
+ "tag": "Privacy",
+ "head": "Claude Desktop privacy: Anthropic removes hidden device check test",
+ "thumb_words": "CLAUDE PULLS HIDDEN DEVICE CHECK",
+ "dek": "Anthropic has switched off a fraud prevention test that collected device details from Claude Desktop on fewer than 10% of Free, Pro, Max and Ultra accounts between 15 and 27 December, and an app update removes its code. It says the check didn't read chats, documents or anything you typed, and it is deleting the data.",
+ "details": "Depending on the computer, the test gathered hashed device and hardware IDs, the processor, memory, graphics card and disk model, the system version, disk encryption and antivirus status, the connection type, whether a VPN or proxy was on, time zone, language and country, and whether the computer was managed or accessed remotely. Anthropic says it wanted to find bulk-made fake accounts resold to banned users or people in unsupported regions, and that the code was broader than the test needed. Team, Enterprise and API accounts and Claude Code in the terminal were never included. The iPhone and Android apps had related code, which is now off and goes away in coming app updates.",
+ "where": "Claude Desktop on personal plans, 15-27 December 2026; fixed in the latest Desktop version",
+ "means": "If you use Claude Desktop on a personal plan, your computer may have been part of the test; there's no way to check, and Anthropic says no action is needed.",
+ "todo": "Let Claude Desktop update itself, or download the latest version; on the default channel that's 20.3155.2 or later. Linux users who installed with apt run an apt update and upgrade. On phones, install the next Claude update from the App Store or Google Play.",
+ "apps": [
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "Claude Help Center",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+  },
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  }
+ ],
+ "item": 374995,
+ "idea": "news",
+ "traction": 47
+}

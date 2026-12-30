@@ -1,0 +1,44 @@
+{
+ "slug": "uk-subscription-rules-january-2027-reminders-cancel",
+ "date": "2026-12-29",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Money",
+ "tag": "Heads-up",
+ "head": "New UK subscription rules from 1 January: reminders and easier cancelling",
+ "thumb_words": "UK SUBSCRIPTION RULES CHANGE JAN 1",
+ "dek": "UK subscriptions started on or after 1 January 2027, streaming services included, come with renewal reminders, an online way to cancel and new 14-day cooling-off periods under the Digital Markets, Competition and Consumers Act 2024. Plans you already have aren't covered just because they renew.",
+ "details": "Monthly plans get a reminder about every six months, yearly plans two reminders before they renew, and free or cut-price trials a reminder before the full price starts, by email or text. If you signed up online, you must be able to cancel online, with a confirmation within 24 hours. A 14-day cooling-off right applies when you first sign up, again when a free or discounted trial ends, and when a plan renews for a year or more. The Competition and Markets Authority enforces the rules; in April the government estimated they would save people about 400 million pounds a year.",
+ "where": "UK, subscriptions started on or after Friday 1 January 2027",
+ "means": "If you start a trial or subscription in the UK from Friday, you should get a reminder before it turns into a paid plan and a clear online way to leave. Older subscriptions stay under the old rules.",
+ "todo": "Note a trial's end date when you sign up anyway, and look through your bank statement for subscriptions you no longer use and cancel those in the app or your account settings.",
+ "apps": [
+  "Netflix",
+  "Prime Video"
+ ],
+ "item": 376351,
+ "idea": "news",
+ "traction": 50,
+ "sources": [
+  {
+   "name": "GOV.UK",
+   "url": "https://www.gov.uk/government/news/consumers-to-save-around-400-million-every-year-from-government-crackdown-on-costly-subscription-traps"
+  },
+  {
+   "name": "LexisNexis",
+   "url": "https://www.lexisnexis.co.uk/legal/news/bist-publishes-final-subscription-contracts-guidance"
+  },
+  {
+   "name": "Harper James",
+   "url": "https://harperjames.co.uk/news/new-rules-on-subscriptions-from-january-2027/"
+  },
+  {
+   "name": "Gowling WLG",
+   "url": "https://gowlingwlg.com/insights-resources/articles/2026/the-countdown-is-on-new-dmcca-subscription-rules-landing-in-january-2027"
+  },
+  {
+   "name": "T3",
+   "url": "https://www.t3.com/entertainment/streaming/netflix-prime-video-and-more-facing-a-major-change-in-the-uk-from-2027"
+  }
+ ]
+}

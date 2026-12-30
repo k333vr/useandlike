@@ -1,0 +1,27 @@
+{
+ "slug": "shadow-vision-lidar-night-vision-app",
+ "date": "2026-12-29",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "Shadow Vision: LiDAR night vision app for iPhone Pro sees in the dark",
+ "thumb_words": "SHADOW VISION SEES A DARK ROOM",
+ "dek": "Shadow Vision is a new 99-cent app that uses the LiDAR Scanner on an iPhone Pro or iPad Pro to sense a room and draw it live on the screen, even when the camera sees only black. It came out on 28 December and was #30 among paid Photo & Video apps on the US App Store on 29 December.",
+ "details": "It has seven looks, including night-vision green, a thermal-style palette that colours by distance, sonar rings and a 3D wireframe. It shows the distance to what's in the middle of the view and can tap you with haptics near an obstacle; it works with VoiceOver and can speak distances. The room is never recorded or saved. Without LiDAR you only get a camera demo in a lit room, and the maker says it can miss glass, mirrors and stairs and isn't a safety device. It's made by Jason Hawkins.",
+ "where": "iPhone Pro and iPad Pro with LiDAR, App Store, $0.99",
+ "means": "If you have an iPhone Pro, you can find your way around a dark room on screen without turning on a light.",
+ "todo": "Check that your iPhone or iPad has a LiDAR Scanner before you buy; on other models only the demo works.",
+ "apps": [
+  "Shadow Vision - LiDAR Camera"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/shadow-vision-lidar-camera/id6850313457"
+  }
+ ],
+ "item": 381135,
+ "idea": "newcomer",
+ "traction": 0
+}

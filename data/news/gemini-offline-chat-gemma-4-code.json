@@ -1,0 +1,24 @@
+{
+ "slug": "gemini-offline-chat-gemma-4-code",
+ "date": "2026-12-29",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Gemini may let you keep chatting offline with a downloaded model",
+ "dek": "Android Authority found a hidden \"Chat offline\" option in the Google app's code that downloads Gemma 4 to the phone, so a chat could carry on without internet, Android Headlines reports. Google hasn't confirmed it or given a date.",
+ "quick": true,
+ "rumor": true,
+ "apps": [
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/google-is-reportedly-working-on-an-offline-chat-mode-for-gemini.html"
+  }
+ ],
+ "item": 377168,
+ "idea": "news",
+ "traction": 31
+}

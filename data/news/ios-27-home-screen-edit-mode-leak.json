@@ -1,0 +1,24 @@
+{
+ "slug": "ios-27-home-screen-edit-mode-leak",
+ "date": "2026-12-29",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "Leak: iOS 27 code shows Home Screen edit changes Apple tested",
+ "dek": "Leaker pdfu found a floating edit toolbar, an undo option, a way to move several apps at once and a switch that stops other icons from shifting in iOS 27 code, 9to5Mac reports. They were tested in early betas but never released, and Apple hasn't said they're coming.",
+ "quick": true,
+ "rumor": true,
+ "apps": [
+  "iOS 27"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/"
+  }
+ ],
+ "item": 378387,
+ "idea": "news",
+ "traction": 21
+}

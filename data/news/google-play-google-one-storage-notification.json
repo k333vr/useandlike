@@ -1,0 +1,24 @@
+{
+ "slug": "google-play-google-one-storage-notification",
+ "date": "2026-12-29",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Google",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Google Play lets you buy Google One storage from the storage-full alert",
+ "dek": "Google Play services 26.52 lets Android users upgrade Google One storage straight from the storage notification, and Play Store 54.7 shows subscription offers on app pages, even for apps you haven't installed, Android Central reports from Google's December release notes. They can take time to reach every phone.",
+ "apps": [
+  "Google Play",
+  "Google One"
+ ],
+ "item": 375129,
+ "idea": "news",
+ "traction": 26,
+ "sources": [
+  {
+   "name": "Android Central",
+   "url": "https://www.androidcentral.com/apps-software/google-pay/googles-latest-play-update-makes-storage-upgrades-and-app-deals-easier-to-find"
+  }
+ ]
+}

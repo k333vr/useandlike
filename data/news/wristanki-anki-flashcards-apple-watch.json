@@ -1,0 +1,27 @@
+{
+ "slug": "wristanki-anki-flashcards-apple-watch",
+ "date": "2026-12-29",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Education",
+ "tag": "New app",
+ "head": "Anki on Apple Watch: WristAnki runs your flashcards without an iPhone",
+ "dek": "WristAnki is a new $5.99 app that brings your existing Anki flashcard decks to the Apple Watch, where they work on their own without the iPhone. It came out on 18 December and was #74 among paid Education apps on the US App Store on 29 December.",
+ "details": "Decks sync automatically from Anki on your computer. It handles Basic, reversed, Cloze and Image Occlusion cards, shows images, plays card audio and has the four answer buttons Again, Hard, Good and Easy, with tap areas you can change. Text size can be adjusted. It's made by Sanctum Graal Pty Ltd.",
+ "where": "Apple Watch, App Store, $5.99; uses your Anki decks",
+ "means": "If you study with Anki, you can do your reviews from your wrist in a queue or on a walk, without taking out your phone.",
+ "todo": "Make sure your decks are synced from Anki on your computer before your first review on the watch.",
+ "apps": [
+  "WristAnki"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/wristanki/id6836571844"
+  }
+ ],
+ "thumb_words": "ANKI FLASHCARDS ON YOUR APPLE WATCH",
+ "item": 381162,
+ "idea": "newcomer",
+ "traction": 0
+}

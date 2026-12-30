@@ -1,0 +1,25 @@
+{
+ "slug": "ios-27-4-app-store-downloads-live-activity",
+ "date": "2026-12-27",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "iOS 27.4 beta hides a Live Activity for App Store downloads",
+ "dek": "A disabled flag in the iOS 27.4 beta, spotted by pdfu on X, would show App Store download progress in the Dynamic Island and on the Lock Screen, with pause, resume and Open buttons. Apple hasn't announced it.",
+ "quick": true,
+ "apps": [
+  "App Store",
+  "iOS"
+ ],
+ "sources": [
+  {
+   "name": "iClarified",
+   "url": "https://www.iclarified.com/104763/ios-274-could-show-app-store-download-progress-in-the-dynamic-island"
+  }
+ ],
+ "item": 373704,
+ "idea": "news",
+ "traction": 0,
+ "rumor": true
+}

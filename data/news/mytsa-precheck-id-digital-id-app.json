@@ -1,0 +1,32 @@
+{
+ "slug": "mytsa-precheck-id-digital-id-app",
+ "date": "2026-12-29",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "TSA PreCheck digital ID app: MyTSA PreCheck ID launches",
+ "thumb_words": "TSA LAUNCHES PRECHECK ID APP",
+ "dek": "TSA has launched MyTSA PreCheck ID, a digital ID that PreCheck members aged 18 and over can create and keep on their phone, from the App Store and Google Play. At the checkpoint it counts as an accepted ID and as proof of PreCheck membership, checked in real time.",
+ "details": "The digital ID holds your Known Traveler Number, its expiration date and other account details. TSA also says eligible PreCheck members can use Touchless ID lanes at 65 airports, with no extra sign-up, and seven airports will pair them with new lanes that have ID gates and newer carry-on and walk-through screening. Using it is voluntary: tell the officer if you'd rather show your ID the usual way. TSA didn't name the seven airports or mention a cost for the app.",
+ "where": "US, TSA PreCheck members 18 and older; App Store and Google Play",
+ "means": "If you have PreCheck, you can carry your ID and membership on your phone at the airport checkpoint.",
+ "todo": "Download MyTSA PreCheck ID from the App Store or Google Play and create the digital ID before your next flight. If you don't want to use it, tell the officer at the checkpoint.",
+ "apps": [
+  "MyTSA PreCheck ID"
+ ],
+ "sources": [
+  {
+   "name": "TSA",
+   "url": "https://www.tsa.gov/news/press/releases/2026/12/29/mytsa-precheck-id-puts-faster-security-travelers-hands"
+  },
+  {
+   "name": "Newsroom America",
+   "url": "https://newsroomamerica.com/a/OqEtCqSayorFHwLvtQcGqHE4BYc/tsa-launches-mytsa-precheck-id-app-and-expands-touchless-id-to-65-airports.html"
+  }
+ ],
+ "item": 378074,
+ "idea": "newcomer",
+ "traction": 16,
+ "category": "Travel"
+}

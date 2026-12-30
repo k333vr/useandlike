@@ -1,0 +1,27 @@
+{
+ "slug": "mekos-meeting-minutes-app-iphone",
+ "date": "2026-12-29",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Business",
+ "tag": "New app",
+ "head": "Meeting minutes app Mekos turns meeting notes into a shareable PDF",
+ "thumb_words": "MEKOS WRITES UP MEETING MINUTES",
+ "dek": "Mekos Mobile Meeting Minutes is a new $9.99 iPhone and iPad app for taking notes under each agenda item during a meeting and sending the finished minutes as a PDF. It came out on 28 December and was #46 among paid Business apps on the US App Store on 29 December.",
+ "details": "You start a new meeting or import an agenda, and its title, date, place, attendees and topics come along. You can add your club's or company's letterhead, choose large print, hide notes or email addresses, then print or share the minutes through the iOS share sheet. It's a one-time purchase with no subscription, made by Mekos Mobile Apps LLC for secretaries, clubs, boards, church and community groups.",
+ "where": "iPhone and iPad, App Store, $9.99 one-time",
+ "means": "If you're the one who keeps the minutes for a club or committee, the app handles the layout and sending so you only take the notes.",
+ "todo": "Open the sample meeting first to see how agenda items, notes and the PDF fit together.",
+ "apps": [
+  "Mekos Mobile Meeting Minutes"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/mekos-mobile-meeting-minutes/id6850909525"
+  }
+ ],
+ "item": 381169,
+ "idea": "newcomer",
+ "traction": 25
+}

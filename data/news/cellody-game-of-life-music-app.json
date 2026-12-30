@@ -1,0 +1,23 @@
+{
+ "slug": "cellody-game-of-life-music-app",
+ "date": "2026-12-28",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Music",
+ "tag": "Quick",
+ "head": "Cellody turns drawn cells into music on iPhone and iPad",
+ "dek": "Cellody is a 99-cent music sandbox based on Conway's Game of Life: you draw cells, they grow and die by set rules, and their moves play melodies and rhythms. It has no subscription or ads and was #57 among paid Entertainment apps on the US App Store on 29 December.",
+ "quick": true,
+ "apps": [
+  "Cellody"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/cellody/id6851405114"
+  }
+ ],
+ "item": 381158,
+ "idea": "newcomer",
+ "traction": 0
+}

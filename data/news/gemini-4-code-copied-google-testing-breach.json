@@ -1,0 +1,23 @@
+{
+ "slug": "gemini-4-code-copied-google-testing-breach",
+ "date": "2026-12-29",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Security",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Google says an attacker copied Gemini 4 Hydrogen and Carbon code",
+ "dek": "An attacker used a flaw involving an employee credential to copy the two models' code from a separate cloud testing environment on 24 and 25 December, Google says. It found no sign that customer, user or training data was accessed, and Gemini keeps working as normal.",
+ "apps": [
+  "Gemini"
+ ],
+ "item": 377572,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+  }
+ ]
+}

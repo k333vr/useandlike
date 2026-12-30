@@ -1,0 +1,23 @@
+{
+ "slug": "mistral-vibe-sandbox-breach-customer-code",
+ "date": "2026-12-29",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "topic": "Security",
+ "tag": "Quick",
+ "head": "Mistral confirms break-in at Vibe sandboxes made on 3-4 November",
+ "dek": "Mistral AI says an intruder reached some of the cloud sandboxes behind Vibe, its assistant for coding and office work, which may have exposed code from linked GitHub repositories, uploaded files and session history. Only sandboxes created on 3 or 4 November are affected; Mistral advises affected customers to replace any keys or passwords kept in them.",
+ "quick": true,
+ "apps": [
+  "Mistral Vibe"
+ ],
+ "sources": [
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/mistral-ai-confirms-intrusion-into-vibe-sandboxes-exposed-customer-code-and-session-data/"
+  }
+ ],
+ "item": 378930,
+ "idea": "news",
+ "traction": 0
+}
