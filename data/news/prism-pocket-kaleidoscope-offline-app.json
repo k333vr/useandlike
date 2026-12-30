@@ -2,12 +2,15 @@
  "slug": "prism-pocket-kaleidoscope-offline-app",
  "date": "2026-12-28",
  "added": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "topic": "Apps",
- "tag": "Quick",
- "head": "PRISM turns your phone into an offline kaleidoscope with music",
- "dek": "PRISM shows moving kaleidoscope patterns with three original soundtracks, with speed and pattern size you can change, and works fully offline, for example on a flight. The $1.99 app came out on 26 December, has no ads or subscription, and was #57 among paid Entertainment apps on the US App Store on 28 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "Kaleidoscope app PRISM works offline with music for flights",
+ "dek": "PRISM Pocket Kaleidoscope is a $1.99 app that fills your screen with moving kaleidoscope patterns set to three original soundtracks. It works with no internet connection, and its maker pitches it for flights, layovers and winding down.",
+ "details": "You can change how fast the patterns move and how big they are. There are no ads, no subscription and no account. Edward Timothy Ziehm released it on 26 December; it needs iOS 17 or later and was #57 among paid Entertainment apps on the US App Store on 28 December.",
+ "where": "iPhone with iOS 17 or later, $1.99 once, US App Store",
+ "means": "If you get bored or nervous on long flights, this is something to watch and listen to that doesn't need Wi-Fi.",
+ "todo": "Download it before you fly, then switch to airplane mode and put on headphones.",
  "apps": [
   "PRISM Pocket Kaleidoscope"
  ],
@@ -19,5 +22,6 @@
  ],
  "item": 374520,
  "idea": "newcomer",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "PRISM: OFFLINE KALEIDOSCOPE APP"
 }

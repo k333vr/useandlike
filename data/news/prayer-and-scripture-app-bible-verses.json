@@ -2,12 +2,15 @@
  "slug": "prayer-and-scripture-app-bible-verses",
  "date": "2026-12-28",
  "added": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "topic": "Lifestyle",
- "tag": "Quick",
- "head": "Prayer & Scripture app shows Bible verses for what you pray about",
- "dek": "You pray out loud or type, and when you tap Amen the app shows King James Version verses for the topics you mentioned, such as worry, grief or family. The 99-cent iPhone app came out on 26 December, says your prayer is never saved or sent, and was #62 among paid Lifestyle apps on the US App Store on 28 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "Prayer app with Bible verses: Prayer & Scripture listens while you pray",
+ "dek": "Prayer & Scripture is a 99-cent iPhone app: you pray out loud or type, and when you tap Amen it shows King James Version verses for the topics you prayed about, such as worry, grief, family or forgiveness. It came out on 26 December and was #62 among paid Lifestyle apps on the US App Store on 28 December.",
+ "details": "Your words appear on screen as you speak, and the app keeps listening through pauses until you say Amen. You can send the verses to someone with one tap. The listing says there's no account, no ads or tracking, and your prayer is never saved or sent to the maker, A3 Ventures. The verses are built in, so it works offline, though spoken prayers may need a connection on some phones for their speech recognition.",
+ "where": "iPhone with iOS 15 or later, $0.99 once, US App Store",
+ "means": "If you look up verses after you pray, this app does the lookup from what you said, without keeping a copy of your prayer.",
+ "todo": "If speaking doesn't work without a signal, type your prayer instead; the listing says typing always works.",
  "apps": [
   "Prayer & Scripture"
  ],
@@ -19,5 +22,6 @@
  ],
  "item": 374510,
  "idea": "newcomer",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "APP FINDS BIBLE VERSES AS YOU PRAY"
 }

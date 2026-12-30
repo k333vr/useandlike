@@ -4,13 +4,13 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "AI",
- "tag": "Quick",
- "head": "Gemini may let you keep chatting offline with a downloaded model",
- "dek": "Android Authority found a hidden \"Chat offline\" option in the Google app's code that downloads Gemma 4 to the phone, so a chat could carry on without internet, Android Headlines reports. Google hasn't confirmed it or given a date.",
- "quick": true,
+ "tag": "In testing",
+ "head": "Gemini offline mode spotted: chat without internet using Gemma 4",
+ "dek": "Android Authority found a hidden \"Chat offline\" option in Gemini's model picker in the Google app for Android that downloads the Gemma 4 model to the phone, Android Headlines reports. Google hasn't confirmed it or said when it could arrive.",
  "rumor": true,
  "apps": [
-  "Gemini"
+  "Gemini",
+  "Google"
  ],
  "sources": [
   {
@@ -19,6 +19,11 @@
   }
  ],
  "item": 377168,
- "idea": "news",
- "traction": 31
+ "idea": "request",
+ "traction": 31,
+ "details": "The code was in Google app version 17.88.13. You could switch between the online and offline model inside the same chat, for example carrying on during a flight. Strings also point to a prompt to switch when you lose connection and to background downloads. It's not known which Gemma 4 version Google would use or which phones could run it.",
+ "where": "Android, not released: found in the Google app's code",
+ "means": "If you use Gemini on trips or with a weak signal, a downloaded model could let a chat keep going without internet.",
+ "todo": "Nothing to do yet. Google already lets you run Gemma 4 on a phone through its AI Edge Gallery app.",
+ "thumb_words": "GEMINI MAY WORK OFFLINE"
 }

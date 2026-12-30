@@ -2,12 +2,15 @@
  "slug": "winter-breeze-apple-watch-snow-app",
  "date": "2026-12-28",
  "added": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "topic": "Apple",
- "tag": "Quick",
- "head": "Winter Breeze puts falling snow and winter scenes on your Apple Watch",
- "dek": "The 99-cent Apple Watch app shows animated snow over 13 winter scenes with the time, date, moon phase, weather and your daily stats, styled from the iPhone app; it can also add a matching photo watch face. It came out on 26 December and was #40 among paid Entertainment apps on the US App Store on 28 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "Apple Watch snow app Winter Breeze shows falling snow and 13 scenes",
+ "dek": "Winter Breeze is a 99-cent Apple Watch app that shows falling snow, with a gust of wind now and then, over 13 winter scenes such as a log cabin, northern lights and a frozen waterfall. The time, date, moon phase, weather, heart rate, steps, active calories and battery sit on top.",
+ "details": "In the iPhone app you pick the scene, one of 5 fonts, 20 time gradients, 40 colour themes and 8 box styles, with a live preview. The snow shows only while the app is open; from the iPhone app you can also install a matching Apple photo watch face with all 13 scenes and a complication that opens the app. It needs watchOS 10 and iOS 17 or later, and the listing says your data stays on your devices. Cristian Loloiu released it on 26 December; it was #40 among paid Entertainment apps on the US App Store on 28 December.",
+ "where": "Apple Watch with watchOS 10 or later and iPhone with iOS 17 or later, $0.99 once, US App Store",
+ "means": "If you want a winter look on your Apple Watch, this gives you animated snow, but only while the app is open, so it's more a screen you open than a watch face.",
+ "todo": "To keep it on screen longer, open Settings on the watch, go to General, then Return to Clock, and choose After 1 hour, as the listing suggests.",
  "apps": [
   "Winter Breeze",
   "Apple Watch"
@@ -20,5 +23,6 @@
  ],
  "item": 374519,
  "idea": "newcomer",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "FALLING SNOW ON YOUR APPLE WATCH"
 }

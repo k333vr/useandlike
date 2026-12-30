@@ -4,10 +4,13 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "Health",
- "tag": "Quick",
- "head": "MaKayla Thomas Fitness app puts her recipes, meal plans and workouts together",
- "dek": "The free iPhone and iPad app, formerly Monthly Meal Club, needs a paid membership for its recipes, meal plans, shopping lists and home or gym workout plans; the listing doesn't show the price. It was #49 among free Health & Fitness apps on the US App Store on 29 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "MaKayla Thomas fitness app: her recipes, meal plans and workouts",
+ "dek": "MaKayla Thomas Fitness is a free iPhone and iPad app that puts MaKayla Thomas's cookbook recipes, a weekly meal planner and her home and gym workout plans in one place, but it needs a paid membership. Monthly Meal Club is now called MaKayla Thomas Fitness, and it was #49 among free Health & Fitness apps on the US App Store on 29 December.",
+ "details": "Recipes come with ingredients, steps and macros, and the meal plan makes a shopping list from your week. Each workout day has follow-along videos, and a video library covers warm-ups, cardio, upper body, lower body, glutes, full body and core. Her cookbooks and plan guides can be read in the app. The listing by Vyten LLC doesn't give the membership price and says what you see depends on your membership.",
+ "where": "iPhone and iPad with iOS 26 or later; free download, paid membership needed, US App Store",
+ "means": "If you already follow MaKayla Thomas's meal or fitness plans, her recipes, shopping list and workout videos now sit in one app.",
+ "todo": "Sign in with your MaKayla Thomas Fitness account to get started. Without a membership, check its price before you download, because the app needs one to work.",
  "apps": [
   "MaKayla Thomas Fitness"
  ],
@@ -19,5 +22,6 @@
  ],
  "item": 381149,
  "idea": "newcomer",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "MAKAYLA THOMAS: RECIPES + WORKOUTS"
 }

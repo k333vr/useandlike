@@ -2,12 +2,15 @@
  "slug": "rhythmdie-drum-machine-app-ipad-iphone",
  "date": "2026-12-28",
  "added": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "topic": "Music",
- "tag": "Quick",
- "head": "RhythmDie drum machine for iPad and iPhone builds every sound from a synth",
- "dek": "RhythmDie gives 16 voices that each run the same full synth, up to 32 steps per pattern and a separate length per voice for polyrhythms, plus 16 pads you can record from. The $4.99 app by Diego Capoccitti came out on 27 December and was #54 among paid Music apps on the US App Store the next day.",
- "quick": true,
+ "tag": "New app",
+ "head": "Drum machine app for iPad: RhythmDie builds every hit from a synth",
+ "dek": "RhythmDie is a $4.99 drum machine for iPad and iPhone with 16 voices that all run the same full synth, so turning the knobs can make a kick into a bell, a hat or a laser. Each voice can have its own pattern length, which makes polyrhythms quick to set up.",
+ "details": "Patterns run up to 32 steps with swing, and each step has its own velocity and chance to play. You can play 16 pads with your fingers and record the hits into the loop, and import or share patterns as MIDI files. It also works as an AUv3 instrument inside other music apps, comes with 21 presets and 38 patterns, runs in landscape only and has no account or subscription. Diego Capoccitti released it on 27 December; it was #54 among paid Music apps on the US App Store on 28 December.",
+ "where": "iPad and iPhone with iOS 15 or later, $4.99 once, US App Store; its files also open in the Mac and Windows version",
+ "means": "If you make beats on an iPad or iPhone, RhythmDie lets you shape each drum sound yourself instead of picking samples, also inside apps that load AUv3 plug-ins.",
+ "todo": "Turn on a few steps, tap Play and use the arrows next to the preset name to try other kits on the same beat.",
  "apps": [
   "RhythmDie - Drum Machine"
  ],
@@ -19,5 +22,6 @@
  ],
  "item": 374516,
  "idea": "newcomer",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "RHYTHMDIE: SYNTH DRUM MACHINE"
 }

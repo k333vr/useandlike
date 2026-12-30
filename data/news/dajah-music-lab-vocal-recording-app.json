@@ -4,10 +4,13 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "Music",
- "tag": "Quick",
- "head": "Dajah Music Lab Track Pro: a 99-cent vocal recording studio for iPhone",
- "dek": "The new iPhone and iPad app lets you import a beat, record stacked vocals, mix on 16 tracks with pitch correction and effects, and write lyrics by voice; it's a one-time purchase, out since 28 December, and was #60 among paid Music apps on the US App Store on 29 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "Vocal recording app for iPhone: Dajah Music Lab Track Pro for 99 cents",
+ "dek": "Dajah Music Lab Track Pro is a new 99-cent recording app for iPhone and iPad: you import a two-track beat, record stacked vocal takes over it and mix them on a 16-track console. It came out on 28 December and was #60 among paid Music apps on the US App Store the next day.",
+ "details": "Imported beats are locked so you can't record over them, and you can record from the phone's mic or an audio interface with punch-in and a snap grid. Each channel has simple knobs for EQ, compression, de-essing, reverb and delay, plus Vocal Tune for pitch. A Lyrics Studio with verse, chorus and bridge sections turns your voice into text while the beat plays. It's a one-time purchase with future updates included, made by Lawrence Devail Jackson, and the listing says recordings and lyrics stay on your device.",
+ "where": "iPhone and iPad with iOS 15 or later, $0.99 once, US App Store",
+ "means": "If you rap or sing over beats and record on your phone, this app gives you a multitrack mixer and pitch correction for a one-time 99 cents.",
+ "todo": "Import your beat first, record your vocals on separate tracks, then export the finished track from the app.",
  "apps": [
   "Dajah Music Lab Track Pro"
  ],
@@ -19,5 +22,6 @@
  ],
  "item": 381155,
  "idea": "newcomer",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "99-CENT VOCAL STUDIO FOR IPHONE"
 }

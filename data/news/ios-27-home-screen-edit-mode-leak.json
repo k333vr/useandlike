@@ -4,13 +4,13 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "Apple",
- "tag": "Quick",
- "head": "Leak: iOS 27 code shows Home Screen edit changes Apple tested",
- "dek": "Leaker pdfu found a floating edit toolbar, an undo option, a way to move several apps at once and a switch that stops other icons from shifting in iOS 27 code, 9to5Mac reports. They were tested in early betas but never released, and Apple hasn't said they're coming.",
- "quick": true,
+ "tag": "Leak",
+ "head": "iOS 27 Home Screen leak: undo, multi-select and a Reflow switch",
+ "dek": "The leaker pdfu found 10 Home Screen editing changes in iOS 27 code, including a floating edit toolbar, an undo option and a way to move several apps at once, 9to5Mac reports. Apple tested them in early iOS 27 betas but hasn't released or confirmed them.",
  "rumor": true,
  "apps": [
-  "iOS 27"
+  "iOS 27",
+  "iPhone"
  ],
  "sources": [
   {
@@ -19,6 +19,11 @@
   }
  ],
  "item": 378387,
- "idea": "news",
- "traction": 21
+ "idea": "request",
+ "traction": 21,
+ "details": "A Reflow switch would stop other icons from shifting to fill gaps when you move an app. Other changes: a preview of where a group of apps will land, a plus button in empty spots that opens the app picker, and Add App, Add Folder and Add Page in the Edit menu. pdfu posted the findings on X on 28 December. 9to5Mac notes that Apple often tests changes that never ship.",
+ "where": "Not released: found in iOS 27 code, no date",
+ "means": "If moving apps around your iPhone's Home Screen feels fiddly, Apple has at least tried fixes for it, but there's no promise you'll get them.",
+ "todo": "Nothing to do yet. Home Screen editing works as before.",
+ "thumb_words": "IOS 27: NEW HOME SCREEN EDITING?"
 }

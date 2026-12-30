@@ -4,12 +4,12 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "Google",
- "tag": "Quick",
- "head": "Chrome for iPhone may remind you on the Lock Screen to finish setup",
- "dek": "Code merged into Chromium on 28 December prepares a Live Activity that would show on the Lock Screen and in the Dynamic Island if you leave Chrome's first setup halfway, PiunikaWeb found. It's behind switched-off test flags, and Google hasn't announced it.",
- "quick": true,
+ "tag": "In testing",
+ "head": "Chrome for iPhone may show a Live Activity to finish setup",
+ "dek": "Code merged into Chromium on 28 December prepares a Lock Screen and Dynamic Island reminder for people who leave Chrome's first setup on iPhone halfway, PiunikaWeb found. It's switched off behind test flags, and Google hasn't announced it.",
  "apps": [
-  "Chrome"
+  "Chrome",
+  "iPhone"
  ],
  "sources": [
   {
@@ -18,7 +18,12 @@
   }
  ],
  "item": 375783,
- "idea": "news",
+ "idea": "request",
  "traction": 0,
- "rumor": true
+ "rumor": true,
+ "details": "Tapping the reminder would take you back to setup. Depending on where you stopped, it would ask you to sign in for your bookmarks or to finish setup, the step where Chrome asks to be your default browser. It would leave the Dynamic Island after 20 seconds and the Lock Screen after one hour. The part that starts the reminder is still under review, and the code has no release date.",
+ "where": "iPhone, not released: in Chromium code behind test flags",
+ "means": "If you set up Chrome on a new iPhone and skip a step, Chrome may later remind you on the Lock Screen for up to an hour.",
+ "todo": "Nothing to do yet. If it arrives, you can tap the reminder to finish setup or let it time out.",
+ "thumb_words": "CHROME MAY NUDGE YOU ON LOCK SCREEN"
 }

@@ -4,10 +4,13 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "Design",
- "tag": "Quick",
- "head": "Duo HD Wallpapers: 71 nature photos sized for both iPhone Duo screens",
- "dek": "The $1.99 app has real photographs of mountains, coasts, forests and night skies, previews each one closed and open, and has no ads, in-app purchases or account; it came out on 27 December and was #35 among paid Graphics & Design apps on the US App Store on 29 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "iPhone Duo wallpaper app: 71 real nature photos for both screens",
+ "dek": "Duo HD Wallpapers: Real Nature is a $1.99 app with 71 photographs of mountains, coasts, forests, deserts and night skies, each framed so it works on the iPhone Duo's open and closed screens. The app shows how a picture looks both ways before you save it.",
+ "details": "The iPhone Duo uses one wallpaper for both screens: open, it shows the whole picture, and closed, only the middle. The sets are Mountains, Coast, Desert, Forest, Meadows, Horizons, Waterfalls and Night Sky; the listing says none are generated and every photographer is credited in the app. There are no ads, subscription, in-app purchases or account, and the app never connects to the internet. John Bechtold released it on 27 December; it was #35 among paid Graphics & Design apps on the US App Store on 29 December.",
+ "where": "iPhone with iOS 26 or later (works on any iPhone), $1.99 once, US App Store",
+ "means": "If your iPhone Duo's wallpaper looks cut off on one of its screens, these photos are already framed to fit both.",
+ "todo": "Pick a photo and tap Save to Photos, then open Photos, tap Share and choose Use as Wallpaper.",
  "apps": [
   "Duo HD Wallpapers: Real Nature"
  ],
@@ -19,5 +22,6 @@
  ],
  "item": 381139,
  "idea": "newcomer",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "71 NATURE WALLPAPERS FOR IPHONE DUO"
 }

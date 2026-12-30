@@ -4,10 +4,9 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "Android",
- "tag": "Quick",
- "head": "Android 18 may share your phone's exact battery level with watches and cars",
- "dek": "Code in Android 18 Beta 2, found by Android Authority, points to phones sending their exact battery percentage, charging type and low-battery warnings to paired Bluetooth devices; today they report only five levels. Google hasn't confirmed it, and the feature couldn't be switched on yet.",
- "quick": true,
+ "tag": "In testing",
+ "head": "Android 18 battery level may show exactly on watches and cars",
+ "dek": "Code in Android 18 Beta 2, found by Android Authority, points to phones sending their exact battery percentage to paired Bluetooth devices, Android Headlines reports. Today phones share only five levels, and Google hasn't confirmed the change.",
  "apps": [
   "Android"
  ],
@@ -18,7 +17,12 @@
   }
  ],
  "item": 376875,
- "idea": "news",
+ "idea": "request",
  "traction": 0,
- "rumor": true
+ "rumor": true,
+ "details": "The code sits in a part of the Bluetooth app called BatteryServerService. Besides the percentage, it would share whether the phone charges by cable or wirelessly, low-battery and charging fault warnings, and stats like voltage and charging speed in watts. With five levels, a phone at 93% can look the same as a full one. The feature couldn't be switched on yet.",
+ "where": "Android 18 Beta 2 code, not switched on; no date",
+ "means": "If you check your phone's battery from a car screen or a watch, you may one day see the real percentage instead of a rough bar.",
+ "todo": "Nothing to do yet. Your phone's own screen still shows the exact level.",
+ "thumb_words": "ANDROID 18: EXACT BATTERY ON WATCH?"
 }

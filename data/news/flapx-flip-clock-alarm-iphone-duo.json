@@ -4,10 +4,13 @@
  "added": "2026-12-30",
  "checked": "2026-12-30",
  "topic": "Utilities",
- "tag": "Quick",
- "head": "FlapX: a 99-cent split-flap flip clock and alarm made for iPhone Duo",
- "dek": "FlapX shows the time as falling split-flaps with recorded flap sounds, and its alarms can wake you with a sunrise glow while the phone charges; it works on any iPhone with iOS 27 and was #26 among paid Utilities apps on the US App Store on 29 December.",
- "quick": true,
+ "tag": "New app",
+ "head": "FlapX flip clock app for iPhone wakes you with a sunrise glow",
+ "dek": "FlapX is a 99-cent iPhone app that shows the time as a split-flap board, like old airport and train station displays, with recorded flap sounds and a tap you feel as each flap lands. Its alarms ring even when the app is closed, and if you leave it open on a charger, the screen warms from deep red to daylight before the alarm.",
+ "details": "It's designed for the folding iPhone Duo, with a layout for each pose and a tent mode for the desk, but works on any iPhone with iOS 27 or later. Extra pages show world time, Apple Weather, stocks and your next events, and there are Home Screen, Lock Screen and StandBy widgets. It has no account, ads or tracking, and at midnight on New Year's the board shows fireworks. Gary Montero released it on 26 November; it was #26 among paid Utilities apps on the US App Store on 29 December.",
+ "where": "iPhone with iOS 27 or later, $0.99 once, US App Store",
+ "means": "If you use your iPhone as a bedside clock on a charger, FlapX turns it into a flip clock that lights up slowly before your alarm.",
+ "todo": "Set alarms from the alarm button on the board, and leave the app open on a charger if you want the sunrise glow. Night Lock keeps FlapX on screen with Guided Access; the steps are in the app's Glow tab.",
  "apps": [
   "FlapX: Flip Clock & Alarm"
  ],
@@ -19,5 +22,6 @@
  ],
  "item": 381132,
  "idea": "newcomer",
- "traction": 0
+ "traction": 0,
+ "thumb_words": "FLAPX: FLIP CLOCK WITH SUNRISE ALARM"
 }

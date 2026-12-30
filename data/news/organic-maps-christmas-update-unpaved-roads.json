@@ -2,16 +2,23 @@
  "slug": "organic-maps-christmas-update-unpaved-roads",
  "date": "2026-12-28",
  "added": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "topic": "Travel",
- "tag": "Quick",
- "head": "Organic Maps update lets you avoid unpaved roads when walking",
- "dek": "The free offline maps app's Christmas update adds an Avoid unpaved roads option for walking, cycling and driving, and lets you tap, rename, recolour or hide saved areas. On Android you can now navigate along a saved hiking or cycling track, also in Android Auto.",
- "quick": true,
+ "tag": "Update",
+ "head": "Organic Maps update: avoid unpaved roads and follow tracks on Android",
+ "dek": "Organic Maps' Christmas update lets walkers avoid gravel paths and other unpaved roads, with the option set separately for walking, cycling and driving. On Android you can now tap a hiking or cycling route on the map and navigate along it, and Android Auto can follow a track in driving mode.",
+ "details": "Imported areas in your bookmark lists can be tapped to show them on the map, and renamed, recoloured, hidden, moved or deleted; lists sort by name or date. On iPhone the app now supports the iPhone Duo, and voice guidance comes back on its own after you add or remove a stop. Bomb shelters now show on the map, and the map data is from 22 December. The team posted the update on 25 December, when the iPhone version was still in Apple's review, so it may reach the App Store a few days later.",
+ "where": "Android now, iPhone after Apple's review; the app is free and open source",
+ "means": "If you use Organic Maps to hike or cycle offline, you can now keep routes off gravel and, on Android, follow a saved trail with directions.",
+ "todo": "Update the app, then turn on Avoid unpaved roads for walking, cycling or driving.",
  "apps": [
   "Organic Maps"
  ],
  "sources": [
+  {
+   "name": "Organic Maps",
+   "url": "https://organicmaps.app/news/2026-12-22/christmas-update-saved-areas-walking-options-track-navigation-android-auto/"
+  },
   {
    "name": "AlternativeTo",
    "url": "https://alternativeto.net/news/2026/12/organic-maps-adds-saved-area-management-unpaved-road-avoidance-when-walking-and-more/"
@@ -19,5 +26,6 @@
  ],
  "item": 372012,
  "idea": "newcomer",
- "traction": 15
+ "traction": 15,
+ "thumb_words": "ORGANIC MAPS: SKIP UNPAVED ROADS"
 }

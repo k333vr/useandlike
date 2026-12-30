@@ -2,13 +2,12 @@
  "slug": "chatgpt-spotify-player-in-chat-spotted",
  "date": "2026-12-27",
  "added": "2026-12-28",
- "checked": "2026-12-28",
+ "checked": "2026-12-30",
  "topic": "AI",
- "tag": "Quick",
+ "tag": "Leak",
  "rumor": true,
- "quick": true,
- "head": "ChatGPT may get a Spotify player that plays full songs in the chat",
- "dek": "A screenshot shared by app researcher Nima Owji shows a Spotify player bar inside ChatGPT on the web, with options to link Spotify for full songs and save Liked Songs, TestingCatalog reports. OpenAI and Spotify haven't announced it.",
+ "head": "ChatGPT Spotify player spotted: full songs right in the chat",
+ "dek": "A screenshot shared on X by app researcher Nima Owji shows a Spotify player bar inside ChatGPT on the web, with an option to link Spotify for full songs and save Liked Songs, TestingCatalog reports. OpenAI and Spotify haven't announced it.",
  "apps": [
   "ChatGPT",
   "Spotify"
@@ -17,12 +16,17 @@
  "items": [
   370337
  ],
- "idea": "news",
+ "idea": "request",
  "traction": 18,
  "sources": [
   {
    "name": "TestingCatalog",
    "url": "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/"
   }
- ]
+ ],
+ "details": "In the screenshot, ChatGPT suggests a quiet track and the player shows album art, a progress bar and previous, pause and next buttons. Today's Spotify app in ChatGPT, out since October 2025 for free and paid users, finds songs, playlists and podcasts but opens the Spotify app to play songs. A March 2026 update added audio previews and full podcast episodes in ChatGPT. No release date has been shared.",
+ "where": "ChatGPT on the web, not released; no date",
+ "means": "If you ask ChatGPT for music, you may be able to listen without switching to the Spotify app.",
+ "todo": "Nothing to do yet. The current Spotify app in ChatGPT still opens Spotify to play songs.",
+ "thumb_words": "SPOTIFY PLAYER INSIDE CHATGPT?"
 }
