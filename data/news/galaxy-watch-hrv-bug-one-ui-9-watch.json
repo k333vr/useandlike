@@ -1,0 +1,24 @@
+{
+ "slug": "galaxy-watch-hrv-bug-one-ui-9-watch",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Samsung",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Galaxy Watch HRV readings too low after One UI 9 Watch: fix coming",
+ "dek": "Samsung has acknowledged a bug that shows heart rate variability lower than it is on some Galaxy Watch 7, Watch 8 and Watch Ultra models after the One UI 9 Watch update, which also skews readiness scores; it hasn't said when the fix arrives, Android Police reports.",
+ "apps": [
+  "Galaxy Watch",
+  "Samsung Health"
+ ],
+ "item": 387081,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Android Police",
+   "url": "https://www.androidpolice.com/samsung-galaxy-watch-hrv-bug-fix/"
+  }
+ ]
+}

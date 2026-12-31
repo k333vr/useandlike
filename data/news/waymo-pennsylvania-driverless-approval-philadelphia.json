@@ -1,0 +1,23 @@
+{
+ "slug": "waymo-pennsylvania-driverless-approval-philadelphia",
+ "date": "2026-12-28",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Travel",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Waymo gets Pennsylvania approval for driverless cars",
+ "dek": "PennDOT approved Waymo on 28 December to run 75 cars with no one at the wheel in Philadelphia, parts of Delaware and Montgomery counties and the Pittsburgh area, but not on freeways. Paid rides still need city and state licences, with no timeline yet, The Philadelphia Inquirer reports.",
+ "apps": [
+  "Waymo"
+ ],
+ "item": 380551,
+ "idea": "newcomer",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "The Philadelphia Inquirer",
+   "url": "https://www.inquirer.com/transportation/waymo-robotaxis-philadelphia-penndot-approval-20261228.html"
+  }
+ ]
+}

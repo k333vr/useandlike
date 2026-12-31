@@ -19,11 +19,15 @@
   }
  ],
  "item": 378387,
+ "items": [
+  382776
+ ],
  "idea": "request",
  "traction": 21,
  "details": "A Reflow switch would stop other icons from shifting to fill gaps when you move an app. Other changes: a preview of where a group of apps will land, a plus button in empty spots that opens the app picker, and Add App, Add Folder and Add Page in the Edit menu. pdfu posted the findings on X on 28 December. 9to5Mac notes that Apple often tests changes that never ship.",
  "where": "Not released: found in iOS 27 code, no date",
  "means": "If moving apps around your iPhone's Home Screen feels fiddly, Apple has at least tried fixes for it, but there's no promise you'll get them.",
  "todo": "Nothing to do yet. Home Screen editing works as before.",
- "thumb_words": "IOS 27: NEW HOME SCREEN EDITING?"
+ "thumb_words": "IOS 27: NEW HOME SCREEN EDITING?",
+ "video": "TiOIok5PiKk"
 }

@@ -1,0 +1,35 @@
+{
+ "slug": "taperec-cassette-voice-recorder-app-iphone",
+ "date": "2026-12-28",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Apps",
+ "tag": "New app",
+ "head": "Cassette voice recorder app TapeREC turns iPhone memos into tapes",
+ "thumb_words": "TAPEREC: VOICE MEMOS ON CASSETTE",
+ "dek": "TapeREC is a new free voice recorder for iPhone and iPad that looks and sounds like a cassette deck, with each virtual C-60 tape holding up to 60 minutes. It came out on the App Store on 28 December and launched on Product Hunt on 30 December.",
+ "details": "You pick a tape from 72 shell and label colour combinations, record, and keep finished tapes on a shelf; recording goes on with the screen locked and shows on the Lock Screen and Dynamic Island. Recordings stay on the device, can be backed up to your own iCloud Drive and exported as .m4a files. The free version has one reusable tape; a one-time TapeREC Pro purchase unlocks unlimited tapes, with no subscription and no ads. It's made by Chunwei Wang, an indie developer in Taiwan, and needs iOS 18.",
+ "where": "iPhone and iPad, App Store, free with a one-time Pro unlock",
+ "means": "If you record voice notes a lot, this gives each recording its own labelled tape instead of a long list of files.",
+ "todo": "Try the free tape first; the listing doesn't give the Pro price, so check it in the app before you buy.",
+ "apps": [
+  "TapeREC"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/app/id6851324696"
+  },
+  {
+   "name": "TapeREC",
+   "url": "https://taperec.app/"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/taperec-cassette-memo"
+  }
+ ],
+ "item": 382852,
+ "idea": "newcomer",
+ "traction": 0
+}

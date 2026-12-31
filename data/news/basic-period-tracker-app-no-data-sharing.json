@@ -1,0 +1,27 @@
+{
+ "slug": "basic-period-tracker-app-no-data-sharing",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "Period tracker app with no data sharing: Basic Period Tracker",
+ "thumb_words": "PERIOD TRACKER THAT SHARES NO DATA",
+ "dek": "Basic Period Tracker is a new $1.99 iPhone and iPad app that saves period dates on a calendar and nothing more. It was #57 among paid Health & Fitness apps on the US App Store on 30 December.",
+ "details": "Its maker, Ian Moersen, says it uses no AI, makes no predictions, sends no notifications, needs no account and sends your data nowhere. There's no subscription or upgrade to buy. It came out on 5 December and needs iOS 16 or later.",
+ "where": "iPhone and iPad, App Store, $1.99 one-time",
+ "means": "If you only want a record of your dates and don't want a period app that predicts cycles or shares data, this is built for exactly that.",
+ "todo": "If you're moving from another tracker, you'll need to add your past dates by hand.",
+ "apps": [
+  "Basic Period Tracker"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/basic-period-tracker/id6842172330"
+  }
+ ],
+ "item": 388483,
+ "idea": "newcomer",
+ "traction": 0
+}

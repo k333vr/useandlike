@@ -1,0 +1,23 @@
+{
+ "slug": "ios-27-messages-turn-off-audio-button",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Apple",
+ "tag": "Quick",
+ "head": "iOS 27 lets you turn off the audio button in Messages",
+ "dek": "In iOS 27 you can remove the audio button in the Messages text field or fix it to Record Audio or Start Dictation: Settings, Apps, Messages, Show in Text Field. You can still send audio from the + button.",
+ "quick": true,
+ "apps": [
+  "Messages"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using/"
+  }
+ ],
+ "item": 385109,
+ "idea": "news",
+ "traction": 52
+}

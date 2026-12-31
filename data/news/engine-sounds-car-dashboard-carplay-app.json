@@ -1,0 +1,27 @@
+{
+ "slug": "engine-sounds-car-dashboard-carplay-app",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Cars",
+ "tag": "New app",
+ "head": "Engine sound app for CarPlay plays engine noise in electric cars",
+ "thumb_words": "ENGINE SOUNDS FOR YOUR EV",
+ "dek": "Engine Sounds & Car Dashboard is a $3.99 iPhone app that plays an engine sound through your car's speakers and shows a sports-style speedometer on the CarPlay screen. It was #40 among paid Navigation apps on the US App Store on 30 December.",
+ "details": "The sound and dials follow your speed from GPS and the phone's motion sensors, with optional OBD2 support. It also has turn-by-turn navigation and a dashboard for motorcycles, and works in petrol and hybrid cars too. One purchase covers everything, with no subscription. It's made by Mohamed Reda Chaouki and came out on 11 November.",
+ "where": "iPhone with CarPlay, App Store, $3.99 one-time",
+ "means": "If you miss engine noise in a quiet electric car, this adds it through the speakers you already have.",
+ "todo": "Set it up while parked, and keep the volume low enough to hear traffic around you.",
+ "apps": [
+  "Engine Sounds & Car Dashboard"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/engine-sounds-car-dashboard/id6826361199"
+  }
+ ],
+ "item": 388493,
+ "idea": "newcomer",
+ "traction": 0
+}

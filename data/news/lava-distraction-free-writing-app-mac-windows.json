@@ -1,0 +1,27 @@
+{
+ "slug": "lava-distraction-free-writing-app-mac-windows",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Productivity",
+ "tag": "New app",
+ "head": "Distraction free writing app Lava for Mac and Windows",
+ "thumb_words": "LAVA: CALM WRITING APP FOR ADHD",
+ "dek": "Lava is a new writing app for Mac and Windows that keeps other things off the screen so you can keep writing, made with ADHD writers in mind. It was featured on BetaList on 30 December.",
+ "details": "It's meant for LinkedIn posts, newsletters, prompts, notes and to-do lists. You can paste drafts from ChatGPT or Claude with their formatting, then copy the result out formatted for a newsletter or as Markdown. It sits in the menu bar, has a Focus mode and plays brown noise or rain. Files are plain .md and there's no account; it's free, with a one-time Plus payment.",
+ "where": "Mac and Windows, free with a one-time Plus option",
+ "means": "If you rewrite AI drafts or get pulled away while writing, Lava keeps the draft and the formatting in one quiet window.",
+ "todo": "Start with the free version; your files stay as plain Markdown, so you can open them in other apps later.",
+ "apps": [
+  "Lava"
+ ],
+ "sources": [
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/diamondoctopus"
+  }
+ ],
+ "item": 382058,
+ "idea": "newcomer",
+ "traction": 0
+}

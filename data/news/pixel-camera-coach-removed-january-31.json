@@ -1,0 +1,35 @@
+{
+ "slug": "pixel-camera-coach-removed-january-31",
+ "date": "2026-12-29",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Google",
+ "tag": "Shutdown",
+ "head": "Camera Coach on Pixel 10 and Pixel 11 removed on January 31",
+ "thumb_words": "PIXEL CAMERA COACH ENDS JAN 31",
+ "dek": "Google is taking Camera Coach out of the Pixel Camera app on Pixel 10 and Pixel 11 phones on 31 January 2027, saying the feature saw limited use. Owners are getting an email about it.",
+ "details": "Camera Coach came with the Pixel 10 in 2025: it uses Gemini to suggest shots and gives hints on framing, lighting, zoom and modes. It goes away by itself, and photos and videos you took aren't affected. Google points to the question mark icon in the top right of the Pixel Camera viewfinder and the My Pixel app for tips, which aren't interactive. Google hasn't said whether anything replaces it.",
+ "where": "Pixel 10 and Pixel 11 series, until 31 January 2027",
+ "means": "If you use Camera Coach to frame photos, you have about a month left with it.",
+ "todo": "Nothing to do: it's removed automatically. For tips afterwards, tap the question mark in the camera or open the My Pixel app.",
+ "apps": [
+  "Pixel Camera"
+ ],
+ "sources": [
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/"
+  },
+  {
+   "name": "TalkAndroid",
+   "url": "https://www.talkandroid.com/546165-google-camera-coach-removed-pixel-10-pixel-11/"
+  },
+  {
+   "name": "Droid Life",
+   "url": "https://www.droid-life.com/2026/12/29/google-kills-off-camera-coach-on-pixel-10-and-11/"
+  }
+ ],
+ "item": 379741,
+ "idea": "news",
+ "traction": 51
+}

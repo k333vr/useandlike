@@ -1,0 +1,32 @@
+{
+ "slug": "iphone-camera-control-touch-ios-27-4-rumor",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Apple",
+ "tag": "Leak",
+ "head": "iPhone 18 Camera Control may lose touch gestures, iOS 27.4 hints",
+ "thumb_words": "CAMERA CONTROL WITHOUT TOUCH?",
+ "dek": "Code in the iOS 27.4 beta suggests a future iPhone may have a Camera Control button without touch gestures, according to the leaker pdfu, 9to5Mac reports. Apple hasn't confirmed it.",
+ "details": "The beta checks whether the button is touch-sensitive before apps can add their own controls; iOS 27.3 only checks that the button exists. It also has a hidden setting, off by default, to take a photo with a light press. GSMArena says the check showed up in iOS 27.2 beta 3, went away and came back in iOS 27.4 beta 1. The iPhone 18, iPhone 18e and iPhone Air 2 are rumored for early 2027, and iOS 27.4 is expected in late January or early February.",
+ "where": "Not announced; iOS 27.4 is in beta",
+ "means": "If you use Camera Control's swipes for zoom or exposure, a cheaper iPhone next year may only have a press button, but that's still a leak.",
+ "todo": "Nothing to do yet.",
+ "apps": [
+  "iPhone"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/"
+  },
+  {
+   "name": "GSMArena",
+   "url": "https://www.gsmarena.com/future_iphones_may_get_a_camera_control_without_touch_gestures-news-76122.php"
+  }
+ ],
+ "item": 384795,
+ "idea": "news",
+ "traction": 0,
+ "rumor": true
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "android-12-quantum-resistant-encryption-january",
+ "date": "2026-12-29",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Security",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Android 12 and newer get quantum-resistant app connections",
+ "dek": "Google says apps that use Android's default network stack will switch to post-quantum key exchange on supported Android 12 and newer phones through January 2027, partly through Google Play system updates. It happens automatically; there's no setting to change.",
+ "apps": [
+  "Android"
+ ],
+ "item": 382474,
+ "idea": "news",
+ "traction": 0,
+ "sources": [
+  {
+   "name": "Android Developers Blog",
+   "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+  },
+  {
+   "name": "iPhone in Canada",
+   "url": "https://www.iphoneincanada.ca/2026/12/30/google-bringing-quantum-resistant-security-to-android-12-and-up/"
+  }
+ ]
+}

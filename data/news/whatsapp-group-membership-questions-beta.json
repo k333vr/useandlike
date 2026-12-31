@@ -1,0 +1,23 @@
+{
+ "slug": "whatsapp-group-membership-questions-beta",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "head": "WhatsApp is working on questions for people joining a group",
+ "dek": "Code in WhatsApp beta 2.27.2.2 for Android lets group admins ask up to three questions to people joining by invite link, then accept or reject them, WABetaInfo found. It isn't out yet and has no release date.",
+ "quick": true,
+ "apps": [
+  "WhatsApp"
+ ],
+ "sources": [
+  {
+   "name": "ARY News",
+   "url": "https://arynews.tv/whatsapp-tests-membership-questions-for-group-chats-in-android-beta"
+  }
+ ],
+ "item": 382927,
+ "idea": "news",
+ "traction": 23
+}

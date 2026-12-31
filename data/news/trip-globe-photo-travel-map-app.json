@@ -1,0 +1,27 @@
+{
+ "slug": "trip-globe-photo-travel-map-app",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Travel",
+ "tag": "New app",
+ "head": "Trip Globe app maps every trip you've taken from your photos",
+ "thumb_words": "TRIP GLOBE MAPS YOUR TRIPS",
+ "dek": "Trip Globe is a new $4.99 iPhone app that reads the date and place of your photos, works out where home is and puts each trip on a satellite map. It came out on 14 December and was #74 among paid Travel apps on the US App Store on 30 December.",
+ "details": "Each trip shows its photos, and the app counts countries visited, distance travelled and days away. You can merge or split trips, rename them, search by place or month, and turn a year into a picture with your photos, flags and totals. Everything stays on your devices, with no account, ads or tracking. It's one purchase for iPhone and Apple Vision Pro, made by Ahmad Hijazi.",
+ "where": "iPhone (iOS 18 or later) and Apple Vision Pro, App Store, $4.99 one-time",
+ "means": "If your camera roll is full of holiday photos, the app turns them into a map of where you've been without uploading them anywhere.",
+ "todo": "Check that your photos have location turned on, since the app builds the trips from that.",
+ "apps": [
+  "Trip Globe"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/trip-globe-photo-travel-map/id6846706438"
+  }
+ ],
+ "item": 388484,
+ "idea": "newcomer",
+ "traction": 24
+}

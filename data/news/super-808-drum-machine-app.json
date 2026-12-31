@@ -1,0 +1,27 @@
+{
+ "slug": "super-808-drum-machine-app",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "808 drum machine app Super 808 Drums comes to iPhone, iPad and Mac",
+ "thumb_words": "SUPER 808: DRUM MACHINE APP",
+ "dek": "Super 808 Drums is a new $4.99 drum machine app from AudioKit Pro with synthesized 808-style kicks, claps and cowbell, pads and a step sequencer. It came out on 30 December and was #5 among paid Music apps on the US App Store that day.",
+ "details": "It runs on iPhone, iPad and Mac, works as an AUv3 plug-in with a separate output per drum track, and syncs presets so a beat started on a Mac continues on the phone. It adds extra kick, snare, tom and cowbell models, pitch drift and per-step pitch and velocity. It supports VoiceOver in 13 languages. AudioKit Pro says it isn't affiliated with or endorsed by Roland, which owns the TR-808 name.",
+ "where": "iPhone, iPad and Mac, App Store, $4.99",
+ "means": "If you make beats on a phone or tablet, this gives you 808-style sounds you can play by hand or program step by step.",
+ "todo": "Start from the included patterns to hear the sounds before building your own beat.",
+ "apps": [
+  "Super 808 Drums"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/super-808-drums-drum-machine/id6838600152"
+  }
+ ],
+ "item": 388485,
+ "idea": "newcomer",
+ "traction": 0
+}

@@ -1,6 +1,6 @@
 {
  "_about": "Written by scripts/partner-offers.py from the Studio's deal tracker (the brands' offer lists on our partner network, Yazing). Don't edit by hand: the next daily run rewrites it. Hand-checked deals live in data/deals.json.",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "offers": [
   {
    "slug": "tripo",
@@ -277,7 +277,7 @@
    "group": "More",
    "text": "Up to 60% off End Year Sale",
    "code": null,
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "slug": "godaddy",
@@ -317,7 +317,7 @@
    "group": "More",
    "text": "Up to 42% off Nolo's Start & Run a Business Bundle",
    "code": null,
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "slug": "agoda",
@@ -365,7 +365,7 @@
    "group": "More",
    "text": "Sign Up and Start Your Free Trial",
    "code": null,
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "slug": "easyship",
@@ -468,7 +468,7 @@
    "group": "Phone Plans & Internet",
    "text": "Get 50% off Most Popular 4GB Plan",
    "code": null,
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -477,7 +477,7 @@
    "group": "Phone Plans & Internet",
    "text": "Magenta Status Perks: Save Up to 40% on Travel Phone Plans",
    "code": null,
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -486,7 +486,7 @@
    "group": "Phone Plans & Internet",
    "text": "25% off During a Member's Birthday Month",
    "code": null,
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "phonecom",
@@ -503,7 +503,7 @@
    "group": "Phone Plans & Internet",
    "text": "Students save 10% every month",
    "code": null,
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -512,7 +512,7 @@
    "group": "Phone Plans & Internet",
    "text": "Exclusive Fios Deals for Military, save 10% every month",
    "code": null,
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -539,7 +539,7 @@
    "group": "Phone Plans & Internet",
    "text": "Free Shipping on Every Order",
    "code": null,
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -548,7 +548,7 @@
    "group": "Phone Plans & Internet",
    "text": "Have phones - Switch and save up to $720 with Verizon Business",
    "code": null,
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -557,7 +557,7 @@
    "group": "Phone Plans & Internet",
    "text": "$400 off a new iPhone, no trade-in needed",
    "code": null,
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -566,7 +566,7 @@
    "group": "Photo Books & Prints",
    "text": "Take 76% off Cards",
    "code": "76JOLLY",
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -575,7 +575,7 @@
    "group": "Photo Books & Prints",
    "text": "25% off Everything",
    "code": null,
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "canvaschamp",
@@ -583,7 +583,7 @@
    "group": "Photo Books & Prints",
    "text": "Additional 15% off Orders Over $149",
    "code": "GURU15",
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -592,7 +592,7 @@
    "group": "Photo Books & Prints",
    "text": "Free Shipping on any Order",
    "code": "FREESHIPUSA",
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -601,7 +601,7 @@
    "group": "Productivity & Design",
    "text": "Up to 50% off Creativity Products",
    "code": null,
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "parallels",
@@ -609,7 +609,7 @@
    "group": "Productivity & Design",
    "text": "Enjoy the Perks of Using Mac OS on Windows and Vice-versa with the Special Offer for Students: Save 50% with the…",
    "code": null,
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "aomei",
@@ -617,7 +617,7 @@
    "group": "Productivity & Design",
    "text": "40% off UltraPic Pro Yearly",
    "code": null,
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "autodesk",
@@ -625,7 +625,7 @@
    "group": "Productivity & Design",
    "text": "Save Up to 40% on the M&E Collection",
    "code": null,
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "abbyy",
@@ -633,7 +633,7 @@
    "group": "Productivity & Design",
    "text": "30% off FineReader PDF Holiday Sale 2026",
    "code": "HOLIDAYS26",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "dribbble",
@@ -641,7 +641,7 @@
    "group": "Productivity & Design",
    "text": "Get 20% off Pro Plans",
    "code": "JOINPRO20",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "flipsnack",
@@ -649,7 +649,7 @@
    "group": "Productivity & Design",
    "text": "20% off All Plans",
    "code": null,
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "homestyler",
@@ -657,7 +657,7 @@
    "group": "Productivity & Design",
    "text": "Save 20% on Individual Pro Membership",
    "code": null,
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "imobie",
@@ -665,7 +665,7 @@
    "group": "Productivity & Design",
    "text": "15% off sitewide",
    "code": "yazing15",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "macpaw",
@@ -673,7 +673,7 @@
    "group": "Productivity & Design",
    "text": "Moonlock - 15% off Loyalty/Cashback",
    "code": null,
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "passfab",
@@ -681,7 +681,7 @@
    "group": "Productivity & Design",
    "text": "15% off Android Unlocker Was: $39.95/year Now: $33.96/year",
    "code": "X6F4T8",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "xmind",
@@ -689,7 +689,7 @@
    "group": "Productivity & Design",
    "text": "10% off Sitewide",
    "code": "XMIND10OFF",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "efax",
@@ -697,7 +697,7 @@
    "group": "Productivity & Design",
    "text": "Now There's a Better Way to Fax - Start Your Free Trial Today",
    "code": null,
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "mindmanager",
@@ -705,7 +705,7 @@
    "group": "Productivity & Design",
    "text": "Enjoy a 30-day Fully Functional Free Trial",
    "code": null,
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "setapp",
@@ -713,7 +713,7 @@
    "group": "Productivity & Design",
    "text": "Free Trial: Clean and Handy Notes on the Side of Your Monitor",
    "code": null,
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "aliexpress",
@@ -721,7 +721,7 @@
    "group": "Shopping & Mobile",
    "text": "Shop Welcome Deals: Up to 70% off for New Users",
    "code": null,
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "dhgate",
@@ -729,7 +729,7 @@
    "group": "Shopping & Mobile",
    "text": "Up to 50% off Quality Home Cups",
    "code": null,
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -738,7 +738,7 @@
    "group": "Shopping & Mobile",
    "text": "Up to 30% off Popular Discounted Restaurant Gift Cards",
    "code": null,
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -747,7 +747,7 @@
    "group": "Shopping & Mobile",
    "text": "8% off 3D Printers & Laser Engravers",
    "code": "CONSUM50",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "egifter",
@@ -755,7 +755,7 @@
    "group": "Shopping & Mobile",
    "text": "Fanatics Gift Cards Was: $50 Now: $40",
    "code": "FANS12262",
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -764,7 +764,7 @@
    "group": "Shopping & Mobile",
    "text": "£8 off £79 Orders",
    "code": "VGHAFK8",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "walmart",
@@ -772,7 +772,7 @@
    "group": "Shopping & Mobile",
    "text": "Free Unlimited Delivery When You Start Your Free Trial",
    "code": null,
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -781,7 +781,7 @@
    "group": "Streaming & Entertainment",
    "text": "Up to 50% off 1 Year Magzter GOLD Subscription",
    "code": "CJNMGDEAL",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "slug": "directv",
@@ -789,7 +789,7 @@
    "group": "Streaming & Entertainment",
    "text": "Save over 30% on MiEspañol & get your first 2 mos for just $24.99/mo. Learn How",
    "code": null,
-   "seen": "2026-12-29",
+   "seen": "2026-12-30",
    "where": "US only"
   },
   {
@@ -798,14 +798,6 @@
    "group": "Streaming & Entertainment",
    "text": "Enjoy a 7 Day Free Trial",
    "code": null,
-   "seen": "2026-12-29"
-  },
-  {
-   "slug": "arangrant",
-   "brand": "Arangrant",
-   "group": "Travel",
-   "text": "Save Up to 70% on Business Class Flights from USA and Get Extra $40 off",
-   "code": "USA40",
    "seen": "2026-12-30"
   },
   {
@@ -918,7 +910,7 @@
    "group": "Travel",
    "text": "8% off Car Rentals",
    "code": "IMEN8",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "slug": "tiqets",
@@ -1008,7 +1000,7 @@
    "group": "Video Creation",
    "text": "Christmas Sale: Save Up to 79% on PDFelement",
    "code": null,
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "slug": "movavi",
@@ -1104,7 +1096,7 @@
    "group": "Web Hosting",
    "text": "Up to 36% off All Business Email Plans",
    "code": "WRAPPE",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "slug": "cloudways",
@@ -1112,7 +1104,7 @@
    "group": "Web Hosting",
    "text": "Get 30% off for First 3 Months",
    "code": "SAVE303",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "slug": "databasemart",
@@ -1120,7 +1112,7 @@
    "group": "Web Hosting",
    "text": "Lift-time 30% off for Express and Basic Level of GPU Servers",
    "code": "TCYXQG9S",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "slug": "domaincom",
@@ -1128,7 +1120,7 @@
    "group": "Web Hosting",
    "text": "Shop $5 Domains + 1 month free of Google Workspace",
    "code": null,
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "slug": "kamatera",
@@ -1136,7 +1128,7 @@
    "group": "Web Hosting",
    "text": "Free Trial",
    "code": null,
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "slug": "brizy",
@@ -1144,7 +1136,7 @@
    "group": "Website & App Builders",
    "text": "14-day Free Trial",
    "code": null,
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   },
   {
    "slug": "knack",
@@ -1152,7 +1144,7 @@
    "group": "Website & App Builders",
    "text": "Free Shipping on $50 Orders",
    "code": null,
-   "seen": "2026-12-30",
+   "seen": "2026-12-31",
    "where": "US only"
   }
  ]

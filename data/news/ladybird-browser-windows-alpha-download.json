@@ -1,0 +1,31 @@
+{
+ "slug": "ladybird-browser-windows-alpha-download",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Browsers",
+ "tag": "New app",
+ "head": "Ladybird browser Windows download: first alpha for x64 PCs",
+ "thumb_words": "LADYBIRD BROWSER COMES TO WINDOWS",
+ "dek": "The independent Ladybird browser now has a native Windows alpha for x64 PCs, version 2026.53.0, using the same engine as its Mac and Linux versions. Andreas Kling announced it on 30 December.",
+ "details": "It draws pages with Direct3D, decodes video on the graphics chip, runs web content in a sandbox and works with Windows spell checking and media controls. It can download and install updates by itself. The developers say Windows is the youngest of the three versions, may have bugs the others don't, and they make no security promises for the alpha. ARM PCs aren't supported yet.",
+ "where": "Windows on x64 PCs, alpha, from ladybird.org",
+ "means": "If you're curious about a browser that isn't built on Chrome's or Firefox's engine, you can now try it on a Windows PC, but it's a test version.",
+ "todo": "Keep your usual browser for banking and passwords; you can report broken sites from inside Ladybird.",
+ "apps": [
+  "Ladybird"
+ ],
+ "sources": [
+  {
+   "name": "Ladybird",
+   "url": "https://ladybird.org/posts/windows-alpha/"
+  },
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/news/2026/12/ladybird-browser-arrives-on-windows-with-native-x64-build/"
+  }
+ ],
+ "item": 386090,
+ "idea": "newcomer",
+ "traction": 0
+}

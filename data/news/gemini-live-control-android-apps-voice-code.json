@@ -1,0 +1,28 @@
+{
+ "slug": "gemini-live-control-android-apps-voice-code",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "AI",
+ "tag": "In testing",
+ "head": "Gemini Live may control Android apps by voice in real time",
+ "thumb_words": "GEMINI LIVE MAY RUN YOUR APPS?",
+ "dek": "Code in version 17.88 of the Google app suggests Gemini Live could soon act inside the Android app you have open while you talk to it, Android Authority found, according to Digital Trends. Google hasn't announced it.",
+ "details": "A new cursor icon in Gemini Live's chat bar shows the label \"Start Real Time Computer Use\" when you press and hold it; a tap does nothing yet. Gemini can already finish tasks in some Android apps, but it does that in a virtual copy of your phone in the background. The code hints that only some apps would be supported, and there's no release date.",
+ "where": "Not out; spotted in the Google app 17.88 for Android",
+ "means": "If it launches, you could tell Gemini what to do in an app and watch it tap and swipe for you, but it's only in the code for now.",
+ "todo": "Nothing to do yet.",
+ "apps": [
+  "Gemini"
+ ],
+ "sources": [
+  {
+   "name": "Digital Trends",
+   "url": "https://www.digitaltrends.com/phones/google-gemini-live-may-soon-control-android-apps-in-real-time/"
+  }
+ ],
+ "item": 382955,
+ "idea": "news",
+ "traction": 63,
+ "rumor": true
+}

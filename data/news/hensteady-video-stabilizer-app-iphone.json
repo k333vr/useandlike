@@ -1,0 +1,27 @@
+{
+ "slug": "hensteady-video-stabilizer-app-iphone",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Video",
+ "tag": "New app",
+ "head": "Video stabilizer app for iPhone Hensteady steadies shaky clips",
+ "thumb_words": "HENSTEADY STEADIES SHAKY VIDEO",
+ "dek": "Hensteady is a new $1.99 iPhone and iPad app that steadies shaky videos by reading how your hands moved, frame by frame, with a hen on screen that shows the idea. It came out on 26 December and was #93 among paid Photo & Video apps on the US App Store on 30 December.",
+ "details": "A slider sets how much of the edges gets cropped against how much shake is left. Videos are processed on the device, with no account, no ads and no watermark. It's made by Ryo Tsudukihashi (TsuzuKit) and needs iOS 18.",
+ "where": "iPhone and iPad, App Store, $1.99 one-time",
+ "means": "If you have handheld clips that are too shaky to share, this fixes them on your phone without uploading them anywhere.",
+ "todo": "Try a low crop setting first, then raise it if the clip still shakes.",
+ "apps": [
+  "Hensteady"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/video-stabilizer-hensteady/id6852114562"
+  }
+ ],
+ "item": 388480,
+ "idea": "newcomer",
+ "traction": 0
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "fake-vpn-app-android-crypto-wallet-kaspersky",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Fake VPN app for Android can steal crypto wallet keys, Kaspersky warns",
+ "thumb_words": "FAKE VPN APP TAKES OVER ANDROIDS",
+ "dek": "Kaspersky has found a fake VPN app for Android that spreads through phishing websites in English and Spanish and, once installed, takes full control of the phone. It can steal crypto wallet keys and move money, and watch the screen, camera, microphone and text messages.",
+ "details": "People searching for a VPN are led to these pages and told to download the app as an APK file; the reports don't mention Google Play. The app uses a flaw to get root access, which Google fixed in its November 2026 Android security update, so phones without that update stay at risk. It also lays fake sign-in pages over other apps to catch passwords. Kaspersky hasn't named the app in these reports.",
+ "where": "Android, phones without the November 2026 security update",
+ "means": "If you install a VPN from a link on a website instead of Google Play, you could hand a stranger your whole phone, wallets included.",
+ "todo": "Install VPNs and other apps only from Google Play or the maker's official site, avoid unfamiliar download links, and check Settings for the latest Android security update.",
+ "apps": [
+  "Android"
+ ],
+ "sources": [
+  {
+   "name": "Digit",
+   "url": "https://www.digit.in/news/general/android-users-beware-fake-vpn-app-can-expose-your-crypto-wallet-and-sensitive-information-how-to-stay-safe.html"
+  },
+  {
+   "name": "EconoTimes",
+   "url": "https://econotimes.com/Fake-Android-VPN-App-Can-Expose-Crypto-Wallet-Keys-Kaspersky-Says-1790705"
+  }
+ ],
+ "item": 383457,
+ "idea": "news",
+ "traction": 46
+}

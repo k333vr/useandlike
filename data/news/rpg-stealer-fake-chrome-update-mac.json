@@ -1,0 +1,32 @@
+{
+ "slug": "rpg-stealer-fake-chrome-update-mac",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Fake Chrome update on Mac: RPG Stealer takes passwords and wallets",
+ "thumb_words": "FAKE CHROME UPDATE HITS MACS",
+ "dek": "A new Mac malware called RPG Stealer, found by Jamf Threat Labs, gets in when people are tricked into pasting a command into Terminal. It then shows a fake \"Google Chrome needs a security update\" window and asks for Full Disk Access and the Mac password.",
+ "details": "It takes browser passwords and cookies, the Mac's keychain, crypto wallets, data from 1Password, Bitwarden and KeePassXC, messaging apps such as WhatsApp, Signal and Telegram, Apple Notes and files from Desktop, Documents and Downloads. It also leaves a keylogger and hidden browser sessions behind. Apple revoked the developer certificate it was signed with, but that doesn't remove the malware from a Mac that already has it. How many Macs are affected isn't known.",
+ "where": "Mac, spreading through fake prompts on websites",
+ "means": "If a web page or pop-up asks you to paste a command into Terminal or type your Mac password for a Chrome update, it's this kind of trap.",
+ "todo": "Update Chrome only from Chrome's own menu (Help, About Google Chrome). Never paste Terminal commands a website gives you. Chrome updates don't ask for Full Disk Access or your Mac password.",
+ "apps": [
+  "Google Chrome",
+  "macOS"
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+  },
+  {
+   "name": "Techaeris",
+   "url": "https://techaeris.com/2026/12/30/rpg-stealer-macos-fake-chrome-update/"
+  }
+ ],
+ "item": 383960,
+ "idea": "news",
+ "traction": 26
+}

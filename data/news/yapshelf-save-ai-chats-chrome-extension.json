@@ -1,0 +1,27 @@
+{
+ "slug": "yapshelf-save-ai-chats-chrome-extension",
+ "date": "2026-12-30",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "YapShelf saves your ChatGPT, Claude and Gemini chats on your computer",
+ "dek": "YapShelf is a new free, open-source Chrome extension that keeps your chats from seven AI sites, including ChatGPT, Claude and Gemini, in a searchable library on your own computer, with no account. It launched on Product Hunt on 30 December.",
+ "quick": true,
+ "apps": [
+  "YapShelf"
+ ],
+ "sources": [
+  {
+   "name": "YapShelf",
+   "url": "https://yapshelf.pranaybathini.com/"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/yapshelf"
+  }
+ ],
+ "item": 383339,
+ "idea": "newcomer",
+ "traction": 0
+}
