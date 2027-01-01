@@ -243,7 +243,8 @@ function readRedirects(errors, warnings) {
       }
 
       // Each category page: all its tools with Visit buttons; each tool page: a Visit button to its short link.
-      const pageCheck = async (p, label) => {
+      const mainPage = page;
+      const pageCheck = async (p, label, page = mainPage) => {
         const res = await page.goto(BASE + p);
         if (!res || res.status() !== 200) { errors.push(`${label}: page missing (run node scripts/build-pages.js)`); return null; }
         if (await page.$eval('link[rel="canonical"]', l => l.href).catch(() => "") !== "https://useandlike.com" + p)
@@ -280,12 +281,27 @@ function readRedirects(errors, warnings) {
         if (await page.$('meta[name="robots"][content*="noindex"]')) noindex.add(p);
       }
       for (const p of ["/about/", "/how-we-choose/", "/how-we-make-money/", "/work-with-us/", "/how-tos/", "/news/"]) await pageCheck(p, `page ${p}`);
-      // App news: every story file has its page.
-      for (const f of fs.existsSync(path.join(ROOT, "data", "news")) ? fs.readdirSync(path.join(ROOT, "data", "news")).filter(f => f.endsWith(".json")) : []) {
-        if (!(await pageCheck(`/news/${f.replace(/\.json$/, "")}/`, `story page ${f}`))) continue;
-        const og = await page.$eval('meta[property="og:image"]', m => m.content).catch(() => "");
-        if (!og.includes("/img/stories/")) warnings.push(`story page ${f}: no story picture yet (run node scripts/story-pictures.js, then node scripts/build-pages.js)`);
-      }
+      // App news: every story file has its page. Four tabs share the list (1 Jan 2027: 2,800 stories one by one took
+      // 15+ minutes); each tab is set up like the main one and every page gets the same checks.
+      const newsDir = path.join(ROOT, "data", "news");
+      const stories = fs.existsSync(newsDir) ? fs.readdirSync(newsDir).filter(f => f.endsWith(".json")) : [];
+      let nextStory = 0, storiesChecked = 0;
+      await Promise.all([1, 2, 3, 4].map(async () => {
+        const tab = await browser.newPage({ viewport: { width: 390, height: 844 }, colorScheme: scheme });
+        tab.on("pageerror", e => errors.push(`[${scheme}] page error on ${tab.url()}: ${e.message}`));
+        tab.on("console", m => m.type() === "error" && errors.push(`[${scheme}] console on ${tab.url()}: ${m.text()}`));
+        await tab.route("https://subscribe-forms.beehiiv.com/**", r => r.fulfill({ contentType: "text/javascript", body: "" }));
+        while (nextStory < stories.length) {
+          const f = stories[nextStory++];
+          storiesChecked++;
+          if (!(await pageCheck(`/news/${f.replace(/\.json$/, "")}/`, `story page ${f}`, tab))) continue;
+          const og = await tab.$eval('meta[property="og:image"]', m => m.content).catch(() => "");
+          if (!og.includes("/img/stories/")) warnings.push(`story page ${f}: no story picture yet (run node scripts/story-pictures.js, then node scripts/build-pages.js)`);
+        }
+        await tab.close();
+      }));
+      if (storiesChecked !== stories.length) errors.push(`only ${storiesChecked} of ${stories.length} story pages were checked`);
+      console.log(`info ${storiesChecked} story pages checked`);
 
       // The sitemap lists the pages search engines should show (not the "noindex" ones), and they exist.
       const sitemap = fs.existsSync(path.join(ROOT, "sitemap.xml")) ? fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8") : "";
