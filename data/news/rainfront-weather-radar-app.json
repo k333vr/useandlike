@@ -1,0 +1,27 @@
+{
+ "slug": "rainfront-weather-radar-app",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Weather",
+ "tag": "New app",
+ "head": "Free weather radar app Rainfront shows which forecast model to trust",
+ "dek": "Rainfront is a free weather radar app that opens at your location with the last and next two hours of rain, and shows which forecast model has been most accurate near you over the past week.",
+ "details": "Free maps cover the next 48 hours for rain, snow, wind, temperature, air quality and more, with lightning, satellite and official warnings from the NWS, Environment Canada, MeteoAlarm and DWD. Radar covers the US, Canada, most of Europe, Japan and Taiwan. Rainfront Pro costs $1.99 a week, $3.99 a month or $14.99 a year and adds 10-day maps, model comparison and rain-soon alerts. Baris Cakmak released it on 20 November; it was #64 among free Weather apps on the US App Store on 31 December.",
+ "where": "iPhone and iPad (iOS 17 or later), free with in-app purchases, US App Store",
+ "means": "If weather apps keep disagreeing, this shows which model has been right near you before you make plans.",
+ "todo": "Use the free version first; the yearly Pro plan costs less than paying by the week.",
+ "apps": [
+  "Rainfront"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/rainfront-weather-radar-models/id6834572857"
+  }
+ ],
+ "item": 394278,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "RAINFRONT: RADAR AND FORECAST MODELS"
+}

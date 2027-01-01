@@ -1,0 +1,27 @@
+{
+ "slug": "biblio-radio-podcast-dial-app",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "Podcast radio app Biblio Radio turns your shows into stations on a dial",
+ "dek": "Biblio Radio: Podcast Player is a new $4.99 app where every podcast you follow becomes a station: turn the dial to one and its newest episode plays from where you stopped. It came out on 30 December.",
+ "details": "You can pick shows by language and subject, or add any podcast by its feed address or an OPML file. A programme page lists today's and earlier episodes, and a time wheel moves you through an episode. It also plays live radio stations you add by stream address. The listing says there's no account, no ads and no subscription; it was #19 among paid Music apps on the US App Store on 31 December.",
+ "where": "iPhone and iPad, $4.99, US App Store",
+ "means": "If a long podcast list feels like a chore, this makes picking an episode as simple as turning a radio knob.",
+ "todo": "To move your shows over, export an OPML file from your current podcast app and import it.",
+ "apps": [
+  "Biblio Radio"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/biblio-radio-podcast-player/id6840856446"
+  }
+ ],
+ "item": 394265,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "PODCASTS ON A RADIO DIAL"
+}

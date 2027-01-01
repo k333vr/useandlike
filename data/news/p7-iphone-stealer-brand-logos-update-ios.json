@@ -1,0 +1,27 @@
+{
+ "slug": "p7-iphone-stealer-brand-logos-update-ios",
+ "date": "2026-12-30",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "iPhone malware P7 hides in Nike and Facebook logos: update iOS now",
+ "thumb_words": "IPHONE MALWARE HIDES IN LOGOS",
+ "dek": "Security firm iVerify says a data-stealing iPhone malware called P7 has infected thousands of iPhones in more than 90 countries, and it reads its server list from Nike, Facebook and Telegram logo pictures stored online. Phones get infected on fake short-drama and book websites that load the DarkSword attack.",
+ "details": "P7 goes after saved passwords in iCloud Keychain, crypto wallets, Apple Notes, WeChat messages, pictures from WeChat, WhatsApp and Telegram, and the list of your apps. Hiding the server list in pictures lets the attackers move servers without changing the malware. iOS 27.3.1 protects you; iPhones that can't run iOS 27 need iOS 18.7.13, and the oldest ones iOS 16.7.16 or 15.8.8. A second stealer linked to the Coruna kit targets iOS 13.7 to 17.2.1.",
+ "where": "iPhones on old iOS versions, more than 90 countries",
+ "means": "If your iPhone isn't on the latest update, a visit to the wrong website can be enough for someone to take your passwords and photos.",
+ "todo": "Update to iOS 27.3.1, or the newest update your iPhone can get, in Settings, General, Software Update. If you think your phone was infected, change your important passwords from another device and move any crypto to a new wallet; a restart stops the newer stealer but doesn't undo what was taken.",
+ "apps": [
+  "iPhone"
+ ],
+ "sources": [
+  {
+   "name": "Daily Security Review",
+   "url": "https://dailysecurityreview.com/cyber-security/p7-iphone-stealer-hides-its-server-list-inside-brand-logos/"
+  }
+ ],
+ "item": 391756,
+ "idea": "news",
+ "traction": 10
+}

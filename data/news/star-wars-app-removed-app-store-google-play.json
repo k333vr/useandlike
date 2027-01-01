@@ -1,0 +1,27 @@
+{
+ "slug": "star-wars-app-removed-app-store-google-play",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Entertainment",
+ "tag": "Shutdown",
+ "head": "Star Wars app removed from App Store and Google Play after 11 years",
+ "thumb_words": "DISNEY PULLS THE STAR WARS APP",
+ "dek": "Disney took its official Star Wars app off the US App Store for iPhone and iPad on New Year's Eve, and the Android version is gone from Google Play too. Disney hasn't said why and points fans to StarWars.com.",
+ "details": "A notice in the app had said it would stop getting updates after 14 December 2026; its last update, version 3.12.0, came on 18 November. The app sent news and trailer alerts, matched your local weather to a Star Wars planet and had Force Trainer, an iPhone game that turned the phone into a lightsaber. It's not known whether copies already installed keep working.",
+ "where": "US App Store (iPhone and iPad) and Google Play",
+ "means": "If you used the app for Star Wars news or the Force Trainer game, you can't download it again, and it won't get new updates.",
+ "todo": "Follow Star Wars news on StarWars.com, where Disney now sends fans. If the app is still on your phone, it may keep opening for now, but expect no fixes.",
+ "apps": [
+  "Star Wars"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad/"
+  }
+ ],
+ "item": 392150,
+ "idea": "news",
+ "traction": 25
+}

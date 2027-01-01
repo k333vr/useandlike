@@ -1,0 +1,23 @@
+{
+ "slug": "chatgpt-work-projects-errors-december-31",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "AI",
+ "tag": "Quick",
+ "quick": true,
+ "head": "ChatGPT Work and Projects had message errors for 18 minutes on 31 December",
+ "dek": "OpenAI's status page says some people got errors sending messages in ChatGPT Work on iPhone, Android and the web, and paid users in Projects, from about 11:51 to 12:09 Pacific time on 31 December. Everything has fully recovered.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "OpenAI Status",
+   "url": "https://status.openai.com/history"
+  }
+ ],
+ "item": 393617,
+ "idea": "news",
+ "traction": 59
+}

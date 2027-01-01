@@ -1,0 +1,23 @@
+{
+ "slug": "commsec-passport-id-breach-au10tix",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "topic": "Security",
+ "tag": "Quick",
+ "head": "CommSec clients' passport and ID copies stolen in vendor hack",
+ "dek": "Some CommSec international trading customers had passport or photo ID details taken in a November breach at ID check firm AU10TIX, not at CommSec itself. CommSec is contacting them and advises telling the Australian Passport Office and watching for identity theft.",
+ "quick": true,
+ "apps": [
+  "CommSec"
+ ],
+ "item": 389347,
+ "sources": [
+  {
+   "name": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"
+  }
+ ],
+ "checked": "2027-01-01",
+ "idea": "trend",
+ "traction": 0
+}

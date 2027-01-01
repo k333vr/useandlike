@@ -1,0 +1,28 @@
+{
+ "slug": "instagram-facebook-log-out-darksword-iphones",
+ "date": "2026-12-30",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Instagram and Facebook log out iPhones hit by DarkSword malware",
+ "thumb_words": "META LOGS OUT HACKED IPHONES",
+ "dek": "Meta now logs people out of Facebook and Instagram when it sees signs that DarkSword malware is on their iPhone, and they have to update iOS before they can sign back in. iPhone users on old iOS versions also get an in-app alert asking them to update.",
+ "details": "Google's Threat Intelligence Group found DarkSword aimed at iOS 18.4 to 18.7, and opening one booby-trapped web page can be enough to infect an old iPhone. Apple says the latest updates for iOS 15 to iOS 27 protect against the known DarkSword attacks. Updating the Facebook or Instagram app doesn't fix it: the iPhone's own software needs the update. Meta's guidance covers iPads too.",
+ "where": "iPhone and iPad users on old iOS versions, worldwide",
+ "means": "If Facebook or Instagram logged you out and asks for an update, your iPhone's software is out of date and may have been attacked.",
+ "todo": "Back up your iPhone, then install the update in Settings, General, Software Update, and sign back in. After that, check \"Where you're logged in\" in Accounts Center, remove sessions you don't know, turn on two-factor sign-in or a passkey, and look over your bank and card activity. Ignore texts or emails about DarkSword with links in them.",
+ "apps": [
+  "Instagram",
+  "Facebook"
+ ],
+ "sources": [
+  {
+   "name": "Fox News",
+   "url": "https://www.foxnews.com/tech/meta-urges-iphone-owners-update-dangerous-malware"
+  }
+ ],
+ "item": 384362,
+ "idea": "news",
+ "traction": 15
+}

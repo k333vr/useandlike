@@ -1,0 +1,27 @@
+{
+ "slug": "b01-atmos-barometer-app-iphone",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Weather",
+ "tag": "New app",
+ "head": "Barometer app for iPhone: B01 Atmos shows air pressure changes",
+ "dek": "B01 Atmos is a new $4.99 app that uses the barometer built into supported iPhones and iPads to show air pressure on a dial and draw it over time as a pressure trace. It came out on 30 December.",
+ "details": "A view shows how pressure changed over the last 1, 3 or 6 hours, and you can save five-minute readings to a journal and export them. It can also load sea-level pressure from US and Canadian weather stations. The listing says it doesn't predict the weather and shouldn't be used for flying, emergencies or safety decisions. It was #34 among paid Weather apps on the US App Store on 31 December.",
+ "where": "iPhone and iPad with a barometer (iOS 26.2 or later), $4.99, US App Store",
+ "means": "If you watch the weather or get headaches when the pressure drops, your phone can show you the trend.",
+ "todo": "Keep the app open to record, and remember that going up or down floors changes the reading.",
+ "apps": [
+  "B01 Atmos"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/b01-atmos/id6852550310"
+  }
+ ],
+ "item": 394279,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "YOUR IPHONE AS A BAROMETER"
+}

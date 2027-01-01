@@ -1,0 +1,27 @@
+{
+ "slug": "really-good-scale-weight-log-app",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "Free weight log app Really Good Scale now reads handwritten logs",
+ "dek": "Really Good Scale: Weight Log is a free iPhone app that shows a smoothed weight trend next to every weigh-in, with your goal and notes on one timeline. An update on 31 December lets it import old weigh-ins from photos of handwritten logs, files or pasted text.",
+ "details": "You can log in pounds or kilograms, read from and save to Apple Health, and log by Siri or Shortcuts. The trend line starts after three days of logging and doesn't change your recorded weights. The listing shows no account, no subscription and no in-app purchases, and records stay on your phone. Really Good Apps released it on 9 November; it was #80 among free Health & Fitness apps on the US App Store on 31 December.",
+ "where": "iPhone only (iOS 17 or later), free, US App Store",
+ "means": "If you kept your weight in a notebook, you can photograph the pages instead of typing every entry again.",
+ "todo": "Check the imported entries on the review screen before you save them.",
+ "apps": [
+  "Really Good Scale"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/really-good-scale-weight-log/id6809982516"
+  }
+ ],
+ "item": 394261,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "WEIGHT LOG READS HANDWRITTEN NOTES"
+}

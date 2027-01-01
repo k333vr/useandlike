@@ -1,0 +1,35 @@
+{
+ "slug": "catch-phone-app-free-to-call-beta",
+ "date": "2026-12-29",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Communication",
+ "tag": "New app",
+ "head": "Catch app shows friends when you're free to call, in free beta",
+ "thumb_words": "CATCH: CALL WHEN YOU'RE BOTH FREE",
+ "dek": "Catch, a new phone app from a team around Clicks co-founder Kevin Michaluk, lets you mark yourself Open to talk for the people you choose, and rings you both when you're free at the same time. It's a free beta on iPhone and Android.",
+ "details": "You can set your availability by hand or let your calendar or a walk set it, add a short note, send Catch-up requests and make group calls. Calls run over Wi-Fi or mobile data inside the app; if a contact isn't on Catch, the call goes to your normal phone app. It's audio only, the iPhone app needs iOS 17, and the makers say the core features stay free while some later ones may cost money. Optional call notes record both callers and use Google Gemini for summaries.",
+ "where": "Beta on iPhone (iOS 17 and later) and Android; sign-up at letscatch.com",
+ "means": "If you keep missing calls with family or friends, Catch shows them when you're free, but only once they install it too.",
+ "todo": "Join the beta at letscatch.com, then install the app from the App Store or Google Play. Check with your carrier first if internet calls are restricted where you live, and leave call notes off if you don't want calls recorded.",
+ "apps": [
+  "Catch"
+ ],
+ "sources": [
+  {
+   "name": "Catch",
+   "url": "https://letscatch.com"
+  },
+  {
+   "name": "Tech Bytes",
+   "url": "https://techbytes.app/posts/a-new-app-tries-to-redefine-your-relationship-with-phone/"
+  },
+  {
+   "name": "tbreak",
+   "url": "https://tbreak.com/catch-phone-app-uae-saudi/"
+  }
+ ],
+ "item": 387922,
+ "idea": "newcomer",
+ "traction": 15
+}

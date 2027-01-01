@@ -1,0 +1,27 @@
+{
+ "slug": "hear-ya-go-song-key-app",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "App that tells you the key of a song: Hear Ya Go for guitar, bass and piano",
+ "dek": "Hear Ya Go is a new $4.99 app that listens to music playing nearby, names the song and estimates its key, then shows the scales to play along on guitar, bass or piano. John Sundberg released it on 30 December.",
+ "details": "It shows major, minor and pentatonic scales, the last for improvising. You can also pick a key yourself and lock it. The listing says the key guess may not be right for every recording. It was #34 among paid Music apps on the US App Store on 31 December.",
+ "where": "iPhone and iPad (iOS 17 or later), $4.99, US App Store",
+ "means": "If you like to jam along with songs on the radio, this tells you which key and notes to try.",
+ "todo": "Check the key by ear; if it's off, pick the key by hand and lock it.",
+ "apps": [
+  "Hear Ya Go"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/hear-ya-go/id6847910768"
+  }
+ ],
+ "item": 394266,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "APP FINDS A SONG'S KEY"
+}

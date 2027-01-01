@@ -1,0 +1,27 @@
+{
+ "slug": "1001-tracker-movies-list-app",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Entertainment",
+ "tag": "New app",
+ "head": "1001 Movies You Must See Before You Die app: 1001 Tracker keeps count",
+ "dek": "1001 Tracker is a new $0.99 app for people working through the book list of 1001 movies to see before you die: it keeps your progress, gives everyone the same film of the day and picks an unseen film at random.",
+ "details": "You can choose any edition of the book from 2003 to 2026, or all 1,265 films of the English editions. It syncs with Trakt both ways and imports your Letterboxd export, and each film links to IMDb, JustWatch and others. Notes, filters, a monthly goal and a spreadsheet export are in too, with no sign-up or ads. Gabriele Carunchio released it on 30 December; it was #29 among paid Entertainment apps on the US App Store on 31 December.",
+ "where": "iPhone and iPad (iOS 15 or later), $0.99, US App Store",
+ "means": "If you've started the 1001 films list, this shows how far you are and what's left.",
+ "todo": "Import your Letterboxd export or connect Trakt first, so films you've already logged are ticked off.",
+ "apps": [
+  "1001 Tracker"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/1001-tracker/id6853197959"
+  }
+ ],
+ "item": 394270,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "TRACK THE 1001 MOVIES LIST"
+}

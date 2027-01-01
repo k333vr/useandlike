@@ -1,0 +1,27 @@
+{
+ "slug": "weathergen-weather-music-app",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Music",
+ "tag": "New app",
+ "head": "Weather music app WeatherGen plays ambient sound from your forecast",
+ "dek": "WeatherGen is a $4.99 iPhone app that looks up the weather where you are, or in any city, and turns it into ambient music, with a different sound for sun, rain, storms, snow, fog and four other kinds of weather.",
+ "details": "Its Drift mode moves from city to city while you listen, and in US rain, snow and storms the radar around you becomes a melody. You can mix bells, pads, bass, strings and choir, set the weather by hand, and use a sleep timer with the screen locked. It needs iOS 27.1 or later. Jordan Alegant released it on 25 December; it was #63 among paid Music apps on the US App Store on 31 December.",
+ "where": "iPhone only (iOS 27.1 or later), $4.99, US App Store",
+ "means": "If you fall asleep to rain sounds, this plays the real weather outside, or somewhere else, as music.",
+ "todo": "Set the sleep timer before bed so the sound fades out on its own.",
+ "apps": [
+  "WeatherGen"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/weathergen/id6843739339"
+  }
+ ],
+ "item": 394267,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "WEATHERGEN TURNS WEATHER INTO MUSIC"
+}

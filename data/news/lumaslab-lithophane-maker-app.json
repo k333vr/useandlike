@@ -1,0 +1,27 @@
+{
+ "slug": "lumaslab-lithophane-maker-app",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Design",
+ "tag": "New app",
+ "head": "Lithophane maker app Lumaslab turns a photo into a 3D print file",
+ "dek": "Lithophane Maker: Lumaslab is a $1.99 app that turns a photo into a lithophane, a thin white 3D print that shows the picture when light shines through it, and saves it as an STL file for your slicer.",
+ "details": "You can make a flat plate with a stand, a curved panel from 30 to 180 degrees or a two-sided lamp shade, and set the size and thickness. A backlight switch shows the pale print and the glowing photo before you print, and it estimates the PLA weight. You need a 3D printer or a printing service. Ryo Tsudukihashi released it on 26 December; it was #62 among paid Graphics & Design apps on the US App Store on 31 December.",
+ "where": "iPhone and iPad (iOS 26 or later), $1.99 once, US App Store",
+ "means": "If you own a 3D printer, you can make a photo lamp or gift from your phone without desktop software.",
+ "todo": "Use the suggested slicer settings the app gives, since results depend on your printer and filament.",
+ "apps": [
+  "Lumaslab"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/lithophane-maker-lumaslab/id6851936942"
+  }
+ ],
+ "item": 394258,
+ "idea": "newcomer",
+ "traction": 0,
+ "thumb_words": "PHOTO TO 3D PRINT LITHOPHANE"
+}

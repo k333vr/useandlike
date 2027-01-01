@@ -1,0 +1,36 @@
+{
+ "slug": "apple-account-age-verification-california",
+ "date": "2026-12-29",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Apple",
+ "tag": "Privacy",
+ "head": "Apple age verification in California: confirm 18+ for new accounts",
+ "thumb_words": "APPLE ACCOUNTS: AGE CHECK IN CALIFORNIA",
+ "dek": "New Apple Accounts made in California on or after 29 December 2026 must confirm the owner is 18 or older before downloading or buying apps rated 18+, Apple says in a new support page. It comes ahead of a California age law that starts on 1 January 2027.",
+ "details": "Skipping the check doesn't lock you out of your iPhone; only 18+ apps stay blocked until you confirm, and you do it once. GSMArena reports the options include information already on the account, a credit card in your name, a scan of an ID, or a selfie that Apple's age model checks and then deletes. An adult who has confirmed their age must confirm a minor's birthday when making the minor's account, under-18s need Family Sharing to get 18+ apps, and a child under 13 needs a Child Account run by a parent. Your age range is shared with developers who ask for it to follow local laws, and you can't turn that off.",
+ "where": "New Apple Accounts created in California from 29 December 2026",
+ "means": "If you set up a new Apple Account in California, expect an age check the first time you try to get an app rated 18+.",
+ "todo": "If you make a new account in California, confirm your age once when asked. Parents setting up a child's account should add it to Family Sharing.",
+ "apps": [
+  "Apple Account",
+  "App Store"
+ ],
+ "sources": [
+  {
+   "name": "Apple",
+   "url": "https://support.apple.com/en-us/149442"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/"
+  },
+  {
+   "name": "GSMArena",
+   "url": "https://www.gsmarena.com/new_apple_accounts_in_california_now_come_with_age_checks-news-76112.php"
+  }
+ ],
+ "item": 381579,
+ "idea": "news",
+ "traction": 37
+}

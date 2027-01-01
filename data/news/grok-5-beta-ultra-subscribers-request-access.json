@@ -1,0 +1,27 @@
+{
+ "slug": "grok-5-beta-ultra-subscribers-request-access",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "AI",
+ "tag": "New feature",
+ "head": "Grok 5 beta out for Ultra subscribers, others can request access",
+ "thumb_words": "GROK 5 BETA IS OUT",
+ "dek": "SpaceX has opened a Grok 5 beta: Ultra subscribers can use the new AI model now, and others can request a place as invited testers on grok.com. There's no date yet for a wider release.",
+ "details": "Grok 5 is built for coding and engineering work, and SpaceX says the first reply in Grok Bot comes about 60% faster. Artificial Analysis gives it 60 points on its Intelligence Index, up from 34 for Grok 4.7: one point behind GPT-6.3 Astra, one ahead of Gemini 4 Neon, and below Claude Opus 5.6 at 65. Ultra costs $200 a month on grok.com, while the App Store lists X Ultra at $259.99 a month. SpaceX hasn't said how many testers it will let in.",
+ "where": "Grok Ultra subscribers now; invited testers through grok.com; in Grok Build and Grok Bot",
+ "means": "If you pay for Grok Ultra, you can try Grok 5 now. On other plans you have to request access and wait for an invite.",
+ "todo": "To ask for access, open grok.com/grok-5-beta, pick \"Request beta\" and sign in with your Grok account. If you plan to subscribe to Ultra, compare the web price with the App Store price first.",
+ "apps": [
+  "Grok"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+  }
+ ],
+ "item": 392948,
+ "idea": "news",
+ "traction": 52
+}

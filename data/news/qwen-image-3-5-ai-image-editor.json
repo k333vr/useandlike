@@ -1,0 +1,23 @@
+{
+ "slug": "qwen-image-3-5-ai-image-editor",
+ "date": "2026-12-30",
+ "added": "2027-01-01",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "Alibaba releases Qwen-Image-3.5 for making and editing images",
+ "dek": "Alibaba says the new model keeps untouched parts of a picture the same through more than 100 edits, takes up to 10 reference images and makes PNGs with transparent backgrounds. It's available through QwenCloud and Alibaba Cloud Model Studio, from $0.012 per image through the API.",
+ "quick": true,
+ "apps": [
+  "Qwen"
+ ],
+ "item": 384260,
+ "sources": [
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+  }
+ ],
+ "checked": "2027-01-01",
+ "idea": "news",
+ "traction": 0
+}

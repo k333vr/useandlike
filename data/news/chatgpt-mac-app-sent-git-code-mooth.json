@@ -1,0 +1,27 @@
+{
+ "slug": "chatgpt-mac-app-sent-git-code-mooth",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "checked": "2027-01-01",
+ "topic": "Privacy",
+ "tag": "Quick",
+ "quick": true,
+ "head": "ChatGPT Mac app sent unsaved code to OpenAI with analytics off, Mooth says",
+ "dek": "Security firm Mooth says the ChatGPT desktop app for Mac sent up to 1 MB of uncommitted code changes and untracked files from Git projects to OpenAI with each coding turn, even with training and analytics switched off, on Free, Plus, Pro and Team accounts. An OpenAI employee is quoted as saying the feature is now disabled and that the data went unused.",
+ "apps": [
+  "ChatGPT"
+ ],
+ "sources": [
+  {
+   "name": "Mooth",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+  },
+  {
+   "name": "CASRAI",
+   "url": "https://casrai.org/news/chatgpt-app-sent-code-changes-openai-analytics-off-bug-since-june-2026"
+  }
+ ],
+ "item": 392397,
+ "idea": "news",
+ "traction": 53
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "pocketnt-windows-arm-programs-android",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "PocketNT runs Windows 11 Arm programs on Android phones",
+ "dek": "The free, open-source app from developer Everett runs Windows programs on Android 12 or later without root or emulation, but needs a Windows 11 license and about 11 GB of space, and many programs don't start yet. It's on GitHub, not Google Play.",
+ "quick": true,
+ "apps": [
+  "PocketNT"
+ ],
+ "item": 393513,
+ "sources": [
+  {
+   "name": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Open-source-app-runs-Windows-11-Arm-programs-on-Android-phones-without-emulation-or-root.1488678.0.html"
+  }
+ ],
+ "checked": "2027-01-01",
+ "idea": "news",
+ "traction": 0
+}

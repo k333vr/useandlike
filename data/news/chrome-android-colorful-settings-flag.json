@@ -1,0 +1,23 @@
+{
+ "slug": "chrome-android-colorful-settings-flag",
+ "date": "2026-12-31",
+ "added": "2027-01-01",
+ "topic": "Google",
+ "tag": "Quick",
+ "head": "Chrome for Android: a flag turns on colored icons in Settings",
+ "dek": "In Chrome 159 on Android, turning on the \"Settings IA Reorganization\" flag gives Settings colored round icons and fewer headings; only the look changes, and Google hasn't said if it becomes the default.",
+ "quick": true,
+ "apps": [
+  "Google Chrome"
+ ],
+ "item": 389906,
+ "sources": [
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2026/12/31/chrome-android-colorful-settings-redesign-flag/"
+  }
+ ],
+ "checked": "2027-01-01",
+ "idea": "news",
+ "traction": 0
+}

@@ -25,5 +25,6 @@
  "where": "iPhone, not released: in Chromium code behind test flags",
  "means": "If you set up Chrome on a new iPhone and skip a step, Chrome may later remind you on the Lock Screen for up to an hour.",
  "todo": "Nothing to do yet. If it arrives, you can tap the reminder to finish setup or let it time out.",
- "thumb_words": "CHROME MAY NUDGE YOU ON LOCK SCREEN"
+ "thumb_words": "CHROME MAY NUDGE YOU ON LOCK SCREEN",
+ "video": "iZfgU41RofY"
 }
