@@ -557,7 +557,7 @@ html[data-test="st2-b"] .st2-next { display: block; }
     <aside class="wwu" id="wwu" hidden aria-label="For brands"><p>Run an app or a brand?</p><a href="/c-work-strip">See how to work with us ›</a></aside>
     <p>Some links on this page are affiliate links. If you sign up through them, we may earn a commission at no extra cost to you.</p>
     <p id="foot-channels">Our YouTube channels: <span class="channels"><a href="https://www.youtube.com/@HowToRocket">How To Rocket</a> · <a href="https://www.youtube.com/@GuideGlimpse">Guide Glimpse</a> · <a href="https://www.youtube.com/@Log1cProtocol">Logic Protocol</a></span></p>
-    <p><a href="/c-about">About</a> · <a href="/c-choose">How we choose tools</a> · <a href="/c-money">How we make money</a> · <a href="/c-work">Work with us</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · &copy; <span id="year">2026</span> useandlike.com</p>
+    <p><a href="/c-about">About</a> · <a href="/c-choose">How we choose tools</a> · <a href="/c-money">How we make money</a> · <a href="/c-work">Work with us</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · &copy; <span id="year">2027</span> useandlike.com</p>
   </footer>
 </div>
 <script>
@@ -583,8 +583,9 @@ html[data-test="st2-b"] .st2-next { display: block; }
     SU = SU_TEST + "-" + (Math.random() < 0.5 ? "a" : "b");
     var m = document.cookie.match(/(?:^|; )bhv_attribution=([^;]*)/), data = {};
     try { if (m) data = JSON.parse(decodeURIComponent(m[1])) || {}; } catch (e) { data = {}; }
-    // Promise lines (test "sl1", 26 Dec 2026, Kevin: "rotate these until we see what helps"): the headline above the
-    // sign-up field is one of SL_LINES per page view (1 = the line as it was); sign-ups are counted per line (/c-sl1-1..4)
+    // Promise lines (test "sl2", 2 Jan 2027; sl1 from 26 Dec left out #join. Kevin: "rotate these until we see what
+    // helps"): the headline above the sign-up field is one of SL_LINES per page view (1 = the line as it was; on #join its
+    // own title); sign-ups are counted per line, #join apart (/c-sl2-1..4, /c-sl2-j1..j4),
     // and Beehiiv gets the line with the campaign ("su2-b-p3"). Only what the newsletter really delivers.
     SL = 1 + Math.floor(Math.random() * SL_LINES.length);
     data.campaign = SU + "-p" + SL;
@@ -635,7 +636,7 @@ html[data-test="st2-b"] .st2-next { display: block; }
     if (SU && !suCounted) {
       suCounted = true;
       suCount("/" + ["c", SU].join("-"));   // built in parts: Google tried "/c-" as a page (404 in Search Console, 9 Nov)
-      if (SL) suCount("/" + ["c", "sl1", SL].join("-"));
+      if (SL) suCount("/" + ["c", "sl2", (location.hash === "#join" ? "j" : "") + SL].join("-"));
     }
     try { localStorage.setItem("ul-subscribed", "1"); } catch (err) {}   // no confirmation step any more: subscribed now
     if (window.ulCount) window.ulCount("signup");   // also in the visit counting: how the visit started, its site test version
