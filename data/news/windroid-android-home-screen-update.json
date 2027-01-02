@@ -1,0 +1,23 @@
+{
+ "slug": "windroid-android-home-screen-update",
+ "date": "2026-12-31",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "quick": true,
+ "topic": "Android",
+ "tag": "Quick",
+ "head": "WinDroid can now be your Android home screen, with Windows Phone's Start",
+ "dek": "WinDroid 0.8.1, the free app that runs Windows 10 Mobile on Android phones, can now act as the phone's home screen, so the Home button leads to Windows' Start screen. The option is off by default.",
+ "apps": [
+  "WinDroid"
+ ],
+ "sources": [
+  {
+   "name": "WinDroid on GitHub",
+   "url": "https://github.com/WindySha/WinDroid/releases"
+  }
+ ],
+ "item": 398609,
+ "idea": "news",
+ "traction": 15
+}

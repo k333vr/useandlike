@@ -1,0 +1,24 @@
+{
+ "slug": "spotify-authenticator-sms-codes-some-users",
+ "date": "2026-12-29",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Security",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "Spotify shows authenticator app and text code sign-in for some users",
+ "dek": "Some regular Spotify accounts now see two-step sign-in with an authenticator app, text message codes and backup codes, instead of only email codes, Digital Trends reports. Spotify hasn't announced it, and many accounts don't have it yet.",
+ "apps": [
+  "Spotify"
+ ],
+ "sources": [
+  {
+   "name": "Digital Trends",
+   "url": "https://digitaltrends.com/home-theater/spotify-seems-to-be-moving-past-email-codes-as-stronger-sign-in-options-appear-for-some-users/"
+  }
+ ],
+ "item": 398977,
+ "idea": "news",
+ "traction": 0
+}

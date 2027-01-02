@@ -1,0 +1,24 @@
+{
+ "slug": "wechat-icloud-chat-backup-test",
+ "date": "2026-12-31",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Messaging",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "WeChat is testing automatic chat backups to iCloud",
+ "dek": "Tencent confirmed that some WeChat users on select devices can try a new cloud backup option in settings that saves chats automatically and encrypted to their own iCloud account, TechNode reports. There's no date for a wider rollout.",
+ "apps": [
+  "WeChat"
+ ],
+ "sources": [
+  {
+   "name": "TechNode",
+   "url": "https://technode.com/2026/12/31/wechat-tests-automatic-chat-backups-to-apples-icloud/"
+  }
+ ],
+ "item": 390490,
+ "idea": "news",
+ "traction": 0
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "messagemail-email-as-text-chats-app",
+ "date": "2027-01-01",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Email",
+ "tag": "New app",
+ "head": "Messagemail email app shows your inbox as text chats on iPhone and Mac",
+ "dek": "Messagemail is a new $1.99 email app for iPhone, iPad and Mac that shows mail as chats: one conversation per person, each email a bubble. It came out on December 31 and was #62 among paid Productivity apps on the US App Store on January 1.",
+ "details": "Mail from people sits at the top, while newsletters and receipts wait under \"Everything else\". It warns in red when a sender's name doesn't match the real address and blocks images until you load them. It works with Gmail and iCloud Mail through an app password, Outlook and Microsoft 365, and other IMAP providers. The maker, Farber Systems, says mail goes straight between your device and your provider, with no ads or tracking; new mail is checked every 30 seconds while the app is open.",
+ "where": "iPhone, iPad and Mac with iOS 17 or later, $1.99 once, App Store",
+ "means": "If your inbox feels like a wall of messages, this turns it into something that reads like your texts, and the people you write to still get normal emails.",
+ "todo": "Set up an app password for Gmail or iCloud first; the app's guide shows the steps. Notifications can come late while the app is closed.",
+ "apps": [
+  "Messagemail"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/messagemail/id6849739579"
+  }
+ ],
+ "thumb_words": "MESSAGEMAIL: EMAIL LIKE TEXTING",
+ "item": 399304,
+ "idea": "newcomer",
+ "traction": 15
+}

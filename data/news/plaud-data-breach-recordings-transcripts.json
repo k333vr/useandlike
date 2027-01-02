@@ -1,0 +1,31 @@
+{
+ "slug": "plaud-data-breach-recordings-transcripts",
+ "date": "2027-01-01",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Security",
+ "tag": "Safety",
+ "head": "Plaud data breach: recordings, transcripts and AI summaries accessed",
+ "dek": "Plaud, the maker of AI note-taking recorders and the app that goes with them, says someone got into part of its cloud storage and accessed recordings, transcriptions and AI summaries of some customers. It found the activity on December 15 and confirmed on December 31 which workspaces were hit.",
+ "details": "Plaud says it stopped the access, told law enforcement and brought in outside security experts. It hasn't said how many customers are affected, and what was taken differs from person to person. It says it has no evidence so far that the data was misused. Affected customers get 90 days of membership at no cost: Pro for Starter users, or 90 more days on a Pro, Unlimited or Team plan.",
+ "where": "Plaud customers worldwide; every customer gets an email saying whether their workspace was affected",
+ "means": "If you record meetings, calls or notes with Plaud, some of what you said may have been seen by someone else. Scammers may also use the news to send fake emails or calls about it.",
+ "todo": "Read Plaud's email to see whether your workspace was affected, and check Plaud's notice page at security.plaud.ai/notice for updates. Be careful with unexpected emails, calls or messages about the incident, and don't click links in them. Plaud says the list of affected files will come in its app later.",
+ "apps": [
+  "Plaud"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/"
+  },
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/"
+  }
+ ],
+ "thumb_words": "PLAUD RECORDINGS ACCESSED IN BREACH",
+ "item": 396589,
+ "idea": "news",
+ "traction": 40
+}

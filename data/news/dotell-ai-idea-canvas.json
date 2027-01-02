@@ -1,0 +1,23 @@
+{
+ "slug": "dotell-ai-idea-canvas",
+ "date": "2026-12-31",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "AI",
+ "tag": "Quick",
+ "head": "DoTell: an AI canvas that maps out your ideas, from €7 a month",
+ "dek": "DoTell fills an endless canvas with notes, photos and diagrams when you type or say a topic, and you can move, sketch over and edit them in the browser or on a Mac; it's in beta. Plans start at €7 a month, and the AI, pen and voice tools need the €15 Professional plan.",
+ "quick": true,
+ "apps": [
+  "DoTell"
+ ],
+ "sources": [
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/products/dotell"
+  }
+ ],
+ "item": 395642,
+ "idea": "newcomer",
+ "traction": 0
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "sealbox-encrypt-messages-iphone-app",
+ "date": "2027-01-01",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Security",
+ "tag": "New app",
+ "head": "Encrypt iPhone text messages with Sealbox before WhatsApp or email",
+ "thumb_words": "SEALBOX LOCKS MESSAGES FIRST",
+ "dek": "Sealbox is a new iPhone app that encrypts text and short voice recordings on your phone, so WhatsApp, email or any other app only carries scrambled text or a .sbx1 file. Unlocking the full app is free during its first two months and stays yours; after that it's a one-time $19.99.",
+ "details": "Its default Quantum mode uses post-quantum encryption, and one-to-one messages are view-once by default. You pair with a contact in person with a QR code or remotely by checking 7 words, and without the unlock the free download can still read messages but not write them. There's no Sealbox server, account or data collection, but the app doesn't hide who you write to, when, or that you use encryption. A voice recording can run about 5.5 minutes; Sealbox Lab in Brazil makes it, and version 1.0 came out on 11 December.",
+ "where": "iPhone with iOS 26 or later, App Store; free download, $19.99 once after the launch period",
+ "means": "If you want a message to stay private even on an app or email service you don't fully trust, Sealbox adds a lock of its own, though who you talk to is still visible.",
+ "todo": "Both of you need Sealbox and need to pair, by scanning a QR code in person or comparing the 7 words. If you plan to keep it, unlock the full app during the free launch period.",
+ "apps": [
+  "Sealbox"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/message-encryption-sealbox/id6837659348"
+  },
+  {
+   "name": "Sealbox",
+   "url": "https://sealbox.io/"
+  },
+  {
+   "name": "BetaList",
+   "url": "https://betalist.com/startups/sealbox"
+  }
+ ],
+ "item": 395902,
+ "idea": "newcomer",
+ "traction": 0
+}

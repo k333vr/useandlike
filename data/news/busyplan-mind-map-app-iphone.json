@@ -1,0 +1,27 @@
+{
+ "slug": "busyplan-mind-map-app-iphone",
+ "date": "2026-12-30",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Productivity",
+ "tag": "New app",
+ "head": "BusyPlan mind map app for iPhone: one price, no subscription",
+ "thumb_words": "BUSYPLAN: MIND MAPS, NO SUBSCRIPTION",
+ "dek": "BusyPlan turns one document into a mind map, an outline and a Gantt chart on iPhone for $9.99 once, with no account to create. It came out on 30 December and was #89 among paid Productivity apps on the US App Store on 1 January.",
+ "details": "There are 13 layouts, including fishbone, radial and swimlane, and a cost on any topic adds up across its branches, with totals that export to Excel. Tasks get dates, assignees and milestones, and linked tasks move together. Maps sync through your own iCloud, you can invite viewers or editors, and it imports Xmind, MindNode, MindManager and FreeMind files. Version 1.1 added Sankey diagrams and budget templates such as Wedding Budget; Busy Apps sells the iPad and Mac versions separately.",
+ "where": "iPhone with iOS 18 or later, $9.99 once, US App Store; iPad and Mac versions sold separately",
+ "means": "If you plan projects, trips or a budget and don't want another subscription, BusyPlan keeps the ideas, the schedule and the costs in one file.",
+ "todo": "Start from a template such as Monthly Paycheck or Wedding Budget, or import a map you already made in Xmind or MindNode.",
+ "apps": [
+  "BusyPlan"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/busyplan-mind-maps/id6852764560"
+  }
+ ],
+ "item": 399307,
+ "idea": "newcomer",
+ "traction": 0
+}

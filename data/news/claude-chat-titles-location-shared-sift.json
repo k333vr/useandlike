@@ -1,0 +1,31 @@
+{
+ "slug": "claude-chat-titles-location-shared-sift",
+ "date": "2026-12-31", "rank": 1,
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Privacy",
+ "tag": "Privacy",
+ "head": "Claude privacy issue: chat titles and location data sent to Sift",
+ "thumb_words": "CLAUDE SENT CHAT TITLES TO SIFT",
+ "dek": "Anthropic says it sent the titles of chats, projects and artifacts from Claude on the web and Claude Desktop to Sift, its fraud prevention vendor, from June 2024 to December 2026, and in some cases a phone's location. Full conversations weren't shared, and Sift is deleting the data.",
+ "details": "Titles are usually short summaries Claude writes itself, but they can contain a prompt word for word or text you edited; Sift says it doesn't use the titles to train its models. Location may have been collected only if you had given the Claude mobile app location access, on app versions released between September 2025 and July 2026. Claude Code on the web and in Claude Desktop and Claude Duet were affected for parts of 2026, while the Claude API, Claude Code in the terminal and Claude for Government were not. Chief technology officer Rahul Patil said on X that Anthropic will audit the data it shares with all its vendors, publish privacy principles and stop collecting data it doesn't need, Reuters reports.",
+ "where": "Claude on the web, Claude Desktop and the iPhone and Android apps, all plans; the fix is out now",
+ "means": "If you use Claude, the titles of your chats may have reached an outside company, and a title can repeat what you typed first.",
+ "todo": "Update the Claude app on iPhone or Android to version 1.260709 or later. On the web, refresh any open Claude tabs, and restart Claude Desktop.",
+ "apps": [
+  "Claude"
+ ],
+ "sources": [
+  {
+   "name": "Claude Help Center",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+  },
+  {
+   "name": "Reuters via 93.3 The Drive",
+   "url": "https://www.933thedrive.com/2026/12/31/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/"
+  }
+ ],
+ "item": 395121,
+ "idea": "news",
+ "traction": 79
+}

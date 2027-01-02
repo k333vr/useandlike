@@ -1,0 +1,27 @@
+{
+ "slug": "field-companion-camera-settings-guide-app",
+ "date": "2026-11-29",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Photo",
+ "tag": "New app",
+ "head": "Camera settings app Field Companion tells you what to use and why",
+ "thumb_words": "FIELD COMPANION: OFF AUTO MODE",
+ "dek": "Field Companion asks a few questions about your scene and suggests aperture, shutter speed, ISO and focus mode, each with a short reason, for photographers moving off Auto mode. It costs $1.99 once on iPhone, works offline, and was #90 among paid Photo and Video apps on the US App Store on 1 January.",
+ "details": "It covers people, architecture, landscapes, wildlife, astrophotography, fireworks and general scenes, with separate steps for night shots. It says when you need a tripod, remote shutter or flash, and what to use instead, such as the camera's 2-second timer. Each scene gets a suggested mode: Aperture Priority, Shutter Priority or Manual. Matthew Beeman's app has no account, subscription or ads, and collects no data; it came out on 29 November.",
+ "where": "iPhone with iOS 15.1 or later, $1.99 once, US App Store",
+ "means": "If you own a camera but leave it on Auto, this gives you settings to try on the spot and explains them, without a course.",
+ "todo": "Open it at your next shoot, follow the questions, and compare the photo with one taken on Auto.",
+ "apps": [
+  "Field Companion"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/field-companion-settings/id6815406148"
+  }
+ ],
+ "item": 399314,
+ "idea": "newcomer",
+ "traction": 0
+}

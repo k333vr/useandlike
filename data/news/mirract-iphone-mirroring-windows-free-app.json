@@ -1,0 +1,31 @@
+{
+ "slug": "mirract-iphone-mirroring-windows-free-app",
+ "date": "2027-01-01",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Apple",
+ "tag": "New app",
+ "head": "iPhone mirroring to Windows PC: free Mirract app adds control",
+ "dek": "Mirract is a free, open-source Windows app that shows an iPhone or iPad screen on a PC over USB or AirPlay, with sound, and can let you control the phone with the PC's mouse and keyboard.",
+ "details": "It runs on 64-bit Windows 10 and 11, not on ARM PCs. Control over USB or Wi-Fi needs iOS 17.4 or later and Developer Mode switched on, set up once over USB; AirPlay mirroring can't control the phone. It can also take screenshots, record, stream to OBS, use the iPhone as a webcam on Windows 11 and move files, but it doesn't show the phone's notifications. The developer, RayrenSX, warns that the sites mirract.app and iphonemirror.cn are fakes and not linked to the project.",
+ "where": "Windows 10 and 11 PCs (64-bit), free download from the project's GitHub page",
+ "means": "If you have an iPhone and a Windows PC, you can see and use your phone on the big screen without paying for an app.",
+ "todo": "Download it only from the project's own GitHub releases page or mirract.cn, not from look-alike sites. Windows may warn about an unknown publisher because the installer isn't commercially signed.",
+ "apps": [
+  "Mirract"
+ ],
+ "sources": [
+  {
+   "name": "Mirract on GitHub",
+   "url": "https://github.com/RayrenSX/iPhoneMirror"
+  },
+  {
+   "name": "MakeUseOf",
+   "url": "https://www.makeuseof.com/i-finally-have-iphone-mirroring-on-windows-without-apples-help/"
+  }
+ ],
+ "thumb_words": "FREE IPHONE MIRRORING ON WINDOWS",
+ "item": 396021,
+ "idea": "newcomer",
+ "traction": 23
+}

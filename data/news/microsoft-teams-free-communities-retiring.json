@@ -1,0 +1,31 @@
+{
+ "slug": "microsoft-teams-free-communities-retiring",
+ "date": "2026-12-31",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Messaging",
+ "tag": "Shutdown",
+ "head": "Teams communities retiring: no new ones in free Microsoft Teams",
+ "dek": "Microsoft is ending Communities in the free, personal version of Teams, its Discord-style group spaces: since December 2026 you can't create new ones. Existing communities still work for now, and Microsoft hasn't said when they'll close for good.",
+ "details": "Microsoft suggests group chats instead, but communities don't turn into group chats by themselves, so members, messages and files don't carry over. Teams for work or school isn't affected. Once a community is deleted, its members lose its data, and someone who has been removed can't export it.",
+ "where": "Microsoft Teams (free) for personal use, worldwide, from December 2026",
+ "means": "If you run a family, club or neighbourhood group as a Teams community, it's time to save what you want to keep and move people to a group chat.",
+ "todo": "Go to teams.live.com/dataexport, sign in with the Microsoft account you use for the community, pick chat history, media or both, submit the request and download it when it's ready. Do this before you leave or delete the community. Then start a Teams group chat and add the people again.",
+ "apps": [
+  "Microsoft Teams"
+ ],
+ "sources": [
+  {
+   "name": "Microsoft Support",
+   "url": "https://support.microsoft.com/en-us/teams/free/communities/communities-deprecation"
+  },
+  {
+   "name": "Thurrott",
+   "url": "https://www.thurrott.com/cloud/345386/microsoft-teams-is-retiring-its-discord-like-communities"
+  }
+ ],
+ "thumb_words": "TEAMS FREE ENDS COMMUNITIES",
+ "item": 391834,
+ "idea": "news",
+ "traction": 23
+}

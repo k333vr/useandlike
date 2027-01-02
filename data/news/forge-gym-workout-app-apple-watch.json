@@ -1,0 +1,27 @@
+{
+ "slug": "forge-gym-workout-app-apple-watch",
+ "date": "2026-12-31",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Fitness",
+ "tag": "New app",
+ "head": "Gym workout app Forge plans your next lift on iPhone and Apple Watch",
+ "thumb_words": "FORGE PICKS YOUR NEXT GYM WEIGHT",
+ "dek": "Forge Gym Workout picks a training program, suggests your next weight and says why, for $1.99 once with no subscription, account or in-app purchases. It came out on 31 December and was #88 among paid Health and Fitness apps on the US App Store on 1 January.",
+ "details": "Three questions pick one of 9 programs, from full body three days a week to push, pull and legs, or you build your own routines. It raises the weight when you reach the top of your rep range and eases back after hard sessions or a long break. Holding Log saves a set and starts the rest timer, and the Apple Watch app shows heart rate and calories and can save workouts to Apple Health. It has 561 exercises, works offline and collects no data; Brian Jambor makes it.",
+ "where": "iPhone with iOS 17 or later and Apple Watch with watchOS 10 or later, $1.99 once, US App Store",
+ "means": "If you've just started at the gym and don't know what to lift, Forge gives you a plan and a weight to aim for without a monthly fee.",
+ "todo": "Answer the three setup questions, then check each suggested weight against how the last set felt; you can change any suggestion.",
+ "apps": [
+  "Forge Gym Workout"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/forge-gym-workout/id6834928005"
+  }
+ ],
+ "item": 399324,
+ "idea": "newcomer",
+ "traction": 0
+}

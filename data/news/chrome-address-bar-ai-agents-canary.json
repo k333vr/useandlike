@@ -1,0 +1,24 @@
+{
+ "slug": "chrome-address-bar-ai-agents-canary",
+ "date": "2027-01-01",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Google",
+ "tag": "Quick",
+ "quick": true,
+ "rumor": true,
+ "head": "Chrome is testing AI agent extensions in the address bar's @ menu",
+ "dek": "In Chrome Canary on Windows, a test flag lets agent extensions appear next to Gemini when you type @ in the address bar, and adds an Agents page under Settings, PiunikaWeb reports. Google hasn't said when it reaches the regular Chrome.",
+ "apps": [
+  "Google Chrome"
+ ],
+ "sources": [
+  {
+   "name": "PiunikaWeb",
+   "url": "https://piunikaweb.com/2027/01/01/chrome-address-bar-ai-agents-gemini/"
+  }
+ ],
+ "item": 395460,
+ "idea": "news",
+ "traction": 15
+}

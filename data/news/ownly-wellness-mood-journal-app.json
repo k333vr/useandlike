@@ -1,0 +1,27 @@
+{
+ "slug": "ownly-wellness-mood-journal-app",
+ "date": "2026-12-31",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Health",
+ "tag": "New app",
+ "head": "Mood journal app OWNLY keeps your entries on your iPhone",
+ "thumb_words": "OWNLY: A MOOD JOURNAL KEPT PRIVATE",
+ "dek": "OWNLY Wellness is a $4.99 mood journal where a check-in takes a tap, and it looks for patterns with your sleep and time outside, with no account, ads or subscription. It came out on 31 December and was #61 among paid Lifestyle apps on the US App Store on 1 January.",
+ "details": "You can add a second feeling, a tag or a few words, and look back over a week, a month or a year. Insights compares mornings and evenings, and a \"What else changed?\" button narrows a pattern to days with a matching answer; the listing says patterns can't show cause and effect. The journal stays on the iPhone unless you export it, is left out of automatic device backups, and can be saved as a password-protected backup or a PDF summary. Shane Booker's app doesn't diagnose or treat medical conditions.",
+ "where": "iPhone with iOS 17 or later, $4.99 once, US App Store",
+ "means": "If you want to see how sleep or time outside lines up with your mood without putting your notes in the cloud, OWNLY keeps them on the phone.",
+ "todo": "Make a password-protected backup before you switch phones or delete the app: the journal isn't in your normal iPhone backup, and a lost password can't be recovered.",
+ "apps": [
+  "OWNLY Wellness"
+ ],
+ "sources": [
+  {
+   "name": "App Store",
+   "url": "https://apps.apple.com/us/app/ownly-wellness/id6751985245"
+  }
+ ],
+ "item": 399320,
+ "idea": "newcomer",
+ "traction": 0
+}

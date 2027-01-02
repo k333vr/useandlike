@@ -1,0 +1,23 @@
+{
+ "slug": "macbook-pro-15-inch-2019-obsolete",
+ "date": "2026-12-31",
+ "added": "2027-01-02",
+ "checked": "2027-01-02",
+ "topic": "Apple",
+ "tag": "Quick",
+ "quick": true,
+ "head": "Apple lists the 2019 15-inch MacBook Pro as obsolete",
+ "dek": "The last 15-inch MacBook Pro, from May 2019, is now on Apple's obsolete list, so it generally no longer gets hardware repairs from Apple, MacRumors reports. Battery-only repairs may still be possible for up to 10 years, depending on parts.",
+ "apps": [
+  "MacBook Pro"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/"
+  }
+ ],
+ "item": 391744,
+ "idea": "news",
+ "traction": 0
+}
